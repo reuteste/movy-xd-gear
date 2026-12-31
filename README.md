@@ -9,8 +9,11 @@ Ableton Move, as MIDI CC, NRPN or SysEx.
 
 ## Use one
 
-Copy the file from [gear](gear) to `UserLibrary/Movy-XD/Gear` on the Move (over the computer:
-<http://move.local:7700/files>). It shows up in the list of devices when you set a track's TYPE to EXT.
+**On the Move**, with the next version of Movy XD after 0.45.2: set a track's `TYPE` to `EXT` and click `MORE DEVICES`, the
+maker and the device. Movy XD loads the file from here. The Move has to be on Wi-Fi for that.
+
+**By hand**, for older versions: copy the file from [gear](gear) to `UserLibrary/Movy-XD/Gear` on the Move (over the
+computer: <http://move.local:7700/files>). It shows up in the list of devices when you set a track's `TYPE` to `EXT`.
 
 A device in several files (` 1`, ` 2`, …) was too large for one; use one track for each. The Roland JV-1080 family has
 four: the patch in ` 1` and ` 2`, its modulation in ` Mod`, Performance mode in ` Perf`.
@@ -58,6 +61,8 @@ not have to copy it. If you do, your copy is used in place of the one in Movy XD
 Known limit: some controls of the Akai SG01v (all), Kiwi-3P, MFB Tanzbaer 2 and Korg minilogue always send on MIDI
 channel 1. Set the synth and the track to channel 1. The Jomox Alpha Base, Roland SP-404MKII, TE OP-XY, Torso S4 and
 Yamaha SEQTRAK have parts with a fixed channel of their own, see `REPORT.txt`.
+
+`index.json` is the list that Movy XD shows. A file that is not in it does not appear there.
 
 A file is plain text. How to change one or write your own is in
 [Movy XD's guide to gear files](https://github.com/reuteste/schwung-movy-xd/blob/main/docs/gear-files.md).
