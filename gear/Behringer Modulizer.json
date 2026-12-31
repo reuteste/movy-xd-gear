@@ -1,0 +1,24 @@
+{
+  "name": "Behringer Modulizer",
+  "from": "Ctrlr panel \"Behringer Modulizer 1200DSP\" by Pascal Collberg",
+  "channel": 1,
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "EFFECT", "options": ["Ultra Phaser", "Spatial Phaser", "Harmonic Exciter", "Auto Lowpass", "Auto Highpass", "Auto Bandpass", "Jetstream Flngr", "Spatial Flanger", "Ultra Chorus", "Stereo Imager", "3D Space Maker", "Denoiser", "Ultra Ambience", "Voice Canceler", "Comp./Limiter", "Expander", "Noise Gate", "Ring Modulator", "Vintager", "Tube Distortion", "Guitar Combo", "Guitar Speaker", "Super Bass", "Resonator"], "cc": 50},
+      {"name": "IN/OUT", "options": ["OFF", "ON"], "cc": 61},
+      {"name": "EQ LOW", "min": -16, "max": 16, "cc": 57, "add": 16},
+      {"name": "EQ HIGH", "min": -16, "max": 16, "cc": 58, "add": 16},
+      {"name": "MIX", "max": 100, "cc": 59},
+      {"name": "INTENSITY", "min": 1, "max": 8, "cc": 52},
+      {"name": "DEPTH", "cc": 53},
+      {"name": "FEEDBACK", "cc": 54},
+      {"name": "edit D", "cc": 55}
+    ] },
+    { "name": "variationGrp", "params": [
+      {"name": "LFO SPEED", "cc": 51}
+    ] },
+    { "name": "variationBtnGrp", "params": [
+      {"name": "MODE", "options": ["L1", "L2", "A1", "A2"], "cc": 51}
+    ] }
+  ]
+}

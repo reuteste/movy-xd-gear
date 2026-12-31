@@ -1,0 +1,145 @@
+{
+  "name": "Kiwi-3P",
+  "from": "Ctrlr panel \"Kiwi-3P Editor\" by lfo2vco",
+  "channel": 1,
+  "pages": [
+    { "name": "DCO 1", "params": [
+      {"name": "Frequency", "min": -63, "max": 63, "cc": 10, "add": 63},
+      {"name": "Range", "options": ["16", "8", "4"], "midi": "B0 08 xx", "send": [0, 32, 64]},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Square"], "midi": "B0 09 xx", "send": [32, 64, 96]},
+      {"name": "LFO Amount", "cc": 12},
+      {"name": "ENV Amount", "min": -63, "max": 63, "cc": 14, "add": 63},
+      {"name": "LFO", "options": ["LFO 1", "LFO 2"], "midi": "B0 0D xx", "send": [0, 64]},
+      {"name": "ENV", "options": ["ENV 1", "ENV 2"], "midi": "B0 0F xx", "send": [0, 64]}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "Fine Tune Offset", "cc": 118},
+      {"name": "DCO Mix", "cc": 17},
+      {"name": "Cross Mod", "options": ["Off", "Sync", "Metal"], "midi": "B0 0B xx", "send": [0, 32, 64]},
+      {"name": "HPF Cutoff", "cc": 44},
+      {"name": "Glide Rate", "cc": 5},
+      {"name": "Mode", "options": ["Mono", "Poly"], "midi": "B0 6A xx"},
+      {"name": "Sequence", "options": ["None", "1", "2", "3", "4", "5", "6", "7", "8"], "midi": "B0 37 xx"}
+    ] },
+    { "name": "DCO 2", "params": [
+      {"name": "Frequency", "min": -63, "max": 63, "cc": 26, "add": 63},
+      {"name": "Range", "options": ["16", "8", "4"], "midi": "B0 18 xx", "send": [0, 32, 64]},
+      {"name": "Waveform", "options": ["Noise", "Saw", "Pulse", "Square"], "midi": "B0 19 xx", "send": [0, 32, 64, 96]},
+      {"name": "LFO Amount", "cc": 28},
+      {"name": "ENV Amount", "min": -63, "max": 63, "cc": 30, "add": 63},
+      {"name": "LFO", "options": ["LFO 1", "LFO 2"], "midi": "B0 1D xx", "send": [0, 64]},
+      {"name": "ENV", "options": ["ENV 1", "ENV 2"], "midi": "B0 1F xx", "send": [0, 64]}
+    ] },
+    { "name": "LPF", "params": [
+      {"name": "Cutoff", "cc": 41},
+      {"name": "Resonance", "cc": 42},
+      {"name": "Key Tracking", "cc": 43},
+      {"name": "LFO Amount", "cc": 45},
+      {"name": "ENV Amount", "min": -63, "max": 63, "cc": 47, "add": 63},
+      {"name": "LFO", "options": ["LFO 1", "LFO 2"], "midi": "B0 2E xx", "send": [0, 64]},
+      {"name": "ENV", "options": ["ENV 1", "ENV 2"], "midi": "B0 30 xx", "send": [0, 64]}
+    ] },
+    { "name": "Env 1", "params": [
+      {"name": "Attack", "cc": 51},
+      {"name": "Decay", "cc": 52},
+      {"name": "Sustain", "cc": 53},
+      {"name": "Release", "cc": 54}
+    ] },
+    { "name": "Env 2", "params": [
+      {"name": "Attack", "cc": 65},
+      {"name": "Decay", "cc": 66},
+      {"name": "Sustain", "cc": 67},
+      {"name": "Release", "cc": 68}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Mode", "options": ["Gate", "ENV 1", "ENV 2"], "midi": "B0 3D xx", "send": [0, 32, 64]},
+      {"name": "LFO Amount", "cc": 59},
+      {"name": "LFO", "options": ["LFO 1", "LFO 2"], "midi": "B0 3C xx", "send": [0, 64]}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 19},
+      {"name": "Delay", "cc": 20},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse Saw", "Square", "Random"], "midi": "B0 12 xx", "send": [0, 17, 32, 64, 96, 112]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 22},
+      {"name": "Delay", "cc": 23},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse Saw", "Square", "Random", "Random Clock"], "midi": "B0 15 xx", "send": [0, 17, 32, 64, 96, 112, 120]}
+    ] },
+    { "name": "Key", "params": [
+      {"name": "Detune", "cc": 105},
+      {"name": "Mode", "options": ["Poly 1", "Poly 2", "Unison 1", "Unison 2", "Mono 1", "Mono 2"], "midi": "B0 68 xx", "send": [0, 17, 32, 64, 96, 112]}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Rate", "cc": 58},
+      {"name": "Mode", "options": ["Off", "Auto", "Manual"], "midi": "B0 39 xx", "send": [0, 64, 96]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Mode", "options": ["Unipolar", "Bipolar"], "midi": "B0 10 xx", "send": [0, 64]},
+      {"name": "Trig Level", "cc": 83}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Mode", "options": ["Off", "Up", "Down", "Up Down", "Random"], "midi": "B0 6C xx", "send": [0, 32, 64, 96, 112]},
+      {"name": "Range", "options": ["None", "1 Oct", "2 Oct"], "midi": "B0 6D xx", "send": [0, 32, 64]},
+      {"name": "Clock Source", "options": ["Internal / External", "LFO 2", "Pattern Clock", "MIDI 1/32 Note", "MIDI 1/32• Note", "MIDI 1/16 Note", "MIDI 1/16• Note", "MIDI 1/8 Note", "MIDI 1/8• Note", "MIDI 1/4 Note", "MIDI 1/4• Note", "MIDI 1/2 Note", "MIDI 1/2• Note", "MIDI Whole Note", "MIDI Whole Note + 1/4", "MIDI Whole Note + 1/2", "MIDI Whole Note + 1/2•", "MIDI 2 Whole Notes"], "midi": "B0 6E xx", "send": [0, 8, 12, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 122, 127]}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Mode", "options": ["Local", "MIDI", "Both"], "midi": "B0 6F xx", "send": [0, 32, 64]},
+      {"name": "Clock Source", "options": ["Internal / External", "LFO 2", "Pattern Clock", "MIDI 1/32 Note", "MIDI 1/32• Note", "MIDI 1/16 Note", "MIDI 1/16• Note", "MIDI 1/8 Note", "MIDI 1/8• Note", "MIDI 1/4 Note", "MIDI 1/4• Note", "MIDI 1/2 Note", "MIDI 1/2• Note", "MIDI Whole Note", "MIDI Whole Note + 1/4", "MIDI Whole Note + 1/2", "MIDI Whole Note + 1/2•", "MIDI 2 Whole Notes"], "midi": "B0 70 xx", "send": [0, 8, 12, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 127]},
+      {"name": "Out", "min": 1, "max": 16, "midi": "B0 0C xx", "add": -1}
+    ] },
+    { "name": "MIDI", "params": [
+      {"name": "In", "options": ["Omni", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "midi": "B0 0A xx"},
+      {"name": "Out", "min": 1, "max": 16, "midi": "B0 0B xx", "add": -1},
+      {"name": "Sync", "options": ["Off", "On"], "midi": "B0 3E xx", "send": [0, 64]}
+    ] },
+    { "name": "Pattern", "params": [
+      {"name": "Mode", "options": ["Off", "On"], "midi": "B0 74 xx", "send": [0, 64]},
+      {"name": "Pattern", "options": ["None", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "midi": "B0 38 xx"},
+      {"name": "VCF Cutoff", "options": ["Off", "On"], "midi": "B0 71 xx", "send": [0, 64]},
+      {"name": "Level", "cc": 115},
+      {"name": "Clock Source", "options": ["Internal / External", "LFO 2", "MIDI 1/32 Note", "MIDI 1/32• Note", "MIDI 1/16 Note", "MIDI 1/16• Note", "MIDI 1/8 Note", "MIDI 1/8• Note", "MIDI 1/4 Note", "MIDI 1/4• Note", "MIDI 1/2 Note", "MIDI 1/2• Note", "MIDI Whole Note", "MIDI Whole Note + 1/4", "MIDI Whole Note + 1/2", "MIDI Whole Note + 1/2•", "MIDI 2 Whole Notes"], "midi": "B0 75 xx", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 127]},
+      {"name": "VCA Level", "options": ["Off", "On"], "midi": "B0 72 xx", "send": [0, 64]}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "DCO Pitch", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 23 xx", "send": [0, 32, 64, 96]},
+      {"name": "DCO Mix", "options": ["Off", "On"], "midi": "B0 27 xx", "send": [0, 64]},
+      {"name": "LFO Rate", "options": ["Off", "LFO 1", "LFO 2", "Both"], "midi": "B0 28 xx", "send": [0, 32, 64, 96]},
+      {"name": "VCA Level", "options": ["Off", "On"], "midi": "B0 25 xx", "send": [0, 64]},
+      {"name": "VCF Cutoff", "options": ["Off", "On"], "midi": "B0 24 xx", "send": [0, 64]}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "DCO Pitch", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 45 xx", "send": [0, 32, 64, 96]},
+      {"name": "DCO Mix", "options": ["Off", "On"], "midi": "B0 4F xx", "send": [0, 64]},
+      {"name": "VCA Level", "options": ["Off", "On"], "midi": "B0 4C xx", "send": [0, 64]},
+      {"name": "HPF Cutoff", "options": ["Off", "On"], "midi": "B0 50 xx", "send": [0, 64]},
+      {"name": "LFO Rate", "options": ["Off", "LFO 1", "LFO 2", "Both"], "midi": "B0 4E xx", "send": [0, 32, 64, 96]},
+      {"name": "VCA LFO Amount", "options": ["Off", "On"], "midi": "B0 4D xx", "send": [0, 64]},
+      {"name": "VCF Cutoff", "options": ["Off", "On"], "midi": "B0 48 xx", "send": [0, 64]},
+      {"name": "VCF Resonance", "options": ["Off", "On"], "midi": "B0 49 xx", "send": [0, 64]},
+      {"name": "ENV 1 to DCO", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 47 xx", "send": [0, 32, 64, 96]},
+      {"name": "LFO 1 to DCO", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 46 xx", "send": [0, 32, 64, 96]},
+      {"name": "VCF LFO Amount", "options": ["Off", "On"], "midi": "B0 4A xx", "send": [0, 64]},
+      {"name": "VCF ENV Amount", "options": ["Off", "On"], "midi": "B0 4B xx", "send": [0, 64]},
+      {"name": "Wheel Level", "options": ["-64", "-63", "-62", "-61", "-60", "-59", "-58", "-57", "-56", "-55", "-54", "-53", "-52", "-51", "-50", "-49", "-48", "-47", "-46", "-45", "-44", "-43", "-42", "-41", "-40", "-39", "-38", "-37", "-36", "-35", "-34", "-33", "-32", "-31", "-30", "-29", "-28", "-27", "-26", "-25", "-24", "-23", "-22", "-21", "-20", "-19", "-18", "-17", "-16", "-15", "-14", "-13", "-12", "-11", "-10", "-9", "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "+1", "+2", "+3", "+4", "+5", "+6", "+7", "+8", "+9", "+10", "+11", "+12", "+13", "+14", "+15", "+16", "+17", "+18", "+19", "+20", "+21", "+22", "+23", "+24", "+25", "+26", "+27", "+28", "+29", "+30", "+31", "+32", "+33", "+34", "+35", "+36", "+37", "+38", "+39", "+40", "+41", "+42", "+43", "+44", "+45", "+46", "+47", "+48", "+49", "+50", "+51", "+52", "+53", "+54", "+55", "+56", "+57", "+58", "+59", "+60", "+61", "+62", "+63", "+64"], "cc": 82},
+      {"name": "Chorus Rate", "options": ["Off", "On"], "midi": "B0 51 xx", "send": [0, 64]}
+    ] },
+    { "name": "Aftertouch", "params": [
+      {"name": "DCO Pitch", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 54 xx", "send": [0, 32, 64, 96]},
+      {"name": "DCO Mix", "options": ["Off", "On"], "midi": "B0 5E xx", "send": [0, 64]},
+      {"name": "VCA Level", "options": ["Off", "On"], "midi": "B0 5B xx", "send": [0, 64]},
+      {"name": "HPF Cutoff", "options": ["Off", "On"], "midi": "B0 5F xx", "send": [0, 64]},
+      {"name": "LFO Rate", "options": ["Off", "LFO 1", "LFO 2", "Both"], "midi": "B0 5D xx", "send": [0, 32, 64, 96]},
+      {"name": "VCA LFO Amount", "options": ["Off", "On"], "midi": "B0 5C xx", "send": [0, 64]},
+      {"name": "VCF Cutoff", "options": ["Off", "On"], "midi": "B0 57 xx", "send": [0, 64]},
+      {"name": "VCF Resonance", "options": ["Off", "On"], "midi": "B0 58 xx", "send": [0, 64]},
+      {"name": "ENV 1 to DCO", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 56 xx", "send": [0, 32, 64, 96]},
+      {"name": "LFO 1 to DCO", "options": ["Off", "DCO 1", "DCO 2", "Both"], "midi": "B0 55 xx", "send": [0, 32, 64, 96]},
+      {"name": "VCF LFO Amount", "options": ["Off", "On"], "midi": "B0 59 xx", "send": [0, 64]},
+      {"name": "VCF ENV Amount", "options": ["Off", "On"], "midi": "B0 5A xx", "send": [0, 64]},
+      {"name": "Level", "options": ["-64", "-63", "-62", "-61", "-60", "-59", "-58", "-57", "-56", "-55", "-54", "-53", "-52", "-51", "-50", "-49", "-48", "-47", "-46", "-45", "-44", "-43", "-42", "-41", "-40", "-39", "-38", "-37", "-36", "-35", "-34", "-33", "-32", "-31", "-30", "-29", "-28", "-27", "-26", "-25", "-24", "-23", "-22", "-21", "-20", "-19", "-18", "-17", "-16", "-15", "-14", "-13", "-12", "-11", "-10", "-9", "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "+1", "+2", "+3", "+4", "+5", "+6", "+7", "+8", "+9", "+10", "+11", "+12", "+13", "+14", "+15", "+16", "+17", "+18", "+19", "+20", "+21", "+22", "+23", "+24", "+25", "+26", "+27", "+28", "+29", "+30", "+31", "+32", "+33", "+34", "+35", "+36", "+37", "+38", "+39", "+40", "+41", "+42", "+43", "+44", "+45", "+46", "+47", "+48", "+49", "+50", "+51", "+52", "+53", "+54", "+55", "+56", "+57", "+58", "+59", "+60", "+61", "+62", "+63", "+64"], "cc": 103},
+      {"name": "Chorus Rate", "options": ["Off", "On"], "midi": "B0 66 xx", "send": [0, 64]}
+    ] }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "name": "Korg N1",
+  "from": "Ctrlr panel \"KORG N1\" by João Marco",
+  "channel": 1,
+  "pages": [
+    { "name": "Edit Page", "params": [
+      {"name": "Page", "options": ["Arpeggio", "Program", "Effects"], "syx": "F0 42 3y 4C 00 xx F7", "send": [4, 6, 8]}
+    ] },
+    { "name": "ENVELOPE", "params": [
+      {"name": "ATTACK", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "DECAY", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "RELEASE", "min": -64, "max": 63, "cc": 72, "add": 64}
+    ] },
+    { "name": "ARPEGGIO", "params": [
+      {"name": "ON/OFF", "options": ["Off", "On"], "syx": "F0 42 3y 4C 7E 22 xx F7"},
+      {"name": "SPEED", "min": 40, "max": 240, "syx": "F0 42 3y 4C 08 0B 00 MS LS F7", "send": [5120, 5248, 5376, 5504, 5632, 5760, 5888, 6016, 6144, 6272, 6400, 6528, 6656, 6784, 6912, 7040, 7168, 7296, 7424, 7552, 7680, 7808, 7936, 8064, 8192, 8320, 8448, 8576, 8704, 8832, 8960, 9088, 9216, 9344, 9472, 9600, 9728, 9856, 9984, 10112, 10240, 10368, 10496, 10624, 10752, 10880, 11008, 11136, 11264, 11392, 11520, 11648, 11776, 11904, 12032, 12160, 12288, 12416, 12544, 12672, 12800, 12928, 13056, 13184, 13312, 13440, 13568, 13696, 13824, 13952, 14080, 14208, 14336, 14464, 14592, 14720, 14848, 14976, 15104, 15232, 15360, 15488, 15616, 15744, 15872, 16000, 16128, 16256, 1, 129, 257, 385, 513, 641, 769, 897, 1025, 1153, 1281, 1409, 1537, 1665, 1793, 1921, 2049, 2177, 2305, 2433, 2561, 2689, 2817, 2945, 3073, 3201, 3329, 3457, 3585, 3713, 3841, 3969, 4097, 4225, 4353, 4481, 4609, 4737, 4865, 4993, 5121, 5249, 5377, 5505, 5633, 5761, 5889, 6017, 6145, 6273, 6401, 6529, 6657, 6785, 6913, 7041, 7169, 7297, 7425, 7553, 7681, 7809, 7937, 8065, 8193, 8321, 8449, 8577, 8705, 8833, 8961, 9089, 9217, 9345, 9473, 9601, 9729, 9857, 9985, 10113, 10241, 10369, 10497, 10625, 10753, 10881, 11009, 11137, 11265, 11393, 11521, 11649, 11777, 11905, 12033, 12161, 12289, 12417, 12545, 12673, 12801, 12929, 13057, 13185, 13313, 13441, 13569, 13697, 13825, 13953, 14081, 14209, 14337]},
+      {"name": "OCTAVE", "max": 3, "syx": "F0 42 3y 4C 7E 25 xx F7"},
+      {"name": "Latch/KSync", "max": 3, "syx": "F0 42 3y 4C 7E 24 xx F7"}
+    ] },
+    { "name": "PORTAMENTO", "params": [
+      {"name": "ON/OFF", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "TIME", "cc": 5},
+      {"name": "CONTROL", "cc": 84}
+    ] },
+    { "name": "PITCH CONTROL", "params": [
+      {"name": "START", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 72 xx F7", "add": 64},
+      {"name": "RLS Level", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 74 xx F7", "add": 64},
+      {"name": "RLS Time", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 75 xx F7", "add": 64}
+    ] },
+    { "name": "VIBRATO", "params": [
+      {"name": "Frequency", "syx": "F0 42 3y 4C 12 01 00 19 xx F7"},
+      {"name": "Intensity", "syx": "F0 42 3y 4C 12 01 00 1A xx F7"},
+      {"name": "Delay", "syx": "F0 42 3y 4C 12 01 00 1B xx F7"}
+    ] },
+    { "name": "PITCH BEND", "params": [
+      {"name": "TUNE", "max": 24, "syx": "F0 42 3y 4C 12 01 00 48 xx F7", "add": 64},
+      {"name": "FILT", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 49 xx F7", "add": 64},
+      {"name": "LFO Rate", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 4B xx F7", "add": 64},
+      {"name": "DEPTH", "syx": "F0 42 3y 4C 12 01 00 4C xx F7"},
+      {"name": "VDF", "syx": "F0 42 3y 4C 12 01 00 4D xx F7"},
+      {"name": "VDA", "syx": "F0 42 3y 4C 12 01 00 4E xx F7"}
+    ] },
+    { "name": "AFTER TOUCH", "params": [
+      {"name": "TUNE", "min": -24, "max": 24, "syx": "F0 42 3y 4C 12 01 00 50 xx F7", "add": 64},
+      {"name": "FILT", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 51 xx F7", "add": 64},
+      {"name": "AMP", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 52 xx F7", "add": 64},
+      {"name": "LFO Rate", "min": -64, "max": 63, "syx": "F0 42 3y 4C 12 01 00 53 xx F7", "add": 64},
+      {"name": "DEPTH", "syx": "F0 42 3y 4C 12 01 00 54 xx F7"},
+      {"name": "VDF", "syx": "F0 42 3y 4C 12 01 00 55 xx F7"},
+      {"name": "VDA", "syx": "F0 42 3y 4C 12 01 00 56 xx F7"}
+    ] },
+    { "name": "EFFECTS", "params": [
+      {"name": "FX Main", "min": -64, "max": 63, "cc": 8, "add": 64},
+      {"name": "FX 1", "cc": 92},
+      {"name": "FX 2", "cc": 95}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "OCTAVE", "options": ["-24", "-12", "0", "12"], "syx": "F0 42 3y 4C 08 01 01 LS MS F7"},
+      {"name": "Level", "syx": "F0 42 3y 4C 08 02 01 LS MS F7"},
+      {"name": "Tune", "max": 12, "syx": "F0 42 3y 4C 08 03 01 LS MS F7"},
+      {"name": "Fine Tune", "max": 199, "syx": "F0 42 3y 4C 08 04 01 LS MS F7"},
+      {"name": "Slope", "max": 20, "syx": "F0 42 3y 4C 08 05 01 LS MS F7"},
+      {"name": "Vel Bottom", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 06 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Vel Top", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 07 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 08 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "OCTAVE", "options": ["-24", "-12", "0", "12"], "syx": "F0 42 3y 4C 08 01 02 LS MS F7"},
+      {"name": "Level", "syx": "F0 42 3y 4C 08 02 02 LS MS F7"},
+      {"name": "Tune", "max": 12, "syx": "F0 42 3y 4C 08 03 02 LS MS F7"},
+      {"name": "Fine Tune", "max": 99, "syx": "F0 42 3y 4C 08 04 02 LS MS F7"},
+      {"name": "Slope", "max": 20, "syx": "F0 42 3y 4C 08 05 02 LS MS F7"},
+      {"name": "Vel Bottom", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 06 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Vel Top", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 07 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 08 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "PITCH LFO", "params": [
+      {"name": "WAVE", "options": ["Triangle", "Saw Up", "Saw Down", "Square1", "Square 2", "Random"], "syx": "F0 42 3y 4C 08 09 01 LS MS F7"},
+      {"name": "Frequency", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0A 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0B 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Fade in", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0C 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0D 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "PITCH LFO 2", "params": [
+      {"name": "WAVE", "options": ["Triangle", "Saw Up", "Saw Down", "Square1", "Square 2", "Random"], "syx": "F0 42 3y 4C 08 09 02 LS MS F7"},
+      {"name": "Frequency", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0A 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0B 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Fade in", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0C 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0D 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "PITCH ENVELOPE", "params": [
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0E 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Lvl VS", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0F 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Time VS", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 10 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Start Lvl", "options": ["0", "16", "32", "48", "64", "80", "96"], "syx": "F0 42 3y 4C 08 11 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96]},
+      {"name": "Att. Lvl", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 13 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att. Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 12 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 14 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 15 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "PITCH ENVELOPE 2", "params": [
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0E 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Lvl VS", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 0F 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Time VS", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 10 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Start Lvl", "options": ["0", "16", "32", "48", "64", "80", "96"], "syx": "F0 42 3y 4C 08 11 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96]},
+      {"name": "Att. Lvl", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 13 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att. Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 12 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 14 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 15 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER LFO", "params": [
+      {"name": "WAVE", "options": ["Triangle", "Saw Up", "Saw Down", "Square1", "Square 2", "Random"], "syx": "F0 42 3y 4C 08 17 01 LS MS F7"},
+      {"name": "Frequency", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 18 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 19 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Fade in", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 1A 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 1B 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER CUTOFF", "params": [
+      {"name": "Cutoff", "options": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100", "110", "120"], "syx": "F0 42 3y 4C 08 1C 01 LS MS F7", "send": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120]},
+      {"name": "Color", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 25 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER CUTOFF 2", "params": [
+      {"name": "Cutoff", "options": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100", "110", "120"], "syx": "F0 42 3y 4C 08 1C 02 LS MS F7", "send": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120]},
+      {"name": "Color", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 25 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER LFO 2", "params": [
+      {"name": "WAVE", "options": ["Triangle", "Saw Up", "Saw Down", "Square1", "Square 2", "Random"], "syx": "F0 42 3y 4C 08 17 02 LS MS F7"},
+      {"name": "Frequency", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 18 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Delay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 19 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Fade in", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 1A 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Intensity", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 1B 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER ENVELOPE", "params": [
+      {"name": "Att Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 2E 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 2F 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 30 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Break Point", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 31 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Slope", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 32 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Sustain", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 33 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 34 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 35 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "FILTER ENVELOPE 2", "params": [
+      {"name": "Att Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 2E 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 2F 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 30 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Break Point", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 31 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Slope", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 32 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Sustain", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 33 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 34 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 35 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "AMP ENVELOPE", "params": [
+      {"name": "Att Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 49 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4A 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4B 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Break Point", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4C 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Slope", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4D 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Sustain", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4E 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4F 01 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "AMP ENVELOPE 2", "params": [
+      {"name": "Att Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 49 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Att Level", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4A 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Decay", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4B 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Break Point", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4C 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Slope", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4D 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Sustain", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4E 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Rls Time", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "syx": "F0 42 3y 4C 08 4F 02 LS MS F7", "send": [0, 16, 32, 48, 64, 80, 96, 112]}
+    ] },
+    { "name": "Master", "params": [
+      {"name": "Local Control", "options": ["Off", "On"], "cc": 122, "send": [0, 127]},
+      {"name": "Poly/Mono", "options": ["Off", "On"], "syx": "F0 42 3y 4C 12 01 00 09 xx F7"},
+      {"name": "Volume", "syx": "F0 42 3y 4C 12 00 00 04 xx F7"},
+      {"name": "Screen Color", "options": ["Off", "On"], "syx": "F0 42 3y 4C 7D xx F7"}
+    ] },
+    { "name": "Arp Edit", "params": [
+      {"name": "Type 1-10", "options": ["UP", "DOWN", "ALT 1", "ALT 2", "RANDOM", "ARP 1", "ARP 2", "ARP 3", "ARP 4", "ARP 5"], "syx": "F0 42 3y 4C 08 09 00 LS MS F7"},
+      {"name": "Type 11-20", "options": ["ARP 6", "B-TECHNO", "B-DANCE", "B-FUNK", "B-SOUL", "B-JAZZ", "D-TECHNO", "D-JUNGLE", "D-FUNK", "D-R&B"], "syx": "F0 42 3y 4C 08 09 00 LS MS F7", "add": 10},
+      {"name": "Gate Time", "max": 100, "syx": "F0 42 3y 4C 08 0E 00 LS MS F7"},
+      {"name": "Swing", "max": 99, "syx": "F0 42 3y 4C 08 11 00 LS MS F7"},
+      {"name": "Zone", "options": ["LOWER", "UPPER", "ALL"], "syx": "F0 42 3y 4C 08 10 00 LS MS F7", "add": 1},
+      {"name": "Step Base", "options": ["1/4", "1/4 triplet", "1/8", "1/8 triplet", "1/16", "1/16 triplet"], "syx": "F0 42 3y 4C 08 0D 00 xx 00 F7", "add": 1},
+      {"name": "Sort", "options": ["Off", "On"], "syx": "F0 42 3y 4C 08 0C 00 LS MS F7"}
+    ] },
+    { "name": "Program", "params": [
+      {"name": "Osc Mode", "options": ["1 OSCILATOR", "2 OSCILATORS", "DRUMS"], "syx": "F0 42 3y 4C 08 0A 00 LS MS F7"},
+      {"name": "Osc 1 Sample", "max": 562, "syx": "F0 42 3y 4C 08 00 01 LS MS F7"},
+      {"name": "Osc 2 Sample", "max": 562, "syx": "F0 42 3y 4C 08 00 02 LS MS F7"},
+      {"name": "Drum Kit", "options": ["0 Standart", "1 Room", "2 Power", "3 Electronic", "4 Analog", "5 Dance", "6 Jazz", "7 Brush", "8 Orchestra", "9 Ethnic", "10 Kick & Snare", "11 SFX", "12 C/M", "13 Standart", "14 Room", "15 Rock", "16 Electro", "17 Analog", "18 Jazz", "19 Brush", "20 Classic", "21 SFX 1", "22 SFX 2", "23 K-GM Kit", "24 Power Kit", "25 Dance Kit", "26 Analog Kit", "27 Jazz Kit", "28 Brush Kit", "29 Orch Kit", "30 Perc Kit", "31 Total Lit", "32 Producer Kit", "33 Krazy Kit", "34 Combo Kit", "35 Zulu Kit", "36 Modern Kit", "37 User Kit 1", "38 User Kit 2"], "syx": "F0 42 3y 4C 08 00 01 LS MS F7"}
+    ] },
+    { "name": "FX 1", "params": [
+      {"name": "Type", "options": ["RESSONANCE FILTER", "COMB - Delay / Rotary", "COMB - Delay / Phaser", "COMB - Delay / OverDrive", "COMB - Delay / Distortion", "COMB - Delay / Flanger", "COMB - Delay / Chorus", "COMB - Delay / Room", "COMB - Delay / Hall", "COMB - Flanger/Delay", "COMB - Chorus/Delay", "PARAMETRIC EQ", "TREMOLO", "TREMOLO Auto-Pan", "ROTARY Speaker", "Stereo PHASER 2", "Stereo PHASER 1", "OVERDRIVE", "DISTORTION", "ENHANCER", "EXCITER", "CrossOver FLANGER", "FLANGER 2", "FLANGER 1", "SYMPHONIC ENSEMBLE", "Harmonic CHORUS", "CrossOver CHORUS", "Quadrature CHORUS", "CHORUS 2", "CHORUS 1", "Multi-Tap DELAY 3", "Multi-Tap DELAY 2", "Multi-Tap DELAY 1", "Dual Mono DELAY", "Cross DELAY", "Stereo DELAY", "EARLY REFLECTION - 3", "EARLY REFLECTION - 2", "EARLY REFLECTION - 1", "REVERB - Spring Reverb", "REVERB - Dry Plate", "REVERB - Wet Plate", "REVERB - Live Stage", "REVERB - Large Room", "REVERB - Room", "REVERB - Concert Hall", "REVERB - Ensemble Hall", "REVERB - Hall", "- OFF -"], "syx": "F0 42 3y 4C 08 08 00 xx 00 F7", "add": 54},
+      {"name": "On/Off", "options": ["On", "Off"], "syx": "F0 42 3y 4C 08 0A 00 xx 00 F7", "add": 101},
+      {"name": "Dry/Wet", "max": 100, "syx": "F0 42 3y 4C 08 02 01 xx 00 F7"},
+      {"name": "Parameter 1", "max": 500, "syx": "F0 42 3y 4C 08 04 01 LS MS F7"},
+      {"name": "Parameter 2", "syx": "F0 42 3y 4C 08 05 01 xx 00 F7"},
+      {"name": "Parameter 3", "max": 500, "syx": "F0 42 3y 4C 08 06 01 LS MS F7"},
+      {"name": "Parameter 4", "max": 200, "syx": "F0 42 3y 4C 08 07 01 LS MS F7"},
+      {"name": "Parameter 5", "max": 99, "syx": "F0 42 3y 4C 08 08 01 xx 00 F7"},
+      {"name": "Parameter 6", "max": 99, "syx": "F0 42 3y 4C 08 09 01 xx 00 F7"},
+      {"name": "Parameter 7", "max": 99, "syx": "F0 42 3y 4C 08 0A 01 xx 00 F7"},
+      {"name": "Parameter 8", "syx": "F0 42 3y 4C 08 0B 01 xx 00 F7"},
+      {"name": "Placement", "options": ["SERIAL", "PARALELL 1", "PARALELL 2", "PARALELL 3", "SERIAL SUB", "PARALLEL SUB"], "syx": "F0 42 3y 4C 08 12 00 xx 00 F7"}
+    ] },
+    { "name": "FX 2", "params": [
+      {"name": "Type", "options": ["RESSONANCE FILTER", "COMB - Delay / Rotary", "COMB - Delay / Phaser", "COMB - Delay / OverDrive", "COMB - Delay / Distortion", "COMB - Delay / Flanger", "COMB - Delay / Chorus", "COMB - Delay / Room", "COMB - Delay / Hall", "COMB - Flanger/Delay", "COMB - Chorus/Delay", "PARAMETRIC EQ", "TREMOLO", "TREMOLO Auto-Pan", "ROTARY Speaker", "Stereo PHASER 2", "Stereo PHASER 1", "OVERDRIVE", "DISTORTION", "ENHANCER", "EXCITER", "CrossOver FLANGER", "FLANGER 2", "FLANGER 1", "SYMPHONIC ENSEMBLE", "Harmonic CHORUS", "CrossOver CHORUS", "Quadrature CHORUS", "CHORUS 2", "CHORUS 1", "Multi-Tap DELAY 3", "Multi-Tap DELAY 2", "Multi-Tap DELAY 1", "Dual Mono DELAY", "Cross DELAY", "Stereo DELAY", "EARLY REFLECTION - 3", "EARLY REFLECTION - 2", "EARLY REFLECTION - 1", "REVERB - Spring Reverb", "REVERB - Dry Plate", "REVERB - Wet Plate", "REVERB - Live Stage", "REVERB - Large Room", "REVERB - Room", "REVERB - Concert Hall", "REVERB - Ensemble Hall", "REVERB - Hall", "- OFF -"], "syx": "F0 42 3y 4C 08 09 00 xx 00 F7", "add": 54},
+      {"name": "On/Off", "options": ["On", "Off"], "syx": "F0 42 3y 4C 08 0B 00 xx 00 F7", "add": 101},
+      {"name": "Dry/Wet", "max": 100, "syx": "F0 42 3y 4C 08 02 02 xx 00 F7"},
+      {"name": "Parameter 1", "max": 500, "syx": "F0 42 3y 4C 08 04 02 LS MS F7"},
+      {"name": "Parameter 2", "syx": "F0 42 3y 4C 08 05 02 xx 00 F7"},
+      {"name": "Parameter 3", "max": 500, "syx": "F0 42 3y 4C 08 06 02 LS MS F7"},
+      {"name": "Parameter 4", "max": 200, "syx": "F0 42 3y 4C 08 07 02 LS MS F7"},
+      {"name": "Parameter 5", "max": 99, "syx": "F0 42 3y 4C 08 08 02 xx 00 F7"},
+      {"name": "Parameter 6", "max": 99, "syx": "F0 42 3y 4C 08 09 02 xx 00 F7"},
+      {"name": "Parameter 7", "max": 99, "syx": "F0 42 3y 4C 08 0A 02 xx 00 F7"},
+      {"name": "Parameter 8", "syx": "F0 42 3y 4C 08 0B 02 xx 00 F7"}
+    ] }
+  ]
+}

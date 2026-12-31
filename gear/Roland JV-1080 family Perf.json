@@ -1,0 +1,120 @@
+{
+  "name": "Roland JV-1080 family Perf",
+  "from": "Ctrlr panel \"JV-XP Editor\" by Hugo Gil",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Tempo", "min": 20, "max": 250, "syx": "F0 41 10 6A 12 01 00 00 2D ms ls z6 F7"},
+      {"name": "Keyboard Switch Range", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 00 2F xx z5 F7"},
+      {"name": "Keyboard Mode", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 00 40 xx z5 F7"},
+      {"name": "Clock Source", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 00 41 xx z5 F7"}
+    ] },
+    { "name": "Efx", "params": [
+      {"name": "Source B", "options": ["Perf", "Part 1", "Part 2", "Part 3", "Part 4", "Part 5", "Part 6", "Part 7", "Part 8", "Part 9", "Part 11", "Part 12", "Part 13", "Part 14", "Part 15", "Part 16"], "syx": "F0 41 10 6A 12 01 00 00 42 xx z5 F7"},
+      {"name": "Source C", "options": ["Perf", "Part 1", "Part 2", "Part 3", "Part 4", "Part 5", "Part 6", "Part 7", "Part 8", "Part 9", "Part 11", "Part 12", "Part 13", "Part 14", "Part 15", "Part 16"], "syx": "F0 41 10 6A 12 01 00 00 43 xx z5 F7"},
+      {"name": "Source A", "options": ["Perf", "Part 1", "Part 2", "Part 3", "Part 4", "Part 5", "Part 6", "Part 7", "Part 8", "Part 9", "Part 11", "Part 12", "Part 13", "Part 14", "Part 15", "Part 16"], "syx": "F0 41 10 6A 12 01 00 00 0C xx z5 F7"},
+      {"name": "Type", "options": ["Stereo EQ", "Overdrive", "Distortion", "Phaser", "Spectrum", "Enhancer", "Auto Wah", "Rotary", "Compressor", "Limiter", "Hexa Chorus", "Tremolo Chorus", "Space-D", "Stereo Chorus", "Stereo Flanger", "Step Flanger", "Stereo Delay", "Modulation Delay", "Triple Tap Delay", "Quadruple Tap Delay", "Time Control Delay", "2 Voice Pitch Shifter", "Feedback Pitch Shifter", "Reverb", "Gate Reverb", "Overdrive > Chorus", "Overdrive > Flanger", "Overdrive > Delay", "Distortion > Chorus", "Distortion > Flanger", "Distortion > Delay", "Enhacer > Chorus", "Enhacer > Flanger", "Enhacer > Delay", "Chorus > Delay", "Flanger > Delay", "Chorus > Flanger", "Chorus/Delay", "Flanger/Delay", "Chorus/Flanger"], "syx": "F0 41 10 6A 12 01 00 00 0D xx z5 F7"},
+      {"name": "Output Assign", "options": ["Mix", "Output 1", "Output 2"], "syx": "F0 41 10 6A 12 01 00 00 1A xx z5 F7"},
+      {"name": "Mix Out", "syx": "F0 41 10 6A 12 01 00 00 1B xx z5 F7"},
+      {"name": "Chorus Send", "syx": "F0 41 10 6A 12 01 00 00 1C xx z5 F7"},
+      {"name": "Reverb Send", "syx": "F0 41 10 6A 12 01 00 00 1D xx z5 F7"},
+      {"name": "Control Source 1", "options": ["Off", "Sys-Ctrl1", "Sys-Ctrl2", "Modulation", "Breath", "Foot", "Volume", "Pan", "Expression", "Pitch Bend", "Aftertouch"], "syx": "F0 41 10 6A 12 01 00 00 1E xx z5 F7"},
+      {"name": "Control Depth 1", "max": 126, "syx": "F0 41 10 6A 12 01 00 00 1F xx z5 F7"},
+      {"name": "Control Source 2", "options": ["Off", "Sys-Ctrl1", "Sys-Ctrl2", "Modulation", "Breath", "Foot", "Volume", "Pan", "Expression", "Pitch Bend", "Aftertouch"], "syx": "F0 41 10 6A 12 01 00 00 20 xx z5 F7"},
+      {"name": "Control Depth 2", "max": 126, "syx": "F0 41 10 6A 12 01 00 00 21 xx z5 F7"}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Level", "syx": "F0 41 10 6A 12 01 00 00 22 xx z5 F7"},
+      {"name": "Rate", "syx": "F0 41 10 6A 12 01 00 00 23 xx z5 F7"},
+      {"name": "Depth", "syx": "F0 41 10 6A 12 01 00 00 24 xx z5 F7"},
+      {"name": "Pre Delay", "syx": "F0 41 10 6A 12 01 00 00 25 xx z5 F7"},
+      {"name": "Feedback", "syx": "F0 41 10 6A 12 01 00 00 26 xx z5 F7"},
+      {"name": "Out", "options": ["Mix", "Rev", "Mix+Rev"], "syx": "F0 41 10 6A 12 01 00 00 27 xx z5 F7"}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Type", "options": ["Room 1", "Room 2", "Stage 1", "Stage 2", "Hall 1", "Hall 2", "Delay", "Pan Delay"], "syx": "F0 41 10 6A 12 01 00 00 28 xx z5 F7"},
+      {"name": "Level", "syx": "F0 41 10 6A 12 01 00 00 29 xx z5 F7"},
+      {"name": "Time", "syx": "F0 41 10 6A 12 01 00 00 2A xx z5 F7"},
+      {"name": "HF Damp", "options": ["200", "250", "315", "400", "500", "630", "800", "1000", "1250", "1600", "2000", "2500", "3150", "4000", "5000", "6300", "8000", "BYPASS"], "syx": "F0 41 10 6A 12 01 00 00 2B xx z5 F7"},
+      {"name": "Feedback", "syx": "F0 41 10 6A 12 01 00 00 2C xx z5 F7"}
+    ] },
+    { "name": "Part 1", "params": [
+      {"name": "Receive", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 00 xx z5 F7"},
+      {"name": "Midi Channel", "max": 15, "syx": "F0 41 10 6A 12 01 00 10 01 xx z5 F7"},
+      {"name": "Level", "syx": "F0 41 10 6A 12 01 00 10 06 xx z5 F7"},
+      {"name": "Panorama", "syx": "F0 41 10 6A 12 01 00 10 07 xx z5 F7"},
+      {"name": "Coarse Tune", "max": 96, "syx": "F0 41 10 6A 12 01 00 10 08 xx z5 F7"},
+      {"name": "Fine Tune", "max": 100, "syx": "F0 41 10 6A 12 01 00 10 09 xx z5 F7"},
+      {"name": "Output Assign", "options": ["Mix", "Efx", "Direct1", "Direct2", "Patch"], "syx": "F0 41 10 6A 12 01 00 10 0A xx z5 F7"},
+      {"name": "Mix/Efx Send Level", "syx": "F0 41 10 6A 12 01 00 10 0B xx z5 F7"},
+      {"name": "Chorus Send Level", "syx": "F0 41 10 6A 12 01 00 10 0C xx z5 F7"},
+      {"name": "Reverb Send Level", "syx": "F0 41 10 6A 12 01 00 10 0D xx z5 F7"},
+      {"name": "Program Change", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 0E xx z5 F7"},
+      {"name": "Receive Volume", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 0F xx z5 F7"},
+      {"name": "Receive Hold 1", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 10 xx z5 F7"},
+      {"name": "Upper Key Range", "syx": "F0 41 10 6A 12 01 00 10 12 xx z5 F7"},
+      {"name": "Octave Shift", "max": 6, "syx": "F0 41 10 6A 12 01 00 10 13 xx z5 F7"},
+      {"name": "Local", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 14 xx z5 F7"},
+      {"name": "Transmit", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 01 00 10 15 xx z5 F7"},
+      {"name": "Transmit Bank Select Group", "options": ["Patch", "BS 1", "BS 2", "BS 3", "BS 4", "BS 5", "BS 6", "BS 7"], "syx": "F0 41 10 6A 12 01 00 10 16 xx z5 F7"},
+      {"name": "Transmit Volume", "max": 128, "syx": "F0 41 10 6A 12 01 00 10 17 ms ls z6 F7"},
+      {"name": "Voice Reserve", "max": 48, "syx": "F0 41 10 6A 12 01 00 00 30 xx z5 F7"},
+      {"name": "Output", "options": ["Efx - A", "Efx - B", "Efx - C"], "syx": "F0 41 10 6A 12 01 00 10 19 xx z5 F7"}
+    ] },
+    { "name": "Mixer Level", "params": [
+      {"name": "Part 2", "syx": "F0 41 10 6A 12 01 00 11 06 xx z5 F7"},
+      {"name": "Part 3", "syx": "F0 41 10 6A 12 01 00 12 06 xx z5 F7"},
+      {"name": "Part 4", "syx": "F0 41 10 6A 12 01 00 13 06 xx z5 F7"},
+      {"name": "Part 5", "syx": "F0 41 10 6A 12 01 00 14 06 xx z5 F7"},
+      {"name": "Part 6", "syx": "F0 41 10 6A 12 01 00 15 06 xx z5 F7"},
+      {"name": "Part 7", "syx": "F0 41 10 6A 12 01 00 16 06 xx z5 F7"},
+      {"name": "Part 8", "syx": "F0 41 10 6A 12 01 00 17 06 xx z5 F7"},
+      {"name": "Part 9", "syx": "F0 41 10 6A 12 01 00 18 06 xx z5 F7"},
+      {"name": "Part 10", "syx": "F0 41 10 6A 12 01 00 19 06 xx z5 F7"},
+      {"name": "Part 11", "syx": "F0 41 10 6A 12 01 00 1A 06 xx z5 F7"},
+      {"name": "Part 12", "syx": "F0 41 10 6A 12 01 00 1B 06 xx z5 F7"},
+      {"name": "Part 13", "syx": "F0 41 10 6A 12 01 00 1C 06 xx z5 F7"},
+      {"name": "Part 14", "syx": "F0 41 10 6A 12 01 00 1D 06 xx z5 F7"},
+      {"name": "Part 15", "syx": "F0 41 10 6A 12 01 00 1E 06 xx z5 F7"},
+      {"name": "Part 16", "syx": "F0 41 10 6A 12 01 00 1F 06 xx z5 F7"}
+    ] },
+    { "name": "Mixer Pan", "params": [
+      {"name": "Part 2", "syx": "F0 41 10 6A 12 01 00 11 07 xx z5 F7"},
+      {"name": "Part 3", "syx": "F0 41 10 6A 12 01 00 12 07 xx z5 F7"},
+      {"name": "Part 4", "syx": "F0 41 10 6A 12 01 00 13 07 xx z5 F7"},
+      {"name": "Part 5", "syx": "F0 41 10 6A 12 01 00 14 07 xx z5 F7"},
+      {"name": "Part 6", "syx": "F0 41 10 6A 12 01 00 15 07 xx z5 F7"},
+      {"name": "Part 7", "syx": "F0 41 10 6A 12 01 00 16 07 xx z5 F7"},
+      {"name": "Part 8", "syx": "F0 41 10 6A 12 01 00 17 07 xx z5 F7"},
+      {"name": "Part 9", "syx": "F0 41 10 6A 12 01 00 18 07 xx z5 F7"},
+      {"name": "Part 10", "syx": "F0 41 10 6A 12 01 00 19 07 xx z5 F7"},
+      {"name": "Part 11", "syx": "F0 41 10 6A 12 01 00 1A 07 xx z5 F7"},
+      {"name": "Part 12", "syx": "F0 41 10 6A 12 01 00 1B 07 xx z5 F7"},
+      {"name": "Part 13", "syx": "F0 41 10 6A 12 01 00 1C 07 xx z5 F7"},
+      {"name": "Part 14", "syx": "F0 41 10 6A 12 01 00 1D 07 xx z5 F7"},
+      {"name": "Part 15", "syx": "F0 41 10 6A 12 01 00 1E 07 xx z5 F7"},
+      {"name": "Part 16", "syx": "F0 41 10 6A 12 01 00 1F 07 xx z5 F7"}
+    ] },
+    { "name": "System", "params": [
+      {"name": "EFX Switch", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 00 00 00 08 xx z5 F7"},
+      {"name": "Sound Mode", "options": ["Performance", "Patch"], "syx": "F0 41 10 6A 12 00 00 00 00 xx z5 F7"},
+      {"name": "Reverb Switch", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 00 00 00 0A xx z5 F7"},
+      {"name": "Chorus Switch", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 00 00 00 09 xx z5 F7"}
+    ] },
+    { "name": "Scale Tune", "params": [
+      {"name": "Switch", "options": ["OFF", "ON"], "syx": "F0 41 10 6A 12 00 00 00 07 xx z5 F7"},
+      {"name": "C", "syx": "F0 41 10 6A 12 00 00 10 00 xx z5 F7"},
+      {"name": "C#", "syx": "F0 41 10 6A 12 00 00 10 01 xx z5 F7"},
+      {"name": "D", "syx": "F0 41 10 6A 12 00 00 10 02 xx z5 F7"},
+      {"name": "D#", "syx": "F0 41 10 6A 12 00 00 10 03 xx z5 F7"},
+      {"name": "E", "syx": "F0 41 10 6A 12 00 00 10 04 xx z5 F7"},
+      {"name": "F", "syx": "F0 41 10 6A 12 00 00 10 05 xx z5 F7"},
+      {"name": "F#", "syx": "F0 41 10 6A 12 00 00 10 06 xx z5 F7"},
+      {"name": "G", "syx": "F0 41 10 6A 12 00 00 10 07 xx z5 F7"},
+      {"name": "G#", "syx": "F0 41 10 6A 12 00 00 10 08 xx z5 F7"},
+      {"name": "A", "syx": "F0 41 10 6A 12 00 00 10 09 xx z5 F7"},
+      {"name": "A#", "syx": "F0 41 10 6A 12 00 00 10 0A xx z5 F7"},
+      {"name": "B", "syx": "F0 41 10 6A 12 00 00 10 0B xx z5 F7"}
+    ] }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Yamaha THR10C",
+  "from": "Ctrlr panel \"Yamaha THR10C\" by Joseph KLitzke",
+  "channel": 1,
+  "pages": [
+    { "name": "Amp", "params": [
+      {"name": "Amp", "options": ["Deluxe", "Class A", "US Blues", "Brit Blues", "Mini", "Bass", "Aco", "Flat"], "syx": "F0 43 7D 10 41 30 01 00 00 xx F7"},
+      {"name": "Gain", "max": 100, "syx": "F0 43 7D 10 41 30 01 01 00 xx F7"},
+      {"name": "Master", "max": 100, "syx": "F0 43 7D 10 41 30 01 02 00 xx F7"},
+      {"name": "Bass", "max": 100, "syx": "F0 43 7D 10 41 30 01 03 00 xx F7"},
+      {"name": "Middle", "max": 100, "syx": "F0 43 7D 10 41 30 01 04 00 xx F7"},
+      {"name": "Treble", "max": 100, "syx": "F0 43 7D 10 41 30 01 05 00 xx F7"},
+      {"name": "Cabinet", "options": ["Cal 1x12", "Amer 1x12", "Brit 2x12", "Bout 2x12", "Yama 2x12", "Bout 1x12"], "syx": "F0 43 7D 10 41 30 01 06 00 xx F7"}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Light", "options": ["Off", "On"], "syx": "F0 43 7D 30 41 30 01 xx F7"},
+      {"name": "Wide Stereo", "options": ["Off", "On"], "syx": "F0 43 7D 30 41 30 00 xx F7"}
+    ] }
+  ]
+}

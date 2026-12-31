@@ -1,0 +1,26 @@
+{
+  "name": "Akai SG01v",
+  "from": "Ctrlr panel \"Akai SG01v\" by Mutenfuzz",
+  "channel": 1,
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Shape", "min": -50, "max": 50, "midi": "B0 10 xx", "add": 64},
+      {"name": "Tone", "min": -50, "max": 50, "midi": "B0 11 xx", "add": 64},
+      {"name": "Special", "min": -50, "max": 50, "midi": "B0 12 xx", "add": 64},
+      {"name": "Cut-Off", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 20 B0 06 xx", "add": 64},
+      {"name": "Resonance", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 21 B0 06 xx", "add": 64},
+      {"name": "Porta Speed", "midi": "B0 05 xx"},
+      {"name": "Portamento", "options": ["1", "0"], "midi": "B0 41 xx", "send": [0, 127]},
+      {"name": "Send FX", "midi": "B0 5B xx"},
+      {"name": "Reverb", "options": ["SG Room 1", "SG Room 2", "SG Room 3", "SG Hall 1", "SG Hall 2", "Tight Room", "Rich Plate", "Soft Plate", "Soft Room", "Flutter Hall", "Small Hall", "Bright Hall", "Soft Hall", "Warehouse 1", "Small Hall 2", "Bright Plate", "Metal Room", "Shaft 1", "Shaft 2", "Cathedral", "Tiled Room", "Metal Slap", "Vocal Plate", "Boxed In", "Snare Plate", "Metal Slap 2", "Night Club", "Corridor", "Ambience"], "midi": "B0 63 00 B0 62 01 B0 06 xx"},
+      {"name": "Program", "options": ["pgm 1", "pgm 2", "pgm 3", "pgm 4"], "midi": "C0 xx"},
+      {"name": "Attack", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 63 B0 06 xx", "add": 64},
+      {"name": "Decay", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 64 B0 06 xx", "add": 64},
+      {"name": "Release", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 66 B0 06 xx", "add": 64},
+      {"name": "LFORate", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 08 B0 06 xx", "add": 64},
+      {"name": "LFODepth", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 09 B0 06 xx", "add": 64},
+      {"name": "LFODelay", "min": -50, "max": 50, "midi": "B0 63 01 B0 62 0A B0 06 xx", "add": 64},
+      {"name": "pgmup", "options": ["False", "True"], "midi": "C0 xx", "add": 1}
+    ] }
+  ]
+}

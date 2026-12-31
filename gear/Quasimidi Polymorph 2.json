@@ -1,0 +1,56 @@
+{
+  "name": "Quasimidi Polymorph 2",
+  "from": "Ctrlr panel \"Polymorph\" by bloodykot",
+  "channel": 1,
+  "pages": [
+    { "name": "Seq 4 Line 2", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 08 02 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 28 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 29 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 2F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 30 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 31 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 32 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 33 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 34 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 35 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 36 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 37 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 08 06 ms ls F7"}
+    ] },
+    { "name": "Seq 4 Line 3", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 08 03 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 38 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 39 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 3F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 40 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 41 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 42 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 43 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 44 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 45 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 46 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 47 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 08 07 ms ls F7"}
+    ] },
+    { "name": "Sequence #4 setup", "params": [
+      {"name": "Trans Seq-4", "min": -24, "max": 24, "syx": "F0 3F 00 26 44 01 08 48 MS LS F7", "add": 64}
+    ] },
+    { "name": "System Paramenter", "params": [
+      {"name": "Local control", "options": ["Off", "On"], "syx": "F0 3F 00 26 44 00 00 01 xx F7"},
+      {"name": "External sync", "options": ["Off", "On"], "syx": "F0 3F 00 26 44 00 00 02 xx F7"},
+      {"name": "Midi Clock Out", "options": ["Off", "On"], "syx": "F0 3F 00 26 44 00 00 07 xx F7"},
+      {"name": "Receive Start", "options": ["Off", "On"], "syx": "F0 3F 00 26 44 00 00 08 xx F7"}
+    ] }
+  ]
+}

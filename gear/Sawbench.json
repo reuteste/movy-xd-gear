@@ -1,0 +1,36 @@
+{
+  "name": "Sawbench",
+  "from": "Ctrlr panel \"SAWBENCH\" by cube48",
+  "channel": 1,
+  "pages": [
+    { "name": "VCF", "params": [
+      {"name": "ATT", "cc": 81},
+      {"name": "SHAPE", "options": ["OFF", "VCA", "VCF", "VCA & VCF"], "cc": 93},
+      {"name": "DEC", "cc": 82},
+      {"name": "SUS", "cc": 83},
+      {"name": "REL", "cc": 84},
+      {"name": "ENV AMT", "cc": 88}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "SHAPE", "options": ["SQUARE", "SAW", "SINE", "RANDOM"], "cc": 90},
+      {"name": "SPEED", "cc": 85},
+      {"name": "AMOUNT", "cc": 86}
+    ] },
+    { "name": "Lfo", "params": [
+      {"name": "Legato", "options": ["OFF", "ON"], "cc": 92}
+    ] },
+    { "name": "Gld", "params": [
+      {"name": "GLIDE", "cc": 91}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "ATT", "cc": 73},
+      {"name": "DEC", "cc": 75},
+      {"name": "SUS", "cc": 80},
+      {"name": "REL", "cc": 72}
+    ] },
+    { "name": "FM", "params": [
+      {"name": "FREQ", "cc": 12},
+      {"name": "DEPTH", "cc": 1}
+    ] }
+  ]
+}

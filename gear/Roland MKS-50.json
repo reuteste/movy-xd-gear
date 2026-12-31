@@ -1,0 +1,57 @@
+{
+  "name": "Roland MKS-50",
+  "from": "Ctrlr panel \"Roland MKS50\" by Andreas Lindholm",
+  "channel": 1,
+  "pages": [
+    { "name": "DCO", "params": [
+      {"name": "RNG", "options": ["4", "8", "16", "32"], "syx": "F0 41 36 00 23 20 01 06 xx F7"},
+      {"name": "ENV SHAPE", "options": ["Normal", "Inverted", "Normal Dyn", "Inverted Dyn"], "syx": "F0 41 36 00 23 20 01 00 xx F7"},
+      {"name": "WAVE PULSE", "max": 3, "syx": "F0 41 36 00 23 20 01 03 xx F7"},
+      {"name": "WAVE SAW", "max": 5, "syx": "F0 41 36 00 23 20 01 04 xx F7"},
+      {"name": "NOISE", "max": 3, "syx": "F0 41 36 00 23 20 01 08 xx F7"},
+      {"name": "WAVE SUB", "max": 5, "syx": "F0 41 36 00 23 20 01 05 xx F7"},
+      {"name": "SUB LEVEL", "max": 3, "syx": "F0 41 36 00 23 20 01 07 xx F7"}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "ENV SHAPE", "options": ["Normal", "GT", "Normal Dyn", "DGT"], "syx": "F0 41 36 00 23 20 01 02 xx F7"},
+      {"name": "LEVEL", "syx": "F0 41 36 00 23 20 01 16 xx F7"},
+      {"name": "AFTERTOUCH", "max": 15, "syx": "F0 41 36 00 23 20 01 17 xx F7", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "DCO LFO", "syx": "F0 41 36 00 23 20 01 0B xx F7"},
+      {"name": "DCO ENV", "syx": "F0 41 36 00 23 20 01 0C xx F7"},
+      {"name": "DECAY TIME", "syx": "F0 41 36 00 23 20 01 1E xx F7"},
+      {"name": "RELEASE TIME", "syx": "F0 41 36 00 23 20 01 20 xx F7"},
+      {"name": "CHORUS", "options": ["OFF", "ON"], "syx": "F0 41 36 00 23 20 01 0A xx F7"},
+      {"name": "HPF CUTOFF", "max": 3, "syx": "F0 41 36 00 23 20 01 09 xx F7"},
+      {"name": "SUSTAIN LEVEL", "syx": "F0 41 36 00 23 20 01 1F xx F7"},
+      {"name": "ENV KEY FOL", "max": 15, "syx": "F0 41 36 00 23 20 01 21 xx F7", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "CHORUS RATE", "syx": "F0 41 36 00 23 20 01 22 xx F7"}
+    ] },
+    { "name": "dco", "params": [
+      {"name": "AFTER", "max": 15, "syx": "F0 41 36 00 23 20 01 0D xx F7", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "PWM DEPTH", "syx": "F0 41 36 00 23 20 01 0E xx F7"},
+      {"name": "PWM RATE", "syx": "F0 41 36 00 23 20 01 0F xx F7"}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "RATE", "syx": "F0 41 36 00 23 20 01 18 xx F7"},
+      {"name": "DELAY", "syx": "F0 41 36 00 23 20 01 19 xx F7"}
+    ] },
+    { "name": "ATTACK", "params": [
+      {"name": "TIME", "syx": "F0 41 36 00 23 20 01 1A xx F7"},
+      {"name": "LEVEL", "syx": "F0 41 36 00 23 20 01 1B xx F7"}
+    ] },
+    { "name": "BREAK", "params": [
+      {"name": "TIME", "syx": "F0 41 36 00 23 20 01 1C xx F7"},
+      {"name": "LEVEL", "syx": "F0 41 36 00 23 20 01 1D xx F7"}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "CUTOFF", "syx": "F0 41 36 00 23 20 01 10 xx F7"},
+      {"name": "RESONANCE", "syx": "F0 41 36 00 23 20 01 11 xx F7"},
+      {"name": "LFO MOD", "syx": "F0 41 36 00 23 20 01 12 xx F7"},
+      {"name": "ENV MOD", "syx": "F0 41 36 00 23 20 01 13 xx F7"},
+      {"name": "KEY FLW", "max": 15, "syx": "F0 41 36 00 23 20 01 14 xx F7", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "AFTERTOUCH", "max": 15, "syx": "F0 41 36 00 23 20 01 15 xx F7", "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]}
+    ] }
+  ]
+}

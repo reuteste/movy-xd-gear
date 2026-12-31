@@ -1,0 +1,763 @@
+Roland SE-02: 61 of 62 controls, 9 pages
+  left out 1, it changes the program: PATCH
+  note: 1 controls also run a script in the panel, which is not carried over
+
+DSI Mopho: 174 of 201 controls, 22 pages
+  left out 25, it sends the same as another control: Source, Amount, Destination, Source, Amount, Destination and 19 more
+  left out 2, its message is empty: env3Repeat, Glide Mode
+
+Korg DW-8000: 50 of 52 controls, 11 pages
+  left out 1, a push button, not a value: Load
+  left out 1, its script sends nothing for it: Midi Channel
+  note: variable k0 is fixed at 48, the panel's start value
+
+Akai SG01v: 17 of 19 controls, 1 pages
+  left out 1, its message changes its length: pgmdown
+  left out 1, its script needs more than there is here (panel:getComboComponent is not known here): bank
+
+Akai Miniak: 198 of 249 controls, 16 pages
+  left out 27, its range is too long for a list of values: pitch, pitch, pitch, Mod1Level, Mod1Offset, Mod2Level and 21 more
+  left out 19, a push button, not a value: RequestListBt, btPrgListPanel, RequestPatchBt, btFileDirectory, btWaitCancel, RequestListBt2 and 13 more
+  left out 1, its range is too long for a script: seed
+  left out 1, its list is filled by a script: CatList
+  left out 1, its script sends nothing for it: ProgramList0
+  left out 1, its script needs more than there is here (component:deselectAllRows is not known here): category search
+  left out 1, its script needs more than there is here (updateProgramListBox:22: attempt to index a nil value (global 'prgCat')): bank
+  note: 77 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "chkAutoRequest", taken as the panel starts
+
+Behringer Modulizer: 11 of 13 controls, 3 pages
+  left out 1, its script needs more than there is here (loadVoice:8: attempt to call a nil value (global 'File')): LOAD
+  left out 1, its script needs more than there is here (saveVoice:7: attempt to call a nil value (global 'File')): SAVE
+  note: 2 controls also run a script in the panel, which is not carried over
+
+Buzzzy: 26 of 28 controls, 6 pages
+  left out 1, its script needs more than there is here (its script is missing): Engine
+  left out 1, it sends the same as another control: Waves Wave
+  note: Type: only Off to Reservoir, the rest is not valid MIDI
+  note: Type: only Off to Ping Pong, the rest is not valid MIDI
+  note: 1 controls also run a script in the panel, which is not carried over
+
+Der OTO: 27 of 27 controls, 8 pages
+  note: WAVE: only SAW to SINE, the rest is not valid MIDI
+  note: OCT: only -1 OCT to + 1OCT, the rest is not valid MIDI
+  note: WAVE: only SAW to SINE, the rest is not valid MIDI
+  note: DET: only OFF to ....., the rest is not valid MIDI
+  note: MIX MOD: only MIXER to BITCRUSH, the rest is not valid MIDI
+  note: WAVE: only TRI to SQU, the rest is not valid MIDI
+  note: SYNC: only NONE to HIGH, the rest is not valid MIDI
+  note: > PITCH: only OFF to 16, the rest is not valid MIDI
+  note: KBD TRK: only 0 % to 50 %, the rest is not valid MIDI
+  note: FILTER: only LP to BP, the rest is not valid MIDI
+  note: GLIDE: only OFF to ....., the rest is not valid MIDI
+
+Emu Proteus 2: 121 of 124 controls, 9 pages
+  left out 2, a push button, not a value: Load, Save
+  left out 1, it changes the program: Patch
+  note: Tuning Coarse: only 0 to 36, the rest is not valid MIDI
+  note: Tuning Fine: only 0 to 64, the rest is not valid MIDI
+  note: Pan: only 0 to 7, the rest is not valid MIDI
+  note: Pressure: only 0 to 127, the rest is not valid MIDI
+  note: Amount: only 0 to 127, the rest is not valid MIDI
+  note: Amount: only 0 to 127, the rest is not valid MIDI
+  note: Tuning Coarse: only 0 to 36, the rest is not valid MIDI
+  note: Tuning Fine: only 0 to 64, the rest is not valid MIDI
+  note: Pan: only 0 to 7, the rest is not valid MIDI
+  note: Pitch Bend Rng: only 0 to 127, the rest is not valid MIDI
+  note: Kbd Center: only 0 to 127, the rest is not valid MIDI
+  note: Kbd Tuning: only 0 to 127, the rest is not valid MIDI
+
+Ensoniq ESQ-1: 125 of 125 controls, 16 pages
+
+Futuresonus Parva: 74 of 74 controls, 14 pages
+  note: AMT: only -64 to 63, the rest is not valid MIDI
+  note: AMT: only -64 to 63, the rest is not valid MIDI
+  note: AMT: only -64 to 63, the rest is not valid MIDI
+  note: AMT: only -64 to 63, the rest is not valid MIDI
+
+Goom: 24 of 33 controls, 4 pages
+  left out 7, a push button, not a value: dn, modulator-13, modulator-1, modulator-8, modulator-16, modulator-17 and 1 more
+  left out 2, they lie outside the panel's window: a second slider for Slope and a switch for CC 1
+  note: names and values are those of the maker's table (http://www.quinapalus.com/goom.html), the file has all its controls
+  note: Freq Mode and Combine are "Bender Sensitivity" in the panel, and their middle position sends 64, not 63
+  note: Env Sens sends 64 for 0, the maker's "none"; the panel sends 63
+
+Jomox Airbase99: 72 of 74 controls, 14 pages
+  left out 1, a push button, not a value: BtSave
+  left out 1, it changes the program: Program
+
+Jomox M.Brane 11: 18 of 19 controls, 2 pages
+  left out 1, its script needs more than there is here (panel:getCanvas is not known here): modulator-1
+
+Jomox XBase09: 20 of 32 controls, 1 pages
+  left out 11, its message is no complete SysEx: SDTrigger, CLHHTrigger, RSTrigger, CRSTrigger, RDSTrigger, NOSTrigger and 5 more
+  left out 1, its message is empty: BDTrigger
+  note: 20 controls also run a script in the panel, which is not carried over
+
+Kawai K3m: 36 of 39 controls, 5 pages
+  left out 1, a push button, not a value: modulator-1
+  left out 1, its message is no complete SysEx: PORTAMENTO
+  left out 1, its message is longer than 48 bytes: MONO
+  note: 1 controls depend on "harmonic1", taken as the panel starts
+  note: 1 controls depend on "harmonic10", taken as the panel starts
+  note: 1 controls depend on "harmonic11", taken as the panel starts
+  note: 1 controls depend on "harmonic12", taken as the panel starts
+  note: 1 controls depend on "harmonic13", taken as the panel starts
+
+Kawai XD-5: 92 of 112 controls, 21 pages
+  left out 20, it sends the same as another control: Cutoff, Res, Cutoff Mod Vel, Env Vel Dep, Env Dep, Attack and 14 more
+
+Kiwi-3P: 100 of 105 controls, 19 pages
+  left out 3, a push button, not a value: All Sound Off, Editor Menu, Kiwi-3P Menu
+  left out 1, its script needs more than there is here (credits:16: attempt to index a nil value (global 'modalWindow')): lfo2vco Button
+  left out 1, its values are not valid MIDI: Fine Tune
+
+Korg 05R-W: 199 of 383 controls, 32 pages
+  left out 34, its message changes its length: Vdf Cutoff, Intens, ALvl, SLvl, Level Sens, Time Sens and 28 more
+  left out 32, its message is longer than 48 bytes: CProgCh-1, CDamper-1, CAfterT-1, CCC-1, CProgCh-2, CDamper-2 and 26 more
+  left out 32, its script needs more than there is here (component:isEnabled is not known here): Dly time, Mod Depth, Mod Speed, Resonance, Delay Time, Resonance and 26 more
+  left out 30, its list is filled by a script: Program no, Top key, Bottom Key, Program no, Top key, Program no and 24 more
+  left out 16, a push button, not a value: Read, Test Midi, Read Combi dump, Read Combi dump, Read Combi dump, Read and 10 more
+  left out 10, every position sends the same: L Pan 3 R, L Pan 4 R, Out 1 L, Out 1 R, Out 2 L, Out 2 R and 4 more
+  left out 8, its message is empty: midi CH, midi CH, midi CH, midi CH, midi CH, midi CH and 2 more
+  left out 8, its script needs more than there is here (selectEffect:132: attempt to index a nil value (global 'resources')): Effect 1, Effect 2, Read, Read, Effect 1, Effect 2 and 2 more
+  left out 6, its script needs more than there is here (chgEffectPlacement:100: attempt to index a nil value (global 'resources')): Effects placement, Effects placement, Read, Read, Read, Read
+  left out 4, its values are not valid MIDI: P.Bend, P.Bend, Interval, Detune
+  left out 2, its script sends nothing for it: Transpose, Tune
+  left out 1, its script needs more than there is here (chgValInGlobal:31: attempt to index a nil value (global 'resources')): Vel Curve
+  left out 1, its script needs more than there is here (chgValInGlobal:37: attempt to index a nil value (global 'resources')): AfterTouch Curve
+  note: 4 controls depend on "CMidiCh-1", taken as the panel starts
+  note: 4 controls depend on "CPrNo-1", taken as the panel starts
+  note: 4 controls depend on "CMidiCh-2", taken as the panel starts
+  note: 4 controls depend on "CPrNo-2", taken as the panel starts
+  note: 4 controls depend on "CMidiCh-3", taken as the panel starts
+
+Korg minilogue: 28 of 41 controls, 10 pages
+  left out 13, every position sends the same: OCTAVE, WAVE, WAVE, SYNC, RING, TYPE and 7 more
+  note: 1 controls also run a script in the panel, which is not carried over
+
+Korg Prophecy: 504 of 546 controls, 126 pages
+  left out 36, it sends the same as another control: Gain, KTrk, KTrk, KTrk, KTrk, KTrk and 30 more
+  left out 4, it changes the program: Patch List - Bank A, Patch List - Bank B, Bank A, Bank B
+  left out 1, it sends several messages at once: Ktr
+  left out 1, its value depends on other controls (modulatorValuelt): M.EG
+  note: 72 long lists of names became plain numbers, the file was too large
+
+MeeBlip geode: 17 of 17 controls, 4 pages
+
+MeeBlip triode: 18 of 19 controls, 5 pages
+  left out 1, its value is spread over too many bytes: WAVEFORM
+
+MFB Synth Lite II: 21 of 21 controls, 6 pages
+  note: Cutoff: only 0 to 16383, the rest is not valid MIDI
+  note: Emphasis: only 0 to 127, the rest is not valid MIDI
+  note: Level: only 0 to 127, the rest is not valid MIDI
+  note: Level: only 0 to 127, the rest is not valid MIDI
+  note: Interval: only 0 to 16383, the rest is not valid MIDI
+
+MIDIbox FM: 126 of 211 controls, 1 pages
+  left out 37, its script sends nothing for it: Sustain, Vibrato, Tremolo, Sustain, Sustain, Sustain and 31 more
+  left out 34, it sends the same as another control: Rel, Sus, Waveform, Rel, Sus, Waveform and 28 more
+  left out 12, its look and its values come from a script: Satellite, Satellite, Satellite, Satellite, Satellite, Satellite and 6 more
+  left out 1, a push button, not a value: Dump Request
+  left out 1, its script needs more than there is here (panel:getCanvas is not known here): Instrument
+  note: variable k1 is fixed at 0, the panel's start value
+  note: variable ka is fixed at 9, the panel's start value
+  note: variable kb is fixed at 10, the panel's start value
+  note: variable k2 is fixed at 8, the panel's start value
+  note: variable k3 is fixed at 2, the panel's start value
+  note: variable k4 is fixed at 3, the panel's start value
+  note: variable k5 is fixed at 4, the panel's start value
+  note: variable k6 is fixed at 5, the panel's start value
+  note: variable k7 is fixed at 6, the panel's start value
+  note: variable k8 is fixed at 7, the panel's start value
+  note: variable k9 is fixed at 8, the panel's start value
+  note: 15 controls also run a script in the panel, which is not carried over
+  note: 3 controls depend on "EG5CurveD1", taken as the panel starts
+  note: 3 controls depend on "EG5CurveD2", taken as the panel starts
+  note: 3 controls depend on "EG5CurveR", taken as the panel starts
+  note: 3 controls depend on "EG5CurveA", taken as the panel starts
+  note: 3 controls depend on "BdAudio2", taken as the panel starts
+
+Moog Minitaur: 49 of 82 controls, 4 pages
+  left out 12, its script sends nothing for it: MIDI SETUP REFRESH, FACTORY RESTORE, ERASE FIRMWARE, SAVE CURRENT TO LOCAL, SAVE PROGRAM TO LOCAL, SAVE ALL PROGRAMS IN BANK TO LOCAL and 6 more
+  left out 6, its message carries no value: a request or a command: CALIBRATE PITCH CV - 1 VOLT, CALIBRATE PITCH CV - 4 VOLT, POT CALIBRATION MINIMUM, POT CALIBRATION MAXIMUM, POT CALIBRATION CENTERED, STOP NOTE CALIBRATION
+  left out 2, it has only one value: MIDI SETUP INPUTS, MIDI SETUP OUTPUTS
+  left out 2, its list is filled by a script: TRANSMIT ALL PARAMETERS, FIRMWARE VERSION DISPLAY
+  left out 2, its message changes its length: FIRMWARE VERSION GET, START NOTE CALIBRATION
+  left out 1, it bends the pitch: PITCH BEND WHEEL
+  left out 1, it changes the program: SET CURRENT PROGRAM
+  left out 1, its script needs more than there is here (getDirectory:12: attempt to index a nil value (global 'f')): SET BASE DIRECTORY
+  left out 1, its script needs more than there is here (createFileOrDirectory:12: attempt to index a nil value (global 'file')): SET BASE DIRECTORY
+  left out 1, its script needs more than there is here (valueLoadLocalPresetChanged:9: attempt to index a nil value (global 'lastFile')): LOAD LOCAL PRESET
+  left out 1, its script needs more than there is here (valueSaveLocalPresetChanged:8: attempt to index a nil value (global 'lastFile')): SAVE LOCAL PRESET
+  left out 1, its script needs more than there is here (valueSendSysExFileChanged:9: attempt to index a nil value (global 'lastFile')): SEND SYSEX FILE
+  left out 1, its script needs more than there is here (valueSetAllDefaultsChanged:31: attempt to call a nil value (global 'valueMidiOutputChanged')): SET MINITAUR TO DEFAULTS
+  left out 1, every position sends the same: SAVE CURRENT TO PROGRAM
+  note: FILTER EG AMOUNT: only 0 to 16383, the rest is not valid MIDI
+  note: VCA VOLUME: only 0 to 16383, the rest is not valid MIDI
+  note: MIX VCO 1 LVL: only 0 to 16383, the rest is not valid MIDI
+  note: MIX VCO 2 LVL: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES FILTER ATTACK: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES FILTER DECAY/RELEASE: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES FILTER SUSTAIN: only 0 to 16383, the rest is not valid MIDI
+  note: GLIDE RATE: only 0 to 16383, the rest is not valid MIDI
+  note: MOD LFO RATE: only 0 to 16383, the rest is not valid MIDI
+  note: MOD VCO LFO AMT: only 0 to 16383, the rest is not valid MIDI
+  note: MOD VCF LFO AMT: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES AMPLIFIER ATTACK: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES AMPLIFIER DECAY/RELEASE: only 0 to 16383, the rest is not valid MIDI
+  note: ENVELOPES AMPLIFIER SUSTAIN: only 0 to 16383, the rest is not valid MIDI
+  note: VCO 2 BEAT: only 0 to 16383, the rest is not valid MIDI
+  note: FILTER KB TRACKING: only 0 to 16383, the rest is not valid MIDI
+  note: EXT AUDIO IN LEVEL: only 0 to 16383, the rest is not valid MIDI
+  note: MODULATION WHEEL: only 0 to 16383, the rest is not valid MIDI
+  note: 1 controls also run a script in the panel, which is not carried over
+  note: 2 controls depend on "NoteHigh", taken as the panel starts
+  note: 2 controls depend on "NoteLow", taken as the panel starts
+  note: 1 controls depend on "CRestore", taken as the panel starts
+  note: 1 controls depend on "CEraseFW", taken as the panel starts
+  note: 1 controls depend on "Minitaur", taken as the panel starts
+
+Moog Phatty: 49 of 54 controls, 9 pages
+  left out 3, it sends the same as another control: modulator-2, modulator-4, Mod Wheel
+  left out 2, its values are not valid MIDI: Cutoff Mode, Mod Wheel Mode
+  note: 2 controls also run a script in the panel, which is not carried over
+
+Moog Voyager: 51 of 51 controls, 12 pages
+
+MS6: 63 of 132 controls, 9 pages
+  left out 36, its message is longer than 48 bytes: INSTRUMENT, PerfInstrument-2, PerfInstrument-3, CHANNEL, USED VOI, BOTTOM and 30 more
+  left out 17, a push button, not a value: POLY, MONO NO RETRIG, MONO RETRIGERED, Get Tone Buffer, Get Perf. Buffer, Save Patch and 11 more
+  left out 12, its script sends nothing for it: BANK, Perf Voice Bank-2, Perf Voice Bank-3, Perf Voice Bank-4, Perf Voice Bank-5, Perf Voice Bank-6 and 6 more
+  left out 2, its look and its values come from a script: ENVELOPE 1 (AMP), ENVELOPE 2
+  left out 1, its list is filled by a script: HtmlLink
+  left out 1, its script needs more than there is here (its script is missing): MIDI CHANNEL
+  note: 8 controls also run a script in the panel, which is not carried over
+  note: 36 controls depend on "PerfInstrument-1", taken as the panel starts
+  note: 36 controls depend on "Perf Voice Bank-1", taken as the panel starts
+  note: 36 controls depend on "Perf Voice Bank-2", taken as the panel starts
+  note: 36 controls depend on "Perf Voice Bank-3", taken as the panel starts
+  note: 36 controls depend on "Perf Voice Bank-4", taken as the panel starts
+
+Novation Circuit: 299 of 325 controls, 66 pages
+  left out 14, it sends the same as another control: Sustain, Src 2, Depth, Src 1, Src 2, Dest and 8 more
+  left out 9, a push button, not a value: S1 LFO1 OneShot, S1 LFO1 OneShot-1, S1 LFO1 KeySync, S1 LFO1 CommonSync, S1 LFO1 DelayTrigger, S1 LFO2 OneShot and 3 more
+  left out 2, its message is empty: Routing, Depth
+  left out 1, its script needs more than there is here (panel:getPanelEditor is not known here): SynthSelect
+  note: Delay: only 0 to 63, the rest is not valid MIDI
+  note: Feedback: only -63 to 63, the rest is not valid MIDI
+  note: Level: only -63 to 63, the rest is not valid MIDI
+  note: Level: only -63 to 63, the rest is not valid MIDI
+  note: Level: only -63 to 63, the rest is not valid MIDI
+  note: Mod Depth: only -63 to 63, the rest is not valid MIDI
+  note: Delay: only -63 to 63, the rest is not valid MIDI
+  note: 24 long lists of names became plain numbers, the file was too large
+
+Novation Supernova: 252 of 255 controls, 23 pages
+  left out 2, its value depends on other controls (setGlobal): type, early ref
+  left out 1, it sends the same as another control: bass
+
+Novation Supernova II: 592 of 763 controls, 26 pages
+  left out 133, it sends the same as another control: Pattern N, Portamento, FX wheel, vel, vel, vel and 127 more
+  left out 33, a push button, not a value: osc1reset, osc2reset, osc3reset, voicereset, filterreset, noisereset and 27 more
+  left out 3, its script sends nothing for it: Delay ratio, Rev type, Early ref lev
+  left out 1, its message is empty: Drum one shot
+  left out 1, its script needs more than there is here (its script is missing): Arp bank
+  note: 3 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "earlreflev", taken as the panel starts
+  note: 1 controls depend on "revtype", taken as the panel starts
+  note: 143 long lists of names became plain numbers, the file was too large
+
+Novation X-Station: 163 of 172 controls, 12 pages
+  left out 3, a push button, not a value: Program, Program, Program
+  left out 3, its script sends nothing for it: Program, trickyThing, trickyThing-1
+  left out 2, it sends the same as another control: LFO1 Vel, LFO2 Vel
+  left out 1, it changes the program: Synth PRG
+  note: 21 controls also run a script in the panel, which is not carried over
+
+Oberheim OB-6: 93 of 109 controls, 22 pages
+  left out 2, its list is filled by a script: FILE, searchListBox
+  left out 2, its script sends nothing for it: WRITE, CHORD
+  left out 2, every position sends the same: PRESET, USER
+  left out 2, it sends the same as another control: ENV AMT, ON/OFF
+  left out 1, it changes the program: Program
+  left out 1, its message carries no value: a request or a command: RECEIVE
+  left out 1, it sends channel pressure: AFTERTOUCH
+  left out 1, it bends the pitch: PITCH
+  left out 1, its message is longer than 48 bytes: SEND
+  left out 1, its script needs more than there is here (loadFromFile:19: attempt to call a nil value (global 'File')): LOAD
+  left out 1, its script needs more than there is here (saveToFile:18: attempt to call a nil value (global 'File')): SAVE
+  left out 1, its script needs more than there is here (rootFolderClicked:12: attempt to call a nil value (global 'File')): ROOT FOLDER
+  note: 15 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "afterTouchAmpDest", taken as the panel starts
+  note: 1 controls depend on "afterTouchAmt", taken as the panel starts
+  note: 1 controls depend on "afterTouchFreq1Dest", taken as the panel starts
+  note: 1 controls depend on "afterTouchFreq2Dest", taken as the panel starts
+  note: 1 controls depend on "afterTouchHighPassDest", taken as the panel starts
+
+Peavey Spectrum: 263 of 268 controls, 20 pages
+  left out 3, a push button, not a value: selectButt, initPatch, savePatch
+  left out 1, it sends several messages at once: Sync
+  left out 1, it sends the same as another control: D
+
+PedalPro: 88 of 93 controls, 18 pages
+  left out 4, it sends the same as another control: Route, Route, Enable, SiGe Hi
+  left out 1, a push button, not a value: Tempo
+
+Quasimidi Polymorph: 556 of 851 controls, 89 pages
+  left out 281, its script sends nothing for it: Play mode, VCF Couple, Hold Pedal, MW control, MW Mod Depth, AT control and 275 more
+  left out 10, a push button, not a value: Mono, Poly, Off, Mono, Mono, Mono and 4 more
+  left out 4, it sends the same as another control: HPF Cut, HPF Cut, HPF Cut, HPF Cut
+  note: 32 controls also run a script in the panel, which is not carried over
+  note: 20 long lists of names became plain numbers, the file was too large
+
+Roland D-50: 311 of 319 controls, 8 pages
+  left out 7, its script sends nothing for it: Partial2, Partial1, Partial2, Partial1, CommonLower btn, CommonUpper btn and 1 more
+  left out 1, its list of messages holds other kinds than CC: PatchSelector
+  note: 11 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "LowerPartial2_OnOff", taken as the panel starts
+  note: 1 controls depend on "LowerPartial1_OnOff", taken as the panel starts
+  note: 1 controls depend on "UpperPartial2_OnOff", taken as the panel starts
+  note: 1 controls depend on "UpperPartial1_OnOff", taken as the panel starts
+
+Roland GP-8: 26 of 36 controls, 1 pages
+  left out 8, its value depends on other controls (setGlobal): modulator-1, modulator-24, modulator-27, modulator-35, modulator-38, modulator-39 and 2 more
+  left out 1, it changes the program: Patch selection
+  left out 1, its message is empty: Delay time
+
+Roland JD-990: 143 of 297 controls, 3 pages
+  left out 146, its script sends nothing for it: Bias Point, Bias Level, Pan K.Follow, Time Velocity Sens, Time Key Follow, TVA Level and 140 more
+  left out 2, its list is filled by a script: USER [INT] PRESET [A][B], WAVE SELECTION
+  left out 2, it sends the same as another control: Structure A & B, Structure C & D
+  left out 1, a push button, not a value: dev
+  left out 1, its script needs more than there is here (attempt to index a nil value): Data Dump System Area Data
+  left out 1, its script needs more than there is here (changeGraphBrightness:15: attempt to call a nil value (method 'loadFromHexString')): GRABGCOL
+  left out 1, its script needs more than there is here (panel:getCanvas is not known here): GRBG
+  note: 34 controls also run a script in the panel, which is not carried over
+
+Roland JP-08: 47 of 48 controls, 13 pages
+  left out 1, it changes the program: PATCH NUM
+  note: 46 controls also run a script in the panel, which is not carried over
+
+Roland Juno-106: 18 of 28 controls, 1 pages
+  left out 7, it sends the same as another control: modulator-9, modulator-10, modulator-13, modulator-24, modulator-25, modulator-56 and 1 more
+  left out 3, its message carries no value: a request or a command: chorusOff, chorus1, chorus2
+
+Roland Jupiter-Xm: 242 of 308 controls, 11 pages
+  left out 51, it sends the same as another control: Intensity, Sync, Note, Sync, Msec, Note and 45 more
+  left out 11, a push button, not a value: EQ-switch-1, Mute-1, mGetData, Mute-2, EQ-switch-2, EQ-switch-3 and 5 more
+  left out 2, its script sends nothing for it: Preset, Preset
+  left out 1, its list is filled by a script: Rate
+  left out 1, its script needs more than there is here (panel:getPanelEditor is not known here): Zoom factor
+  note: Pan: only L64 to 63R, the rest is not valid MIDI
+  note: Pan: only L64 to 63R, the rest is not valid MIDI
+  note: Pan: only L64 to 63R, the rest is not valid MIDI
+  note: Pan: only L64 to 63R, the rest is not valid MIDI
+  note: Pan: only L64 to 63R, the rest is not valid MIDI
+
+Roland JV-880: 478 of 486 controls, 55 pages
+  left out 4, its message carries no value: a request or a command: T1 UPPER, T2 UPPER, T3 UPPER, T4 UPPER
+  left out 1, a push button, not a value: PATCH DATA
+  left out 1, it changes the program: FACTORY PATCH NAME
+  left out 1, its script needs more than there is here (copyTone:12: attempt to index a nil value (global 'os')): TONE COPY
+  left out 1, its script sends nothing for it: SAVE LOCATION
+  note: PATCH PAN: only -64 to 63, the rest is not valid MIDI
+  note: 9 controls also run a script in the panel, which is not carried over
+  note: 16 long lists of names became plain numbers, the file was too large
+
+Roland JV-1080 family: 475 of 613 controls, 5 pages
+  left out 104, its list of messages holds other kinds than CC: Group1-1, TYPE, COLOR, GAIN, TONE LEVEL, WAVE and 98 more
+  left out 33, its message is empty: BI POINT, BI DIR, DECAY 2, KEY FLW, V-OFF TM, V-ON TM and 27 more
+  left out 1, it changes the program: PatchSelect
+  note: 1 controls also run a script in the panel, which is not carried over
+  note: 17 long lists of names became plain numbers, the file was too large
+
+Roland JX-3P: 32 of 32 controls, 8 pages
+  note: 4 controls also run a script in the panel, which is not carried over
+
+Roland JX-8P: 62 of 65 controls, 13 pages
+  left out 1, it sends channel pressure: AFTERTOUCH LEVEL
+  left out 1, its script needs more than there is here (savePatchToDisk:12: attempt to call a nil value (global 'File')): Save
+  left out 1, its script needs more than there is here (loadPatchFromDisk:10: attempt to call a nil value (global 'File')): Load
+  note: 10 controls also run a script in the panel, which is not carried over
+
+Roland MKS-7: 21 of 33 controls, 7 pages
+  left out 5, its message is empty: VCA-Switch, DCO-Switch, VCF-Switch, VCA-Dynamics, VCF-Dynamics
+  left out 3, its script sends nothing for it: TONE-Up, TONE-Down, USER-Snap
+  left out 1, its script needs more than there is here (its script is missing): TONE-1
+  left out 1, its script needs more than there is here (WriteToDisk:182: attempt to call a nil value (method 'loadFromHexString')): PATCH-Write
+  left out 1, its script needs more than there is here (LoadFromDisk:57: attempt to call a nil value (global 'File')): PATCH-Load
+  left out 1, its values are not valid MIDI: WHOLE-Mode
+  note: 3 controls depend on "DCO-Pulse", taken as the panel starts
+  note: 3 controls depend on "DCO-Range-Knob", taken as the panel starts
+  note: 3 controls depend on "DCO-Saw", taken as the panel starts
+  note: 3 controls depend on "CHORUS-On", taken as the panel starts
+  note: 2 controls depend on "DCO-Switch", taken as the panel starts
+
+Roland MKS-50: 34 of 36 controls, 8 pages
+  left out 2, it changes the program: PATCH SELECT BANK A, PATCH SELECT BANK B
+
+Roland MKS-80: 62 of 62 controls, 13 pages
+  note: variable k0 is fixed at 8, the panel's start value
+
+Roland VR-09: 115 of 128 controls, 19 pages
+  left out 5, its message is empty: Syn, SSynUpp1, SSynUpp2, Type, Syn
+  left out 4, its script sends nothing for it: Sel, Sel, Sel, Sel
+  left out 1, its message carries no value: a request or a command: AMP Depth
+  left out 1, a push button, not a value: Syn
+  left out 1, its list is filled by a script: WAVE
+  left out 1, it sends the same as another control: TW Fast
+  note: variable k0 is fixed at 25, the panel's start value
+  note: variable k1 is fixed at 65, the panel's start value
+  note: variable k2 is fixed at 34, the panel's start value
+  note: variable k3 is fixed at 1, the panel's start value
+  note: variable k4 is fixed at 1, the panel's start value
+  note: 10 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "SSynLow", taken as the panel starts
+  note: 1 controls depend on "SSynUpp1", taken as the panel starts
+  note: 1 controls depend on "SSynUpp2", taken as the panel starts
+
+Roland VM-3100: 264 of 303 controls, 1 pages
+  left out 39, it sends the same as another control: EQ M F, EQ M F, EQ M F, EQ M F, EQ M G, EQ M G and 33 more
+  note: Bal CH 1: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Balamce 9/10: only 0 to 50, the rest is not valid MIDI
+  note: Balance 11/12: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Master Balance: only 0 to 63, the rest is not valid MIDI
+  note: Monitor Balamce: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+  note: Bal: only 0 to 50, the rest is not valid MIDI
+
+Sawbench: 17 of 19 controls, 6 pages
+  left out 2, it sends the same as another control: ENV AMT, KBD TRK
+
+Sequential Prophet-6: 94 of 111 controls, 23 pages
+  left out 2, its list is filled by a script: FILE, searchListBox
+  left out 2, its script needs more than there is here (loadFromFile:24: attempt to call a nil value (global 'File')): LOAD, LOAD OB
+  left out 2, its script sends nothing for it: WRITE, CHORD
+  left out 2, every position sends the same: PRESET, USER
+  left out 2, it sends the same as another control: ENV AMT, ON/OFF
+  left out 1, it changes the program: Program
+  left out 1, its message carries no value: a request or a command: RECEIVE
+  left out 1, it sends channel pressure: AFTERTOUCH
+  left out 1, it bends the pitch: PITCH
+  left out 1, its message is longer than 48 bytes: SEND
+  left out 1, its script needs more than there is here (saveToFile:18: attempt to call a nil value (global 'File')): SAVE
+  left out 1, its script needs more than there is here (rootFolderClicked:12: attempt to call a nil value (global 'File')): ROOT FOLDER
+  note: 15 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "afterTouchAmpDest", taken as the panel starts
+  note: 1 controls depend on "afterTouchAmt", taken as the panel starts
+  note: 1 controls depend on "afterTouchFreq1Dest", taken as the panel starts
+  note: 1 controls depend on "afterTouchFreq2Dest", taken as the panel starts
+  note: 1 controls depend on "afterTouchHighPassDest", taken as the panel starts
+
+Sequential Six-Trak: 37 of 38 controls, 1 pages
+  left out 1, it changes the program: PROGRAM
+
+SLIM XTC: 30 of 53 controls, 10 pages
+  left out 23, its range is too long for a list of values: OSC1 waveslide, Level, OSC2 waveslide, Level, Glide rate, Freq and 17 more
+
+Soulsby Atmegatron: 19 of 19 controls, 1 pages
+
+Soulsby Odytron: 19 of 19 controls, 1 pages
+
+Studio Electronics Omega 8: 40 of 40 controls, 7 pages
+
+XFM2: 360 of 377 controls, 18 pages
+  left out 10, it sends the same as another control: perf. 2, perf. 3, perf. 4, output level, feed- back, level R and 4 more
+  left out 3, its script needs more than there is here (its script is missing): load, save, unit
+  left out 2, a push button, not a value: modulator-4, modulator-81
+  left out 1, it changes the program: program
+  left out 1, its script sends nothing for it: load
+  note: variable k0 is fixed at 0, the panel's start value
+
+Access Virus TI: 385 of 571 controls, 9 pages
+  left out 46, its script sends nothing for it: Osc 1 Waves, OSC1 PW 2, OSC2 PW 2, Osc 1 Waves, Analog Mode, FILTER Filter Link and 40 more
+  left out 43, its script needs more than there is here (its script is missing): FILTER1 Mode 2, FILTER1 Mode 3, FILTER1 Mode 4, FILTER2 Mode 2, FILTER2 Mode 3, FILTER2 Mode 4 and 37 more
+  left out 39, its script needs more than there is here (panel:getCanvas is not known here): Locks Oscillator 1, Locks Oscillator 2, Locks Oscillator Common, Locks Oscillator 3, Locks Noise, Locks Mixer and 33 more
+  left out 18, its list is filled by a script: Program Number, BROWSER List1, BROWSER List2, BROWSER List3, BROWSER List4, BROWSER List5 and 12 more
+  left out 7, its look and its values come from a script: Global Tab, FILTER1 Mode 1, FILTER2 Mode 1, FILTER Routing 1, AMP Envelope Draw, ARP LCD and 1 more
+  left out 7, its message carries no value: a request or a command: ARP Left, ARP Rigth, ARP Reset, ARP Fill, ARP Step, ARP Velocity and 1 more
+  left out 3, it sends the same as another control: OSC2 HS Sync Freq, FM Amount, Reverb Send
+  left out 2, its message changes its length: Part Number, Global Get Patch
+  left out 1, it sends aftertouch: Aftertouch
+  left out 1, its script needs more than there is here (OSC1_WaveSelect:15: attempt to index a nil value (global 'osc_waves')): OSC1 Wave Select
+  left out 1, its script needs more than there is here (OSC1_HypersawDetune:13: attempt to index a nil value (global 'PatchDataLoaded')): OSC1 HS Local Det
+  left out 1, its script needs more than there is here (OSC2_HypersawDetune:12: attempt to index a nil value (global 'PatchDataLoaded')): OSC2 HS Local Det
+  left out 1, its script needs more than there is here (OSC2_WaveSelect:15: attempt to index a nil value (global 'osc_waves')): OSC2 Wave Select
+  left out 1, its script needs more than there is here (OSC_FMMode:15: attempt to index a nil value (global 'PatchDataLoaded')): FM Mode
+  left out 1, its script needs more than there is here (LFO2_Clock2:29: attempt to index a nil value (global 'lfo_clock')): LFO2 Clock2
+  left out 1, its script needs more than there is here (LFO3_Clock2:27: attempt to index a nil value (global 'lfo_clock')): LFO3 Clock2
+  left out 1, its script needs more than there is here (LFO1_Clock3:18: attempt to index a nil value (global 'lfo_clock')): LFO1 Clock3
+  left out 1, its script needs more than there is here (LFO2_Clock3:17: attempt to index a nil value (global 'lfo_clock')): LFO2 Clock3
+  left out 1, its script needs more than there is here (LFO3_Clock3:18: attempt to index a nil value (global 'lfo_clock')): LFO3 Clock3
+  left out 1, its script needs more than there is here (LFO1_Clock2:29: attempt to index a nil value (global 'lfo_clock')): LFO1 Clock2
+  left out 1, its script needs more than there is here (GLOBAL_PadX:13: attempt to index a nil value (global 'xypad_value')): GLOBAL Pad X
+  left out 1, its script needs more than there is here (GLOBAL_PadY:13: attempt to index a nil value (global 'xypad_value')): GLOBAL Pad Y
+  left out 1, its script needs more than there is here (Global_Open_Patch:15: attempt to call a nil value (global 'File')): Load Patch Button
+  left out 1, its script needs more than there is here (Global_Save_File:10: attempt to call a nil value (global 'File')): Save Patch Button
+  left out 1, its script needs more than there is here (panel:getPanelEditor is not known here): GLOBAL Allow Repaint
+  left out 1, its script needs more than there is here (OSC_Volume:13: attempt to index a nil value (global 'bipolar')): OSC Volume 2
+  left out 1, its script needs more than there is here (Global_Save_File:27: attempt to index a nil value (global 'PatchDataCurrent')): Global Send Patch
+  left out 1, its script needs more than there is here (GLOBAL_NewLib:12: attempt to call a nil value (global 'File')): BROWSER New 1
+  left out 1, its script needs more than there is here (GLOBAL_NewLib:37: attempt to call a nil value (global 'File')): BROWSER New 2
+  note: variable k0 is fixed at 0, the panel's start value
+  note: variable k1 is fixed at 0, the panel's start value
+  note: CMON NameChar 1: only 0 to 127, the rest is not valid MIDI
+  note: 373 controls also run a script in the panel, which is not carried over
+  note: 7 controls depend on "FX2 Voc Mode", taken as the panel starts
+  note: 1 controls depend on "OSC1 Wave Select", taken as the panel starts
+  note: 1 controls depend on "OSC1 Pulse Width", taken as the panel starts
+  note: 1 controls depend on "OSC2 Pulse Width", taken as the panel starts
+  note: 1 controls depend on "OSC2 Wave Select", taken as the panel starts
+  note: 146 long lists of names became plain numbers, the file was too large
+
+Yamaha AN200: 172 of 186 controls, 20 pages
+  left out 8, a push button, not a value: Freehand, Lines, drawSine, drawSquare, drawSaw, clearPaintBox and 2 more
+  left out 5, its script sends nothing for it: Shift shape, Track number, Target, Startup Timer, On/Off
+  left out 1, it changes the program: Synth PRG
+  note: Amount: only 0 to 127, the rest is not valid MIDI
+  note: 6 controls also run a script in the panel, which is not carried over
+
+Yamaha DX7: 170 of 193 controls, 10 pages
+  left out 18, its value depends on other controls (setGlobal): op#2, op#1, op#3, op#4, op#5, op#6 and 12 more
+  left out 2, a push button, not a value: DISABLE MEMORY PROTECT, SEND PATCH
+  left out 2, its script sends nothing for it: load, save
+  left out 1, it changes the program: load voice from bank
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+
+Yamaha DX11: 111 of 150 controls, 9 pages
+  left out 29, it sends the same as another control: OP1 Fix 510, OP1 Fix 1k, OP1 Fix 2k, OP1 Fix 4k, OP1 Fix 8k, OP1 Fix 16k and 23 more
+  left out 7, its script sends nothing for it: OP1, OP2, OP3, OP4, After Breath Toggle, Initialize Patch and 1 more
+  left out 2, its message is empty: Edit/Compare, Play-Single
+  left out 1, its message carries no value: a request or a command: Grab DX11 Patch
+  note: 9 controls also run a script in the panel, which is not carried over
+  note: 3 controls depend on "OP2_ON_OFF", taken as the panel starts
+  note: 3 controls depend on "OP3_ON_OFF", taken as the panel starts
+  note: 3 controls depend on "OP4_ON_OFF", taken as the panel starts
+  note: 3 controls depend on "OP1_ON_OFF", taken as the panel starts
+
+Yamaha FS1R: 237 of 237 controls, 40 pages
+
+Yamaha SY77: 1229 of 1341 controls, 126 pages
+  left out 72, a push button, not a value: edit btn, exit, exit, init Single AFM, init Dual AFM, init Single AWM and 66 more
+  left out 17, its list of messages holds other kinds than CC: Voice Bank, TG77 E1 OnOff, TG77 E2 OnOff, TG77 E3 OnOff, TG77 E4 OnOff, OP1 and 11 more
+  left out 16, its message carries no value: a request or a command: SY77 E1 OnOff, SY77 E2 OnOff, SY77 E3 OnOff, SY77 E4 OnOff, OP4, OP5 and 10 more
+  left out 6, its message changes its length: FB1, FB2, FB3, E2 FB1, E2 FB2, E2 FB3
+  left out 1, its script sends nothing for it: SY77 - TG77
+  note: Fine: only -64 to 63, the rest is not valid MIDI
+  note: Fine: only -64 to 63, the rest is not valid MIDI
+  note: Fine: only -64 to 63, the rest is not valid MIDI
+  note: 516 controls also run a script in the panel, which is not carried over
+  note: 4 controls depend on "AFM_E1_OP1_dual_extAWM", taken as the panel starts
+  note: 4 controls depend on "AFM_E1_OP1_dual_extNoise", taken as the panel starts
+  note: 4 controls depend on "OP1_Dst_dual2", taken as the panel starts
+  note: 4 controls depend on "OP1_Dst_dual3", taken as the panel starts
+  note: 4 controls depend on "OP1_Dst_dual1", taken as the panel starts
+  note: 142 long lists of names became plain numbers, the file was too large
+
+Yamaha TG33: 114 of 131 controls, 9 pages
+  left out 17, a push button, not a value: LoadPatch, MuteAButton, MuteBButton, MuteCButton, MuteDButton, CopyEnvBtoA and 11 more
+  note: 36 controls also run a script in the panel, which is not carried over
+
+Yamaha TX7: 170 of 197 controls, 10 pages
+  left out 18, its value depends on other controls (setGlobal): op#2, op#1, op#3, op#4, op#5, op#6 and 12 more
+  left out 4, a push button, not a value: get current perf from TX7, get current voice from TX7, vp141-2, Send Patch
+  left out 2, its message is empty: save bank, save bank
+  left out 2, its script sends nothing for it: load voice bank, save voice bank
+  left out 1, it changes the program: load voice from bank
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+  note: break point: only 21 to 99, the rest is not valid MIDI
+
+Yamaha TX81Z: 97 of 97 controls, 1 pages
+
+Korg MS2000: 151 of 164 controls, 20 pages
+  left out 8, it has only one value: Next Bank, Previous Bank, Previous Patch, Next Patch, Panel Menu, Send Program and 2 more
+  left out 3, its script sends nothing for it: btnTimbreOne, btnDebug, btnEmergency
+  left out 1, its message changes its length: btnTimbreTwo
+  left out 1, its script needs more than there is here (showSettings:17: attempt to call a nil value (global 'StringArray')): btnSettings
+  note: 58 controls also run a script in the panel, which is not carried over
+  note: the wave, filter type and oscillator modulation buttons became lists, with the messages of the panel's script
+
+TC Electronic M350: 10 of 10 controls, 1 pages
+
+Yamaha reface CS: 32 of 39 controls, 7 pages
+  left out 7, a push button, not a value: syxsave, syxload, syxput, syxget, syxinit, syxrandom and 1 more
+  note: 4 controls also run a script in the panel, which is not carried over
+  note: the CCs only work while MIDI Control is ON (page System)
+
+MFB Tanzbaer 2: 115 of 117 controls, 17 pages
+  left out 1, its list is filled by a script: Trans
+  left out 1, it sends the same as another control: TuneD
+
+Oberheim Matrix-1000: 96 of 126 controls, 10 pages
+  left out 30, its value depends on other controls (setGlobal): mmBus1S, mmBus1D, mmBus1A, mmBus2S, mmBus3S, mmBus4S and 24 more
+  note: the ten rows of the mod matrix are left out: source, amount and destination go out in one message
+
+Korg N1: 157 of 382 controls, 28 pages
+  left out 101, its message is empty: Level, Tune, Fine Tune, Pitch Slope, Vel Bottom, Vel Top and 95 more
+  left out 96, it changes the program: l1, l2, l4, l3, modulator-33, modulator-34 and 90 more
+  left out 10, a push button, not a value: prg u, prg a, prg c, comb b, comb c, drums & SFX and 4 more
+  left out 8, it sends the same as another control: AMP, CUTOFF, DRY-WET 1, RETURN, RETURN, ATTACK and 2 more
+  left out 5, its list is filled by a script: TYPE, modulator-80, modulator-82, modulator-85, modulator-86
+  left out 4, its message carries no value: a request or a command: ALL RESET, FX OPTIONS, RETURN, ARP OPTIONS
+  left out 1, its script needs more than there is here (component:deselectAllRows is not known here): modulator-25
+  note: 60 controls also run a script in the panel, which is not carried over
+  note: set Edit Page first: the N1 gives the same messages another meaning on its arpeggio, program and effects pages
+  note: oscillator 1 Fine Tune: the panel swaps the two halves of the value, put right as in oscillator 2
+  note: "Notes off" is left out: its message is Local Control
+
+Roland MC-505 JX-305: 639 of 837 controls, 41 pages
+  left out 142, its script sends nothing for it: GET, COLOR, DEPTH, LOAD, SEND, GLOBAL Put Patch and 136 more
+  left out 26, its look and its values come from a script: GLOBAL Part, Tone 2 Switch, SAVE, Wave, Wave, Env VCur and 20 more
+  left out 19, its message is empty: DELAY MODE, TIME, REDAMPER, HOLD 1, PAN CONTROL, OUTPUT and 13 more
+  left out 2, it sends the same as another control: Part 1 Level, Part 1 Pan
+  left out 1, its list is filled by a script: GLOBAL Patch Name
+  left out 1, its range is not a MIDI range: TX CHANNEL
+  left out 1, its script needs more than there is here (UI_ColorSelector:154: attempt to index a nil value (global 'colourBorder')): SKIN
+  left out 1, its script needs more than there is here (what:6: attempt to call a nil value (global 'class_info')): MENU
+  left out 1, its script needs more than there is here (panel:getCanvas is not known here): SYSTEM
+  left out 1, its script needs more than there is here (GLOBAL_SavePerformance:12: attempt to call a nil value (global 'File')): SAVE
+  left out 1, its script needs more than there is here (GLOBAL_LoadPerformance:12: attempt to call a nil value (global 'File')): LOAD
+  left out 1, its script needs more than there is here (BROWSER_OpenBank:12: attempt to index a nil value (global 'bank_number1')): OPEN
+  left out 1, its script needs more than there is here (BROWSER_OpenBank:16: attempt to index a nil value (global 'bank_number2')): OPEN
+  note: variable k0 is fixed at 2, the panel's start value
+  note: variable k1 is fixed at 0, the panel's start value
+  note: variable k2 is fixed at 16, the panel's start value
+  note: variable k3 is fixed at 35, the panel's start value
+  note: variable k6 is fixed at 16, the panel's start value
+  note: variable k7 is fixed at 48, the panel's start value
+  note: variable k8 is fixed at 16, the panel's start value
+  note: 199 controls also run a script in the panel, which is not carried over
+  note: tone 2 to 4 are copies of tone 1 with the address the panel's script sets for them
+  note: the rhythm pages are for one key, the panel's first (note 35, B1)
+  note: 19 controls with the messages of another Roland or with the panel's empty CC 1 are left out, and the letters of the names
+  note: for MC-505, JX-305 and D2, as the panel's manual says
+
+Roland JV-90: 482 of 490 controls, 55 pages
+  left out 4, its message carries no value: a request or a command: T1 UPPER, T2 UPPER, T3 UPPER, T4 UPPER
+  left out 1, a push button, not a value: PATCH DATA
+  left out 1, it changes the program: FACTORY PATCH NAME
+  left out 1, its script needs more than there is here (copyTone:12: attempt to index a nil value (global 'os')): TONE COPY
+  left out 1, its script sends nothing for it: SAVE LOCATION
+  note: PATCH PAN: only -64 to 63, the rest is not valid MIDI
+  note: 9 controls also run a script in the panel, which is not carried over
+  note: 12 long lists of names became plain numbers, the file was too large
+
+Roland JV-1080 family Mod: 96 of 96 controls, 12 pages
+  note: only what the files "Roland JV-1080 family 1" and "2" do not have: the three controllers of each tone, with four destinations each
+  note: for the patch in Patch mode, as in those files
+
+Roland JV-1080 family Perf: 95 of 111 controls, 9 pages
+  left out 12, its look and its values come from a script: Param1, Param2, Param3, Param4, Param5, Param6 and 6 more
+  left out 2, it sends the same as another control: Part 1, Part 1
+  left out 1, its script sends nothing for it: Lower Key Range
+  left out 1, its script needs more than there is here (what:6: attempt to call a nil value (global 'class_info')): Menu
+  note: variable k2 is fixed at 16, the panel's start value
+  note: variable k6 is fixed at 16, the panel's start value
+  note: variable k7 is fixed at 48, the panel's start value
+  note: 91 controls also run a script in the panel, which is not carried over
+  note: only what the files "Roland JV-1080 family 1" and "2" do not have: Performance mode, its parts and the scale
+  note: part 1 has all its settings, the other parts level and pan, as in the mixer of the panel
+  note: left out: the rhythm keys
+
+Roland V-Combo VR-700: 116 of 371 controls, 19 pages
+  left out 129, its script sends nothing for it: SMFXe1Par-1, Vibr/Chorus, Chorale Tremolo Stop, MENU, ZOOM, PIANO and 123 more
+  left out 105, a push button, not a value: sel, Sel, ORG PED, Perc, E1LM, Sustain/Daempfer/FORTE and 99 more
+  left out 10, its value depends on other controls (setGlobal): PORTAMENTO, ORG UM, ORG LM, ORG Ped, ENS 1, ENS 2 and 4 more
+  left out 4, its value depends on other controls (global.k3): REVERB ENS, PORTA, Oct SHIFT Ens, mono poly
+  left out 2, its list of messages holds other kinds than CC: RUN, LM
+  left out 2, its range is too long for a script: MASTER TUNE, PITCH
+  left out 1, its script needs more than there is here (SNDRegHandler:283: attempt to index a nil value (global 'g_sndRegTmp')): BANK
+  left out 1, its script needs more than there is here (KBDRegHandler:315: attempt to index a nil value (global 'g_kbdRegTmp')): BANK
+  left out 1, its script needs more than there is here (ORGControllers:27: attempt to index a nil value (field 'CFG')): Organ Presets
+  note: DURATION: only 0 to 199, the rest is not valid MIDI
+  note: RESONANCE: only -64 to 63, the rest is not valid MIDI
+  note: 4 controls also run a script in the panel, which is not carried over
+  note: 1 controls depend on "VKbFRegR1", taken as the panel starts
+  note: 1 controls depend on "VKbFRegR2", taken as the panel starts
+  note: 1 controls depend on "VKbFRegR3", taken as the panel starts
+  note: 1 controls depend on "VKbFRegR4", taken as the panel starts
+  note: 1 controls depend on "VKbFRegR5", taken as the panel starts
+  note: the drawbars of set A are here with the messages of the panel's script; set B sends the same
+  note: the audio volume has a working checksum here, the panel's fits one position only
+  note: left out as well: the short foot switch lists (Control Pedal has them all), and Vibrato/Chorus, which is written for another Roland
+
+Yamaha REV500: 13 of 13 controls, 2 pages
+  note: 13 controls also run a script in the panel, which is not carried over
+  note: the panel's own LCD, program and utility buttons are left out
+
+John Bowen Solaris: 6 of 6 controls, 1 pages
+  note: 1 controls also run a script in the panel, which is not carried over
+  note: a small panel: oscillator 1 only
+
+GEM Real Expander: 7 of 28 controls, 2 pages
+  left out 12, a push button, not a value: MasterMIDI, DSP, Page+, Page, Data+, Data and 6 more
+  left out 5, its message carries no value: a request or a command: Perf/Sound+, Perf/Sound, Volume, Volume+, Perf
+  left out 2, every position sends the same: Mode, Store
+  left out 1, its message is no complete SysEx: Effect+
+  left out 1, it sends the same as another control: Reverb
+  note: 2 controls also run a script in the panel, which is not carried over
+  note: a small panel: the rest are single buttons
+  note: Reverb Time, Effect Rate and Effect Depth go to MIDI channel 3, as in the panel
+
+Ensoniq SQ-80: 125 of 125 controls, 16 pages
+  note: the panel sends a control's number when the mouse touches it; here number and value go out together
+  note: octave and semitone have the steps of the ESQ-1 file: the panel's own overshoot the last position
+  note: the 40 program buttons are left out
+
+Yamaha THR10: 9 of 9 controls, 2 pages
+  note: the amp and cabinet buttons became two lists
+  note: the memory buttons send whole patches and are left out
+
+Yamaha THR10C: 9 of 9 controls, 2 pages
+  note: the amp and cabinet buttons became two lists
+  note: the memory buttons send whole patches and are left out
+
+Hughes & Kettner GrandMeister: 25 controls, 6 pages, written by hand
+  note: the Ctrlr panel "GrandMeister" sends SysEx with a checksum that the gear format does not know; these are the amp's own CCs
+  note: the ranges of Channel and Power Soak are those the maker gives for the GrandMeister Deluxe 40
+  note: the four modulation types are in the order of the amp's knob, a quarter of the range each
+
+Novation Bass Station II: 92 controls, 16 pages, written by hand
+  note: the collection only holds lessons with one control for this synth; its filter lesson sends its CC pair the same way (8 bits, the lowest one in the second CC)
+  note: the source gives no scale for coarse and fine tune: they are plain numbers here
+  note: the NRPNs are sent with their first data byte only, as the source describes them
+
+Roland FA-06: 178 controls, 17 pages, written by hand
+  note: for a SuperNATURAL synth tone in part 1 of the studio set
+  note: the Ctrlr panel "roland-fa06-dnaldoog" has 12 of these controls, and wrong addresses for the partials after the first; this is Roland's own table
+
+Devices without a file
+  DSI Prophet 08: the author of the panel reserves all rights
+  Crumar Bit One, Bit 99 and Bit 01: the panels send the whole patch at once, more than the 48 bytes a control may have
+  Yamaha SY35: the panel only sends a whole voice of 592 bytes
+  MIDIbox SID V2: many controls share one byte of the synth, one control alone would overwrite the others
+  Eventide Orville: the panel only presses the keys of the front plate
+  Emagic AMT: a MIDI interface, the panel sets its routing
+  DSI Evolver: the panel is empty
+  Roland M-VS1: the panel has one usable control
+  Other versions of a panel that is here already (SY77, X-Station, AN200, D-50, JX-8P): not converted again
+  Tutorials, demos and tools (radio button generator, GSDR and others): no device

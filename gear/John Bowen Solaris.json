@@ -1,0 +1,15 @@
+{
+  "name": "John Bowen Solaris",
+  "from": "Ctrlr panel \"John Bowen Solaris\" by Daniel Sammut",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Mode", "options": ["Off", "MM1", "Wavetable", "CEM", "WAV", "VS", "Mini"], "nrpn": 289, "send": [0, 3000, 6000, 9000, 12000, 15000, 16383]},
+      {"name": "MM 1 Wave", "options": ["Sine", "Triangle", "Ramp", "Saw", "Pulse", "Noise", "S&H", "Morph Saw", "Morph Square", "Jaws"], "nrpn": 290, "send": [0, 2000, 3700, 5500, 7600, 9300, 11400, 14400, 15000, 16383]},
+      {"name": "Wavetable", "options": ["1-    Resonant", "3 -   MalletSyn", "4 -   Sqr-Sweep", "5 -   Bellish", "6 -   Pul-Sweep", "7 -   Saw-Sweep", "8 -   MellowSaw", "9 -   Feedback", "10 - Add Harm", "11 - Reso 3 HP", "12 - Wind Syn", "13 - High Harm", "14 - Clipper", "15 - Organ Syn", "16 - SquareSaw", "17 - Formant 1", "18 - Polated", "19 - Transient", "20 - ElectricP", "21 - Robotic", "22 - StrongHrm", "23 - PercOrgan", "24 - ClipSweep", "25 - ResoHarms", "26 - 2 Echoes", "27 - Formant 2", "28 - FmntVocal", "29 - MicroSync", "30 - Micro PWM", "31 - Glassy", "32 - Square HP", "33 - SawSync1", "34 - SawSync 2", "35 - SawSync 3", "36 - PulSync 1", "37 - PulSync 2", "38 - PulSync 3", "39 - SinSync 1", "40 - SinSync 2", "41 - SinSync 3", "42 - PWM Pulse", "43 - PWM Saw", "44 - Fuzz Wave", "45 - Distorted", "46 - HeavyFuzz", "47 - Fuzz Sync", "48 - K+Strong1", "49 - K+Strong2", "50 - K+Strong3", "51 - 1-2-3-4-5", "52 - 19/Twenty", "53 - Wavetrip1", "54 - Wavetrip2", "55 - Wavetrip3", "56 - Wavetrip4", "57 - MaleVoice", "58 - Low Piano", "59 - ResoSweep", "60 - Xmas Bell", "61 - FM Piano", "62 - Fat Organ", "63 - Vibes", "2 -   Resonant 2", "64 - Chorus 2"], "nrpn": 1146, "send": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 300, 16383]},
+      {"name": "Shape", "max": 16383, "nrpn": 297},
+      {"name": "Fine", "max": 16383, "nrpn": 296},
+      {"name": "Mod Mix", "max": 16383, "nrpn": 268}
+    ] }
+  ]
+}

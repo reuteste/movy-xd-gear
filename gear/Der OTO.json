@@ -1,0 +1,50 @@
+{
+  "name": "Der OTO",
+  "from": "Ctrlr panel \"Der OTO\" by cube48",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC A", "params": [
+      {"name": "WAVE", "options": ["SAW", "SQU", "R.SAW", "R.SQU", "SINE"], "cc": 20, "send": [0, 26, 52, 78, 104]},
+      {"name": "OCT", "options": ["-1 OCT", "UNISON", "+ 1OCT"], "cc": 22, "send": [0, 43, 86]}
+    ] },
+    { "name": "OSC B", "params": [
+      {"name": "WAVE", "options": ["SAW", "SQU", "R.SAW", "R.SQU", "SINE"], "cc": 21, "send": [0, 26, 52, 78, 104]},
+      {"name": "INT", "options": ["UNISON", "+ 3rd m", "+ 3rd M", "+ 4th", "+ 5th", "+ 1 OCT", "+ 5th OCT", "+ 2 OCT"], "cc": 23, "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "DET", "options": ["OFF", "Soft", ".", "..", "...", "....", "....."], "cc": 25, "send": [0, 19, 38, 57, 76, 95, 114]}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "FREQ", "cc": 19},
+      {"name": "Q", "cc": 17},
+      {"name": "FILTER", "options": ["LP", "BP"], "cc": 29, "send": [0, 65]},
+      {"name": "KBD TRK", "options": ["0 %", "50 %"], "cc": 34, "send": [0, 65]}
+    ] },
+    { "name": "MIX", "params": [
+      {"name": "LEVEL A", "cc": 26},
+      {"name": "LEVEL B", "cc": 27},
+      {"name": "MOD", "options": ["MIXER", "RING", "X-OR", "BITCRUSH"], "cc": 30, "send": [0, 33, 66, 99]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "WAVE", "options": ["TRI", "SQU"], "cc": 38, "send": [0, 65]},
+      {"name": "SYNC", "options": ["NONE", "LOW", "HIGH"], "cc": 33, "send": [0, 43, 86]},
+      {"name": "RATE", "cc": 35},
+      {"name": "> VCF", "cc": 36},
+      {"name": "> PITCH", "cc": 37}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "GLIDE", "options": ["OFF", "Fast", ".", "..", "...", "....", "....."], "cc": 24, "send": [0, 19, 38, 57, 76, 95, 114]}
+    ] },
+    { "name": "ENV", "params": [
+      {"name": "ATTACK", "cc": 14},
+      {"name": "DECAY", "cc": 15},
+      {"name": "SUSTAIN", "cc": 16},
+      {"name": "VCA", "options": ["TRIG", "ENV"], "cc": 28, "send": [0, 64]},
+      {"name": "> VCF", "cc": 18},
+      {"name": "> PITCH", "options": ["OFF", "1", "2", "4", "8", "16"], "cc": 31, "send": [0, 22, 44, 66, 88, 110]}
+    ] },
+    { "name": "SEQ", "params": [
+      {"name": "SPEED", "cc": 41},
+      {"name": "LENGTH", "options": ["0", "8", "16", "24", "32", "40", "48", "56", "64", "72", "80", "88", "96", "104", "112", "120"], "cc": 40, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "ACCENT", "cc": 42}
+    ] }
+  ]
+}

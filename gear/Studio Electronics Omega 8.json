@@ -1,0 +1,61 @@
+{
+  "name": "Studio Electronics Omega 8",
+  "from": "Ctrlr panel \"Ctrlr Panel\"",
+  "channel": 1,
+  "pages": [
+    { "name": "Volume / Glide", "params": [
+      {"name": "volume", "cc": 7},
+      {"name": "glide", "cc": 1}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "frequency 1", "cc": 54},
+      {"name": "1tri", "options": ["OFF", "ON"], "cc": 55},
+      {"name": "1saw", "options": ["OFF", "ON"], "cc": 56},
+      {"name": "pulse width 1", "cc": 59},
+      {"name": "1pls", "options": ["OFF", "ON"], "cc": 57},
+      {"name": "2tri", "options": ["OFF", "ON"], "cc": 61},
+      {"name": "sync", "options": ["OFF", "ON"], "cc": 118},
+      {"name": "frequency 2", "cc": 60},
+      {"name": "2saw", "options": ["OFF", "ON"], "cc": 62},
+      {"name": "pulse width 2", "cc": 70},
+      {"name": "2pls", "options": ["OFF", "ON"], "cc": 63},
+      {"name": "osc 1 level", "cc": 84},
+      {"name": "osc 2 level", "cc": 85},
+      {"name": "noise", "cc": 86}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "attack 1", "cc": 103},
+      {"name": "decay 1", "cc": 104},
+      {"name": "sustain 1", "cc": 105},
+      {"name": "release 1", "cc": 106},
+      {"name": "attack 2", "cc": 107},
+      {"name": "decay 2", "cc": 108},
+      {"name": "sustain 2", "cc": 109},
+      {"name": "release 2", "cc": 110},
+      {"name": "attack 3", "cc": 112},
+      {"name": "decay 3", "cc": 113},
+      {"name": "sustain 3", "cc": 114},
+      {"name": "release 3", "cc": 115},
+      {"name": "env 1 amt", "cc": 102},
+      {"name": "env 3 amt", "cc": 111}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "rate 1", "cc": 71},
+      {"name": "rate 2", "cc": 73},
+      {"name": "Depth 1", "cc": 72},
+      {"name": "Depth 2", "cc": 74}
+    ] },
+    { "name": "Xmod", "params": [
+      {"name": "depth", "cc": 87}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "frequency", "cc": 88},
+      {"name": "resonance", "cc": 89},
+      {"name": "tracking", "cc": 90}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "tempo", "cc": 116},
+      {"name": "Trig", "options": ["OFF", "ON"], "cc": 117}
+    ] }
+  ]
+}

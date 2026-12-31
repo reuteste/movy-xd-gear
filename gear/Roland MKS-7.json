@@ -1,0 +1,42 @@
+{
+  "name": "Roland MKS-7",
+  "from": "Ctrlr panel \"Roland MKS7\" by Truman Kong",
+  "channel": 1,
+  "pages": [
+    { "name": "LFO Group", "params": [
+      {"name": "RATE", "syx": "F0 41 32 yy 00 xx F7"},
+      {"name": "DELAY TIME", "syx": "F0 41 32 yy 01 xx F7"}
+    ] },
+    { "name": "DCO Group", "params": [
+      {"name": "DCO-Range-Knob", "max": 3, "syx": "F0 41 32 yy 10 xx F7", "send": [9, 9, 10, 12]},
+      {"name": "LFO", "syx": "F0 41 32 yy 02 xx F7"},
+      {"name": "PWM", "syx": "F0 41 32 yy 03 xx F7"},
+      {"name": "PULSE", "options": ["On", "Off"], "syx": "F0 41 32 yy 10 xx F7", "send": [2, 10]},
+      {"name": "SAW", "options": ["On", "Off"], "syx": "F0 41 32 yy 10 xx F7", "send": [10, 26]},
+      {"name": "SUB", "syx": "F0 41 32 yy 0F xx F7"},
+      {"name": "NOISE", "options": ["On", "Off"], "syx": "F0 41 32 yy 11 xx F7", "send": [16, 48]}
+    ] },
+    { "name": "HPF Group", "params": [
+      {"name": "ON", "options": ["Off", "On"], "syx": "F0 41 32 yy 11 xx F7", "send": [0, 16]}
+    ] },
+    { "name": "VCF Group", "params": [
+      {"name": "FREQ", "syx": "F0 41 32 yy 05 xx F7"},
+      {"name": "RES", "syx": "F0 41 32 yy 06 xx F7"},
+      {"name": "ENV", "syx": "F0 41 32 yy 07 xx F7"},
+      {"name": "LFO", "syx": "F0 41 32 yy 08 xx F7"},
+      {"name": "KYBD", "syx": "F0 41 32 yy 09 xx F7"}
+    ] },
+    { "name": "VCA Group", "params": [
+      {"name": "LEVEL", "syx": "F0 41 32 yy 0A xx F7"}
+    ] },
+    { "name": "ENV Group", "params": [
+      {"name": "A", "syx": "F0 41 32 yy 0B xx F7"},
+      {"name": "D", "syx": "F0 41 32 yy 0C xx F7"},
+      {"name": "S", "syx": "F0 41 32 yy 0D xx F7"},
+      {"name": "R", "syx": "F0 41 32 yy 0E xx F7"}
+    ] },
+    { "name": "Chorus Group", "params": [
+      {"name": "CHORUS", "options": ["Off", "On"], "syx": "F0 41 32 yy 10 xx F7", "send": [10, 42]}
+    ] }
+  ]
+}

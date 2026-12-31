@@ -1,0 +1,219 @@
+{
+  "name": "DSI Mopho",
+  "from": "Ctrlr panel \"DSI - Mopho\" by Roman Kubiak, checked against the manual",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Frequency", "max": 120, "nrpn": 0},
+      {"name": "Fine", "max": 100, "nrpn": 1},
+      {"name": "PW", "min": 4, "max": 103, "nrpn": 2},
+      {"name": "Glide", "nrpn": 3},
+      {"name": "Sub", "nrpn": 114},
+      {"name": "Shape", "options": ["Off", "Saw", "Tri", "Tri+Saw", "Pulse"], "nrpn": 2},
+      {"name": "Key", "options": ["OFF", "ON"], "nrpn": 4}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Frequency", "max": 120, "nrpn": 5},
+      {"name": "Fine", "max": 100, "nrpn": 6},
+      {"name": "PW", "min": 4, "max": 103, "nrpn": 7},
+      {"name": "Glide", "nrpn": 8},
+      {"name": "Sub", "nrpn": 115},
+      {"name": "Shape", "options": ["Off", "Saw", "Tri", "Tri+Saw", "Pulse"], "nrpn": 7},
+      {"name": "Key", "options": ["OFF", "ON"], "nrpn": 9}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 40},
+      {"name": "Synced Tempo", "options": ["Speed / 32", "Speed / 16", "Speed / 8", "Speed / 6", "Speed / 4", "Speed / 3", "Speed / 2", "Speed / 1.5", "One cycle per step", "Two cycles per three steps", "Two cycles per step", "Three cycles per step", "Four cycles per step", "Six cycles per step", "Eight cycles per step", "Sixteen cycles per step"], "nrpn": 37, "add": 151},
+      {"name": "Shape", "options": ["Triangle", "Reverse Sawtooth", "Sawtooth", "Pulse", "Random"], "nrpn": 38},
+      {"name": "Amt", "nrpn": 39},
+      {"name": "Frequency", "max": 150, "nrpn": 37},
+      {"name": "Key Sync", "options": ["OFF", "ON"], "nrpn": 41}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 45},
+      {"name": "Shape", "options": ["Triangle", "Reverse Sawtooth", "Sawtooth", "Pulse", "Random"], "nrpn": 43},
+      {"name": "Amt", "nrpn": 44},
+      {"name": "Frequency", "max": 150, "nrpn": 42},
+      {"name": "Key Sync", "options": ["OFF", "ON"], "nrpn": 46}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 50},
+      {"name": "Shape", "options": ["Triangle", "Reverse Sawtooth", "Sawtooth", "Pulse", "Random"], "nrpn": 48},
+      {"name": "Amt", "nrpn": 49},
+      {"name": "Frequency", "max": 150, "nrpn": 47},
+      {"name": "Key Sync", "options": ["OFF", "ON"], "nrpn": 51}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 55},
+      {"name": "Shape", "options": ["Triangle", "Reverse Sawtooth", "Sawtooth", "Pulse", "Random"], "nrpn": 53},
+      {"name": "Amt", "nrpn": 54},
+      {"name": "Frequency", "max": 150, "nrpn": 52},
+      {"name": "Key Sync", "options": ["OFF", "ON"], "nrpn": 56}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 164, "nrpn": 15},
+      {"name": "Resonance", "nrpn": 16},
+      {"name": "Key Amt", "nrpn": 17},
+      {"name": "Audio Mod", "nrpn": 18},
+      {"name": "Vel Amt", "nrpn": 21},
+      {"name": "Env Delay", "nrpn": 22},
+      {"name": "Mode", "options": ["Pole", "Pole"], "nrpn": 19},
+      {"name": "Env Amt", "max": 254, "nrpn": 20},
+      {"name": "Attack", "nrpn": 23},
+      {"name": "Decay", "nrpn": 24},
+      {"name": "Sustain", "nrpn": 25},
+      {"name": "Release", "nrpn": 26}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Initial Level", "nrpn": 27},
+      {"name": "Env Amt", "nrpn": 30},
+      {"name": "Vel Amt", "nrpn": 31},
+      {"name": "Voice Volume", "nrpn": 29},
+      {"name": "Env Delay", "nrpn": 32},
+      {"name": "Attack", "nrpn": 33},
+      {"name": "Decay", "nrpn": 34},
+      {"name": "Sustain", "nrpn": 35},
+      {"name": "Release", "nrpn": 36}
+    ] },
+    { "name": "Mod 1", "params": [
+      {"name": "Source", "options": ["Off", "Sequence Track 1", "Sequence Track 2", "Sequence Track 3", "Sequence Track 4", "LFO 1", "LFO 2", "LFO 3", "LFO 4", "Filter Envelope", "Amp Envelope", "Envelope 3", "Pitch Bend", "Mod Wheel", "Pressure", "MIDI Breath", "MIDI Foot", "MIDI Expression", "Velocity", "Note Number", "Noise", "Audio In Envelope Follo", "Audio In Peak Hold"], "nrpn": 65},
+      {"name": "Amt", "max": 254, "nrpn": 66},
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 67}
+    ] },
+    { "name": "Mod 2", "params": [
+      {"name": "Source", "options": ["Off", "Sequence Track 1", "Sequence Track 2", "Sequence Track 3", "Sequence Track 4", "LFO 1", "LFO 2", "LFO 3", "LFO 4", "Filter Envelope", "Amp Envelope", "Envelope 3", "Pitch Bend", "Mod Wheel", "Pressure", "MIDI Breath", "MIDI Foot", "MIDI Expression", "Velocity", "Note Number", "Noise", "Audio In Envelope Follo", "Audio In Peak Hold"], "nrpn": 68},
+      {"name": "Amt", "max": 254, "nrpn": 69},
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 70}
+    ] },
+    { "name": "Mod 3", "params": [
+      {"name": "Source", "options": ["Off", "Sequence Track 1", "Sequence Track 2", "Sequence Track 3", "Sequence Track 4", "LFO 1", "LFO 2", "LFO 3", "LFO 4", "Filter Envelope", "Amp Envelope", "Envelope 3", "Pitch Bend", "Mod Wheel", "Pressure", "MIDI Breath", "MIDI Foot", "MIDI Expression", "Velocity", "Note Number", "Noise", "Audio In Envelope Follo", "Audio In Peak Hold"], "nrpn": 71},
+      {"name": "Amt", "max": 254, "nrpn": 72},
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 73}
+    ] },
+    { "name": "Mod 4", "params": [
+      {"name": "Source", "options": ["Off", "Sequence Track 1", "Sequence Track 2", "Sequence Track 3", "Sequence Track 4", "LFO 1", "LFO 2", "LFO 3", "LFO 4", "Filter Envelope", "Amp Envelope", "Envelope 3", "Pitch Bend", "Mod Wheel", "Pressure", "MIDI Breath", "MIDI Foot", "MIDI Expression", "Velocity", "Note Number", "Noise", "Audio In Envelope Follo", "Audio In Peak Hold"], "nrpn": 74},
+      {"name": "Amt", "max": 254, "nrpn": 75},
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 76}
+    ] },
+    { "name": "Env 3", "params": [
+      {"name": "Amt", "max": 254, "nrpn": 58},
+      {"name": "Delay", "nrpn": 60},
+      {"name": "Vel Amt", "nrpn": 59},
+      {"name": "Attack", "nrpn": 61},
+      {"name": "Decay", "nrpn": 62},
+      {"name": "Sustain", "nrpn": 63},
+      {"name": "Release", "nrpn": 64},
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 57},
+      {"name": "Repeat", "options": ["OFF", "ON"], "nrpn": 98}
+    ] },
+    { "name": "Options", "params": [
+      {"name": "Bend Range", "max": 12, "nrpn": 93},
+      {"name": "Noise Level", "nrpn": 14},
+      {"name": "Input Level", "nrpn": 116},
+      {"name": "Osc. Slope", "max": 5, "nrpn": 12},
+      {"name": "Key assign mode", "options": ["Low note priority", "Low note priority with re-trigg", "High note priority", "High note priority with re-trig", "Last note hit priority", "Last note hit priority with re-"], "nrpn": 96},
+      {"name": "Osc 1-2 Mix", "nrpn": 13},
+      {"name": "Osc Sync", "options": ["OFF", "ON"], "nrpn": 10},
+      {"name": "Glide Mode", "options": ["Rate", "Rate Auto", "Time", "Time Auto"], "nrpn": 11}
+    ] },
+    { "name": "Mod Wheel", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 82},
+      {"name": "Amt", "max": 254, "nrpn": 81}
+    ] },
+    { "name": "Pressure", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 84},
+      {"name": "Amt", "max": 254, "nrpn": 83}
+    ] },
+    { "name": "Velocity", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 88},
+      {"name": "Amt", "max": 254, "nrpn": 87}
+    ] },
+    { "name": "Breath", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 86},
+      {"name": "Amt", "max": 254, "nrpn": 85}
+    ] },
+    { "name": "Foot", "params": [
+      {"name": "Destination", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 90},
+      {"name": "Amt", "max": 254, "nrpn": 89}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "1: Step 1", "nrpn": 120},
+      {"name": "1: Step 2", "nrpn": 121},
+      {"name": "1: Step 3", "nrpn": 122},
+      {"name": "1: Step 4", "nrpn": 123},
+      {"name": "1: Step 5", "nrpn": 124},
+      {"name": "1: Step 6", "nrpn": 125},
+      {"name": "1: Step 7", "nrpn": 126},
+      {"name": "1: Step 8", "nrpn": 127},
+      {"name": "1: Step 9", "nrpn": 128},
+      {"name": "1: Step 10", "nrpn": 129},
+      {"name": "1: Step 11", "nrpn": 130},
+      {"name": "1: Step 12", "nrpn": 131},
+      {"name": "1: Step 13", "nrpn": 132},
+      {"name": "1: Step 14", "nrpn": 133},
+      {"name": "1: Step 15", "nrpn": 134},
+      {"name": "1: Step 16", "nrpn": 135},
+      {"name": "2: Step 1", "nrpn": 136},
+      {"name": "2: Step 2", "nrpn": 137},
+      {"name": "2: Step 3", "nrpn": 138},
+      {"name": "2: Step 4", "nrpn": 139},
+      {"name": "2: Step 5", "nrpn": 140},
+      {"name": "2: Step 6", "nrpn": 141},
+      {"name": "2: Step 7", "nrpn": 142},
+      {"name": "2: Step 8", "nrpn": 143},
+      {"name": "2: Step 9", "nrpn": 144},
+      {"name": "2: Step 10", "nrpn": 145},
+      {"name": "2: Step 11", "nrpn": 146},
+      {"name": "2: Step 12", "nrpn": 147},
+      {"name": "2: Step 13", "nrpn": 148},
+      {"name": "2: Step 14", "nrpn": 149},
+      {"name": "2: Step 15", "nrpn": 150},
+      {"name": "2: Step 16", "nrpn": 151},
+      {"name": "3: Step 1", "nrpn": 152},
+      {"name": "3: Step 2", "nrpn": 153},
+      {"name": "3: Step 3", "nrpn": 154},
+      {"name": "3: Step 4", "nrpn": 155},
+      {"name": "3: Step 5", "nrpn": 156},
+      {"name": "3: Step 6", "nrpn": 157},
+      {"name": "3: Step 7", "nrpn": 158},
+      {"name": "3: Step 8", "nrpn": 159},
+      {"name": "3: Step 9", "nrpn": 160},
+      {"name": "3: Step 10", "nrpn": 161},
+      {"name": "3: Step 11", "nrpn": 162},
+      {"name": "3: Step 12", "nrpn": 163},
+      {"name": "3: Step 13", "nrpn": 164},
+      {"name": "3: Step 14", "nrpn": 165},
+      {"name": "3: Step 15", "nrpn": 166},
+      {"name": "3: Step 16", "nrpn": 167},
+      {"name": "4: Step 1", "nrpn": 168},
+      {"name": "4: Step 2", "nrpn": 169},
+      {"name": "4: Step 3", "nrpn": 170},
+      {"name": "4: Step 4", "nrpn": 171},
+      {"name": "4: Step 5", "nrpn": 172},
+      {"name": "4: Step 6", "nrpn": 173},
+      {"name": "4: Step 7", "nrpn": 174},
+      {"name": "4: Step 8", "nrpn": 175},
+      {"name": "4: Step 9", "nrpn": 176},
+      {"name": "4: Step 10", "nrpn": 177},
+      {"name": "4: Step 11", "nrpn": 178},
+      {"name": "4: Step 12", "nrpn": 179},
+      {"name": "4: Step 13", "nrpn": 180},
+      {"name": "4: Step 14", "nrpn": 181},
+      {"name": "4: Step 15", "nrpn": 182},
+      {"name": "4: Step 16", "nrpn": 183},
+      {"name": "1: Dest", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 77},
+      {"name": "2: Dest", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 78},
+      {"name": "3: Dest", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 79},
+      {"name": "4: Dest", "options": ["Off", "Osc 1 Freq", "Osc 2 Freq", "Osc 1 and 2 Freq", "Osc Mix", "Noise Level", "Osc 1 Pulse Width", "Osc 2 Pulse Width", "Osc 1 and 2 Pulse W", "Filter Frequency", "Resonance", "Filter Audio Mod Am", "VCA Level", "Pan Spread", "LFO 1 Freq", "LFO 2 Freq", "LFO 3 Freq", "LFO 4 Freq", "All LFO Freq", "LFO 1 Amt", "LFO 2 Amt", "LFO 3 Amt", "LFO 3 Amt", "All LFO Amt", "Filter Env Amt", "Amp Env Amt", "Env 3 Amt", "All Env Amounts", "Env 1 Attack", "Env 2 Attack", "Env 3 Attack", "All Env Attacks", "Env 1 Decay", "Env 2 Decay", "Env 3 Decay", "All Env Decays", "Env 1 Release", "Env 2 Release", "Env 3 Release", "All Env Releases", "Mod 1 Amt", "Mod 2 Amt", "Mod 3 Amt", "Mod 4 Amt", "External Audio In Le", "Sub Osc 1 Level", "Sub Osc 2 Level"], "nrpn": 80}
+    ] },
+    { "name": "Arp + Clock", "params": [
+      {"name": "Arp", "options": ["OFF", "ON"], "nrpn": 100},
+      {"name": "Sequencer", "options": ["OFF", "ON"], "nrpn": 101},
+      {"name": "BPM", "min": 30, "max": 250, "nrpn": 91},
+      {"name": "Arpeggiator Mode", "options": ["Up", "Down", "Up/Down", "Assign"], "nrpn": 97},
+      {"name": "Clock Divide", "options": ["Half Note", "Quarter Note", "Eighth Note", "Eighth Note half swing", "Eighth Note full swing", "Eighth Note triplets", "Sixteenth Note", "Sixteenth Note half swing", "Sixteenth Note full swing", "Sixteenth Note triplets", "Thirty-second Notes", "Thirty-second Notes triplets", "Sixty-Fourth note triplets"], "nrpn": 92},
+      {"name": "Sequencer Trigger", "options": ["Normal", "Normal, no reset", "No gate", "No gate/no reset", "Key Step", "Audio In"], "nrpn": 94}
+    ] }
+  ]
+}

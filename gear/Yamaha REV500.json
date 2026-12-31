@@ -1,0 +1,24 @@
+{
+  "name": "Yamaha REV500",
+  "from": "Ctrlr panel \"Yamaha REV500\" by yamaha-rev500.sourceforge.io",
+  "channel": 1,
+  "pages": [
+    { "name": "Reverb", "params": [
+      {"name": "Pre Delay", "cc": 12},
+      {"name": "Time", "cc": 13},
+      {"name": "High Ratio", "cc": 14},
+      {"name": "ER Level", "cc": 15},
+      {"name": "Effect Level", "cc": 16},
+      {"name": "Low Ratio", "cc": 17},
+      {"name": "Diffusion", "cc": 18},
+      {"name": "HPF", "cc": 19},
+      {"name": "LPF", "cc": 20}
+    ] },
+    { "name": "Assignable", "params": [
+      {"name": "Control 1", "cc": 21},
+      {"name": "Control 2", "cc": 22},
+      {"name": "Control 3", "cc": 23},
+      {"name": "Control 4", "cc": 27}
+    ] }
+  ]
+}

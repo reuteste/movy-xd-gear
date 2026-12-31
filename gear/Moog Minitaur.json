@@ -1,0 +1,65 @@
+{
+  "name": "Moog Minitaur",
+  "from": "Ctrlr panel \"Moog Minitaur\" by Stoner",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Minitaur Editor", "params": [
+      {"name": "VCO 2 FREQ", "max": 16383, "cc": [17, 49]},
+      {"name": "FILTER CUTOFF", "max": 16383, "cc": [19, 51]},
+      {"name": "FILTER RES", "max": 16383, "cc": [21, 53]},
+      {"name": "FILTER EG AMOUNT", "max": 16383, "cc": [22, 54]},
+      {"name": "VCA VOLUME", "max": 16383, "cc": [7, 39]},
+      {"name": "OSCILLATORS 1", "options": ["Off", "On"], "cc": 70, "send": [0, 65]},
+      {"name": "RELEASE", "options": ["Off", "On"], "cc": 72, "send": [0, 64]},
+      {"name": "MIX VCO 1 LVL", "max": 16383, "cc": [15, 47]},
+      {"name": "MIX VCO 2 LVL", "max": 16383, "cc": [16, 48]},
+      {"name": "ENVELOPES FILTER ATTACK", "max": 16383, "cc": [23, 55]},
+      {"name": "ENVELOPES FILTER DECAY/RELEASE", "max": 16383, "cc": [24, 56]},
+      {"name": "ENVELOPES FILTER SUSTAIN", "max": 16383, "cc": [25, 57]},
+      {"name": "OSCILLATORS 2", "options": ["Off", "On"], "cc": 71, "send": [0, 65]},
+      {"name": "GLIDE RATE", "max": 16383, "cc": [5, 37]},
+      {"name": "MOD LFO RATE", "max": 16383, "cc": [3, 35]},
+      {"name": "MOD VCO LFO AMT", "max": 16383, "cc": [13, 45]},
+      {"name": "MOD VCF LFO AMT", "max": 16383, "cc": [12, 44]},
+      {"name": "ENVELOPES AMPLIFIER ATTACK", "max": 16383, "cc": [28, 60]},
+      {"name": "ENVELOPES AMPLIFIER DECAY/RELEASE", "max": 16383, "cc": [29, 61]},
+      {"name": "ENVELOPES AMPLIFIER SUSTAIN", "max": 16383, "cc": [30, 62]},
+      {"name": "GLIDE", "options": ["Off", "On"], "cc": 65, "send": [0, 65]}
+    ] },
+    { "name": "Under the Hood", "params": [
+      {"name": "VCO 2 BEAT", "max": 16383, "cc": [18, 50]},
+      {"name": "NOTE SYNC", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "FILTER KB TRACKING", "max": 16383, "cc": [20, 54]},
+      {"name": "FILTER VEL SENSE", "cc": 89},
+      {"name": "VCAVel Se", "cc": 90},
+      {"name": "BEND UP AMNT", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "cc": 107, "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "LFO MIDI SYNC", "options": ["Off", "On"], "cc": 87, "send": [0, 127]},
+      {"name": "MIDI SETUP INPUTS", "options": ["4 Wholes", "3 Wholes", "2 Wholes", "Whole + 1/2", "Whole", "1/2 Dotted", "WholeTriple", "1/2", "1/4 Dotted", "1/2 Triplet", "1/4", "1/8 Dotted", "1/4 Triplet", "1/8", "1/16 Dotted", "1/8 Triplet", "1/16", "1/16 Triple", "1/32", "1/32 Triple", "1/64 Triple"], "cc": 86, "send": [0, 7, 13, 19, 25, 31, 37, 43, 49, 55, 61, 68, 74, 80, 86, 92, 98, 104, 110, 116, 122]},
+      {"name": "TRIGGER MODE", "options": ["0", "64"], "cc": 73, "send": [0, 64]},
+      {"name": "TRIGGER KEY PRIORITY", "options": ["0", "64"], "cc": 91, "send": [0, 64]},
+      {"name": "GLIDE TYPE", "options": ["0", "43", "86"], "cc": 92, "send": [0, 43, 86]},
+      {"name": "BEND DOWN AMNT", "options": ["0", "16", "32", "48", "64", "80", "96", "112"], "cc": 108, "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "GLIDE LEGATO", "options": ["Off", "On"], "cc": 83, "send": [0, 127]},
+      {"name": "LFOKey Tr", "options": ["Off", "On"], "cc": 82, "send": [0, 127]},
+      {"name": "EXT AUDIO IN LEVEL", "max": 16383, "cc": [27, 59]}
+    ] },
+    { "name": "Miscellaneous", "params": [
+      {"name": "ALL SOUND OFF", "options": ["False", "True"], "cc": 120},
+      {"name": "ALL NOTES OFF", "options": ["False", "True"], "cc": 123},
+      {"name": "MIDI OUTPUT ON", "options": ["Off", "On"], "syx": "F0 04 08 1C xx 00 F7"},
+      {"name": "MIDI CLOCK LED", "options": ["Off", "On"], "syx": "F0 04 08 1E xx 00 F7"},
+      {"name": "LFO PHASE RESET", "options": ["Off", "On"], "syx": "F0 04 08 21 xx 00 F7"},
+      {"name": "SUSTAIN", "options": ["Up", "Down"], "cc": 64, "send": [0, 127]},
+      {"name": "MODULATION WHEEL", "max": 16383, "cc": [1, 33]},
+      {"name": "PRESET MOD WHEEL", "options": ["Off", "On"], "syx": "F0 04 08 20 xx 00 F7"},
+      {"name": "KNOB MODE", "max": 2, "syx": "F0 04 08 1F xx 00 F7"},
+      {"name": "LOCAL CONTROL OFF", "options": ["Off", "On"], "cc": 122, "send": [0, 127]}
+    ] },
+    { "name": "Hardware/Calibration", "params": [
+      {"name": "PITCH CV MAPPING", "options": ["Default", "Volume Attack", "Volume Decay", "Volume Sustain", "Volume Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "VCO 1 Level", "VCO 2 Level", "VCO 1 Wave", "VCO 2 Wave", "VCO 2 Frequency", "VCO 2 Beat", "VCO Reset On/Off", "Filter Cutoff", "Filter Resistance", "Filter EG Amount", "Filter KB Tracking", "Filter EG Velocity Sensitivity", "Volume EG Velocity Sensitivity", "Trigger Mode", "Release On/Off", "Key Priority", "LFO Rate", "LFO Clock Division", "LFO MIDI Sync On/Off", "LFO Key Trigger On/Off", "VCF LFO Amount", "VCO LFO Amount", "Pitch Bend UP Amount", "Pitch Bend DOWN Amount", "Glide On/Off", "Legato Glide On/Off", "Glide Rate", "VCA Level", "External Input Level", "Modulation Wheel"], "syx": "F0 04 08 18 00 00 00 00 00 00 00 00 00 00 01 00 78 xx F7"},
+      {"name": "VOLUME CV MAPPING", "options": ["Default", "Volume Attack", "Volume Decay", "Volume Sustain", "Volume Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "VCO 1 Level", "VCO 2 Level", "VCO 1 Wave", "VCO 2 Wave", "VCO 2 Frequency", "VCO 2 Beat", "VCO Reset On/Off", "Filter Cutoff", "Filter Resistance", "Filter EG Amount", "Filter KB Tracking", "Filter EG Velocity Sensitivity", "Volume EG Velocity Sensitivity", "Trigger Mode", "Release On/Off", "Key Priority", "LFO Rate", "LFO Clock Division", "LFO MIDI Sync On/Off", "LFO Key Trigger On/Off", "VCF LFO Amount", "VCO LFO Amount", "Pitch Bend UP Amount", "Pitch Bend DOWN Amount", "Glide On/Off", "Legato Glide On/Off", "Glide Rate", "VCA Level", "External Input Level", "Modulation Wheel"], "syx": "F0 04 08 18 00 00 00 00 00 00 00 00 00 00 01 00 79 xx F7"},
+      {"name": "GATE CV MAPPING", "options": ["Default", "VCO 1 Wave", "VCO 2 Wave", "VCO Reset On/Off", "Release On/Off", "LFO MIDI Sync On/Off", "LFO Key Trigger On/Off", "Glide On/Off", "Legato Glide On/Off"], "syx": "F0 04 08 18 00 00 00 00 00 00 00 00 00 00 01 00 7B xx F7", "send": [0, 11, 12, 16, 24, 29, 30, 38, 39]}
+    ] }
+  ]
+}

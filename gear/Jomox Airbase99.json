@@ -1,0 +1,108 @@
+{
+  "name": "Jomox Airbase99",
+  "from": "Ctrlr panel \"Jomox Airbase99\" by Michael Walter",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Bass Drum", "params": [
+      {"name": "Tune", "cc": 100},
+      {"name": "Pitch", "cc": 101},
+      {"name": "Decay", "cc": 102},
+      {"name": "Harmonic", "cc": 103},
+      {"name": "Pulse", "cc": 104},
+      {"name": "Noise", "cc": 105},
+      {"name": "Volume", "cc": 117},
+      {"name": "Attack", "cc": 106},
+      {"name": "EQ", "cc": 107}
+    ] },
+    { "name": "Snare", "params": [
+      {"name": "Tune", "cc": 108},
+      {"name": "Snappy", "cc": 109},
+      {"name": "Decay", "cc": 110},
+      {"name": "Detune", "cc": 111},
+      {"name": "Volume", "cc": 118},
+      {"name": "Noise Tune", "cc": 112}
+    ] },
+    { "name": "Low Tom", "params": [
+      {"name": "Tune", "cc": 12},
+      {"name": "Decay", "cc": 13},
+      {"name": "Volume", "cc": 14}
+    ] },
+    { "name": "Hi Tom", "params": [
+      {"name": "Tune", "cc": 15},
+      {"name": "Decay", "cc": 16},
+      {"name": "Volume", "cc": 17}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "options": ["Sine Up", "Sine Down", "Triangle", "Rectangle", "Sine Up - sync", "Sine Down - sync", "Triangle - sync", "Rectangle - sync"], "cc": 75, "send": [0, 1, 2, 3, 8, 9, 10, 11]},
+      {"name": "Destination", "options": ["BassDrum", "SnareDrum", "LowTom", "HiTom", "HiHat", "Filter", "Clap", "RimShot", "Crash", "Ride"], "cc": 76},
+      {"name": "Speed", "cc": 78},
+      {"name": "Amount", "cc": 77}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Waveform", "options": ["Sine Up", "Sine Down", "Triangle", "Rectangle", "Sine Up - sync", "Sine Down - sync", "Triangle - sync", "Rectangle - sync"], "cc": 79, "send": [0, 1, 2, 3, 8, 9, 10, 11]},
+      {"name": "Destination", "options": ["BassDrum", "SnareDrum", "LowTom", "HiTom"], "cc": 80},
+      {"name": "Speed", "cc": 82},
+      {"name": "Amount", "cc": 81}
+    ] },
+    { "name": "Hand Clap", "params": [
+      {"name": "Hc Rev", "options": ["OFF", "ON"], "cc": 62, "add": 24},
+      {"name": "Tune", "cc": 26},
+      {"name": "Sample", "options": ["909", "808", "CR78", "JMX"], "cc": 62, "add": 8},
+      {"name": "Attack", "cc": 27},
+      {"name": "Peaktime", "cc": 28},
+      {"name": "Volume", "cc": 30},
+      {"name": "Decay", "cc": 29}
+    ] },
+    { "name": "Rim Shot", "params": [
+      {"name": "Rs Rev", "options": ["OFF", "ON"], "cc": 62, "add": 22},
+      {"name": "Tune", "cc": 44},
+      {"name": "Sample", "options": ["909", "808", "CR78", "JMX"], "cc": 62, "add": 4},
+      {"name": "Attack", "cc": 45},
+      {"name": "Peaktime", "cc": 46},
+      {"name": "Volume", "cc": 48},
+      {"name": "Decay", "cc": 47}
+    ] },
+    { "name": "Crash", "params": [
+      {"name": "Rev", "options": ["OFF", "ON"], "cc": 62, "add": 26},
+      {"name": "Tune", "cc": 49},
+      {"name": "Sample", "options": ["909", "808", "CR78", "JMX"], "cc": 62, "add": 12},
+      {"name": "Attack", "cc": 50},
+      {"name": "Peaktime", "cc": 51},
+      {"name": "Volume", "cc": 53},
+      {"name": "Decay", "cc": 52}
+    ] },
+    { "name": "Ride", "params": [
+      {"name": "Rd Rev", "options": ["OFF", "ON"], "cc": 62, "add": 28},
+      {"name": "Tune", "cc": 54},
+      {"name": "Sample", "options": ["909", "808", "CR78", "JMX"], "cc": 62, "add": 16},
+      {"name": "Attack", "cc": 55},
+      {"name": "Peaktime", "cc": 56},
+      {"name": "Volume", "cc": 58},
+      {"name": "Decay", "cc": 57}
+    ] },
+    { "name": "Closed HH", "params": [
+      {"name": "Attack", "cc": 19},
+      {"name": "Peak", "cc": 20},
+      {"name": "Decay", "cc": 21}
+    ] },
+    { "name": "Hi Hat", "params": [
+      {"name": "Hh Rev", "options": ["OFF", "ON"], "cc": 62, "add": 20},
+      {"name": "Sample", "options": ["909", "808", "CR78", "JMX"], "cc": 62},
+      {"name": "Tune", "cc": 18},
+      {"name": "Source", "options": ["Normal", "Filter", "Noise"], "cc": 62, "add": 32},
+      {"name": "Volume", "cc": 25},
+      {"name": "Cuttoff HP", "cc": 59},
+      {"name": "Cuttoff LP", "cc": 60},
+      {"name": "Resonance", "cc": 61}
+    ] },
+    { "name": "Open HH", "params": [
+      {"name": "Attack", "cc": 22},
+      {"name": "Peak", "cc": 23},
+      {"name": "Decay", "cc": 24}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "Bank", "max": 7, "cc": 32}
+    ] }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Oberheim OB-6",
+  "from": "Ctrlr panel \"Oberheim 6\"",
+  "channel": 1,
+  "pages": [
+    { "name": "CLOCK", "params": [
+      {"name": "BPM", "min": 30, "max": 250, "nrpn": 167},
+      {"name": "TIME SIG", "options": ["Half", "Qtr", "8th D", "8th", "8th S", "8th T", "16th", "16th S", "16th T", "32nd"], "nrpn": 163}
+    ] },
+    { "name": "ARPEGGIATOR", "params": [
+      {"name": "ON/OFF", "options": ["False", "True"], "nrpn": 160},
+      {"name": "HOLD", "options": ["False", "True"], "nrpn": 165},
+      {"name": "RANGE", "min": 1, "max": 3, "nrpn": 162, "add": -1},
+      {"name": "MODE", "options": ["Up", "Down", "Up/Down", "Random", "Assign"], "nrpn": 161}
+    ] },
+    { "name": "UNISON", "params": [
+      {"name": "ON/OFF", "options": ["False", "True"], "nrpn": 156},
+      {"name": "VOICES", "options": ["1", "2", "3", "4", "5", "6", "Chord Mem"], "nrpn": 157},
+      {"name": "KEY MODE", "options": ["Low note (LO)", "High note (Hi)", "Last Note (LAS)", "Low retrigger (LOr)", "High retrigger (Hir)", "Last retrigger (LAr)"], "nrpn": 158}
+    ] },
+    { "name": "GLIDE", "params": [
+      {"name": "ON/OFF", "options": ["False", "True"], "nrpn": 29},
+      {"name": "RATE", "nrpn": 30},
+      {"name": "MODE", "options": ["Fixed Rate (Fr)", "Fixed Time (Ft)", "Fixed Rate A (FrA)", "Fixed Time A (FtA)"], "nrpn": 28},
+      {"name": "BEND RANGE", "max": 12, "nrpn": 31}
+    ] },
+    { "name": "SEQ", "params": [
+      {"name": "REC", "options": ["False", "True"], "nrpn": 172},
+      {"name": "PLAY", "options": ["False", "True"], "nrpn": 1088}
+    ] },
+    { "name": "OSCILLATOR 1", "params": [
+      {"name": "FREQ", "max": 60, "nrpn": 0},
+      {"name": "SHAPE", "max": 255, "nrpn": 3},
+      {"name": "PW", "max": 255, "nrpn": 4},
+      {"name": "SYNC", "options": ["False", "True"], "nrpn": 1}
+    ] },
+    { "name": "SLOP", "params": [
+      {"name": "AMOUNT", "nrpn": 33}
+    ] },
+    { "name": "X-MOD", "params": [
+      {"name": "FENV", "max": 254, "nrpn": 143},
+      {"name": "OSC 2", "max": 254, "nrpn": 144},
+      {"name": "FREQ 1", "options": ["False", "True"], "nrpn": 145},
+      {"name": "SHAPE 1", "options": ["False", "True"], "nrpn": 146},
+      {"name": "PW 1", "options": ["False", "True"], "nrpn": 147},
+      {"name": "F FREQ", "options": ["False", "True"], "nrpn": 148},
+      {"name": "F MODE", "options": ["False", "True"], "nrpn": 149},
+      {"name": "N BP", "options": ["False", "True"], "nrpn": 150}
+    ] },
+    { "name": "OSC MIXER", "params": [
+      {"name": "1", "nrpn": 2},
+      {"name": "2", "nrpn": 7},
+      {"name": "SUB OCS", "nrpn": 27},
+      {"name": "NOISE", "nrpn": 32}
+    ] },
+    { "name": "FILTER", "params": [
+      {"name": "FREQ", "max": 255, "nrpn": 45},
+      {"name": "RES", "max": 255, "nrpn": 46},
+      {"name": "LP - HP", "max": 254, "nrpn": 49},
+      {"name": "BPASS", "options": ["False", "True"], "nrpn": 50},
+      {"name": "KEYBD", "options": ["Off", "Half", "Full"], "nrpn": 47}
+    ] },
+    { "name": "OSCILLATOR 2", "params": [
+      {"name": "FREQ", "max": 60, "nrpn": 5},
+      {"name": "FINE", "max": 254, "nrpn": 6},
+      {"name": "SHAPE", "max": 254, "nrpn": 8},
+      {"name": "PW", "max": 255, "nrpn": 9},
+      {"name": "LO FREQ", "options": ["False", "True"], "nrpn": 10},
+      {"name": "KEYBD", "options": ["False", "True"], "nrpn": 11}
+    ] },
+    { "name": "AFTERTOUCH", "params": [
+      {"name": "AMOUNT", "max": 254, "nrpn": 109},
+      {"name": "FREQ 1", "options": ["False", "True"], "nrpn": 110},
+      {"name": "FREQ 2", "options": ["False", "True"], "nrpn": 111},
+      {"name": "LFO AMT", "options": ["False", "True"], "nrpn": 115},
+      {"name": "AMP", "options": ["False", "True"], "nrpn": 114},
+      {"name": "F FREQ", "options": ["False", "True"], "nrpn": 112},
+      {"name": "F MODE", "options": ["False", "True"], "nrpn": 113}
+    ] },
+    { "name": "FILTER ENVELOPE", "params": [
+      {"name": "ATTACK", "nrpn": 78},
+      {"name": "DECAY", "nrpn": 79},
+      {"name": "SUSTAIN", "nrpn": 80},
+      {"name": "RELEASE", "nrpn": 81},
+      {"name": "VELO", "options": ["False", "True"], "nrpn": 48},
+      {"name": "ENV AMT", "max": 254, "nrpn": 77}
+    ] },
+    { "name": "LOW FREQUENCY OSCILLATOR", "params": [
+      {"name": "FREQ", "max": 254, "nrpn": 88},
+      {"name": "INIT AMT", "max": 255, "nrpn": 89},
+      {"name": "SYNC", "options": ["False", "True"], "nrpn": 91},
+      {"name": "SHAPE", "options": ["Sine", "Sawtooth", "Rev Saw", "Square", "Random"], "nrpn": 90},
+      {"name": "FREQ 1", "options": ["False", "True"], "nrpn": 93},
+      {"name": "FREQ 2", "options": ["False", "True"], "nrpn": 94},
+      {"name": "PW", "options": ["None", "1", "2", "1 + 2"], "nrpn": 95},
+      {"name": "AMP", "options": ["False", "True"], "nrpn": 98},
+      {"name": "F FREQ", "options": ["False", "True"], "nrpn": 96},
+      {"name": "F MODE", "options": ["False", "True"], "nrpn": 97}
+    ] },
+    { "name": "DISTORT", "params": [
+      {"name": "AMOUNT", "nrpn": 64}
+    ] },
+    { "name": "EFFECTS", "params": [
+      {"name": "fx Switch", "options": ["False", "True"], "nrpn": 135},
+      {"name": "fx Switch-1", "options": ["False", "True"], "nrpn": 119}
+    ] },
+    { "name": "EFFECT A", "params": [
+      {"name": "FX TYPE", "options": ["Off", "Delay 1", "Delay 2", "Chorus", "Phaser 1", "Phaser 2", "Phaser 3", "Ring Modulator", "Flanger 1", "Flanger 2"], "nrpn": 119},
+      {"name": "MIX", "nrpn": 120},
+      {"name": "PARAM 1", "max": 255, "nrpn": 121},
+      {"name": "PARAM 2", "nrpn": 122},
+      {"name": "SYNC", "options": ["False", "True"], "nrpn": 123},
+      {"name": "Rate", "options": ["16", "16d", "8t", "8", "8d", "4t", "4", "4d", "2", "2d", "1"], "nrpn": 124}
+    ] },
+    { "name": "EFFECT B", "params": [
+      {"name": "FX TYPE", "options": ["Off", "Delay 1", "Delay 2", "Chorus", "Phaser 1", "Phaser 2", "Phaser 3", "Ring Modulator", "Flanger 1", "Flanger 2", "Hall", "Room", "Plate", "Spring"], "nrpn": 127},
+      {"name": "MIX", "nrpn": 128},
+      {"name": "TIME", "max": 255, "nrpn": 129},
+      {"name": "EARLY REF", "nrpn": 130},
+      {"name": "SYNC", "options": ["False", "True"], "nrpn": 131},
+      {"name": "Rate", "options": ["16", "16d", "8t", "8", "8d", "4t", "4", "4d", "2", "2d", "1"], "nrpn": 132}
+    ] },
+    { "name": "AUDIO MIXER", "params": [
+      {"name": "PRGM VOL", "nrpn": 62},
+      {"name": "PAN", "nrpn": 63}
+    ] },
+    { "name": "AMPLIFIER ENVELOPE", "params": [
+      {"name": "ATTACK", "nrpn": 67},
+      {"name": "DECAY", "nrpn": 68},
+      {"name": "SUSTAIN", "nrpn": 69},
+      {"name": "RELEASE", "nrpn": 70},
+      {"name": "VELO", "options": ["False", "True"], "nrpn": 71},
+      {"name": "Env Amt", "nrpn": 66},
+      {"name": "Env Amt-2", "nrpn": 169},
+      {"name": "step length", "nrpn": 256}
+    ] },
+    { "name": "PROGRAM", "params": [
+      {"name": "Bank", "max": 9, "cc": 32}
+    ] },
+    { "name": "CONTROLLER", "params": [
+      {"name": "MOD", "cc": 1}
+    ] }
+  ]
+}

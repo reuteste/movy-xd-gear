@@ -1,0 +1,36 @@
+{
+  "name": "MeeBlip triode",
+  "from": "Ctrlr panel \"Triode Panel\" by BdA65",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "amp", "params": [
+      {"name": "DECAY", "cc": 55},
+      {"name": "ATTACK", "cc": 60}
+    ] },
+    { "name": "filter", "params": [
+      {"name": "DECAY", "cc": 54},
+      {"name": "CUTOFF", "cc": 53},
+      {"name": "REZ", "cc": 52},
+      {"name": "ATTACK", "cc": 59},
+      {"name": "ACCENT", "cc": 56},
+      {"name": "ENV MOD", "cc": 57}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "SUSTAIN", "options": ["Inactif", "Actif"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "osc", "params": [
+      {"name": "GLIDE", "cc": 51},
+      {"name": "DETUNE", "min": -63, "max": 63, "cc": 50, "add": 64},
+      {"name": "SUB OSC", "options": ["Inactif", "Actif"], "cc": 65, "send": [0, 127]},
+      {"name": "PULSE WIDTH", "cc": 58}
+    ] },
+    { "name": "lfo", "params": [
+      {"name": "RATE", "cc": 49},
+      {"name": "DEPTH", "cc": 48},
+      {"name": "DEST", "options": ["OSC", "FILTER"], "cc": 67, "send": [0, 127]},
+      {"name": "Randomize", "options": ["OFF", "RND"], "cc": 69, "send": [0, 127]},
+      {"name": "Note retrig", "options": ["OFF", "RETRIG"], "cc": 70, "send": [0, 127]}
+    ] }
+  ]
+}

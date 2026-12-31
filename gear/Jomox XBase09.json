@@ -1,0 +1,30 @@
+{
+  "name": "Jomox XBase09",
+  "from": "Ctrlr panel \"XBase09\" by ToBSn",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "BDTune", "cc": 100},
+      {"name": "BDPitch", "cc": 101},
+      {"name": "SDTune", "cc": 108},
+      {"name": "SDXSnapp", "cc": 109},
+      {"name": "HHTune", "cc": 113},
+      {"name": "HHBal", "cc": 114},
+      {"name": "BDDecay", "cc": 102},
+      {"name": "BDHarmonics", "cc": 103},
+      {"name": "SDDecay", "cc": 110},
+      {"name": "SDDetune", "cc": 111},
+      {"name": "HHCLDecay", "cc": 115},
+      {"name": "HHOPDecay", "cc": 116},
+      {"name": "BDPulse", "cc": 104},
+      {"name": "BDNoise", "cc": 105},
+      {"name": "SDNoise Tune", "cc": 112},
+      {"name": "BDAttack", "cc": 106},
+      {"name": "BDEQ", "cc": 107},
+      {"name": "BDLevel", "cc": 117},
+      {"name": "SDLevel", "cc": 118},
+      {"name": "HHLevel", "cc": 119}
+    ] }
+  ]
+}

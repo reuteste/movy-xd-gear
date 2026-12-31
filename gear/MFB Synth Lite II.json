@@ -1,0 +1,41 @@
+{
+  "name": "MFB Synth Lite II",
+  "from": "Ctrlr panel \"MFB - Synth Lite II\" by Roman Kubiak",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "max": 16383, "cc": [15, 47]},
+      {"name": "Emphasis", "cc": 16},
+      {"name": "Contour", "max": 4095, "cc": [17, 49]}
+    ] },
+    { "name": "OSC 1", "params": [
+      {"name": "Level", "cc": 12},
+      {"name": "Octave", "options": ["16", "8", "4"], "cc": 80},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Ring"], "cc": 81},
+      {"name": "Interval", "max": 16383, "cc": [8, 40]}
+    ] },
+    { "name": "ADSR 1", "params": [
+      {"name": "Attack", "max": 1023, "cc": [18, 50]},
+      {"name": "Decay", "max": 1023, "cc": [19, 51]},
+      {"name": "Sustain", "max": 1023, "cc": [20, 52]}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Level", "cc": 13},
+      {"name": "Octave", "options": ["16", "8", "4"], "cc": 82},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "PWM"], "cc": 83},
+      {"name": "Interval", "max": 1023, "cc": [9, 41]}
+    ] },
+    { "name": "ADSR 2", "params": [
+      {"name": "Attack", "max": 1023, "cc": [21, 53]},
+      {"name": "Decay", "max": 1023, "cc": [22, 54]},
+      {"name": "Sustain", "max": 1023, "cc": [23, 55]}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Level", "cc": 11},
+      {"name": "Glide", "options": ["1/4", "1/2", "1/1"], "cc": 84},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Ring"], "cc": 85},
+      {"name": "Rate", "max": 1023, "cc": [10, 42]}
+    ] }
+  ]
+}

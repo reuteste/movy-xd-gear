@@ -1,0 +1,127 @@
+{
+  "name": "Roland JV-1080 family Mod",
+  "from": "Ctrlr panel \"JV PatchEd. - Roland JV/XP Patch Editor - V1.83\" by Leandro Cleto",
+  "channel": 1,
+  "pages": [
+    { "name": "Tone 1 Control 1", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 15 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 16 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 17 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 18 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 19 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 1A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 1B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 1C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 1 Control 2", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 1D xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 1E xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 1F xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 20 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 21 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 22 xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 23 xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 24 xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 1 Control 3", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 25 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 26 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 27 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 28 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 29 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 2A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 10 2B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 10 2C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 2 Control 1", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 15 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 16 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 17 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 18 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 19 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 1A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 1B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 1C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 2 Control 2", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 1D xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 1E xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 1F xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 20 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 21 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 22 xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 23 xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 24 xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 2 Control 3", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 25 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 26 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 27 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 28 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 29 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 2A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 12 2B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 12 2C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 3 Control 1", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 15 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 16 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 17 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 18 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 19 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 1A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 1B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 1C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 3 Control 2", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 1D xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 1E xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 1F xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 20 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 21 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 22 xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 23 xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 24 xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 3 Control 3", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 25 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 26 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 27 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 28 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 29 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 2A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 14 2B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 14 2C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 4 Control 1", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 15 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 16 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 17 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 18 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 19 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 1A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 1B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 1C xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 4 Control 2", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 1D xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 1E xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 1F xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 20 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 21 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 22 xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 23 xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 24 xx z5 F7", "add": 63}
+    ] },
+    { "name": "Tone 4 Control 3", "params": [
+      {"name": "Destination 1", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 25 xx z5 F7"},
+      {"name": "Depth 1", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 26 xx z5 F7", "add": 63},
+      {"name": "Destination 2", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 27 xx z5 F7"},
+      {"name": "Depth 2", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 28 xx z5 F7", "add": 63},
+      {"name": "Destination 3", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 29 xx z5 F7"},
+      {"name": "Depth 3", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 2A xx z5 F7", "add": 63},
+      {"name": "Destination 4", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PAN", "MIX OUT", "CHORUS", "REVERB", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "PAN LFO1", "PAN LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 6A 12 03 00 16 2B xx z5 F7"},
+      {"name": "Depth 4", "min": -63, "max": 63, "syx": "F0 41 10 6A 12 03 00 16 2C xx z5 F7", "add": 63}
+    ] }
+  ]
+}

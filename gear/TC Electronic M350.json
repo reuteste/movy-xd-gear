@@ -1,0 +1,19 @@
+{
+  "name": "TC Electronic M350",
+  "from": "Ctrlr panel \"M350\"",
+  "channel": 1,
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Input Gain", "cc": 12},
+      {"name": "Mix Ratio", "cc": 13},
+      {"name": "Effect Balance", "cc": 14},
+      {"name": "Delay/Timing", "cc": 16},
+      {"name": "Feedback/Tone", "cc": 17},
+      {"name": "Pre Delay", "cc": 18},
+      {"name": "Decay", "cc": 19},
+      {"name": "Color", "cc": 20},
+      {"name": "Effect Type", "options": ["OFF", "COMPRESSOR", "HARD COMPRESSOR", "DE-ESSER", "SMOOTH CHORUS", "VIVID CHORUS", "INST. FLANGER", "TREMOLO", "VINTAGE PHASER", "SMOOTH PHASER", "DELAY SLAPBACK", "PING PONG DELAY", "CLEAN DELAY", "TRIPLET DELAY", "STUDIO DELAY", "DYNAMIC DELAY"], "cc": 50},
+      {"name": "Reverb Type", "options": ["OFF", "CLASSIC HALL", "CATHEDRAL", "VOCAL REVERB", "LIVE VOCAL", "HALL ACOUSTIC", "DRUM AMBIENCE", "DRUM ROOM", "AMBIENCE", "LIVING ROOM", "NEARFIELD", "DAMPED ROOM", "SILVER PLATE", "GOLD PLATE", "SPRING VINTAGE", "LIVE STAGE"], "cc": 51}
+    ] }
+  ]
+}

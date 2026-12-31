@@ -1,0 +1,88 @@
+{
+  "name": "MS6",
+  "from": "Ctrlr panel \"MS6 Editor\" by ArtOfNois",
+  "channel": 1,
+  "pages": [
+    { "name": "GLOBAL", "params": [
+      {"name": "PORTAMENTO TYPE", "options": ["Off", "Fixed-rate, fingered", "Fixed-time, fingered", "Fixed-rate, full-time", "Fixed-time, full-time"], "cc": 65, "send": [0, 1, 32, 64, 96]},
+      {"name": "Perf Vol voice-1", "cc": 5}
+    ] },
+    { "name": "DCO A", "params": [
+      {"name": "PWM", "options": ["Rate", "Env."], "cc": 21},
+      {"name": "ENVELOPE", "options": ["Env 1", "Env 2"], "cc": 20, "add": 1},
+      {"name": "RNG OCT", "options": ["Low", "Low-Mid", "Mid/High", "High"], "cc": 14},
+      {"name": "PW", "min": 1, "max": 15, "cc": 13},
+      {"name": "OSC-A PWM Depth", "max": 63, "cc": 18},
+      {"name": "OSC-A Env Depth", "min": -63, "max": 63, "cc": 17, "add": 64},
+      {"name": "Shape", "options": ["Pulse", "Triangle", "Sawtooth", "Off", "Off", "Pulse+Triangle", "Pulse+Sawtooth"], "cc": 12},
+      {"name": "BEND", "options": ["Pressure", "PithWhl"], "cc": 22},
+      {"name": "COARSE", "options": ["-12", "-11", "-10", "-09", "-08", "-07", "-06", "-05", "-04", "-03", "-02", "-01", ">00<", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"], "cc": 15, "add": 52},
+      {"name": "Sync A>B", "options": ["OFF", "ON"], "cc": 23},
+      {"name": "LFO", "max": 63, "cc": 16},
+      {"name": "OSC-A Bend Depth", "max": 12, "cc": 19}
+    ] },
+    { "name": "MIX", "params": [
+      {"name": "Envelope", "options": ["Env 1", "Env 2"], "cc": 50, "add": 1},
+      {"name": "B A", "options": ["-31", "-30", "-29", "-28", "-27", "-26", "-25", "-24", "-23", "-22", "-21", "-20", "-19", "-18", "-17", "-16", "-15", "-14", "-13", "-12", "-11", "-10", "-09", "-08", "-07", "-06", "-05", "-04", "-03", "-02", "-01", "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "Hola"], "cc": 48, "add": 33},
+      {"name": "Env Depth", "min": -63, "max": 63, "cc": 49, "add": 64},
+      {"name": "AB PWM Rate", "max": 63, "cc": 51}
+    ] },
+    { "name": "FILTER", "params": [
+      {"name": "ENVELOPE", "options": ["Env 1", "Env 2"], "cc": 57, "add": 1},
+      {"name": "MOD.LFO", "options": ["ModWheel", "Pressure"], "cc": 76},
+      {"name": "LFO", "max": 63, "cc": 54},
+      {"name": "Env Depth", "min": -63, "max": 63, "cc": 55, "add": 64},
+      {"name": "Depth", "max": 15, "cc": 77},
+      {"name": "CUTOFF", "max": 99, "cc": 52},
+      {"name": "RESONANCE", "max": 63, "cc": 53},
+      {"name": "KEY FOLLOW", "max": 63, "cc": 58},
+      {"name": "PRESS.DEPTH", "min": -63, "max": 63, "cc": 56, "add": 64}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "SHAPE", "options": ["Triangle", "SawTooth", "Square", "RND"], "cc": 59},
+      {"name": "MOD.PITCH", "options": ["ModWheel", "Pressure"], "cc": 62},
+      {"name": "DELAY TIME", "max": 63, "cc": 60},
+      {"name": "FREQUENCY", "max": 63, "cc": 61},
+      {"name": "Depth", "max": 15, "cc": 63}
+    ] },
+    { "name": "VOLUME", "params": [
+      {"name": "VCA VOLUME", "max": 63, "cc": 78}
+    ] },
+    { "name": "ENVELOPES", "params": [
+      {"name": "Attack-1", "max": 63, "cc": 79},
+      {"name": "Decay-1", "max": 63, "cc": 80},
+      {"name": "Sustain-1", "max": 63, "cc": 81},
+      {"name": "Release-1", "max": 63, "cc": 82},
+      {"name": "Key Follow-1", "max": 15, "cc": 84},
+      {"name": "Vel>Amp-1", "max": 15, "cc": 85},
+      {"name": "Vel>Attack-1", "max": 15, "cc": 86},
+      {"name": "Attack-2", "max": 63, "cc": 87},
+      {"name": "Decay-2", "max": 63, "cc": 88},
+      {"name": "Sustain-2", "max": 63, "cc": 89},
+      {"name": "Release-2", "max": 63, "cc": 90},
+      {"name": "Key Follow-2", "max": 15, "cc": 92},
+      {"name": "Vel>Amp-2", "max": 15, "cc": 93},
+      {"name": "Vel>Attack-2", "max": 15, "cc": 94},
+      {"name": "Sustain Swtich-1", "options": ["OFF", "ON"], "cc": 83},
+      {"name": "Sustain Swtich-2", "options": ["OFF", "ON"], "cc": 91}
+    ] },
+    { "name": "DCO B", "params": [
+      {"name": "PWM", "options": ["Rate", "Env."], "cc": 45},
+      {"name": "ENVELOPE", "options": ["Env 1", "Env 2"], "cc": 44, "add": 1},
+      {"name": "RNG OCT", "options": ["Low", "Low-Mid", "Mid/High", "High"], "cc": 26},
+      {"name": "PW", "min": 1, "max": 15, "cc": 25},
+      {"name": "OSC-B PWM Depth", "max": 63, "cc": 30},
+      {"name": "OSC-B Env Depth", "min": -63, "max": 63, "cc": 29, "add": 64},
+      {"name": "Shape", "options": ["Pulse", "Triangle", "Sawtooth", "Noise", "Off", "Pulse+Triangle", "Pulse+Sawtooth"], "cc": 24},
+      {"name": "BEND", "options": ["Pressure", "PithWhl"], "cc": 46},
+      {"name": "COARSE", "options": ["-12", "-11", "-10", "-09", "-08", "-07", "-06", "-05", "-04", "-03", "-02", "-01", ">00<", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"], "cc": 27, "add": 52},
+      {"name": "FINE", "min": -31, "max": 31, "cc": 47, "add": 64},
+      {"name": "LFO", "max": 63, "cc": 28},
+      {"name": "OSC-B Bend Depth", "max": 12, "cc": 31}
+    ] },
+    { "name": "PERFORMANCE", "params": [
+      {"name": "INSTRUMENT", "options": ["1-11 Performance 01", "1-12 Performance 02", "1-13 Performance 03", "1-14 Performance 04", "1-15 Performance 05", "1-16 Performance 06", "1-17 Performance 07", "1-18 Performance 08", "1-21 Performance 09", "1-22 Performance 10", "1-23 Performance 11", "1-24 Performance 12", "1-25 Performance 13", "1-26 Performance 14", "1-27 Performance 15", "1-28 Performance 16", "1-31 Performance 17", "1-32 Performance 18", "1-33 Performance 19", "1-34 Performance 20", "1-35 Performance 21", "1-36 Performance 22", "1-37 Performance 23", "1-38 Performance 24", "1-41 Performance 25", "1-42 Performance 26", "1-43 Performance 27", "1-44 Performance 28", "1-45 Performance 29", "1-46 Performance 30", "1-47 Performance 31", "1-48 Performance 32", "1-51 Performance 33", "1-52 Performance 34", "1-53 Performance 35", "1-54 Performance 36", "1-55 Performance 37", "1-56 Performance 38", "1-57 Performance 39", "1-58 Performance 40", "1-61 Performance 41", "1-62 Performance 42", "1-63 Performance 43", "1-64 Performance 44", "1-65 Performance 45", "1-66 Performance 46", "1-67 Performance 47", "1-68 Performance 48", "1-71 Performance 49", "1-72 Performance 50", "1-73 Performance 51", "1-74 Performance 52", "1-75 Performance 53", "1-76 Performance 54", "1-77 Performance 55", "1-78 Performance 56", "1-81 Performance 57", "1-82 Performance 58", "1-83 Performance 59", "1-84 Performance 60", "1-85 Performance 61", "1-86 Performance 62", "1-87 Performance 63", "1-88 Performance 84"], "cc": 12},
+      {"name": "CURRENT PATCH", "options": ["1-11 Performance 01", "1-12 Performance 02", "1-13 Performance 03", "1-14 Performance 04", "1-15 Performance 05", "1-16 Performance 06", "1-17 Performance 07", "1-18 Performance 08", "1-21 Performance 09", "1-22 Performance 10", "1-23 Performance 11", "1-24 Performance 12", "1-25 Performance 13", "1-26 Performance 14", "1-27 Performance 15", "1-28 Performance 16", "1-31 Performance 17", "1-32 Performance 18", "1-33 Performance 19", "1-34 Performance 20", "1-35 Performance 21", "1-36 Performance 22", "1-37 Performance 23", "1-38 Performance 24", "1-41 Performance 25", "1-42 Performance 26", "1-43 Performance 27", "1-44 Performance 28", "1-45 Performance 29", "1-46 Performance 30", "1-47 Performance 31", "1-48 Performance 32", "1-51 Performance 33", "1-52 Performance 34", "1-53 Performance 35", "1-54 Performance 36", "1-55 Performance 37", "1-56 Performance 38", "1-57 Performance 39", "1-58 Performance 40", "1-61 Performance 41", "1-62 Performance 42", "1-63 Performance 43", "1-64 Performance 44", "1-65 Performance 45", "1-66 Performance 46", "1-67 Performance 47", "1-68 Performance 48", "1-71 Performance 49", "1-72 Performance 50", "1-73 Performance 51", "1-74 Performance 52", "1-75 Performance 53", "1-76 Performance 54", "1-77 Performance 55", "1-78 Performance 56", "1-81 Performance 57", "1-82 Performance 58", "1-83 Performance 59", "1-84 Performance 60", "1-85 Performance 61", "1-86 Performance 62", "1-87 Performance 63", "1-88 Performance 84"], "midi": "C7 xx F0 36 02 00 18 00 00 F7"}
+    ] }
+  ]
+}

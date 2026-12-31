@@ -1,0 +1,18 @@
+{
+  "name": "GEM Real Expander",
+  "from": "Ctrlr panel \"GEM Real Expander v1.1\" by Sjoerd Bijleveld",
+  "channel": 1,
+  "pages": [
+    { "name": "Reverb", "params": [
+      {"name": "Type", "options": ["Off", "Room", "Stage", "Hall"], "cc": 12},
+      {"name": "Time", "options": ["0", "6", "12", "18", "24", "30", "36", "42", "48", "54", "60", "66", "72", "78", "84", "90", "96", "102", "108", "114", "120", "126"], "cc": 91, "send": [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126]},
+      {"name": "Send", "cc": 91}
+    ] },
+    { "name": "Effect", "params": [
+      {"name": "Type", "options": ["Off", "Chorus", "Tremolo", "Phaser"], "cc": 13},
+      {"name": "Rate", "options": ["0", "12", "24", "36", "48", "60", "72", "84", "96", "108", "120"], "cc": 92, "send": [0, 12, 24, 36, 48, 60, 72, 84, 96, 108, 120]},
+      {"name": "Depth", "options": ["0", "12", "24", "36", "48", "60", "72", "84", "96", "108", "120"], "cc": 93, "send": [0, 12, 24, 36, 48, 60, 72, 84, 96, 108, 120]},
+      {"name": "Send", "cc": 93}
+    ] }
+  ]
+}

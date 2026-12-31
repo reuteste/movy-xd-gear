@@ -1,0 +1,692 @@
+{
+  "name": "Quasimidi Polymorph 1",
+  "from": "Ctrlr panel \"Polymorph\" by bloodykot",
+  "channel": 1,
+  "pages": [
+    { "name": "Part 1 Oscilator 1", "params": [
+      {"name": "wave", "cc": 57},
+      {"name": "Coar Tune", "min": -24, "max": 24, "cc": 58, "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 12, "add": 64},
+      {"name": "level", "cc": 8}
+    ] },
+    { "name": "Part 1 HP Filter", "params": [
+      {"name": "Cut", "cc": 14},
+      {"name": "Reso", "cc": 13},
+      {"name": "Att", "cc": 44},
+      {"name": "Dec", "cc": 45},
+      {"name": "Sus", "cc": 46},
+      {"name": "Rel", "cc": 47},
+      {"name": "Env", "min": -64, "max": 63, "cc": 48, "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "cc": 34, "add": 64}
+    ] },
+    { "name": "Part 1 Mono/Poly/Porta", "params": [
+      {"name": "Portamento", "options": ["OFF", "ON"], "cc": 65, "send": [0, 64]},
+      {"name": "Porta Time", "cc": 5}
+    ] },
+    { "name": "Part 1 Oscilator 2", "params": [
+      {"name": "wave", "cc": 59, "max": 30},
+      {"name": "1", "min": -24, "max": 24, "cc": 60, "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "cc": 61, "add": 64},
+      {"name": "level", "cc": 9}
+    ] },
+    { "name": "Part 1 LP Filter", "params": [
+      {"name": "Cut", "cc": 16},
+      {"name": "Reso", "cc": 17},
+      {"name": "Att", "cc": 49},
+      {"name": "Dec", "cc": 50},
+      {"name": "Sus", "cc": 51},
+      {"name": "Rel", "cc": 52},
+      {"name": "Env", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "cc": 35, "add": 64}
+    ] },
+    { "name": "Part 1 Oscilator 3", "params": [
+      {"name": "wave", "cc": 70, "max": 32},
+      {"name": "1", "min": -24, "max": 24, "cc": 71, "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "cc": 72, "add": 64},
+      {"name": "level", "cc": 73}
+    ] },
+    { "name": "Part 1 Osc Env Generator", "params": [
+      {"name": "EG Attack", "cc": 53},
+      {"name": "EG Decay", "cc": 54},
+      {"name": "Pitch EG", "min": -64, "max": 63, "cc": 55, "add": 64},
+      {"name": "PWM EG", "min": -64, "max": 63, "cc": 56, "add": 64}
+    ] },
+    { "name": "Part 1 Distortion", "params": [
+      {"name": "Gain", "cc": 92},
+      {"name": "Cut Freq", "cc": 90},
+      {"name": "Resonance", "cc": 79}
+    ] },
+    { "name": "Part 1 Filter control", "params": [
+      {"name": "VCF Type", "options": ["Serial 12", "Serial 24", "Parallel 12", "Parallel 24"], "cc": 69, "add": 64},
+      {"name": "VCF Drive", "max": 100, "cc": 15, "add": 27},
+      {"name": "LFO>HPF", "min": -64, "max": 63, "cc": 29, "add": 64},
+      {"name": "LFO>LPF", "min": -64, "max": 63, "cc": 30, "add": 64}
+    ] },
+    { "name": "Part 1 Pulse Width Modulation", "params": [
+      {"name": "LFO 1 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "cc": 36},
+      {"name": "Rate", "cc": 37},
+      {"name": "Depth", "cc": 38},
+      {"name": "Delay", "cc": 39}
+    ] },
+    { "name": "Part 1 VCA Control", "params": [
+      {"name": "Panorama", "min": -63, "max": 63, "cc": 10, "add": 64},
+      {"name": "Level", "cc": 11},
+      {"name": "Dyn", "options": ["OFF", "ON"], "cc": 33},
+      {"name": "LFO 3>VCA", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Att", "cc": 18},
+      {"name": "Dec", "cc": 19},
+      {"name": "Sus", "cc": 20},
+      {"name": "Rel", "cc": 21},
+      {"name": "MIX-Volume 1", "cc": 7}
+    ] },
+    { "name": "Part 1 EQ", "params": [
+      {"name": "EQ 1 Freq", "cc": 95},
+      {"name": "EQ 2 Freq", "cc": 97},
+      {"name": "EQ 1 Gain", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "EQ 2 Gain", "min": -64, "max": 63, "cc": 96, "add": 64}
+    ] },
+    { "name": "Part 1 VCO FM", "params": [
+      {"name": "LFO 2 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "cc": 40},
+      {"name": "Rate", "cc": 41},
+      {"name": "Depth", "cc": 42},
+      {"name": "Delay", "cc": 43}
+    ] },
+    { "name": "Part 1 FX1", "params": [
+      {"name": "Type", "options": ["Flanger", "Space Flanger", "Chorus", "Super Chorus", "Short Delay", "Delay", "Long Delay"], "cc": 80},
+      {"name": "Level", "cc": 91},
+      {"name": "Time", "max": 126, "cc": 83},
+      {"name": "Feedback", "cc": 84},
+      {"name": "Fb Filter", "cc": 77},
+      {"name": "Mod Rate", "max": 120, "cc": 85},
+      {"name": "Mod Depth", "cc": 82}
+    ] },
+    { "name": "Part 1 Contorl1", "params": [
+      {"name": "Velocity", "cc": 25},
+      {"name": "Pitch Bend", "min": -24, "max": 24, "cc": 68, "add": 24}
+    ] },
+    { "name": "Part 1 VCF Modulation", "params": [
+      {"name": "LFO 3 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "cc": 27},
+      {"name": "Rate", "cc": 28},
+      {"name": "Depth", "cc": 26}
+    ] },
+    { "name": "Part 1 FX2", "params": [
+      {"name": "Type", "options": ["Stereo Flanger", "Stereo Flanger 2", "Stereo Chorus", "Stereo Chorus 2", "Stereo Delay", "Pan Delay"], "cc": 81},
+      {"name": "Level", "cc": 93},
+      {"name": "Time", "cc": 87},
+      {"name": "Feedback", "cc": 86},
+      {"name": "Fb Filter", "cc": 78},
+      {"name": "Mod Rate", "max": 120, "cc": 88},
+      {"name": "Mod Depth", "cc": 89}
+    ] },
+    { "name": "Part 2 Oscilator 1", "params": [
+      {"name": "wave", "midi": "B1 39 xx"},
+      {"name": "Coar Tune", "min": -24, "max": 24, "midi": "B1 3A xx", "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "midi": "B1 0C xx", "add": 64},
+      {"name": "level", "midi": "B1 08 xx"}
+    ] },
+    { "name": "Part 2 HP Filter", "params": [
+      {"name": "Cut", "midi": "B1 0E xx"},
+      {"name": "Reso", "midi": "B1 0D xx"},
+      {"name": "Att", "midi": "B1 2C xx"},
+      {"name": "Dec", "midi": "B1 2D xx"},
+      {"name": "Sus", "midi": "B1 2E xx"},
+      {"name": "Rel", "midi": "B1 2F xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B1 30 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B1 22 xx", "add": 64}
+    ] },
+    { "name": "Part 2 Mono/Poly/Porta", "params": [
+      {"name": "Portamento", "options": ["OFF", "ON"], "midi": "B1 41 xx", "send": [0, 64]},
+      {"name": "Porta Time", "midi": "B1 05 xx"}
+    ] },
+    { "name": "Part 2 Oscilator 2", "params": [
+      {"name": "wave", "midi": "B1 3B xx", "max": 30},
+      {"name": "1", "min": -24, "max": 24, "midi": "B1 3C xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B1 3D xx", "add": 64},
+      {"name": "level", "midi": "B1 09 xx"}
+    ] },
+    { "name": "Part 2 LP Filter", "params": [
+      {"name": "Cut", "midi": "B1 10 xx"},
+      {"name": "Reso", "midi": "B1 11 xx"},
+      {"name": "Att", "midi": "B1 31 xx"},
+      {"name": "Dec", "midi": "B1 32 xx"},
+      {"name": "Sus", "midi": "B1 33 xx"},
+      {"name": "Rel", "midi": "B1 34 xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B1 17 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B1 18 xx", "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "midi": "B1 23 xx", "add": 64}
+    ] },
+    { "name": "Part 2 Oscilator 3", "params": [
+      {"name": "wave", "midi": "B1 46 xx", "max": 32},
+      {"name": "1", "min": -24, "max": 24, "midi": "B1 47 xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B1 48 xx", "add": 64},
+      {"name": "level", "midi": "B1 49 xx"}
+    ] },
+    { "name": "Part 2 Osc Env Generator", "params": [
+      {"name": "EG Attack", "midi": "B1 35 xx"},
+      {"name": "EG Decay", "midi": "B1 36 xx"},
+      {"name": "Pitch EG", "min": -64, "max": 63, "midi": "B1 37 xx", "add": 64},
+      {"name": "PWM EG", "min": -64, "max": 63, "midi": "B1 38 xx", "add": 64}
+    ] },
+    { "name": "Part 2 Distortion", "params": [
+      {"name": "Gain", "midi": "B1 5C xx"},
+      {"name": "Cut Freq", "midi": "B1 5A xx"},
+      {"name": "Resonance", "midi": "B1 4F xx"}
+    ] },
+    { "name": "Part 2 Filter control", "params": [
+      {"name": "VCF Type", "options": ["Serial 12", "Serial 24", "Parallel 12", "Parallel 24"], "midi": "B1 45 xx", "add": 64},
+      {"name": "VCF Drive", "max": 100, "midi": "B1 0F xx"},
+      {"name": "LFO>HPF", "min": -64, "max": 63, "midi": "B1 1D xx", "add": 64},
+      {"name": "LFO>LPF", "min": -64, "max": 63, "midi": "B1 1E xx", "add": 64}
+    ] },
+    { "name": "Part 2 Pulse Width Modulation", "params": [
+      {"name": "LFO 1 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B1 24 xx"},
+      {"name": "Rate", "midi": "B1 25 xx"},
+      {"name": "Depth", "midi": "B1 26 xx"},
+      {"name": "Delay", "midi": "B1 27 xx"}
+    ] },
+    { "name": "Part 2 VCA Control", "params": [
+      {"name": "Panorama", "min": -63, "max": 63, "midi": "B1 0A xx", "add": 64},
+      {"name": "Level", "midi": "B1 0B xx"},
+      {"name": "Dyn", "options": ["OFF", "ON"], "midi": "B1 21 xx"},
+      {"name": "LFO 3>VCA", "min": -64, "max": 63, "midi": "B1 1F xx", "add": 64},
+      {"name": "Att", "midi": "B1 12 xx"},
+      {"name": "Dec", "midi": "B1 13 xx"},
+      {"name": "Sus", "midi": "B1 14 xx"},
+      {"name": "Rel", "midi": "B1 15 xx"},
+      {"name": "MIX-Volume 2", "midi": "B1 07 xx"}
+    ] },
+    { "name": "Part 2 EQ", "params": [
+      {"name": "EQ 1 Freq", "midi": "B1 5F xx"},
+      {"name": "EQ 2 Freq", "midi": "B1 61 xx"},
+      {"name": "EQ 1 Gain", "min": -64, "max": 63, "midi": "B1 5E xx", "add": 64},
+      {"name": "EQ 2 Gain", "min": -64, "max": 63, "midi": "B1 60 xx", "add": 64}
+    ] },
+    { "name": "Part 2 VCO FM", "params": [
+      {"name": "LFO 2 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B1 28 xx"},
+      {"name": "Rate", "midi": "B1 29 xx"},
+      {"name": "Depth", "midi": "B1 2A xx"},
+      {"name": "Delay", "midi": "B1 2B xx"}
+    ] },
+    { "name": "Part 2 FX1", "params": [
+      {"name": "Type", "options": ["Flanger", "Space Flanger", "Chorus", "Super Chorus", "Short Delay", "Delay", "Long Delay"], "midi": "B1 50 xx"},
+      {"name": "Level", "midi": "B1 5B xx"},
+      {"name": "Time", "midi": "B1 53 xx"},
+      {"name": "Feedback", "midi": "B1 54 xx"},
+      {"name": "Fb Filter", "midi": "B1 4D xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B1 55 xx"},
+      {"name": "Mod Depth", "midi": "B1 52 xx"}
+    ] },
+    { "name": "Part 2 Contorl1", "params": [
+      {"name": "Velocity", "midi": "B1 19 xx"},
+      {"name": "Pitch Bend", "min": -24, "max": 24, "midi": "B1 44 xx", "add": 24}
+    ] },
+    { "name": "Part 2 VCF Modulation", "params": [
+      {"name": "LFO 3 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B1 1B xx"},
+      {"name": "Rate", "midi": "B1 1C xx"},
+      {"name": "Depth", "midi": "B1 1A xx"}
+    ] },
+    { "name": "Part 2 FX2", "params": [
+      {"name": "Type", "options": ["Stereo Flanger", "Stereo Flanger 2", "Stereo Chorus", "Stereo Chorus 2", "Stereo Delay", "Pan Delay"], "midi": "B1 51 xx"},
+      {"name": "Level", "midi": "B1 5D xx"},
+      {"name": "Time", "max": 126, "midi": "B1 57 xx"},
+      {"name": "Feedback", "midi": "B1 56 xx"},
+      {"name": "Fb Filter", "midi": "B1 4E xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B1 58 xx"},
+      {"name": "Mod Depth", "midi": "B1 59 xx"}
+    ] },
+    { "name": "Part 3 Oscilator 1", "params": [
+      {"name": "wave", "midi": "B2 39 xx"},
+      {"name": "Coar Tune", "min": -24, "max": 24, "midi": "B2 3A xx", "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "midi": "B2 0C xx", "add": 64},
+      {"name": "level", "midi": "B2 08 xx"}
+    ] },
+    { "name": "Part 3 HP Filter", "params": [
+      {"name": "Cut", "midi": "B2 0E xx"},
+      {"name": "Reso", "midi": "B2 0D xx"},
+      {"name": "Att", "midi": "B2 2C xx"},
+      {"name": "Dec", "midi": "B2 2D xx"},
+      {"name": "Sus", "midi": "B2 2E xx"},
+      {"name": "Rel", "midi": "B2 2F xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B2 30 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B2 22 xx", "add": 64}
+    ] },
+    { "name": "Part 3 Mono/Poly/Porta", "params": [
+      {"name": "Portamento", "options": ["OFF", "ON"], "midi": "B2 41 xx", "send": [0, 64]},
+      {"name": "Porta Time", "midi": "B2 05 xx"}
+    ] },
+    { "name": "Part 3 Oscilator 2", "params": [
+      {"name": "wave", "midi": "B2 3B xx", "max": 30},
+      {"name": "1", "min": -24, "max": 24, "midi": "B2 3C xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B2 3D xx", "add": 64},
+      {"name": "level", "midi": "B2 09 xx"}
+    ] },
+    { "name": "Part 3 LP Filter", "params": [
+      {"name": "Cut", "midi": "B2 10 xx"},
+      {"name": "Reso", "midi": "B2 11 xx"},
+      {"name": "Att", "midi": "B2 31 xx"},
+      {"name": "Dec", "midi": "B2 32 xx"},
+      {"name": "Sus", "midi": "B2 33 xx"},
+      {"name": "Rel", "midi": "B2 34 xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B2 17 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B2 18 xx", "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "midi": "B2 23 xx", "add": 64}
+    ] },
+    { "name": "Part 3 Oscilator 3", "params": [
+      {"name": "wave", "midi": "B2 46 xx", "max": 32},
+      {"name": "1", "min": -24, "max": 24, "midi": "B2 47 xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B2 48 xx", "add": 64},
+      {"name": "level", "midi": "B2 49 xx"}
+    ] },
+    { "name": "Part 3 Osc Env Generator", "params": [
+      {"name": "EG Attack", "midi": "B2 35 xx"},
+      {"name": "EG Decay", "midi": "B2 36 xx"},
+      {"name": "Pitch EG", "min": -64, "max": 63, "midi": "B2 37 xx", "add": 64},
+      {"name": "PWM EG", "min": -64, "max": 63, "midi": "B2 38 xx", "add": 64}
+    ] },
+    { "name": "Part 3 Distortion", "params": [
+      {"name": "Gain", "midi": "B2 5C xx"},
+      {"name": "Cut Freq", "midi": "B2 5A xx"},
+      {"name": "Resonance", "midi": "B2 4F xx"}
+    ] },
+    { "name": "Part 3 Filter control", "params": [
+      {"name": "VCF Type", "options": ["Serial 12", "Serial 24", "Parallel 12", "Parallel 24"], "midi": "B2 45 xx", "add": 64},
+      {"name": "VCF Drive", "max": 100, "midi": "B2 0F xx"},
+      {"name": "LFO>HPF", "min": -64, "max": 63, "midi": "B2 1D xx", "add": 64},
+      {"name": "LFO>LPF", "min": -64, "max": 63, "midi": "B2 1E xx", "add": 64}
+    ] },
+    { "name": "Part 3 Pulse Width Modulation", "params": [
+      {"name": "LFO 1 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B2 24 xx"},
+      {"name": "Rate", "midi": "B2 25 xx"},
+      {"name": "Depth", "midi": "B2 26 xx"},
+      {"name": "Delay", "midi": "B2 27 xx"}
+    ] },
+    { "name": "Part 3 VCA Control", "params": [
+      {"name": "Panorama", "min": -63, "max": 63, "midi": "B2 0A xx", "add": 64},
+      {"name": "Level", "midi": "B2 0B xx"},
+      {"name": "Dyn", "options": ["OFF", "ON"], "midi": "B2 21 xx"},
+      {"name": "LFO 3>VCA", "min": -64, "max": 63, "midi": "B2 1F xx", "add": 64},
+      {"name": "Att", "midi": "B2 12 xx"},
+      {"name": "Dec", "midi": "B2 13 xx"},
+      {"name": "Sus", "midi": "B2 14 xx"},
+      {"name": "Rel", "midi": "B2 15 xx"},
+      {"name": "MIX-Volume 3", "midi": "B2 07 xx"}
+    ] },
+    { "name": "Part 3 EQ", "params": [
+      {"name": "EQ 1 Freq", "midi": "B2 5F xx"},
+      {"name": "EQ 2 Freq", "midi": "B2 61 xx"},
+      {"name": "EQ 1 Gain", "min": -64, "max": 63, "midi": "B2 5E xx", "add": 64},
+      {"name": "EQ 2 Gain", "min": -64, "max": 63, "midi": "B2 60 xx", "add": 64}
+    ] },
+    { "name": "Part 3 VCO FM", "params": [
+      {"name": "LFO 2 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B2 28 xx"},
+      {"name": "Rate", "midi": "B2 29 xx"},
+      {"name": "Depth", "midi": "B2 2A xx"},
+      {"name": "Delay", "midi": "B2 2B xx"}
+    ] },
+    { "name": "Part 3 FX1", "params": [
+      {"name": "Type", "options": ["Flanger", "Space Flanger", "Chorus", "Super Chorus", "Short Delay", "Delay", "Long Delay"], "midi": "B2 50 xx"},
+      {"name": "Level", "midi": "B2 5B xx"},
+      {"name": "Time", "midi": "B2 53 xx"},
+      {"name": "Feedback", "midi": "B2 54 xx"},
+      {"name": "Fb Filter", "midi": "B2 4D xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B2 55 xx"},
+      {"name": "Mod Depth", "midi": "B2 52 xx"}
+    ] },
+    { "name": "Part 3 Contorl1", "params": [
+      {"name": "Velocity", "midi": "B2 19 xx"},
+      {"name": "Pitch Bend", "min": -24, "max": 24, "midi": "B2 44 xx", "add": 24}
+    ] },
+    { "name": "Part 3 VCF Modulation", "params": [
+      {"name": "LFO 3 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B2 1B xx"},
+      {"name": "Rate", "midi": "B2 1C xx"},
+      {"name": "Depth", "midi": "B2 1A xx"}
+    ] },
+    { "name": "Part 3 FX2", "params": [
+      {"name": "Type", "options": ["Stereo Flanger", "Stereo Flanger 2", "Stereo Chorus", "Stereo Chorus 2", "Stereo Delay", "Pan Delay"], "midi": "B2 51 xx"},
+      {"name": "Level", "midi": "B2 5D xx"},
+      {"name": "Time", "max": 126, "midi": "B2 57 xx"},
+      {"name": "Feedback", "midi": "B2 56 xx"},
+      {"name": "Fb Filter", "midi": "B2 4E xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B2 58 xx"},
+      {"name": "Mod Depth", "midi": "B2 59 xx"}
+    ] },
+    { "name": "Part 4 Oscilator 1", "params": [
+      {"name": "wave", "midi": "B3 39 xx"},
+      {"name": "Coar Tune", "min": -24, "max": 24, "midi": "B3 3A xx", "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "midi": "B3 0C xx", "add": 64},
+      {"name": "level", "midi": "B3 08 xx"}
+    ] },
+    { "name": "Part 4 HP Filter", "params": [
+      {"name": "Cut", "midi": "B3 0E xx"},
+      {"name": "Reso", "midi": "B3 0D xx"},
+      {"name": "Att", "midi": "B3 2C xx"},
+      {"name": "Dec", "midi": "B3 2D xx"},
+      {"name": "Sus", "midi": "B3 2E xx"},
+      {"name": "Rel", "midi": "B3 2F xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B3 30 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B3 22 xx", "add": 64}
+    ] },
+    { "name": "Part 4 Mono/Poly/Porta", "params": [
+      {"name": "Portamento", "options": ["OFF", "ON"], "midi": "B3 41 xx", "send": [0, 64]},
+      {"name": "Porta Time", "midi": "B3 05 xx"}
+    ] },
+    { "name": "Part 4 Oscilator 2", "params": [
+      {"name": "wave", "midi": "B3 3B xx", "max": 30},
+      {"name": "1", "min": -24, "max": 24, "midi": "B3 3C xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B3 3D xx", "add": 64},
+      {"name": "level", "midi": "B3 09 xx"}
+    ] },
+    { "name": "Part 4 LP Filter", "params": [
+      {"name": "Cut", "midi": "B3 10 xx"},
+      {"name": "Reso", "midi": "B3 11 xx"},
+      {"name": "Att", "midi": "B3 31 xx"},
+      {"name": "Dec", "midi": "B3 32 xx"},
+      {"name": "Sus", "midi": "B3 33 xx"},
+      {"name": "Rel", "midi": "B3 34 xx"},
+      {"name": "Env", "min": -64, "max": 63, "midi": "B3 17 xx", "add": 64},
+      {"name": "Dyn", "min": -64, "max": 63, "midi": "B3 18 xx", "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "midi": "B3 23 xx", "add": 64}
+    ] },
+    { "name": "Part 4 Oscilator 3", "params": [
+      {"name": "wave", "midi": "B3 46 xx", "max": 32},
+      {"name": "1", "min": -24, "max": 24, "midi": "B3 47 xx", "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "midi": "B3 48 xx", "add": 64},
+      {"name": "level", "midi": "B3 49 xx"}
+    ] },
+    { "name": "Part 4 Osc Env Generator", "params": [
+      {"name": "EG Attack", "midi": "B3 35 xx"},
+      {"name": "EG Decay", "midi": "B3 36 xx"},
+      {"name": "Pitch EG", "min": -64, "max": 63, "midi": "B3 37 xx", "add": 64},
+      {"name": "PWM EG", "min": -64, "max": 63, "midi": "B3 38 xx", "add": 64}
+    ] },
+    { "name": "Part 4 Distortion", "params": [
+      {"name": "Gain", "midi": "B3 5C xx"},
+      {"name": "Cut Freq", "midi": "B3 5A xx"},
+      {"name": "Resonance", "midi": "B3 4F xx"}
+    ] },
+    { "name": "Part 4 Filter control", "params": [
+      {"name": "VCF Type", "options": ["Serial 12", "Serial 24", "Parallel 12", "Parallel 24"], "midi": "B3 45 xx", "add": 64},
+      {"name": "VCF Drive", "max": 100, "midi": "B3 0F xx"},
+      {"name": "LFO>HPF", "min": -64, "max": 63, "midi": "B3 1D xx", "add": 64},
+      {"name": "LFO>LPF", "min": -64, "max": 63, "midi": "B3 1E xx", "add": 64}
+    ] },
+    { "name": "Part 4 Pulse Width Modulation", "params": [
+      {"name": "LFO 1 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B3 24 xx"},
+      {"name": "Rate", "midi": "B3 25 xx"},
+      {"name": "Depth", "midi": "B3 26 xx"},
+      {"name": "Delay", "midi": "B3 27 xx"}
+    ] },
+    { "name": "Part 4 VCA Control", "params": [
+      {"name": "Panorama", "min": -63, "max": 63, "midi": "B3 0A xx", "add": 64},
+      {"name": "Level", "midi": "B3 0B xx"},
+      {"name": "Dyn", "options": ["OFF", "ON"], "midi": "B3 21 xx"},
+      {"name": "LFO 3>VCA", "min": -64, "max": 63, "midi": "B3 1F xx", "add": 64},
+      {"name": "Att", "midi": "B3 12 xx"},
+      {"name": "Dec", "midi": "B3 13 xx"},
+      {"name": "Sus", "midi": "B3 14 xx"},
+      {"name": "Rel", "midi": "B3 15 xx"},
+      {"name": "MIX-Volume 4", "midi": "B3 07 xx"}
+    ] },
+    { "name": "Part 4 EQ", "params": [
+      {"name": "EQ 1 Freq", "midi": "B3 5F xx"},
+      {"name": "EQ 2 Freq", "midi": "B3 61 xx"},
+      {"name": "EQ 1 Gain", "min": -64, "max": 63, "midi": "B3 5E xx", "add": 64},
+      {"name": "EQ 2 Gain", "min": -64, "max": 63, "midi": "B3 60 xx", "add": 64}
+    ] },
+    { "name": "Part 4 VCO FM", "params": [
+      {"name": "LFO 2 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B3 28 xx"},
+      {"name": "Rate", "midi": "B3 29 xx"},
+      {"name": "Depth", "midi": "B3 2A xx"},
+      {"name": "Delay", "midi": "B3 2B xx"}
+    ] },
+    { "name": "Part 4 FX1", "params": [
+      {"name": "Type", "options": ["Flanger", "Space Flanger", "Chorus", "Super Chorus", "Short Delay", "Delay", "Long Delay"], "midi": "B3 50 xx"},
+      {"name": "Level", "midi": "B3 5B xx"},
+      {"name": "Time", "midi": "B3 53 xx"},
+      {"name": "Feedback", "midi": "B3 54 xx"},
+      {"name": "Fb Filter", "midi": "B3 4D xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B3 55 xx"},
+      {"name": "Mod Depth", "midi": "B3 52 xx"}
+    ] },
+    { "name": "Part 4 Contorl1", "params": [
+      {"name": "Velocity", "midi": "B3 19 xx"},
+      {"name": "Pitch Bend", "min": -24, "max": 24, "midi": "B3 44 xx", "add": 24}
+    ] },
+    { "name": "Part 4 VCF Modulation", "params": [
+      {"name": "LFO 3 Wave", "options": ["sine", "saw up", "saw down", "square", "triangle", "random"], "midi": "B3 1B xx"},
+      {"name": "Rate", "midi": "B3 1C xx"},
+      {"name": "Depth", "midi": "B3 1A xx"}
+    ] },
+    { "name": "Part 4 FX2", "params": [
+      {"name": "Type", "options": ["Stereo Flanger", "Stereo Flanger 2", "Stereo Chorus", "Stereo Chorus 2", "Stereo Delay", "Pan Delay"], "midi": "B3 51 xx"},
+      {"name": "Level", "midi": "B3 5D xx"},
+      {"name": "Time", "max": 126, "midi": "B3 57 xx"},
+      {"name": "Feedback", "midi": "B3 56 xx"},
+      {"name": "Fb Filter", "midi": "B3 4E xx"},
+      {"name": "Mod Rate", "max": 120, "midi": "B3 58 xx"},
+      {"name": "Mod Depth", "midi": "B3 59 xx"}
+    ] },
+    { "name": "Seq 1 Pitch", "params": [
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 05 04 ms ls F7"}
+    ] },
+    { "name": "Seq 1 Line 1", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 05 01 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 18 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 19 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 1F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 20 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 21 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 22 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 23 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 24 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 25 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 26 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 27 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 05 05 ms ls F7"}
+    ] },
+    { "name": "Seq 1 Line 2", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 05 02 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 28 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 29 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 2F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 30 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 31 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 32 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 33 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 34 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 35 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 36 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 37 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 05 06 ms ls F7"}
+    ] },
+    { "name": "Seq 1 Line 3", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 05 03 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 38 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 39 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 3F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 40 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 41 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 42 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 43 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 44 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 45 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 46 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 05 47 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 05 07 ms ls F7"}
+    ] },
+    { "name": "Sequence #1 setup", "params": [
+      {"name": "Trans Seq-1", "min": -24, "max": 24, "syx": "F0 3F 00 26 44 01 05 48 MS LS F7", "add": 64}
+    ] },
+    { "name": "Seq 2 Pitch", "params": [
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 06 04 ms ls F7"}
+    ] },
+    { "name": "Seq 2 Line 1", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 06 01 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 18 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 19 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 1F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 20 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 21 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 22 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 23 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 24 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 25 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 26 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 27 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 06 05 ms ls F7"}
+    ] },
+    { "name": "Seq 2 Line 2", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 06 02 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 28 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 29 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 2F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 30 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 31 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 32 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 33 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 34 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 35 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 36 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 37 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 06 06 ms ls F7"}
+    ] },
+    { "name": "Seq 2 Line 3", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 06 03 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 38 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 39 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 3F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 40 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 41 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 42 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 43 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 44 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 45 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 46 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 06 47 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 06 07 ms ls F7"}
+    ] },
+    { "name": "Sequence #2 setup", "params": [
+      {"name": "Trans Seq-2", "min": -24, "max": 24, "syx": "F0 3F 00 26 44 01 06 48 MS LS F7", "add": 64}
+    ] },
+    { "name": "Seq 3 Pitch", "params": [
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 07 04 ms ls F7"}
+    ] },
+    { "name": "Seq 3 Line 1", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 07 01 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 18 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 19 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 1F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 20 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 21 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 22 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 23 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 24 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 25 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 26 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 27 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 07 05 ms ls F7"}
+    ] },
+    { "name": "Seq 3 Line 2", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 07 02 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 28 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 29 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 2F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 30 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 31 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 32 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 33 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 34 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 35 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 36 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 37 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 07 06 ms ls F7"}
+    ] },
+    { "name": "Seq 3 Line 3", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 07 03 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 38 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 39 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 3F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 40 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 41 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 42 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 43 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 44 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 45 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 46 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 07 47 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 07 07 ms ls F7"}
+    ] },
+    { "name": "Sequence #3 setup", "params": [
+      {"name": "Trans Seq-3", "min": -24, "max": 24, "syx": "F0 3F 00 26 44 01 07 48 MS LS F7", "add": 64}
+    ] },
+    { "name": "Seq 4 Pitch", "params": [
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 08 04 ms ls F7"}
+    ] },
+    { "name": "Seq 4 Line 1", "params": [
+      {"name": "Assignments", "syx": "F0 3F 00 26 44 01 08 01 ms ls F7", "send": [5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 70, 71, 72, 73, 82, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 255], "max": 67},
+      {"name": "Step 1", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 18 ms ls F7", "add": 64},
+      {"name": "Step 2", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 19 ms ls F7", "add": 64},
+      {"name": "Step 3", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1A ms ls F7", "add": 64},
+      {"name": "Step 4", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1B ms ls F7", "add": 64},
+      {"name": "Step 5", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1C ms ls F7", "add": 64},
+      {"name": "Step 6", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1D ms ls F7", "add": 64},
+      {"name": "Step 7", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1E ms ls F7", "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 1F ms ls F7", "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 20 ms ls F7", "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 21 ms ls F7", "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 22 ms ls F7", "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 23 ms ls F7", "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 24 ms ls F7", "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 25 ms ls F7", "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 26 ms ls F7", "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "syx": "F0 3F 00 26 44 01 08 27 ms ls F7", "add": 64},
+      {"name": "Cycle Lengh", "options": ["0 steps", "1 step", "2 steps", "3 steps", "4 steps", "5 steps", "6 steps", "7 steps", "8 steps", "9 steps", "10 steps", "11 steps", "12 steps", "13 steps", "14 steps", "15 steps", "16 steps"], "syx": "F0 3F 00 26 44 01 08 05 ms ls F7"}
+    ] }
+  ]
+}

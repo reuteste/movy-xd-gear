@@ -1,0 +1,39 @@
+{
+  "name": "Goom",
+  "from": "Ctrlr panel \"Goom V1\" by Pim van het Hof",
+  "channel": 1,
+  "pages": [
+    { "name": "DCO 1", "params": [
+      {"name": "Duty", "cc": 16},
+      {"name": "Slope", "cc": 17},
+      {"name": "Coarse", "cc": 18},
+      {"name": "Fine", "cc": 19},
+      {"name": "Attack", "cc": 20},
+      {"name": "Decay", "cc": 21},
+      {"name": "Level", "cc": 22},
+      {"name": "Freq Mode", "options": ["Key", "High", "Low"], "cc": 23, "send": [0, 64, 127]}
+    ] },
+    { "name": "DCO 2", "params": [
+      {"name": "Duty", "cc": 102},
+      {"name": "Slope", "cc": 103},
+      {"name": "Combine", "options": ["Mix", "FM", "FM+Feedback"], "cc": 104, "send": [0, 64, 127]}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 106},
+      {"name": "Resonance", "cc": 107},
+      {"name": "Env Sens", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Attack", "cc": 24},
+      {"name": "Decay", "cc": 25},
+      {"name": "Sustain", "cc": 26},
+      {"name": "Release", "cc": 27}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Volume", "cc": 108},
+      {"name": "Pan", "cc": 109},
+      {"name": "Attack", "cc": 28},
+      {"name": "Decay", "cc": 29},
+      {"name": "Sustain", "cc": 30},
+      {"name": "Release", "cc": 31}
+    ] }
+  ]
+}

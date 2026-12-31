@@ -1,0 +1,44 @@
+{
+  "name": "Hughes & Kettner GrandMeister",
+  "from": "Hughes & Kettner GrandMeister 36 manual 1.4, chapter 8.2",
+  "channel": 1,
+  "pages": [
+    { "name": "Channel", "params": [
+      {"name": "Channel", "options": ["Clean", "Crunch", "Lead", "Ultra"], "cc": 31, "send": [16, 48, 80, 112]},
+      {"name": "Boost", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Gain", "cc": 20},
+      {"name": "Volume", "cc": 7},
+      {"name": "Bass", "cc": 21},
+      {"name": "Mid", "cc": 22},
+      {"name": "Treble", "cc": 23}
+    ] },
+    { "name": "Power Amp", "params": [
+      {"name": "Resonance", "cc": 24},
+      {"name": "Presence", "cc": 25},
+      {"name": "Power Soak", "options": ["Silent", "1 W", "5 W", "18 W", "36 W"], "cc": 30, "send": [12, 38, 64, 90, 115]},
+      {"name": "Noise Gate", "options": ["Off", "On"], "cc": 63, "send": [0, 127]},
+      {"name": "FX Loop", "options": ["Off", "On"], "cc": 55, "send": [0, 127]},
+      {"name": "Mute", "options": ["Off", "On"], "cc": 9, "send": [0, 127]}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Modulation", "options": ["Off", "On"], "cc": 52, "send": [0, 127]},
+      {"name": "Type", "options": ["Chorus", "Flanger", "Phaser", "Tremolo"], "cc": 12, "send": [16, 48, 80, 112]},
+      {"name": "Speed", "cc": 26},
+      {"name": "Intensity", "cc": 1}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Delay", "options": ["Off", "On"], "cc": 53, "send": [0, 127]},
+      {"name": "Time", "cc": 4},
+      {"name": "Feedback", "cc": 27},
+      {"name": "Level", "cc": 28}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Reverb", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "Level", "cc": 29}
+    ] },
+    { "name": "Hard", "params": [
+      {"name": "Gain Hard", "cc": 56},
+      {"name": "Volume Hard", "cc": 57}
+    ] }
+  ]
+}

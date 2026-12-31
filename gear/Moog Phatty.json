@@ -1,0 +1,75 @@
+{
+  "name": "Moog Phatty",
+  "from": "Ctrlr panel \"Mouge - Big Skinny\" by Roman Kubiak",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Octave", "options": ["16", "8", "4", "2"], "cc": 74, "send": [16, 32, 48, 64]},
+      {"name": "Control", "cc": 1},
+      {"name": "Wave", "cc": 9},
+      {"name": "Level", "cc": 15}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Octave", "options": ["16", "8", "4", "2"], "cc": 75, "send": [16, 32, 48, 64]},
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 77, "send": [0, 64]},
+      {"name": "Wave", "cc": 11},
+      {"name": "Level", "cc": 16},
+      {"name": "Frequency", "cc": 10}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "KB Priority", "options": ["GLOB", "LOW", "HIGH", "LAST"], "cc": 1, "send": [0, 32, 64, 96]},
+      {"name": "Legato Mode", "options": ["On", "Off", "Reset"], "cc": 112, "send": [0, 42, 86]},
+      {"name": "Rate", "cc": 5},
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 65, "send": [0, 64]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Source", "options": ["LFO Triangle Wave", "LFO Square Wave", "LFO Sawttoth Wave", "LFO Ramp Wave", "Filter Envelope", "Oscillator 2"], "cc": 68, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Sync Source", "options": ["Internal", "MIDI"], "cc": 102, "send": [0, 64]},
+      {"name": "Clock Div", "options": ["1/32", "1/32 dot", "1/16", "1/16 dot", "1/8", "1/8 dot", "1/4", "1/4 dot", "1/2", "1/2 dot", "Wh", "Wh + 1/4", "Wh + 1/2", "Wh + 1/2 dot", "Wh + Wh"], "cc": 69, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112]},
+      {"name": "Destination", "options": ["Oscillators Pitch", "Filter Cutoff", "Oscillator Waveform", "Oscillator 2 Pitch"], "cc": 69, "send": [0, 16, 32, 48]},
+      {"name": "Rate", "cc": 3},
+      {"name": "Amount", "cc": 6}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 19},
+      {"name": "Resonance", "cc": 21},
+      {"name": "Keyboard", "cc": 22},
+      {"name": "Enevelope", "cc": 27},
+      {"name": "Overload", "cc": 18},
+      {"name": "Velo Sens", "cc": 110},
+      {"name": "Poles", "min": 1, "max": 4, "cc": 109, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "Filter Envelope", "params": [
+      {"name": "Attack", "cc": 23},
+      {"name": "Decay", "cc": 24},
+      {"name": "Sutain", "cc": 25},
+      {"name": "Release", "cc": 26}
+    ] },
+    { "name": "Amplitude Envelope", "params": [
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 1, "send": [0, 64]},
+      {"name": "Attack", "cc": 28},
+      {"name": "Decay", "cc": 29},
+      {"name": "Sutain", "cc": 30},
+      {"name": "Release", "cc": 31}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Mod 2 Destination", "options": ["Off", "Pitch", "Filter EG", "Wave", "Oscillator 2"], "cc": 106, "send": [0, 25, 50, 75, 100]},
+      {"name": "Mod 5 Source", "options": ["Filter", "Sample&Hold"], "cc": 104, "send": [0, 64]},
+      {"name": "Mod 6 Source", "options": ["Osc2", "Noise"], "cc": 105, "send": [0, 64]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Octave", "min": -3, "max": 3, "cc": 116, "send": [0, 19, 38, 57, 71, 90, 109]},
+      {"name": "Clock Div", "options": ["1/32", "1/32 dot", "1/16", "1/16 dot", "1/8", "1/8 dot", "1/4", "1/4 dot", "1/2", "1/2 dot", "Wh", "Wh + 1/4", "Wh + 1/2", "Wh + 1/2 dot", "Wh + Wh"], "cc": 115, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112]},
+      {"name": "Pattern", "options": ["Up", "Down", "Order"], "cc": 117, "send": [0, 45, 86]},
+      {"name": "Enable", "options": ["OFF", "ON"], "cc": 113, "send": [0, 64]},
+      {"name": "Latch", "options": ["OFF", "ON"], "cc": 119, "send": [0, 64]},
+      {"name": "Mode", "options": ["Loop", "Back-Forth", "One Shot"], "cc": 118, "send": [0, 43, 86]},
+      {"name": "Sync Source", "options": ["Internal", "LFO", "MIDI"], "cc": 114, "send": [0, 43, 86]},
+      {"name": "Rate", "cc": 4},
+      {"name": "Fine", "cc": 17},
+      {"name": "Run", "options": ["OFF", "ON"], "cc": 90, "send": [0, 64]},
+      {"name": "Latch 2", "options": ["OFF", "ON"], "cc": 91, "send": [0, 64]}
+    ] }
+  ]
+}

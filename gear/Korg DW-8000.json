@@ -1,0 +1,79 @@
+{
+  "name": "Korg DW-8000",
+  "from": "Ctrlr panel \"Korg DW-8000\" by Llamatron",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Octave", "options": ["16", "8", "4"], "syx": "F0 42 3y 03 41 00 xx F7"},
+      {"name": "Waveform", "min": 1, "max": 16, "syx": "F0 42 3y 03 41 01 xx F7", "add": -1},
+      {"name": "Level", "max": 31, "syx": "F0 42 3y 03 41 02 xx F7"}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Octave", "options": ["16", "8", "4"], "syx": "F0 42 3y 03 41 07 xx F7"},
+      {"name": "Waveform", "min": 1, "max": 16, "syx": "F0 42 3y 03 41 08 xx F7", "add": -1},
+      {"name": "Level", "max": 31, "syx": "F0 42 3y 03 41 09 xx F7"},
+      {"name": "Interval", "options": ["1", "-3", "3", "4", "5"], "syx": "F0 42 3y 03 41 0A xx F7"},
+      {"name": "Detune", "max": 6, "syx": "F0 42 3y 03 41 0B xx F7"}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Assign Mode", "options": ["Poly1", "Poly2", "Unison1", "Unison2"], "syx": "F0 42 3y 03 41 0D xx F7"},
+      {"name": "Noise", "max": 31, "syx": "F0 42 3y 03 41 0C xx F7"},
+      {"name": "Portamento", "max": 31, "syx": "F0 42 3y 03 41 2F xx F7"}
+    ] },
+    { "name": "VCA EG", "params": [
+      {"name": "Attack", "max": 31, "syx": "F0 42 3y 03 41 1B xx F7"},
+      {"name": "Decay", "max": 31, "syx": "F0 42 3y 03 41 1C xx F7"},
+      {"name": "Break P", "max": 31, "syx": "F0 42 3y 03 41 1D xx F7"},
+      {"name": "Slope", "max": 31, "syx": "F0 42 3y 03 41 1E xx F7"},
+      {"name": "Sustain", "max": 31, "syx": "F0 42 3y 03 41 1F xx F7"},
+      {"name": "Rel", "max": 31, "syx": "F0 42 3y 03 41 20 xx F7"},
+      {"name": "Vel. Sens", "max": 7, "syx": "F0 42 3y 03 41 21 xx F7"}
+    ] },
+    { "name": "VCF EG", "params": [
+      {"name": "Attack", "max": 31, "syx": "F0 42 3y 03 41 14 xx F7"},
+      {"name": "Decay", "max": 31, "syx": "F0 42 3y 03 41 15 xx F7"},
+      {"name": "Break P", "max": 31, "syx": "F0 42 3y 03 41 16 xx F7"},
+      {"name": "Slope", "max": 31, "syx": "F0 42 3y 03 41 17 xx F7"},
+      {"name": "Sustain", "max": 31, "syx": "F0 42 3y 03 41 18 xx F7"},
+      {"name": "Rel", "max": 31, "syx": "F0 42 3y 03 41 19 xx F7"},
+      {"name": "Vel. Sens", "max": 7, "syx": "F0 42 3y 03 41 1A xx F7"}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "max": 63, "syx": "F0 42 3y 03 41 0F xx F7"},
+      {"name": "Reson", "max": 31, "syx": "F0 42 3y 03 41 10 xx F7"},
+      {"name": "Kbd Track", "options": ["0", "1/4", "1/2", "1"], "syx": "F0 42 3y 03 41 11 xx F7"},
+      {"name": "Polarity", "options": ["+", "-"], "syx": "F0 42 3y 03 41 12 xx F7"},
+      {"name": "EG Int", "max": 31, "syx": "F0 42 3y 03 41 13 xx F7"}
+    ] },
+    { "name": "MG", "params": [
+      {"name": "Waveform", "options": ["Triangle", "Saw Down", "Saw Up", "Square"], "syx": "F0 42 3y 03 41 22 xx F7"},
+      {"name": "Freq", "max": 31, "syx": "F0 42 3y 03 41 23 xx F7"},
+      {"name": "Delay", "max": 31, "syx": "F0 42 3y 03 41 24 xx F7"},
+      {"name": "Osc", "max": 31, "syx": "F0 42 3y 03 41 25 xx F7"},
+      {"name": "VCF", "max": 31, "syx": "F0 42 3y 03 41 26 xx F7"}
+    ] },
+    { "name": "Auto Bend", "params": [
+      {"name": "Select", "options": ["Off", "Osc1", "Osc2", "Both"], "syx": "F0 42 3y 03 41 03 xx F7"},
+      {"name": "Mode", "options": ["Up", "Down"], "syx": "F0 42 3y 03 41 04 xx F7"},
+      {"name": "Time", "max": 31, "syx": "F0 42 3y 03 41 05 xx F7"},
+      {"name": "Intensity", "max": 31, "syx": "F0 42 3y 03 41 06 xx F7"}
+    ] },
+    { "name": "Bend", "params": [
+      {"name": "Osc", "max": 12, "syx": "F0 42 3y 03 41 27 xx F7"},
+      {"name": "VCF", "options": ["Off", "On"], "syx": "F0 42 3y 03 41 28 xx F7"}
+    ] },
+    { "name": "After Touch", "params": [
+      {"name": "Osc MG", "max": 3, "syx": "F0 42 3y 03 41 30 xx F7"},
+      {"name": "VCF", "max": 3, "syx": "F0 42 3y 03 41 31 xx F7"},
+      {"name": "VCA", "max": 3, "syx": "F0 42 3y 03 41 32 xx F7"}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "max": 7, "syx": "F0 42 3y 03 41 29 xx F7"},
+      {"name": "Factor", "max": 15, "syx": "F0 42 3y 03 41 2A xx F7"},
+      {"name": "Feed", "max": 15, "syx": "F0 42 3y 03 41 2B xx F7"},
+      {"name": "Freq", "max": 31, "syx": "F0 42 3y 03 41 2C xx F7"},
+      {"name": "Intensity", "max": 31, "syx": "F0 42 3y 03 41 2D xx F7"},
+      {"name": "Level", "max": 15, "syx": "F0 42 3y 03 41 2E xx F7"}
+    ] }
+  ]
+}

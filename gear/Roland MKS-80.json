@@ -1,0 +1,95 @@
+{
+  "name": "Roland MKS-80",
+  "from": "Ctrlr panel \"Roland MKS80 mk1\" by JaseFOS",
+  "channel": 1,
+  "pages": [
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "max": 100, "syx": "F0 41 36 08 20 20 01 00 xx z4 F7"},
+      {"name": "Delay", "max": 100, "syx": "F0 41 36 08 20 20 01 01 xx z4 F7"},
+      {"name": "Env Sel", "max": 3, "syx": "F0 41 36 08 20 20 01 02 xx z4 F7"}
+    ] },
+    { "name": "VCO", "params": [
+      {"name": "Mod LFO 1", "max": 100, "syx": "F0 41 36 08 20 20 01 03 xx z4 F7"},
+      {"name": "Mod Env 1", "max": 100, "syx": "F0 41 36 08 20 20 01 04 xx z4 F7"},
+      {"name": "KF Amount", "max": 100, "syx": "F0 41 36 08 20 20 01 09 xx z4 F7"},
+      {"name": "KF Source", "max": 2, "syx": "F0 41 36 08 20 20 01 0A xx z4 F7"},
+      {"name": "Sync Direction", "max": 2, "syx": "F0 41 36 08 20 20 01 11 xx z4 F7"}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "PWM PW", "max": 100, "syx": "F0 41 36 08 20 20 01 05 xx z4 F7"},
+      {"name": "PWM Amount", "max": 100, "syx": "F0 41 36 08 20 20 01 06 xx z4 F7"},
+      {"name": "VCO Mix", "max": 100, "syx": "F0 41 36 08 20 20 01 16 xx z4 F7"},
+      {"name": "HPF Freq", "max": 100, "syx": "F0 41 36 08 20 20 01 17 xx z4 F7"},
+      {"name": "Env Reset", "max": 1, "syx": "F0 41 36 08 20 20 01 23 xx z4 F7"},
+      {"name": "Patch Key Mode", "max": 3, "syx": "F0 41 36 08 20 30 01 00 xx z4 F7"},
+      {"name": "Split Point (Note Number)", "min": 21, "max": 108, "syx": "F0 41 36 08 20 30 01 01 xx z4 F7"},
+      {"name": "Voice Balance", "max": 100, "syx": "F0 41 36 08 20 30 01 02 xx z4 F7"},
+      {"name": "Upper Oct Shift", "max": 4, "syx": "F0 41 36 08 20 30 01 04 xx z4 F7"},
+      {"name": "Upper Assign", "max": 4, "syx": "F0 41 36 08 20 30 01 05 xx z4 F7"},
+      {"name": "Unison Detune", "max": 100, "syx": "F0 41 36 08 20 30 01 06 xx z4 F7"},
+      {"name": "Hold Mode", "max": 2, "syx": "F0 41 36 08 20 30 01 07 xx z4 F7"},
+      {"name": "Glide", "max": 100, "syx": "F0 41 36 08 20 30 01 08 xx z4 F7"},
+      {"name": "Bender Sens", "max": 100, "syx": "F0 41 36 08 20 30 01 09 xx z4 F7"},
+      {"name": "AT LFO 2 Rate", "max": 100, "syx": "F0 41 36 08 20 30 01 0E xx z4 F7"}
+    ] },
+    { "name": "PWM", "params": [
+      {"name": "Source", "max": 2, "syx": "F0 41 36 08 20 20 01 07 xx z4 F7"},
+      {"name": "Mod Polarity", "max": 1, "syx": "F0 41 36 08 20 20 01 08 xx z4 F7"}
+    ] },
+    { "name": "Xmod", "params": [
+      {"name": "VCO 1 Xmod Manual", "max": 100, "syx": "F0 41 36 08 20 20 01 0B xx z4 F7"},
+      {"name": "Env 1 Depth", "max": 100, "syx": "F0 41 36 08 20 20 01 0C xx z4 F7"},
+      {"name": "Env 1 Polarity", "max": 1, "syx": "F0 41 36 08 20 20 01 0D xx z4 F7"}
+    ] },
+    { "name": "VCO 1", "params": [
+      {"name": "KF Source", "max": 2, "syx": "F0 41 36 08 20 20 01 0E xx z4 F7"},
+      {"name": "Range", "min": 36, "max": 84, "syx": "F0 41 36 08 20 20 01 0F xx z4 F7"},
+      {"name": "Wave", "max": 3, "syx": "F0 41 36 08 20 20 01 10 xx z4 F7"},
+      {"name": "Bender VCO 1 Amount", "max": 2, "syx": "F0 41 36 08 20 30 01 0A xx z4 F7"}
+    ] },
+    { "name": "VCO 2", "params": [
+      {"name": "Mod", "max": 2, "syx": "F0 41 36 08 20 20 01 12 xx z4 F7"},
+      {"name": "VCO 1 Range", "max": 100, "syx": "F0 41 36 08 20 20 01 13 xx z4 F7"},
+      {"name": "Tune", "max": 100, "syx": "F0 41 36 08 20 20 01 14 xx z4 F7"},
+      {"name": "Wave", "max": 3, "syx": "F0 41 36 08 20 20 01 15 xx z4 F7"},
+      {"name": "Bender VCO 2 Amount", "max": 2, "syx": "F0 41 36 08 20 30 01 0B xx z4 F7"}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "LPF Freq", "max": 100, "syx": "F0 41 36 08 20 20 01 18 xx z4 F7"},
+      {"name": "LPF Res", "max": 100, "syx": "F0 41 36 08 20 20 01 19 xx z4 F7"},
+      {"name": "Env Sel", "max": 1, "syx": "F0 41 36 08 20 20 01 1A xx z4 F7"},
+      {"name": "Env Polarity", "max": 1, "syx": "F0 41 36 08 20 20 01 1B xx z4 F7"},
+      {"name": "Env Amount", "max": 100, "syx": "F0 41 36 08 20 20 01 1C xx z4 F7"},
+      {"name": "LFO 1 Mod", "max": 100, "syx": "F0 41 36 08 20 20 01 1D xx z4 F7"},
+      {"name": "Key Follow", "max": 100, "syx": "F0 41 36 08 20 20 01 1E xx z4 F7"}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Env 2 Level", "max": 100, "syx": "F0 41 36 08 20 20 01 1F xx z4 F7"},
+      {"name": "LFO 1", "max": 100, "syx": "F0 41 36 08 20 20 01 20 xx z4 F7"}
+    ] },
+    { "name": "Dynamics", "params": [
+      {"name": "Time", "max": 100, "syx": "F0 41 36 08 20 20 01 21 xx z4 F7"},
+      {"name": "Level", "max": 100, "syx": "F0 41 36 08 20 20 01 22 xx z4 F7"}
+    ] },
+    { "name": "Env 1", "params": [
+      {"name": "Dynamics", "max": 1, "syx": "F0 41 36 08 20 20 01 24 xx z4 F7"},
+      {"name": "A", "max": 100, "syx": "F0 41 36 08 20 20 01 25 xx z4 F7"},
+      {"name": "D", "max": 100, "syx": "F0 41 36 08 20 20 01 26 xx z4 F7"},
+      {"name": "S", "max": 100, "syx": "F0 41 36 08 20 20 01 27 xx z4 F7"},
+      {"name": "R", "max": 100, "syx": "F0 41 36 08 20 20 01 28 xx z4 F7"},
+      {"name": "KF", "max": 100, "syx": "F0 41 36 08 20 20 01 29 xx z4 F7"}
+    ] },
+    { "name": "Env 2", "params": [
+      {"name": "Env 1 Dynamics", "max": 1, "syx": "F0 41 36 08 20 20 01 2A xx z4 F7"},
+      {"name": "A", "max": 100, "syx": "F0 41 36 08 20 20 01 2B xx z4 F7"},
+      {"name": "D", "max": 100, "syx": "F0 41 36 08 20 20 01 2C xx z4 F7"},
+      {"name": "S", "max": 100, "syx": "F0 41 36 08 20 20 01 2D xx z4 F7"},
+      {"name": "R", "max": 100, "syx": "F0 41 36 08 20 20 01 2E xx z4 F7"},
+      {"name": "KF", "max": 100, "syx": "F0 41 36 08 20 20 01 2F xx z4 F7"}
+    ] },
+    { "name": "After", "params": [
+      {"name": "AT Sensitivity", "max": 100, "syx": "F0 41 36 08 20 30 01 0C xx z4 F7"},
+      {"name": "Patch AT Mode", "max": 1, "syx": "F0 41 36 08 20 30 01 0D xx z4 F7"}
+    ] }
+  ]
+}

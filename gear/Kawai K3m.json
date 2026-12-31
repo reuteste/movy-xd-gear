@@ -1,0 +1,53 @@
+{
+  "name": "Kawai K3m",
+  "from": "Ctrlr panel \"Kawai K3m\" by Thrax",
+  "channel": 1,
+  "pages": [
+    { "name": "OSCILLATORS", "params": [
+      {"name": "OSC 1 WAVE", "max": 33, "syx": "F0 40 0y 10 00 01 01 MS LS F7"},
+      {"name": "RANGE", "max": 2, "syx": "F0 40 0y 10 00 01 02 ms ls F7"},
+      {"name": "PRES-OSC-BAL", "max": 15, "syx": "F0 40 0y 10 00 01 21 MS LS F7"},
+      {"name": "BALANCE", "min": -15, "max": 15, "syx": "F0 40 0y 10 00 01 04 ms ls F7", "send": [143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
+      {"name": "OSC 2 WAVE", "max": 33, "syx": "F0 40 0y 10 00 01 07 MS LS F7"},
+      {"name": "OSC 2 COARSE", "min": -24, "max": 24, "syx": "F0 40 0y 10 00 01 08 ms ls F7", "send": [152, 151, 150, 149, 148, 147, 146, 145, 144, 143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "OSC 2 FINE", "min": -10, "max": 10, "syx": "F0 40 0y 10 00 01 09 ms ls F7", "send": [138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
+      {"name": "PRES-LFO-OSC", "max": 15, "syx": "F0 40 0y 10 00 01 24 MS LS F7"}
+    ] },
+    { "name": "FILTER", "params": [
+      {"name": "CUTOFF", "max": 99, "syx": "F0 40 0y 10 00 01 0A MS LS F7"},
+      {"name": "RESONANCE", "max": 31, "syx": "F0 40 0y 10 00 01 0B MS LS F7"},
+      {"name": "ATTACK", "max": 31, "syx": "F0 40 0y 10 00 01 0E MS LS F7"},
+      {"name": "DECAY", "max": 31, "syx": "F0 40 0y 10 00 01 0F MS LS F7"},
+      {"name": "SUSTAIN", "max": 31, "syx": "F0 40 0y 10 00 01 11 MS LS F7"},
+      {"name": "RELEASE", "max": 31, "syx": "F0 40 0y 10 00 01 12 MS LS F7"},
+      {"name": "KEYTRACK", "min": -15, "max": 15, "syx": "F0 40 0y 10 00 01 25 ms ls F7", "send": [143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
+      {"name": "LOW CUT", "max": 31, "syx": "F0 40 0y 10 00 01 0C MS LS F7"},
+      {"name": "ENVELOPE", "max": 31, "syx": "F0 40 0y 10 00 01 0D MS LS F7"},
+      {"name": "VELOCITY", "max": 15, "syx": "F0 40 0y 10 00 01 1F MS LS F7"},
+      {"name": "PRESSURE", "max": 15, "syx": "F0 40 0y 10 00 01 22 MS LS F7"}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "ATTACK", "max": 31, "syx": "F0 40 0y 10 00 01 14 MS LS F7"},
+      {"name": "DECAY", "max": 31, "syx": "F0 40 0y 10 00 01 15 MS LS F7"},
+      {"name": "SUSTAIN", "max": 31, "syx": "F0 40 0y 10 00 01 17 MS LS F7"},
+      {"name": "RELEASE", "max": 31, "syx": "F0 40 0y 10 00 01 18 MS LS F7"},
+      {"name": "PRESSURE", "max": 15, "syx": "F0 40 0y 10 00 01 23 MS LS F7"},
+      {"name": "VELOCITY", "max": 15, "syx": "F0 40 0y 10 00 01 20 MS LS F7"},
+      {"name": "KEYTRACK", "min": -15, "max": 15, "syx": "F0 40 0y 10 00 01 26 ms ls F7", "send": [143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
+      {"name": "LEVEL", "max": 31, "syx": "F0 40 0y 10 00 01 13 MS LS F7"}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "SHAPE", "max": 7, "syx": "F0 40 0y 10 00 01 19 MS LS F7"},
+      {"name": "SPEED", "max": 99, "syx": "F0 40 0y 10 00 01 1A MS LS F7"},
+      {"name": "DELAY", "max": 31, "syx": "F0 40 0y 10 00 01 1B MS LS F7"},
+      {"name": "AUTOBEND", "min": -32, "max": 32, "syx": "F0 40 0y 10 00 01 06 ms ls F7", "send": [160, 159, 158, 157, 156, 155, 154, 153, 152, 151, 150, 149, 148, 147, 146, 145, 144, 143, 142, 141, 140, 139, 138, 137, 136, 135, 134, 133, 132, 131, 130, 129, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]},
+      {"name": "OSC", "max": 31, "syx": "F0 40 0y 10 00 01 1C MS LS F7"},
+      {"name": "VCF", "max": 31, "syx": "F0 40 0y 10 00 01 1D MS LS F7"},
+      {"name": "VCA", "max": 31, "syx": "F0 40 0y 10 00 01 1E MS LS F7"}
+    ] },
+    { "name": "EFFECTS", "params": [
+      {"name": "PORTAMENTO", "max": 99, "syx": "F0 40 0y 10 00 01 03 MS LS F7"},
+      {"name": "CHORUS", "max": 7, "syx": "F0 40 0y 10 00 01 27 MS LS F7"}
+    ] }
+  ]
+}

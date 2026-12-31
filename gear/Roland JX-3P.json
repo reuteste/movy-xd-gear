@@ -1,0 +1,55 @@
+{
+  "name": "Roland JX-3P",
+  "from": "Ctrlr panel \"JOX'3P\"",
+  "channel": 1,
+  "pages": [
+    { "name": "DCO1 SUBGROUP", "params": [
+      {"name": "Range", "options": ["16", "8", "4"], "cc": 72, "send": [0, 32, 64]},
+      {"name": "LFO Mod", "options": ["OFF", "ON"], "cc": 82, "send": [0, 64]},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Square"], "cc": 73, "send": [0, 32, 64]},
+      {"name": "ENV Mod", "options": ["OFF", "ON"], "cc": 81, "send": [0, 64]}
+    ] },
+    { "name": "DCO2 SUBGROUP", "params": [
+      {"name": "Range", "options": ["16", "8", "4"], "cc": 74, "send": [0, 32, 64]},
+      {"name": "Cross Mod", "options": ["Off", "Sync", "Metal"], "cc": 76, "send": [0, 32, 64]},
+      {"name": "Tune", "cc": 13},
+      {"name": "Fine Tune", "cc": 12},
+      {"name": "LFO Mod", "options": ["Off", "On"], "cc": 80, "send": [0, 64]},
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Square", "Noise"], "cc": 75, "send": [0, 32, 64, 96]},
+      {"name": "ENV Mod", "options": ["Off", "On"], "cc": 79, "send": [0, 64]}
+    ] },
+    { "name": "DCO MIX SUBGROUP", "params": [
+      {"name": "LFO Amt", "cc": 15},
+      {"name": "ENV Polarity", "options": ["Inverted", "Normal"], "cc": 84, "send": [0, 64]},
+      {"name": "DCOs Mix", "cc": 16},
+      {"name": "ENV Amt", "cc": 14}
+    ] },
+    { "name": "VCA SUBGROUP", "params": [
+      {"name": "Mode", "options": ["Gate", "Envelope"], "cc": 78, "send": [0, 64]},
+      {"name": "level", "cc": 23}
+    ] },
+    { "name": "VCF SUBGROUP", "params": [
+      {"name": "HP filter", "cc": 17},
+      {"name": "LFO Amt", "cc": 21},
+      {"name": "ENV Polarity", "options": ["Inverted", "Normal"], "cc": 77, "send": [0, 64]},
+      {"name": "Cutoff", "cc": 19},
+      {"name": "Reso", "cc": 18},
+      {"name": "Pitch Flw", "cc": 22},
+      {"name": "ENV Amt", "cc": 20}
+    ] },
+    { "name": "ENV SUBGROUP", "params": [
+      {"name": "Attack", "cc": 26},
+      {"name": "Decay", "cc": 27},
+      {"name": "Sustain", "cc": 28},
+      {"name": "Release", "cc": 29}
+    ] },
+    { "name": "LFO SUBGROUP", "params": [
+      {"name": "Delay", "cc": 25},
+      {"name": "Rate", "cc": 24},
+      {"name": "Waveform", "options": ["Triangle", "Square", "Random", "Fast random"], "cc": 83, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "FX SUBGROUP", "params": [
+      {"name": "Chorus", "options": ["Off", "On"], "cc": 85, "send": [0, 64]}
+    ] }
+  ]
+}

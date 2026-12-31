@@ -1,0 +1,58 @@
+{
+  "name": "SLIM XTC",
+  "from": "Ctrlr panel \"SLIM'XTC\" by Carl Licroy",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "OSC1 SUB GROUP", "params": [
+      {"name": "Range", "options": ["16", "8", "4", "2"], "cc": 74, "send": [16, 32, 48, 64]}
+    ] },
+    { "name": "OSC2 SUB GROUP", "params": [
+      {"name": "Range", "options": ["16", "8", "4", "2"], "cc": 75, "send": [16, 32, 48, 64]},
+      {"name": "Sync 2>1", "options": ["OFF", "ON"], "cc": 77, "send": [0, 64]}
+    ] },
+    { "name": "VCA SUB GROUP", "params": [
+      {"name": "EGR rel", "options": ["OFF", "ON"], "cc": 88, "send": [0, 64]},
+      {"name": "EGR gate", "options": ["LEG ON", "LEG OFF", "RESET"], "cc": 112, "send": [0, 43, 86]},
+      {"name": "Kbd trig", "options": ["OFF", "ON", "AUTO"], "cc": 93, "send": [0, 43, 86]},
+      {"name": "Kbd prio", "options": ["GLOB", "LOW", "HIGH", "LAST"], "cc": 111, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "GLIDE SUB GROUP", "params": [
+      {"name": "Glide", "options": ["OFF", "ON"], "cc": 65, "send": [0, 64]},
+      {"name": "Legato", "options": ["OFF", "ON"], "cc": 94, "send": [0, 64]}
+    ] },
+    { "name": "CTRL SUB GROUP", "params": [
+      {"name": "Pbend", "options": ["0", "+2", "+3", "+4", "+5", "+7", "+12"], "cc": 107, "send": [0, 16, 32, 48, 64, 80, 96]},
+      {"name": "PBEND downlist", "options": ["0", "-2", "-3", "-4", "-5", "-7", "-12"], "cc": 108, "send": [0, 16, 32, 48, 64, 80, 96]}
+    ] },
+    { "name": "VCF SUB GROUP", "params": [
+      {"name": "Poles", "min": 1, "max": 4, "cc": 109, "send": [0, 32, 64, 96]},
+      {"name": "Sens", "min": -8, "max": 8, "cc": 110, "send": [0, 12, 19, 26, 33, 40, 47, 54, 61, 68, 75, 82, 89, 96, 103, 110, 117]}
+    ] },
+    { "name": "LFO SUB GROUP", "params": [
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 102, "send": [0, 64]},
+      {"name": "Clock", "options": ["1/32 T", "1/32", "1/16 T", "1/16", "1/8 T", "1/16 dot", "1/8", "1/4 T", "1/8 dot", "1/4", "1/2 T", "1/4 dot", "1/2", "WH T", "1/2 dot", "WH", "WH+1/4", "WH+1/2", "WH+1/2DT", "2 WH", "3 WH", "4 WH"], "cc": 103, "send": [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126]}
+    ] },
+    { "name": "MATRIX SUB GROUP", "params": [
+      {"name": "Source", "options": ["LFO TRIANGLE", "LFO SQUARE", "LFO SAW", "LFO RAMP", "SOURCE 5", "SOURCE 6"], "cc": 68, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Source 5", "options": ["FILT ENV", "S&H"], "cc": 104, "send": [0, 64]},
+      {"name": "Source 6", "options": ["OSC2", "NOISE"], "cc": 105, "send": [0, 64]},
+      {"name": "Destination", "options": ["OSC1+2 PITCH", "FILTER CUTOFF", "OSC1+2 WAVEFORM", "OSC2 PITCH"], "cc": 69, "send": [0, 16, 32, 48]},
+      {"name": "Destination 2", "options": ["OFF", "OSC1+2 PITCH", "FILTER CUTOFF", "OSC1+2 WAVEFORM", "OSC2 PITCH"], "cc": 106, "send": [0, 25, 50, 75, 100]}
+    ] },
+    { "name": "ARP SUB GROUP", "params": [
+      {"name": "Sync", "options": ["INTERNAL", "MIDI", "GLOBAL"], "cc": 114, "send": [0, 43, 86]},
+      {"name": "Clock", "options": ["1/32 T", "1/32", "1/16 T", "1/16", "1/8 T", "1/16 dot", "1/8", "1/4 T", "1/8 dot", "1/4", "1/2 T", "1/4 dot", "1/2", "WH T", "1/2 dot", "WH", "WH+1/4", "WH+1/2", "WH+1/2DT", "2 WH", "3 WH", "4 WH", "GLOBAL"], "cc": 115, "send": [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 127]},
+      {"name": "Mode", "options": ["LOOP", "BACK/FORTH", "ONCE"], "cc": 118, "send": [0, 43, 86]},
+      {"name": "Range", "min": -3, "max": 3, "cc": 116, "send": [0, 19, 38, 57, 71, 90, 109]},
+      {"name": "Gate len", "options": ["50%", "100%", ">100%", "GLOBAL"], "cc": 95, "send": [0, 32, 64, 96]},
+      {"name": "Pattern", "options": ["UP", "DOWN", "ORDER"], "cc": 117, "send": [0, 43, 86]},
+      {"name": "Run", "options": ["Off", "On"], "cc": 90, "send": [0, 64]},
+      {"name": "Latch", "options": ["Off", "On"], "cc": 91, "send": [0, 64]}
+    ] },
+    { "name": "GLOBAL SUB GROUP", "params": [
+      {"name": "Vol sens", "max": 15, "cc": 92, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "Tun scale", "options": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "GL"], "cc": 113}
+    ] }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "name": "Novation Circuit",
+  "from": "Ctrlr panel \"Novation Circuit\" by Bruno d'Arcangeli",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Sawtooth", "Saw 9:1 PW", "Saw 8:2 PW", "Saw 7:3 PW", "Saw 6:4 PW", "Saw 5:5 PW", "Saw 4:6 PW", "Saw 3:7 PW", "Saw 2:8 PW", "Saw 1:9 PW", "Pulse Width", "Square", "Sine Table", "Analogue Pulse", "Analogue Sync", "Triangle-Saw blend", "Digital Nasty 1", "Digital Nasty 2", "Digital Saw-Square", "Digital Vocal 1", "Digital Vocal 2", "Digital Vocal 3", "Digital Vocal 4", "Digital Vocal 5", "Digital Vocal 6", "Random Collection 1", "Random Collection 2", "Random Collection 3"], "midi": "B1 13 xx"},
+      {"name": "Pitchbend", "min": -12, "max": 12, "cc": 28, "add": 64},
+      {"name": "Density", "cc": 24},
+      {"name": "Semitones", "min": -64, "max": 63, "midi": "B4 1A xx", "add": 64},
+      {"name": "Wave Interpolate", "cc": 20},
+      {"name": "Pulse Width Index", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Virtual Sync Depth", "cc": 22},
+      {"name": "Density Detune", "cc": 25},
+      {"name": "Cents", "min": -64, "max": 63, "midi": "B4 1B xx", "add": 64}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Sawtooth", "Saw 9:1 PW", "Saw 8:2 PW", "Saw 7:3 PW", "Saw 6:4 PW", "Saw 5:5 PW", "Saw 4:6 PW", "Saw 3:7 PW", "Saw 2:8 PW", "Saw 1:9 PW", "Pulse Width", "Square", "Sine Table", "Analogue Pulse", "Analogue Sync", "Triangle-Saw blend", "Digital Nasty 1", "Digital Nasty 2", "Digital Saw-Square", "Digital Vocal 1", "Digital Vocal 2", "Digital Vocal 3", "Digital Vocal 4", "Digital Vocal 5", "Digital Vocal 6", "Random Collection 1", "Random Collection 2", "Random Collection 3"], "midi": "B1 1D xx"},
+      {"name": "Pitchbend", "min": -12, "max": 12, "cc": 40, "add": 64},
+      {"name": "Density", "cc": 35},
+      {"name": "Semitones", "min": -64, "max": 63, "midi": "B4 25 xx", "add": 64},
+      {"name": "Wave Interpolate", "cc": 30},
+      {"name": "Pulse Width Index", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Virtual Sync Depth", "cc": 33},
+      {"name": "Density Detune", "cc": 36},
+      {"name": "Cents", "min": -64, "max": 63, "midi": "B4 27 xx", "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Osc 1 level", "cc": 51},
+      {"name": "Osc 2 level", "cc": 52},
+      {"name": "Ring Mod level", "cc": 54},
+      {"name": "Noise level", "cc": 56},
+      {"name": "post FX level", "min": -12, "max": 18, "cc": 59, "add": 64},
+      {"name": "pre FX level", "min": -12, "max": 18, "cc": 58, "add": 64}
+    ] },
+    { "name": "Filters", "params": [
+      {"name": "Drive Type", "options": ["Diode", "Valve", "Clipper", "Cross-Over", "Rectifier", "Bit Reducer", "Rate Reducer"], "cc": 65},
+      {"name": "Type", "options": ["Low pass 12dB", "Low pass 24dB", "Band pass 6/\\6dB", "Band pass 12/\\12dB", "High pass 12dB", "High pass 24dB"], "cc": 68},
+      {"name": "Drive", "cc": 63},
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Env 2 to Frequency", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Q normalize", "cc": 78},
+      {"name": "Tracking", "cc": 69}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Portamento Rate", "cc": 5},
+      {"name": "Pre Glide", "min": -12, "max": 12, "cc": 9, "add": 64},
+      {"name": "Polyphony Mode", "options": ["Mono", "Mono AG", "Poly"], "cc": 3}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Sawtooth", "Square", "Random S/H", "Time S/H", "Piano Envelope", "Sequence 1", "Sequence 2", "Sequence 3", "Sequence 4", "Sequence 5", "Sequence 6", "Sequence 7", "Alternative 1", "Alternative 2", "Alternative 3", "Alternative 4", "Alternative 5", "Alternative 6", "Alternative 7", "Alternative 8", "Chromatic", "Chromatic 16", "Major", "Major 7", "Minor 7", "Min Arp 1", "Min Arp 2", "Diminished", "Dec Minor", "Minor 3rd", "Pedal", "4ths", "4ths x12", "1625 maj", "1625 Min", "2511"], "nrpn": 70, "bytes": 1},
+      {"name": "Delay Sync", "max": 35, "nrpn": 75, "bytes": 1},
+      {"name": "Rate Sync", "max": 35, "nrpn": 77, "bytes": 1},
+      {"name": "Phase Offset", "max": 119, "nrpn": 71, "bytes": 1},
+      {"name": "Slew Rate", "nrpn": 72, "bytes": 1},
+      {"name": "Delay", "nrpn": 74, "bytes": 1},
+      {"name": "Rate", "nrpn": 76, "bytes": 1},
+      {"name": "Fade Mode", "options": ["Fade In", "Fade Out", "Gate In", "Gate Out"], "nrpn": 123, "bytes": 1}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Sawtooth", "Square", "Random S/H", "Time S/H", "Piano Envelope", "Sequence 1", "Sequence 2", "Sequence 3", "Sequence 4", "Sequence 5", "Sequence 6", "Sequence 7", "Alternative 1", "Alternative 2", "Alternative 3", "Alternative 4", "Alternative 5", "Alternative 6", "Alternative 7", "Alternative 8", "Chromatic", "Chromatic 16", "Major", "Major 7", "Minor 7", "Min Arp 1", "Min Arp 2", "Diminished", "Dec Minor", "Minor 3rd", "Pedal", "4ths", "4ths x12", "1625 maj", "1625 Min", "2511"], "nrpn": 79, "bytes": 1},
+      {"name": "Fade Mode", "options": ["Fade In", "Fade Out", "Gate In", "Gate Out"], "nrpn": 123, "bytes": 1, "add": 4},
+      {"name": "Phase Offset", "max": 119, "nrpn": 80, "bytes": 1},
+      {"name": "Slew Rate", "nrpn": 81, "bytes": 1},
+      {"name": "Delay", "nrpn": 83, "bytes": 1},
+      {"name": "Delay Sync", "max": 35, "nrpn": 84, "bytes": 1},
+      {"name": "Rate", "nrpn": 85, "bytes": 1},
+      {"name": "Rate Sync", "max": 35, "nrpn": 86, "bytes": 1}
+    ] },
+    { "name": "Disto", "params": [
+      {"name": "Level", "cc": 91},
+      {"name": "Compensation", "cc": 127},
+      {"name": "Type", "options": ["Diode", "Valve", "Clipper", "Cross-over", "Rectifier", "Bit reducer", "Rate reducer"], "nrpn": 128, "bytes": 1}
+    ] },
+    { "name": "Chorus / Flanger", "params": [
+      {"name": "Type", "options": ["Phaser", "Chorus"], "nrpn": 152, "bytes": 1},
+      {"name": "Level", "cc": 93},
+      {"name": "Rate Sync", "options": ["32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th", "4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 Beats", "4 Beats", "5 + 1/3", "6 Beats", "8 Beats", "10 + 2/3", "12 Beats", "13 + 1/3", "16 Beats", "18 Beats", "18 + 2/3", "20 Beats", "21 + 1/3", "24 Beats", "28 Beats", "30 Beats", "32 Beats", "36 Beats", "42 Beats", "48 Beats", "64 Beats"], "nrpn": 154, "bytes": 1},
+      {"name": "Rate", "nrpn": 153, "bytes": 1},
+      {"name": "Feedback", "min": -63, "max": 63, "nrpn": 155, "bytes": 1, "add": 64},
+      {"name": "Mod Depth", "min": -63, "max": 63, "midi": "B1 63 01 B1 62 1C B1 06 xx", "add": 64},
+      {"name": "Delay", "min": -63, "max": 63, "midi": "B1 63 01 B1 62 1D B1 06 xx", "add": 64}
+    ] },
+    { "name": "EQ", "params": [
+      {"name": "Synth EQ Low Freq", "nrpn": 104, "bytes": 1},
+      {"name": "Synth EQ Lowlevel", "min": -63, "max": 63, "nrpn": 105, "bytes": 1, "add": 64},
+      {"name": "Synth Filters Med Freq", "nrpn": 106, "bytes": 1},
+      {"name": "Synth EQ Medlevel", "min": -63, "max": 63, "nrpn": 107, "bytes": 1, "add": 64},
+      {"name": "Synth Filters High Freq", "nrpn": 108, "bytes": 1},
+      {"name": "Synth EQ Highlevel", "min": -63, "max": 63, "nrpn": 109, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Env Amp", "params": [
+      {"name": "Velocity", "min": -64, "max": 63, "cc": 108, "add": 64},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Env Filter", "params": [
+      {"name": "Velocity", "min": -64, "max": 63, "nrpn": 0, "bytes": 1, "add": 64},
+      {"name": "Attack", "cc": 1},
+      {"name": "Decay", "cc": 2},
+      {"name": "Release", "cc": 4}
+    ] },
+    { "name": "Env 3", "params": [
+      {"name": "Delay", "max": 63, "nrpn": 14, "bytes": 1, "add": 64},
+      {"name": "Attack", "cc": 15},
+      {"name": "Decay", "cc": 16},
+      {"name": "Sustain", "cc": 17},
+      {"name": "Release", "cc": 18}
+    ] },
+    { "name": "Mod Matrix 1", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 211, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 212, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 214, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 215, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 5", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 231, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 232, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 234, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 235, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 9", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 251, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 252, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 254, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 255, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 2", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 216, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 217, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 219, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 220, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 6", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 236, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 237, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 239, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 240, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 10", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 256, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 257, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 259, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 260, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 3", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 221, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 222, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 224, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 225, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 7", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 241, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 242, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 244, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 245, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 4", "params": [
+      {"name": "Matrix 4 src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 226, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 227, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 229, "bytes": 1, "add": 64},
+      {"name": "Matrix 4 dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 230, "bytes": 1},
+      {"name": "Matrix 4 src 1-1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "cc": 127},
+      {"name": "Matrix 4 dest-1", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "cc": 127}
+    ] },
+    { "name": "Mod Matrix 8", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 246, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 247, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 249, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 250, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 11", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 261, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 262, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 264, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 265, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 15", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 281, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 282, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 284, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 285, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 19", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 301, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 302, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 304, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 305, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 12", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 266, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 267, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 269, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 270, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 16", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 286, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 287, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 289, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 290, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 20", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 306, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 307, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 309, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 310, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 13", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 271, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 272, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 274, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 275, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 17", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 291, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 292, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 294, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 295, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 14", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 276, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 277, "bytes": 1},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 280, "bytes": 1}
+    ] },
+    { "name": "Mod Matrix 18", "params": [
+      {"name": "Src 1", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 296, "bytes": 1},
+      {"name": "Src 2", "options": ["direct", "mod wheel", "after touch", "expression", "velocity", "keyboard", "LFO 1 +", "LFO 1 +/-", "LFO 2 +", "LFO 2 +/-", "env amp", "env filter", "env 3"], "nrpn": 297, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 299, "bytes": 1, "add": 64},
+      {"name": "Dest", "options": ["osc 1/2 pitch", "osc 1 pitch", "osc 2 pitch", "osc 1 v-sync", "osc 2 v-sync", "osc 1 pulseW", "osc 2 pulseW", "osc 1 level", "osc 2 level", "noise level", "ring mod 1*2 level", "drive amount", "frequency", "resonance", "LFO 1 rate", "LFO 2 rate", "amp env decay", "mod env decay"], "nrpn": 300, "bytes": 1}
+    ] },
+    { "name": "MacroKnobsPositions", "params": [
+      {"name": "Knob 1 position", "cc": 80},
+      {"name": "Knob 3 position", "cc": 82},
+      {"name": "Knob 5 position", "cc": 84},
+      {"name": "Knob 7 position", "cc": 86},
+      {"name": "Knob 2 position", "cc": 81},
+      {"name": "Knob 4 position", "cc": 83},
+      {"name": "Knob 6 position", "cc": 85},
+      {"name": "Knob 8 position", "cc": 87}
+    ] },
+    { "name": "Macro Knob 1-4 A", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 384, "bytes": 1},
+      {"name": "Start Position", "nrpn": 385, "bytes": 1},
+      {"name": "End Position", "nrpn": 386, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 387, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 B", "params": [
+      {"name": "Knob 1 B Dest", "nrpn": 388, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 389, "bytes": 1},
+      {"name": "End Position", "nrpn": 390, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 391, "bytes": 1, "add": 64},
+      {"name": "Knob 1 A Dest-1", "cc": 127, "max": 70}
+    ] },
+    { "name": "Macro Knob 1-4 C", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 392, "bytes": 1},
+      {"name": "Start Position", "nrpn": 393, "bytes": 1},
+      {"name": "End Position", "nrpn": 394, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 395, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 D", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 396, "bytes": 1},
+      {"name": "Start Position", "nrpn": 397, "bytes": 1},
+      {"name": "End Position", "nrpn": 398, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 399, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 A 2", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 416, "bytes": 1},
+      {"name": "Start Position", "nrpn": 417, "bytes": 1},
+      {"name": "End Position", "nrpn": 418, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 419, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 B 2", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 420, "bytes": 1},
+      {"name": "Start Position", "nrpn": 421, "bytes": 1},
+      {"name": "End Position", "nrpn": 422, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 423, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 C 2", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 424, "bytes": 1},
+      {"name": "Start Position", "nrpn": 425, "bytes": 1},
+      {"name": "End Position", "nrpn": 426, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 427, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 D 2", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 428, "bytes": 1},
+      {"name": "Start Position", "nrpn": 429, "bytes": 1},
+      {"name": "End Position", "nrpn": 430, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 431, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 A 3", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 400, "bytes": 1},
+      {"name": "Start Position", "nrpn": 401, "bytes": 1},
+      {"name": "End Position", "nrpn": 402, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 403, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 B 3", "params": [
+      {"name": "Dest", "options": ["off", "Voice Portamento Rate", "Mixer Post FX Level", "Osc1 Wave Interpolate", "Osc1 Pulse Withdraw Index", "Osc1 VSync Depth", "Osc1 Density", "Osc1 Density Detune", "Osc1 Semitones", "Osc1 Cents", "Osc2 Wave Interpolate", "Osc2 Pulse Withdraw Index", "Osc2 VSync Depth", "Osc2 Density", "Osc2 Density Detune", "Osc2 Semitones", "Osc2 Cents", "Mixer Osc1 Level", "Mixer Osc2 Level", "Mixer Ring Modulation Level 1*2", "Mixer Noise Level", "Filter Frequency", "Filter Resonance", "Filter Drive", "Filter Tracking", "Filter Envelope2 to Frequency", "Amp Attack", "Amp Decay", "Amp Sustain", "Amp Release", "Filter Attack", "Filter Decay", "Filter Sustain", "Filter Release", "Env3 Delay", "Env3 Attack", "Env3 Decay", "Env3 Sustain", "Env3 Release", "LFO1 Rate", "LFO1 Rate Sync", "LFO1 Slew Rate", "LFO2 Rate", "LFO2 Rate Sync", "LFO2 Slew Rate", "Distortion Level", "Chorus Level", "Chorus Rate", "Chorus Feedback", "Chorus Mod Depth", "Chorus Delay", "ModMatrix1 Depth", "ModMatrix2 Depth", "ModMatrix3 Depth", "ModMatrix4 Depth", "ModMatrix5 Depth", "ModMatrix6 Depth", "ModMatrix7 Depth", "ModMatrix8 Depth", "ModMatrix9 Depth", "ModMatrix10 Depth", "ModMatrix11 Depth", "ModMatrix12 Depth", "ModMatrix13 Depth", "ModMatrix14 Depth", "ModMatrix15 Depth", "ModMatrix16 Depth", "ModMatrix17 Depth", "ModMatrix18 Depth", "ModMatrix19 Depth", "ModMatrix20 Depth"], "nrpn": 404, "bytes": 1},
+      {"name": "Start Position", "nrpn": 405, "bytes": 1},
+      {"name": "End Position", "nrpn": 406, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 407, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 C 3", "params": [
+      {"name": "Dest", "nrpn": 408, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 409, "bytes": 1},
+      {"name": "End Position", "nrpn": 410, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 411, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 D 3", "params": [
+      {"name": "Dest", "nrpn": 412, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 413, "bytes": 1},
+      {"name": "End Position", "nrpn": 414, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 415, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 A 4", "params": [
+      {"name": "Dest", "nrpn": 432, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 433, "bytes": 1},
+      {"name": "End Position", "nrpn": 434, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 435, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 B 4", "params": [
+      {"name": "Dest", "nrpn": 436, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 437, "bytes": 1},
+      {"name": "End Position", "nrpn": 438, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 439, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 C 4", "params": [
+      {"name": "Dest", "nrpn": 440, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 441, "bytes": 1},
+      {"name": "End Position", "nrpn": 442, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 443, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 1-4 D 4", "params": [
+      {"name": "Dest", "nrpn": 444, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 445, "bytes": 1},
+      {"name": "End Position", "nrpn": 446, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 447, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 A", "params": [
+      {"name": "Dest", "nrpn": 448, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 449, "bytes": 1},
+      {"name": "End Position", "nrpn": 450, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 451, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 B", "params": [
+      {"name": "Dest", "nrpn": 452, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 453, "bytes": 1},
+      {"name": "End Position", "nrpn": 454, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 455, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 C", "params": [
+      {"name": "Dest", "nrpn": 456, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 457, "bytes": 1},
+      {"name": "End Position", "nrpn": 458, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 459, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 D", "params": [
+      {"name": "Dest", "nrpn": 460, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 461, "bytes": 1},
+      {"name": "End Position", "nrpn": 462, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 463, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 A 2", "params": [
+      {"name": "Dest", "nrpn": 480, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 481, "bytes": 1},
+      {"name": "End Position", "nrpn": 482, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 483, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 B 2", "params": [
+      {"name": "Dest", "nrpn": 484, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 485, "bytes": 1},
+      {"name": "End Position", "nrpn": 486, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 487, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 C 2", "params": [
+      {"name": "Dest", "nrpn": 488, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 489, "bytes": 1},
+      {"name": "End Position", "nrpn": 490, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 491, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 D 2", "params": [
+      {"name": "Dest", "nrpn": 492, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 493, "bytes": 1},
+      {"name": "End Position", "nrpn": 494, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 495, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 A 3", "params": [
+      {"name": "Dest", "nrpn": 464, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 465, "bytes": 1},
+      {"name": "End Position", "nrpn": 466, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 467, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 B 3", "params": [
+      {"name": "Dest", "nrpn": 468, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 469, "bytes": 1},
+      {"name": "End Position", "nrpn": 470, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 471, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 C 3", "params": [
+      {"name": "Dest", "nrpn": 472, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 473, "bytes": 1},
+      {"name": "End Position", "nrpn": 474, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 475, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 D 3", "params": [
+      {"name": "Dest", "nrpn": 476, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 477, "bytes": 1},
+      {"name": "End Position", "nrpn": 478, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 479, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 A 4", "params": [
+      {"name": "Dest", "nrpn": 496, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 497, "bytes": 1},
+      {"name": "End Position", "nrpn": 498, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 499, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 B 4", "params": [
+      {"name": "Dest", "nrpn": 500, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 501, "bytes": 1},
+      {"name": "End Position", "nrpn": 502, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 503, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 C 4", "params": [
+      {"name": "Dest", "nrpn": 504, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 505, "bytes": 1},
+      {"name": "End Position", "nrpn": 506, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 507, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Macro Knob 5-8 D 4", "params": [
+      {"name": "Dest", "nrpn": 508, "bytes": 1, "max": 70},
+      {"name": "Start Position", "nrpn": 509, "bytes": 1},
+      {"name": "End Position", "nrpn": 510, "bytes": 1},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 511, "bytes": 1, "add": 64}
+    ] }
+  ]
+}

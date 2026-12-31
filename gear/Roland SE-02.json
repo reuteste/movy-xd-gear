@@ -1,0 +1,83 @@
+{
+  "name": "Roland SE-02",
+  "from": "Ctrlr panel \"Roland SE-02\" by Marian Koniszko",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Control", "params": [
+      {"name": "GLIDE", "cc": 5},
+      {"name": "TYPE", "options": ["OFF", "EXP", "LIN"], "cc": 9, "send": [0, 64, 127]},
+      {"name": "WHL MIX", "cc": 13},
+      {"name": "Mod Wheel", "cc": 1}
+    ] },
+    { "name": "Osc", "params": [
+      {"name": "RANGE 1", "options": ["LO", "32´", "16´", "8´", "4´", "2´"], "cc": 22, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "WAVEFORM 1", "options": ["TRI", "NAR. TRI", "SAW", "SQUARE1", "PULSE1", "PULSE2"], "cc": 24, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "SYNC", "options": ["OFF", "ON"], "cc": 21, "send": [0, 127]},
+      {"name": "RANGE 2", "options": ["LO", "32´", "16´", "8´", "4´", "2´"], "cc": 19, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "FINE 1", "cc": 27},
+      {"name": "WAVEFORM 2", "options": ["TRI", "NAR. TRI", "SAW", "SQUARE1", "PULSE1", "PULSE2"], "cc": 20, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "ENV 1", "cc": 29},
+      {"name": "RANGE 3", "options": ["LO", "32´", "16´", "8´", "4´", "2´"], "cc": 25, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "FINE 2", "cc": 28},
+      {"name": "WAVEFORM 3", "options": ["TRI", "NAR. TRI", "SAW", "SQUARE1", "PULSE1", "PULSE2"], "cc": 26, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "KYBD", "options": ["OFF", "ON"], "cc": 30, "send": [0, 127]},
+      {"name": "XMOD", "options": ["A", "B", "C"], "cc": 31, "send": [0, 64, 127]}
+    ] },
+    { "name": "X-Mod", "params": [
+      {"name": "O2-FILTER", "cc": 16},
+      {"name": "O3-O2", "cc": 17},
+      {"name": "O3-PW 1,2", "cc": 18}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "OSC 1", "cc": 48},
+      {"name": "FEEDBACK", "cc": 51},
+      {"name": "OSC 2", "cc": 49},
+      {"name": "NOISE", "cc": 41},
+      {"name": "OSC 3", "cc": 50}
+    ] },
+    { "name": "Filter + EG", "params": [
+      {"name": "CUTOFF", "cc": 74},
+      {"name": "EMPHASIS", "cc": 71},
+      {"name": "1/3", "options": ["OFF", "ON"], "cc": 57, "send": [0, 127]},
+      {"name": "2/3", "options": ["OFF", "ON"], "cc": 58, "send": [0, 127]},
+      {"name": "CONTOUR", "cc": 59},
+      {"name": "MTRIG", "options": ["OFF", "ON"], "cc": 60, "send": [0, 127]},
+      {"name": "NORM", "options": ["INVERT", "NORM"], "cc": 61, "send": [0, 127]},
+      {"name": "ATTACK 1", "cc": 47},
+      {"name": "DECAY 1", "cc": 52},
+      {"name": "SUSTAIN 1", "cc": 53},
+      {"name": "ATTACK 2", "cc": 73},
+      {"name": "DECAY 2", "cc": 75},
+      {"name": "SUSTAIN 2", "cc": 56},
+      {"name": "REL", "options": ["OFF", "1,2", "2"], "cc": 62, "send": [0, 64, 127]},
+      {"name": "GATE", "options": ["GATE", "LFO"], "cc": 63, "send": [0, 127]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "RATE", "cc": 102},
+      {"name": "WAVE", "options": ["SAMPLE&HOLD", "SINE", "TRI", "SAW", "REV.SAW", "SQR1", "SQR2", "SQR3", "RANDOM"], "cc": 104, "send": [0, 16, 32, 48, 64, 79, 95, 111, 127]},
+      {"name": "OSC", "cc": 103},
+      {"name": "FILTER", "cc": 105},
+      {"name": "OSC SEL", "options": ["OFF", "H", "F"], "cc": 106, "send": [0, 64, 127]},
+      {"name": "FIL", "options": ["OFF", "H", "F"], "cc": 107, "send": [0, 64, 127]},
+      {"name": "MODE", "options": ["FREE", "KEY", "1x"], "cc": 108, "send": [0, 64, 127]},
+      {"name": "SYNC", "options": ["0", "L", "D", "L&D"], "cc": 109, "send": [0, 42, 55, 127]}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "TIME", "cc": 82},
+      {"name": "REGEN", "cc": 83},
+      {"name": "AMOUNT", "cc": 91}
+    ] },
+    { "name": "Common", "params": [
+      {"name": "MW AMOUNT", "cc": 80},
+      {"name": "VOLUME", "cc": 115},
+      {"name": "DEPTH", "cc": 81},
+      {"name": "RANGE", "cc": 87},
+      {"name": "TRANSPOSE", "cc": 113},
+      {"name": "SHIFT", "cc": 112},
+      {"name": "LFO SENS", "cc": 84},
+      {"name": "FILTER SENS", "cc": 85},
+      {"name": "TRNS SW", "options": ["OFF", "ON"], "cc": 114, "send": [0, 127]}
+    ] }
+  ]
+}

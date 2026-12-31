@@ -1,0 +1,35 @@
+{
+  "name": "Roland GP-8",
+  "from": "Ctrlr panel \"GP-8 Patch Editor\" by Olivier Sessink",
+  "channel": 1,
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Control 1", "options": ["Up", "Down"], "syx": "F0 41 yy 13 12 00 05 LS z5 F7", "send": [0, 100]},
+      {"name": "Control 2", "options": ["Turbo off", "Turbo on"], "syx": "F0 41 yy 13 12 00 0A LS z5 F7", "send": [0, 100]},
+      {"name": "Sensivity", "max": 100, "syx": "F0 41 yy 13 12 00 02 LS z5 F7"},
+      {"name": "Cutoff frequency", "max": 100, "syx": "F0 41 yy 13 12 00 03 LS z5 F7"},
+      {"name": "Q factor", "max": 100, "syx": "F0 41 yy 13 12 00 04 LS z5 F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 41 yy 13 12 00 06 LS z5 F7"},
+      {"name": "Sustain", "max": 100, "syx": "F0 41 yy 13 12 00 07 LS z5 F7"},
+      {"name": "Tone 1", "max": 100, "syx": "F0 41 yy 13 12 00 08 LS z5 F7"},
+      {"name": "Drive", "max": 100, "syx": "F0 41 yy 13 12 00 09 LS z5 F7"},
+      {"name": "Tone 2", "max": 100, "syx": "F0 41 yy 13 12 00 0B LS z5 F7"},
+      {"name": "Dist", "max": 100, "syx": "F0 41 yy 13 12 00 0C LS z5 F7"},
+      {"name": "Rate 1", "max": 100, "syx": "F0 41 yy 13 12 00 0D LS z5 F7"},
+      {"name": "Depth 1", "max": 100, "syx": "F0 41 yy 13 12 00 0E LS z5 F7"},
+      {"name": "Resonance", "max": 100, "syx": "F0 41 yy 13 12 00 0F LS z5 F7"},
+      {"name": "High", "min": -50, "max": 50, "syx": "F0 41 yy 13 12 00 10 LS z5 F7", "add": 50},
+      {"name": "Mid", "min": -50, "max": 50, "syx": "F0 41 yy 13 12 00 11 LS z5 F7", "add": 50},
+      {"name": "Low", "min": -50, "max": 50, "syx": "F0 41 yy 13 12 00 12 LS z5 F7", "add": 50},
+      {"name": "Out level", "max": 100, "syx": "F0 41 yy 13 12 00 13 LS z5 F7"},
+      {"name": "Effect level 1", "max": 100, "syx": "F0 41 yy 13 12 00 14 LS z5 F7"},
+      {"name": "Feedback 1", "max": 100, "syx": "F0 41 yy 13 12 00 17 LS z5 F7"},
+      {"name": "Rate 2", "max": 100, "syx": "F0 41 yy 13 12 00 18 LS z5 F7"},
+      {"name": "Depth 2", "max": 100, "syx": "F0 41 yy 13 12 00 19 LS z5 F7"},
+      {"name": "Effect level 2", "max": 100, "syx": "F0 41 yy 13 12 00 1A LS z5 F7"},
+      {"name": "Pre delay", "max": 100, "syx": "F0 41 yy 13 12 00 1B LS z5 F7"},
+      {"name": "Feedback 2", "max": 100, "syx": "F0 41 yy 13 12 00 1C LS z5 F7"},
+      {"name": "Master volume level", "max": 100, "syx": "F0 41 yy 13 12 00 1D LS z5 F7"}
+    ] }
+  ]
+}

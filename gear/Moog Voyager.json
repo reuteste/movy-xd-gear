@@ -1,0 +1,83 @@
+{
+  "name": "Moog Voyager",
+  "from": "Ctrlr panel \"Mouge Voyeur\" by Roman Kubiak",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "LFO", "params": [
+      {"name": "Rate", "max": 16383, "cc": [3, 35]},
+      {"name": "Sync", "options": ["OFF", "MIDI", "KB", "Env Gate"], "cc": 67, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "MW", "params": [
+      {"name": "Source", "options": ["Tri", "Square", "Osc 3", "S&H", "ON/Mod2", "Noise/PGM"], "cc": 68, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Destination", "options": ["Pitch", "Osc 2", "Osc3", "Filt", "Wave", "LFO Rate/PGM"], "cc": 69, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Shaping", "options": ["Filt", "Velocity", "Aftertouch", "ON/PGM"], "cc": 70, "send": [0, 32, 64, 96]},
+      {"name": "Amount", "max": 16383, "cc": [6, 38]}
+    ] },
+    { "name": "Pedal", "params": [
+      {"name": "Source", "options": ["Tri", "Square", "Osc 3", "S&H", "ON/Mod2", "Noise/PGM"], "cc": 71, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Destination", "options": ["Tri", "Square", "Osc 3", "S&H", "ON/Mod2", "Noise/PGM"], "cc": 72, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Shaping", "options": ["Filt", "Velocity", "Aftertouch", "ON/PGM"], "cc": 73, "send": [0, 32, 64, 96]},
+      {"name": "Amount", "max": 16383, "cc": [8, 40]}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Octave", "options": ["32", "16", "8", "4", "2", "1"], "cc": 74, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Wave", "max": 16383, "cc": [9, 41]}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Freq", "max": 16383, "cc": [10, 42]},
+      {"name": "Octave", "options": ["32", "16", "8", "4", "2", "1"], "cc": 75, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Wave", "max": 16383, "cc": [11, 43]}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Freq", "max": 16383, "cc": [12, 44]},
+      {"name": "Octave", "options": ["32", "16", "8", "4", "2", "1"], "cc": 76, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Wave", "max": 16383, "cc": [13, 45]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "ext Toggle", "options": ["OFF", "ON"], "cc": 81, "send": [0, 127]},
+      {"name": "External", "max": 16383, "cc": [14, 46]},
+      {"name": "Oscillator 1", "max": 16383, "cc": [15, 47]},
+      {"name": "osc 1 Toggle", "options": ["OFF", "ON"], "cc": 82, "send": [0, 127]},
+      {"name": "Oscillator 2", "max": 16383, "cc": [16, 48]},
+      {"name": "osc 2 Toggle", "options": ["OFF", "ON"], "cc": 83, "send": [0, 127]},
+      {"name": "Oscillator 3", "max": 16383, "cc": [17, 49]},
+      {"name": "osc 3 Toggle", "options": ["OFF", "ON"], "cc": 84, "send": [0, 127]},
+      {"name": "Noise", "max": 16383, "cc": [18, 50]},
+      {"name": "noise Toggle", "options": ["OFF", "ON"], "cc": 85, "send": [0, 127]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 16383, "cc": [19, 51]},
+      {"name": "Spacing", "max": 16383, "cc": [20, 52]},
+      {"name": "Resonance", "max": 16383, "cc": [21, 53]},
+      {"name": "KB Amount", "max": 16383, "cc": [22, 54]},
+      {"name": "Mode", "options": ["LP/LP", "HP/LP"], "cc": 86, "send": [0, 127]}
+    ] },
+    { "name": "Filter Envelope", "params": [
+      {"name": "Attack", "max": 16383, "cc": [23, 55]},
+      {"name": "Decay", "max": 16383, "cc": [24, 56]},
+      {"name": "Sustain", "max": 16383, "cc": [25, 57]},
+      {"name": "Release", "max": 16383, "cc": [26, 58]},
+      {"name": "Amount", "max": 16383, "cc": [27, 59]}
+    ] },
+    { "name": "Volume", "params": [
+      {"name": "Attack", "max": 16383, "cc": [28, 60]},
+      {"name": "Decay", "max": 16383, "cc": [29, 61]},
+      {"name": "Sustain", "max": 16383, "cc": [30, 62]},
+      {"name": "Release", "max": 16383, "cc": [31, 63]},
+      {"name": "Gate Switch", "options": ["Keyboard", "ON/EXT"], "cc": 87, "send": [0, 127]}
+    ] },
+    { "name": "Performance Controls", "params": [
+      {"name": "glide", "options": ["OFF", "ON"], "cc": 65, "send": [0, 127]},
+      {"name": "release", "options": ["OFF", "ON"], "cc": 88, "send": [0, 127]},
+      {"name": "Volume", "max": 16383, "cc": [7, 39]}
+    ] },
+    { "name": "Oscillator Options", "params": [
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 77, "send": [0, 127]},
+      {"name": "3KB", "options": ["OFF", "ON"], "cc": 79, "send": [0, 127]},
+      {"name": "Glide Rate", "max": 16383, "cc": [5, 37]},
+      {"name": "FM", "options": ["OFF", "ON"], "cc": 78, "send": [0, 127]},
+      {"name": "osc 3 Freq Range", "options": ["OFF", "ON"], "cc": 80, "send": [0, 127]}
+    ] }
+  ]
+}

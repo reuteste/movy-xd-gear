@@ -1,0 +1,84 @@
+{
+  "name": "Roland JV-90 2",
+  "from": "Ctrlr panel \"JV PatchEd. - Roland JV-90 Patch Editor - V1.77\" by Leandro Cleto",
+  "channel": 1,
+  "pages": [
+    { "name": "TONE 4 / TVF", "params": [
+      {"name": "FILTER MODE", "options": ["OFF", "LPF", "HPF"], "syx": "F0 41 10 46 12 00 08 2B 49 xx z5 F7"},
+      {"name": "RESONANCE", "options": ["SOFT", "HARD"], "syx": "F0 41 10 46 12 00 08 2B 4C xx z5 F7"},
+      {"name": "CURVE", "min": 1, "max": 7, "syx": "F0 41 10 46 12 00 08 2B 4E xx z5 F7", "add": -1},
+      {"name": "T1 VELOCITY", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 50 xx z5 F7"},
+      {"name": "T4 VELOCITY", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 51 xx z5 F7"},
+      {"name": "CUTOFF FREQ", "syx": "F0 41 10 46 12 00 08 2B 4A xx z5 F7"},
+      {"name": "TVF RESO", "syx": "F0 41 10 46 12 00 08 2B 4B xx z5 F7"},
+      {"name": "ENVELOPE VELOCITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 4F xx z5 F7", "add": 64},
+      {"name": "KEY FOLLOW CUTOFF", "options": ["-100", "-70", "-50", "-30", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100", "+120", "+150", "+200"], "syx": "F0 41 10 46 12 00 08 2B 4D xx z5 F7"},
+      {"name": "KEY FOLLOW TIME", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 52 xx z5 F7"},
+      {"name": "ENVELOPE DEPTH", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 53 xx z5 F7", "add": 64}
+    ] },
+    { "name": "TONE 4 / TVF ENVELOPE", "params": [
+      {"name": "T1", "syx": "F0 41 10 46 12 00 08 2B 54 xx z5 F7"},
+      {"name": "T2", "syx": "F0 41 10 46 12 00 08 2B 56 xx z5 F7"},
+      {"name": "T3", "syx": "F0 41 10 46 12 00 08 2B 58 xx z5 F7"},
+      {"name": "T4", "syx": "F0 41 10 46 12 00 08 2B 5A xx z5 F7"},
+      {"name": "L1", "syx": "F0 41 10 46 12 00 08 2B 55 xx z5 F7"},
+      {"name": "L2", "syx": "F0 41 10 46 12 00 08 2B 57 xx z5 F7"},
+      {"name": "L3", "syx": "F0 41 10 46 12 00 08 2B 59 xx z5 F7"},
+      {"name": "L4", "syx": "F0 41 10 46 12 00 08 2B 5B xx z5 F7"}
+    ] },
+    { "name": "TONE 4 / PITCH", "params": [
+      {"name": "RANDOM PITCH", "options": ["00", "05", "10", "20", "30", "40", "50", "70", "100", "200", "300", "400", "500", "600", "800", "1200"], "syx": "F0 41 10 46 12 00 08 2B 3A xx z5 F7"},
+      {"name": "T1 VELOCITY", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 3D xx z5 F7"},
+      {"name": "T4 VELOCITY", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 3E xx z5 F7"},
+      {"name": "PITCH FINE", "min": -50, "max": 50, "syx": "F0 41 10 46 12 00 08 2B 39 xx z5 F7", "add": 64},
+      {"name": "PITCH COARSE", "min": -48, "max": 48, "syx": "F0 41 10 46 12 00 08 2B 38 xx z5 F7", "add": 64},
+      {"name": "VELOCITY LEVEL", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 3C xx z5 F7", "add": 64},
+      {"name": "KEY FOLOW PITCH", "options": ["-100", "-70", "-50", "-30", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100", "+120", "+150", "+200"], "syx": "F0 41 10 46 12 00 08 2B 3B xx z5 F7"},
+      {"name": "KEY FOLOW TIME", "options": ["-100", "-70", "-50", "-40", "-30", "-20", "-10", "0", "+10", "+20", "+30", "+40", "+50", "+70", "+100"], "syx": "F0 41 10 46 12 00 08 2B 3F xx z5 F7"},
+      {"name": "ENVELOPE DEPTH", "min": -12, "max": 12, "syx": "F0 41 10 46 12 00 08 2B 40 xx z5 F7", "add": 64}
+    ] },
+    { "name": "TONE 4 / PITCH ENVELOPE", "params": [
+      {"name": "T1", "syx": "F0 41 10 46 12 00 08 2B 41 xx z5 F7"},
+      {"name": "T2", "syx": "F0 41 10 46 12 00 08 2B 43 xx z5 F7"},
+      {"name": "T3", "syx": "F0 41 10 46 12 00 08 2B 45 xx z5 F7"},
+      {"name": "T4", "syx": "F0 41 10 46 12 00 08 2B 47 xx z5 F7"},
+      {"name": "L1", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 42 xx z5 F7", "add": 64},
+      {"name": "L2", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 44 xx z5 F7", "add": 64},
+      {"name": "L3", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 46 xx z5 F7", "add": 64},
+      {"name": "L4", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 48 xx z5 F7", "add": 64}
+    ] },
+    { "name": "TONE 4 / MODULATION", "params": [
+      {"name": "T4-MOD-MOD 1-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 0A xx z5 F7"},
+      {"name": "T4-MOD-MOD 2-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 0C xx z5 F7"},
+      {"name": "T4-MOD-MOD 3-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 0E xx z5 F7"},
+      {"name": "T4-MOD-MOD 4-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 10 xx z5 F7"},
+      {"name": "T4-MOD-MOD 1-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 0B xx z5 F7", "add": 64},
+      {"name": "T4-MOD-MOD 2-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 0D xx z5 F7", "add": 64},
+      {"name": "T4-MOD-MOD 3-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 0F xx z5 F7", "add": 64},
+      {"name": "T4-MOD-MOD 4-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 11 xx z5 F7", "add": 64}
+    ] },
+    { "name": "TONE 4 / AFTERTOUCH", "params": [
+      {"name": "T4-AFT-MOD 1-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 12 xx z5 F7"},
+      {"name": "T4-AFT-MOD 2-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 14 xx z5 F7"},
+      {"name": "T4-AFT-MOD 3-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 16 xx z5 F7"},
+      {"name": "T4-AFT-MOD 4-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 18 xx z5 F7"},
+      {"name": "T4-AFT-MOD 1-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 13 xx z5 F7", "add": 64},
+      {"name": "T4-AFT-MOD 2-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 15 xx z5 F7", "add": 64},
+      {"name": "T4-AFT-MOD 3-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 17 xx z5 F7", "add": 64},
+      {"name": "T4-AFT-MOD 4-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 19 xx z5 F7", "add": 64}
+    ] },
+    { "name": "TONE 4 / EXPRESSION", "params": [
+      {"name": "T4-EXP-MOD 1-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 1A xx z5 F7"},
+      {"name": "T4-EXP-MOD 2-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 1C xx z5 F7"},
+      {"name": "T4-EXP-MOD 3-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 1E xx z5 F7"},
+      {"name": "T4-EXP-MOD 4-DESTINY", "options": ["OFF", "PITCH", "CUTOFF", "RESONANCE", "LEVEL", "PITCH LFO1", "PITCH LFO2", "TVF LFO1", "TVF LFO2", "TVA LFO1", "TVA LFO2", "LFO1 RATE", "LFO2 RATE"], "syx": "F0 41 10 46 12 00 08 2B 20 xx z5 F7"},
+      {"name": "T4-EXP-MOD 1-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 1B xx z5 F7", "add": 64},
+      {"name": "T4-EXP-MOD 2-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 1D xx z5 F7", "add": 64},
+      {"name": "T4-EXP-MOD 3-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 1F xx z5 F7", "add": 64},
+      {"name": "T4-EXP-MOD 4-SENSITIVITY", "min": -63, "max": 63, "syx": "F0 41 10 46 12 00 08 2B 21 xx z5 F7", "add": 64}
+    ] },
+    { "name": "PATCH-LOAD", "params": [
+      {"name": "BANK SELECT", "options": ["USER", "CARD", "JV-80 A", "JV-80 B", "BANK A", "BANK B", "BANK C", "BANK D", "EXP A-1", "EXP A-2"], "cc": 0, "send": [80, 80, 81, 81, 81, 81, 81, 81, 84, 84]}
+    ] }
+  ]
+}

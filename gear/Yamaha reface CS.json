@@ -1,0 +1,53 @@
+{
+  "name": "Yamaha reface CS",
+  "from": "Ctrlr panel \"reface CS\" by Martin Tarenskeen",
+  "channel": 1,
+  "pages": [
+    { "name": "LFO", "params": [
+      {"name": "Assign", "options": ["LFO Off", "LFO->Amp", "LFO->Filter", "LFO->Pitch", "LFO->Oscillator"], "cc": 78, "send": [0, 32, 64, 95, 127]},
+      {"name": "Depth", "cc": 77},
+      {"name": "Speed", "cc": 76}
+    ] },
+    { "name": "Osc", "params": [
+      {"name": "Type", "options": ["Multi-saw", "Pulse", "Oscillator Sync", "Ring Modulation", "Frequency Modulation"], "cc": 80, "send": [0, 32, 64, 95, 127]},
+      {"name": "Texture", "cc": 81},
+      {"name": "Mod", "cc": 82}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "FEG/AEG Balance", "cc": 83},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 79},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Effect", "params": [
+      {"name": "Type", "options": ["Distortion", "Chorus/Flanger", "Phaser", "Delay", "Off"], "cc": 17, "send": [0, 32, 64, 95, 127]},
+      {"name": "Depth", "cc": 18},
+      {"name": "Rate", "cc": 19}
+    ] },
+    { "name": "Common", "params": [
+      {"name": "Volume", "syx": "F0 43 1y 7F 1C 03 30 00 00 xx F7"},
+      {"name": "Poly/Mono/Glide", "options": ["Poly", "Mono", "Glide1", "Glide2", "Glide3", "Glide4", "Glide5"], "cc": 20, "send": [0, 1, 32, 64, 85, 115, 127]}
+    ] },
+    { "name": "System", "params": [
+      {"name": "MIDI Send Channel", "options": ["ch.1", "ch.2", "ch.3", "ch.4", "ch.5", "ch.6", "ch.7", "ch.8", "ch.9", "ch.10", "ch.11", "ch.12", "ch.13", "ch.14", "ch.15", "ch.16", "OFF"], "syx": "F0 43 1y 7F 1C 03 00 00 00 xx F7"},
+      {"name": "MIDI Receive Channel", "options": ["ch.1", "ch.2", "ch.3", "ch.4", "ch.5", "ch.6", "ch.7", "ch.8", "ch.9", "ch.10", "ch.11", "ch.12", "ch.13", "ch.14", "ch.15", "ch.16", "all"], "syx": "F0 43 1y 7F 1C 03 00 00 01 xx F7"},
+      {"name": "Master Tune", "options": ["414.7", "415.1", "415.5", "415.9", "416.3", "416.7", "417.0", "417.4", "417.8", "418.2", "418.6", "419.0", "419.4", "419.7", "420.1", "420.5", "420.9", "421.3", "421.7", "422.1", "422.5", "422.9", "423.2", "423.6", "424.0", "424.4", "424.8", "425.2", "425.6", "426.0", "426.4", "426.8", "427.2", "427.6", "428.0", "428.4", "428.8", "429.2", "429.6", "430.0", "430.3", "430.7", "431.1", "431.5", "431.9", "432.3", "432.7", "433.1", "433.5", "433.9", "434.3", "434.7", "435.1", "435.5", "436.0", "436.4", "436.8", "437.2", "437.6", "438.0", "438.4", "438.8", "439.2", "439.6", "440.0", "440.4", "440.8", "441.2", "441.6", "442.0", "442.4", "442.9", "443.3", "443.7", "444.1", "444.5", "444.9", "445.3", "445.7", "446.1", "446.6", "447.0", "447.4", "447.8", "448.2", "448.6", "449.0", "449.5", "449.9", "450.3", "450.7", "451.1", "451.5", "452.0", "452.4", "452.8", "453.2", "453.6", "454.0", "454.5", "454.9", "455.3", "455.7", "456.1", "456.6", "457.0", "457.4", "457.8", "458.3", "458.7", "459.1", "459.5", "460.0", "460.4", "460.8", "461.2", "461.7", "462.1", "462.5", "462.9", "463.4", "463.8", "464.2", "464.7", "465.1", "465.5", "465.9", "466.4"], "syx": "F0 43 1y 7F 1C 03 00 00 02 00 ms ls 00 F7"},
+      {"name": "Local Control", "options": ["LOCAL OFF", "LOCAL ON"], "syx": "F0 43 1y 7F 1C 03 00 00 06 xx F7"},
+      {"name": "Transpose", "min": -12, "max": 12, "syx": "F0 43 1y 7F 1C 03 00 00 07 xx F7", "add": 64},
+      {"name": "Tempo", "min": 30, "max": 300, "syx": "F0 43 1y 7F 1C 03 00 00 08 MS LS F7"},
+      {"name": "Foot Pedal", "options": ["FC3", "FC4/5"], "syx": "F0 43 1y 7F 1C 03 00 00 0B xx F7"},
+      {"name": "Auto Power Off", "options": ["MANUAL", "AUTO"], "syx": "F0 43 1y 7F 1C 03 00 00 0C xx F7"},
+      {"name": "Speaker", "options": ["OFF", "ON"], "syx": "F0 43 1y 7F 1C 03 00 00 0D xx F7"},
+      {"name": "MIDI Control", "options": ["OFF", "ON"], "syx": "F0 43 1y 7F 1C 03 00 00 0E xx F7"},
+      {"name": "Pitch Bend Range", "min": -24, "max": 24, "syx": "F0 43 1y 7F 1C 03 00 00 0F xx F7", "add": 64},
+      {"name": "Looper Quantize", "options": ["OFF", "ON"], "syx": "F0 43 1y 7F 1C 03 00 00 11 xx F7"},
+      {"name": "Looper Quant Mode", "options": ["16th", "8th triplet"], "syx": "F0 43 1y 7F 1C 03 00 00 12 xx F7"},
+      {"name": "Metronome", "options": ["GUIDE", "CLICK"], "syx": "F0 43 1y 7F 1C 03 00 00 13 xx F7"}
+    ] }
+  ]
+}

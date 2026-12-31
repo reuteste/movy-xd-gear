@@ -1,0 +1,29 @@
+{
+  "name": "Soulsby Atmegatron",
+  "from": "Ctrlr panel \"mini Atmegatron Midi control panel\" by J. Boller",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Wave Preset", "cc": 32},
+      {"name": "Distortion", "cc": 17},
+      {"name": "Phase LFO", "cc": 95},
+      {"name": "Amplitude LFO", "cc": 92},
+      {"name": "Amp ENV", "cc": 35},
+      {"name": "Cut Off", "cc": 74},
+      {"name": "LFO Shape", "cc": 78},
+      {"name": "1 Pitch LFO", "cc": 1},
+      {"name": "2 Pitch LFO", "cc": 77},
+      {"name": "Pitch ENV", "cc": 94},
+      {"name": "Filter / Pitch ENV", "cc": 34},
+      {"name": "Reso", "cc": 71},
+      {"name": "Portamento", "cc": 5},
+      {"name": "PW LFO", "cc": 91},
+      {"name": "LFO Rate", "cc": 79},
+      {"name": "Filter LFO", "cc": 93},
+      {"name": "Filter ENV", "cc": 16},
+      {"name": "Filter Type", "cc": 33},
+      {"name": "Pattern Select", "cc": 36}
+    ] }
+  ]
+}

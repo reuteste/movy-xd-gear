@@ -1,0 +1,20 @@
+{
+  "name": "Yamaha THR10",
+  "from": "Ctrlr panel \"Yamaha THR10\" by Joseph KLitzke",
+  "channel": 1,
+  "pages": [
+    { "name": "Amp", "params": [
+      {"name": "Amp", "options": ["Clean", "Crunch", "Lead", "Brit Hi", "Modern", "Bass", "Aco", "Flat"], "syx": "F0 43 7D 10 41 30 01 00 00 xx F7"},
+      {"name": "Gain", "max": 100, "syx": "F0 43 7D 10 41 30 01 01 00 xx F7"},
+      {"name": "Master", "max": 100, "syx": "F0 43 7D 10 41 30 01 02 00 xx F7"},
+      {"name": "Bass", "max": 100, "syx": "F0 43 7D 10 41 30 01 03 00 xx F7"},
+      {"name": "Middle", "max": 100, "syx": "F0 43 7D 10 41 30 01 04 00 xx F7"},
+      {"name": "Treble", "max": 100, "syx": "F0 43 7D 10 41 30 01 05 00 xx F7"},
+      {"name": "Cabinet", "options": ["Brit 4x12", "Brit 2x12", "Amer 4x12", "US 2x12", "1x12", "4x10"], "syx": "F0 43 7D 10 41 30 01 06 00 xx F7"}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Light", "options": ["Off", "On"], "syx": "F0 43 7D 30 41 30 01 xx F7"},
+      {"name": "Wide Stereo", "options": ["Off", "On"], "syx": "F0 43 7D 30 41 30 00 xx F7"}
+    ] }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "MeeBlip geode",
+  "from": "Ctrlr panel \"Meeblip-Geode\" by Michael Walter",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "B Octave", "options": ["Down", "Up"], "cc": 65, "send": [0, 127]},
+      {"name": "Detune", "cc": 50},
+      {"name": "Pulse Width", "cc": 59},
+      {"name": "A/B Mix", "cc": 52},
+      {"name": "Wave A", "options": ["Pulse", "PWM", "Saw", "Tri"], "cc": 48, "send": [0, 32, 64, 127]},
+      {"name": "Wave B", "options": ["Pulse", "PWM", "Saw", "Noise"], "cc": 49, "send": [0, 32, 64, 127]}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 55},
+      {"name": "Decay", "cc": 56},
+      {"name": "Sustain", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Glide", "cc": 57}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 51},
+      {"name": "LFO Amount", "cc": 58}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 53},
+      {"name": "Depth", "cc": 54},
+      {"name": "Destination", "options": ["OSC", "VCF"], "cc": 66, "send": [0, 127]},
+      {"name": "retrigger", "options": ["OFF", "ON"], "cc": 68, "send": [0, 127]},
+      {"name": "Randomize", "options": ["OFF", "ON"], "cc": 67, "send": [0, 127]}
+    ] }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "name": "Kawai XD-5",
+  "from": "Ctrlr panel \"XD-5\" by ethet",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Cutoff", "max": 100, "syx": "F0 40 00 10 00 06 23 00 xx F7"},
+      {"name": "Res", "max": 7, "syx": "F0 40 00 10 00 06 24 00 xx F7"}
+    ] },
+    { "name": "XD-5", "params": [
+      {"name": "One Int Single Patch Dump", "max": 63, "syx": "F0 40 00 20 00 06 00 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 28 00 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 29 00 xx F7"}
+    ] },
+    { "name": "Wave 1", "params": [
+      {"name": "Delay", "max": 100, "syx": "F0 40 00 10 00 06 14 00 xx F7"},
+      {"name": "Coarse", "min": -24, "max": 24, "syx": "F0 40 00 10 00 06 16 00 xx F7", "add": 24},
+      {"name": "Vel Curve", "max": 7, "syx": "F0 40 00 10 00 06 1B 00 xx F7"},
+      {"name": "1", "max": 259, "syx": "F0 40 00 10 00 06 15 MS LS F7"},
+      {"name": "Auto Bend", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 1A 00 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 2B 00 xx F7"},
+      {"name": "Fixed Key", "min": 60, "max": 72, "syx": "F0 40 00 10 00 06 18 00 xx F7"},
+      {"name": "Fine", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 19 00 xx F7", "add": 50},
+      {"name": "Key Tk", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 17 00 xx F7"},
+      {"name": "AM 1 2", "options": ["OFF", "ON"], "syx": "F0 40 0y 10 00 06 0F 00 xx F7"},
+      {"name": "Vib Abend 1", "options": ["OFF", "ON"], "syx": "F0 40 0y 10 00 04 2A 00 xx F7"}
+    ] },
+    { "name": "DCA 1", "params": [
+      {"name": "Level", "max": 100, "syx": "F0 40 00 10 00 06 1C 00 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 1D 00 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 1E 00 xx F7"},
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 1F 00 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 20 00 xx F7"}
+    ] },
+    { "name": "DCA 1 Modulation", "params": [
+      {"name": "Level Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 21 00 xx F7", "add": 50},
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 22 00 xx F7", "add": 50}
+    ] },
+    { "name": "DCF 1", "params": [
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 2A 00 xx F7"}
+    ] },
+    { "name": "Patch", "params": [
+      {"name": "Volume", "max": 100, "syx": "F0 40 00 10 00 06 0A 00 xx F7"},
+      {"name": "Output Patch", "max": 15, "syx": "F0 40 00 10 00 06 0B 00 xx F7"},
+      {"name": "Env Dep", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 26 00 xx F7", "add": 50},
+      {"name": "Submix Select", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "syx": "F0 40 00 10 00 06 0C 00 xx F7"},
+      {"name": "Cutoff Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 25 00 xx F7", "add": 50},
+      {"name": "Env Vel Dep", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 27 00 xx F7", "add": 50}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 2C 00 xx F7", "add": 50}
+    ] },
+    { "name": "Wave 2", "params": [
+      {"name": "Delay", "max": 100, "syx": "F0 40 00 10 00 06 14 02 xx F7"},
+      {"name": "Coarse", "min": -24, "max": 24, "syx": "F0 40 00 10 00 06 16 02 xx F7", "add": 24},
+      {"name": "Vel Curve", "max": 7, "syx": "F0 40 00 10 00 06 1B 02 xx F7"},
+      {"name": "2", "max": 259, "syx": "F0 40 00 10 00 06 15 MS LS F7", "add": 256},
+      {"name": "Auto Bend", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 1A 02 xx F7"},
+      {"name": "Fixed Key", "min": 60, "max": 72, "syx": "F0 40 00 10 00 06 18 02 xx F7"},
+      {"name": "Fine", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 19 02 xx F7", "add": 50},
+      {"name": "Key Tk", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 17 02 xx F7"}
+    ] },
+    { "name": "DCA 2", "params": [
+      {"name": "Level", "max": 100, "syx": "F0 40 00 10 00 06 1C 01 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 1D 02 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 1E 02 xx F7"},
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 1F 02 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 20 02 xx F7"}
+    ] },
+    { "name": "DCA 2 Modulation", "params": [
+      {"name": "Level Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 21 02 xx F7", "add": 50},
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 22 02 xx F7", "add": 50}
+    ] },
+    { "name": "Common", "params": [
+      {"name": "Source Mode", "options": ["NORM", "TWIN", "DBL"], "syx": "F0 40 00 10 00 06 0D 00 xx F7"},
+      {"name": "Poly Mode", "options": ["PLY1", "PLY2", "SOL1", "SOL2"], "syx": "F0 40 00 10 00 06 0E 00 xx F7"}
+    ] },
+    { "name": "Wave 3", "params": [
+      {"name": "Delay", "max": 100, "syx": "F0 40 00 10 00 06 14 04 xx F7"},
+      {"name": "Coarse", "min": -24, "max": 24, "syx": "F0 40 00 10 00 06 16 04 xx F7", "add": 24},
+      {"name": "Vel Curve", "max": 7, "syx": "F0 40 00 10 00 06 1B 04 xx F7"},
+      {"name": "3", "max": 259, "syx": "F0 40 00 10 00 06 15 MS LS F7", "add": 512},
+      {"name": "Key Tk", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 17 04 xx F7"},
+      {"name": "Auto Bend", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 1A 04 xx F7"},
+      {"name": "Fixed Key", "min": 60, "max": 72, "syx": "F0 40 00 10 00 06 18 04 xx F7"},
+      {"name": "Fine", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 19 04 xx F7", "add": 50},
+      {"name": "AM 3 4", "options": ["OFF", "ON"], "syx": "F0 40 0y 10 00 06 10 00 xx F7"}
+    ] },
+    { "name": "DCA 3", "params": [
+      {"name": "Level", "max": 100, "syx": "F0 40 00 10 00 06 1C 02 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 1D 04 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 1E 04 xx F7"},
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 1F 04 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 20 04 xx F7"}
+    ] },
+    { "name": "DCA 3 Modulation", "params": [
+      {"name": "Level Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 21 04 xx F7", "add": 50},
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 22 04 xx F7", "add": 50}
+    ] },
+    { "name": "DCF 2", "params": [
+      {"name": "Cutoff", "max": 100, "syx": "F0 40 00 10 00 06 23 02 xx F7"},
+      {"name": "Res", "max": 7, "syx": "F0 40 00 10 00 06 24 02 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 28 02 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 29 02 xx F7"},
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 2A 02 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 2B 02 xx F7"},
+      {"name": "Env Dep", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 26 02 xx F7", "add": 50},
+      {"name": "Cutoff Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 25 02 xx F7", "add": 50},
+      {"name": "Env Vel Dep", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 27 02 xx F7", "add": 50}
+    ] },
+    { "name": "DCF 2 Mod", "params": [
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 2C 02 xx F7", "add": 50}
+    ] },
+    { "name": "Autobend", "params": [
+      {"name": "Time", "max": 100, "syx": "F0 40 00 10 00 06 11 00 xx F7"},
+      {"name": "Depth", "max": 100, "syx": "F0 40 00 10 00 06 12 00 xx F7"},
+      {"name": "VEL>Depth", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 13 00 xx F7", "add": 50}
+    ] },
+    { "name": "Wave 4", "params": [
+      {"name": "Delay", "max": 100, "syx": "F0 40 00 10 00 06 14 06 xx F7"},
+      {"name": "Coarse", "min": -24, "max": 24, "syx": "F0 40 00 10 00 06 16 06 xx F7", "add": 24},
+      {"name": "Vel Curve", "max": 7, "syx": "F0 40 00 10 00 06 1B 06 xx F7"},
+      {"name": "4", "max": 259, "syx": "F0 40 00 10 00 06 15 MS LS F7", "add": 768},
+      {"name": "Key Tk", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 17 06 xx F7"},
+      {"name": "Auto Bend", "options": ["OFF", "ON"], "syx": "F0 40 00 10 00 06 1A 06 xx F7"},
+      {"name": "Fixed Key", "min": 60, "max": 72, "syx": "F0 40 00 10 00 06 18 06 xx F7"},
+      {"name": "Fine", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 19 06 xx F7", "add": 50}
+    ] },
+    { "name": "DCA 4", "params": [
+      {"name": "Level", "max": 100, "syx": "F0 40 00 10 00 06 1C 03 xx F7"},
+      {"name": "Attack", "max": 100, "syx": "F0 40 00 10 00 06 1D 06 xx F7"},
+      {"name": "Decay", "max": 100, "syx": "F0 40 00 10 00 06 1E 06 xx F7"},
+      {"name": "Sus", "max": 100, "syx": "F0 40 00 10 00 06 1F 06 xx F7"},
+      {"name": "Rel", "max": 100, "syx": "F0 40 00 10 00 06 20 06 xx F7"}
+    ] },
+    { "name": "DCA 4 Modulation", "params": [
+      {"name": "Level Mod Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 21 06 xx F7", "add": 50},
+      {"name": "Decay Mod on Vel", "min": -50, "max": 50, "syx": "F0 40 00 10 00 06 22 06 xx F7", "add": 50}
+    ] }
+  ]
+}

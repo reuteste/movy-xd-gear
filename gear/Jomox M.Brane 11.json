@@ -1,0 +1,30 @@
+{
+  "name": "Jomox M.Brane 11",
+  "from": "Ctrlr panel \"JoMoX M.Brane 11\" by Roman Kubiak",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "M1 2 Couplg", "max": 255, "cc": [100, 101]},
+      {"name": "M1 Pitch", "max": 255, "cc": [90, 91]},
+      {"name": "M1 Dampen", "max": 255, "cc": [92, 93]},
+      {"name": "LFO Wave", "options": ["Saw up", "Saw down", "Sine asc", "Sine desc", "Triangualr asc", "Trangualr desc", "Rectengualr min-max", "Rectengualr max-min"], "cc": 119},
+      {"name": "LFO Select", "options": ["LFO Off", "LFO to T-OSC M1", "LFO to T-OSC M2", "LFO to T-OSC M1 and M2"], "cc": 120, "send": [0, 32, 64, 96]},
+      {"name": "M2 1 Couplg", "max": 255, "cc": [102, 103]},
+      {"name": "M2 Pitch", "max": 255, "cc": [94, 95]},
+      {"name": "M2 Dampen", "max": 255, "cc": [96, 97]},
+      {"name": "lfo One Shot", "options": ["OFF", "ON"], "cc": 123, "send": [0, 64]},
+      {"name": "Noise", "cc": 109},
+      {"name": "Metal Noise A", "max": 255, "cc": [106, 107]},
+      {"name": "Noise Filter", "cc": 112},
+      {"name": "Metal Noise B", "max": 255, "cc": [115, 116]},
+      {"name": "Gate", "cc": 114},
+      {"name": "Decay", "cc": 110},
+      {"name": "Volume", "cc": 117}
+    ] },
+    { "name": "volume", "params": [
+      {"name": "LFO Intensity", "cc": 121},
+      {"name": "LFO Speed", "cc": 122}
+    ] }
+  ]
+}

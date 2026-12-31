@@ -1,0 +1,45 @@
+{
+  "name": "Buzzzy",
+  "from": "Ctrlr panel \"Buzzzy!\" by Bruno d'Arcangeli",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC", "params": [
+      {"name": "Waves Pulse", "options": ["Square", "Pulse25", "Pulse12", "Pulse6", "Alt38", "Alt25", "Alt12", "Alt6", "SquareSlow", "PulseSlow", "SquareFast", "PulseFast", "Alt50Slow", "Alt25Slow", "Alt50Fast", "Alt25Fast"], "cc": 70, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]},
+      {"name": "Waves FM", "options": ["HalfSoft", "HalfMedium", "HalfHard", "SineSoft", "SineMedium", "2xSoft", "3xSoft", "4xSoft", "HalfTriSoft", "SineMedium", "SineHard"], "cc": 70, "send": [0, 11, 22, 33, 44, 55, 66, 77, 88, 99, 111]},
+      {"name": "Waves Noise", "options": ["NoiseLP", "NoiseBP", "HalfLP", "HalfBP", "CrapLP", "CrapBP", "Pitch1", "Pitch2"], "cc": 70, "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Coarse", "cc": 12},
+      {"name": "Fine", "cc": 13}
+    ] },
+    { "name": "env-level-pan", "params": [
+      {"name": "Pan", "cc": 10},
+      {"name": "Decay", "cc": 72},
+      {"name": "Attack", "cc": 73},
+      {"name": "Volume", "cc": 7}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "options": ["Off", "Low pass", "Band pass", "High pass"], "cc": 87, "send": [0, 32, 64, 96]},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Modulation", "cc": 80}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Type", "options": ["Off", "Mono", "Ping Pong"], "cc": 86, "send": [0, 43, 86]},
+      {"name": "Level Mix", "cc": 83},
+      {"name": "Feedback", "cc": 93},
+      {"name": "Time", "cc": 94}
+    ] },
+    { "name": "Space Reverbe", "params": [
+      {"name": "Type", "options": ["Off", "Fort", "Reservoir"], "cc": 85, "send": [0, 43, 86]},
+      {"name": "Level Mix", "cc": 82},
+      {"name": "Decay", "cc": 91},
+      {"name": "Length", "cc": 92}
+    ] },
+    { "name": "Arpegiator", "params": [
+      {"name": "Tempo", "cc": 16},
+      {"name": "Gate Length", "cc": 19},
+      {"name": "arp-toggle", "options": ["False", "True"], "cc": 88, "send": [0, 32]},
+      {"name": "Divisions", "options": ["0.25", "0.50", "0.75", "1", "1.25", "1.50", "1.75", "2"], "cc": 17, "send": [0, 16, 32, 48, 64, 80, 96, 112]},
+      {"name": "Repeat", "min": 1, "max": 16, "cc": 18, "send": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120]}
+    ] }
+  ]
+}
