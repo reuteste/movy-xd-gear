@@ -1,0 +1,62 @@
+{
+  "name": "Roland JU-06A",
+  "from": "midi.guide, Roland JU-06A (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Env", "params": [
+      {"name": "VCA ENV", "cc": 25},
+      {"name": "ATK", "cc": 73},
+      {"name": "DEC", "cc": 75},
+      {"name": "SUS", "cc": 27},
+      {"name": "REL", "cc": 72}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Wave", "cc": 29},
+      {"name": "Trig", "cc": 30},
+      {"name": "Rate", "cc": 3},
+      {"name": "Delay", "cc": 9}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Poly Mono Unison", "cc": 86},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Bend Range", "cc": 87}
+    ] },
+    { "name": "DCO", "params": [
+      {"name": "Range", "cc": 12},
+      {"name": "LFO Depth", "cc": 13},
+      {"name": "PWM", "cc": 14},
+      {"name": "LFO Target", "cc": 15},
+      {"name": "SQR Switch", "cc": 16},
+      {"name": "SAW Switch", "cc": 17},
+      {"name": "SUB Switch", "cc": 28},
+      {"name": "SUB LVL", "cc": 18},
+      {"name": "NSE LVL", "cc": 19}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "ENV Polarity", "cc": 21},
+      {"name": "ENV Depth", "cc": 22},
+      {"name": "LFO", "cc": 23},
+      {"name": "Keytrack", "cc": 24},
+      {"name": "FRQ", "cc": 74},
+      {"name": "RES", "cc": 71}
+    ] },
+    { "name": "DLY", "params": [
+      {"name": "Time", "cc": 82},
+      {"name": "Fdbk", "cc": 83},
+      {"name": "SW", "cc": 89},
+      {"name": "LVL", "cc": 91}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Expr PDL", "cc": 11},
+      {"name": "Sustain", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "VCA LVL", "cc": 26},
+      {"name": "HPF Freq", "cc": 20},
+      {"name": "Chorus Type", "cc": 93},
+      {"name": "Clck Sync", "cc": 88}
+    ] }
+  ]
+}

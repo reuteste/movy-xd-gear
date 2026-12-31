@@ -1,0 +1,74 @@
+{
+  "name": "Groove Synthesis 3rd Wave 8M",
+  "from": "midi.guide, Groove Synthesis 3rd Wave 8M (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Pitch", "cc": 24},
+      {"name": "Fine", "cc": 25},
+      {"name": "Wavetable", "cc": 26},
+      {"name": "Wave offset", "max": 63, "cc": 27},
+      {"name": "Level", "cc": 28}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Pitch", "cc": 29},
+      {"name": "Fine", "cc": 30},
+      {"name": "Wavetable", "cc": 31},
+      {"name": "Wave offset", "max": 63, "cc": 33},
+      {"name": "Level", "cc": 34}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Pitch", "cc": 35},
+      {"name": "Fine", "cc": 36},
+      {"name": "Wavetable", "cc": 40},
+      {"name": "Wave offset", "max": 63, "cc": 41},
+      {"name": "Level", "cc": 42}
+    ] },
+    { "name": "Amp env", "params": [
+      {"name": "Attack", "cc": 118},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 76},
+      {"name": "Release", "cc": 77}
+    ] },
+    { "name": "Filter env", "params": [
+      {"name": "Attack", "cc": 70},
+      {"name": "Decay", "cc": 71},
+      {"name": "Sustain", "cc": 72},
+      {"name": "Release", "cc": 73}
+    ] },
+    { "name": "LPF", "params": [
+      {"name": "Cutoff", "cc": 9},
+      {"name": "Resonance", "cc": 37},
+      {"name": "Env amount", "cc": 39},
+      {"name": "Saturation", "cc": 63},
+      {"name": "Velocity", "cc": 68}
+    ] },
+    { "name": "SVF", "params": [
+      {"name": "Mode", "cc": 58},
+      {"name": "Cutoff", "cc": 59},
+      {"name": "Resonance", "cc": 60},
+      {"name": "Env amount", "cc": 61},
+      {"name": "Velocity", "cc": 62}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "1 mix", "cc": 104},
+      {"name": "2 mix", "cc": 111}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "4 attack", "cc": 43},
+      {"name": "4 decay", "cc": 44},
+      {"name": "4 sustain", "cc": 45},
+      {"name": "4 release", "cc": 46},
+      {"name": "3 attack", "cc": 83},
+      {"name": "3 decay", "cc": 84},
+      {"name": "3 sustain", "cc": 85},
+      {"name": "3 release", "cc": 86}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Breath control", "cc": 2},
+      {"name": "Volume", "cc": 7},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

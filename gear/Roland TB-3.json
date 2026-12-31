@@ -1,0 +1,25 @@
+{
+  "name": "Roland TB-3",
+  "from": "midi.guide, Roland TB-3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Pad Z", "cc": 1},
+      {"name": "(XY play) pad Y", "cc": 11},
+      {"name": "(Env mod) pad X", "cc": 12},
+      {"name": "(Env mod) pad Y", "cc": 13},
+      {"name": "Accent", "cc": 16},
+      {"name": "Effect", "cc": 17},
+      {"name": "Scatter type", "cc": 68},
+      {"name": "Scatter depth", "cc": 69},
+      {"name": "Pattern slide", "cc": 102},
+      {"name": "Pattern accent", "cc": 103},
+      {"name": "Tuning", "cc": 104}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74}
+    ] }
+  ]
+}

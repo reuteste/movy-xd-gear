@@ -1,0 +1,172 @@
+{
+  "name": "ASM Leviasynth",
+  "from": "midi.guide, ASM Leviasynth (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Initial level", "cc": 24},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "Feedback", "cc": 42}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Initial level", "cc": 25},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 34, "add": 64},
+      {"name": "Feedback", "cc": 43}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Initial level", "cc": 26},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "Feedback", "cc": 44}
+    ] },
+    { "name": "OSC 4", "params": [
+      {"name": "Initial level", "cc": 27},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 36, "add": 64},
+      {"name": "Feedback", "cc": 45}
+    ] },
+    { "name": "OSC 5", "params": [
+      {"name": "Initial level", "cc": 28},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 37, "add": 64},
+      {"name": "Feedback", "cc": 46}
+    ] },
+    { "name": "OSC 6", "params": [
+      {"name": "Initial level", "cc": 29},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 39, "add": 64},
+      {"name": "Feedback", "cc": 47}
+    ] },
+    { "name": "OSC 7", "params": [
+      {"name": "Initial level", "cc": 30},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 40, "add": 64},
+      {"name": "Feedback", "cc": 48}
+    ] },
+    { "name": "OSC 8", "params": [
+      {"name": "Initial level", "cc": 31},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 41, "add": 64},
+      {"name": "Feedback", "cc": 49}
+    ] },
+    { "name": "Analog filter", "params": [
+      {"name": "Pre-drive", "cc": 57},
+      {"name": "Keytrack", "cc": 58},
+      {"name": "LFO 2 amt", "cc": 59},
+      {"name": "Velocity > ENV", "cc": 60},
+      {"name": "ENV 2 amt", "cc": 61},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "Digital filter", "params": [
+      {"name": "Morph", "cc": 50},
+      {"name": "Keytrack", "cc": 51},
+      {"name": "LFO 1 amt", "cc": 52},
+      {"name": "Velocity > ENV", "cc": 53},
+      {"name": "ENV 1 amt", "cc": 54},
+      {"name": "Cutoff", "cc": 55},
+      {"name": "Resonance", "cc": 56}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "Attack", "cc": 81},
+      {"name": "Decay", "cc": 82},
+      {"name": "Sustain", "cc": 83},
+      {"name": "Release", "cc": 84}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "Attack", "cc": 85},
+      {"name": "Decay", "cc": 86},
+      {"name": "Sustain", "cc": 87},
+      {"name": "Release", "cc": 88}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Attack", "cc": 89},
+      {"name": "Decay", "cc": 90},
+      {"name": "Sustain", "cc": 96},
+      {"name": "Release", "cc": 97}
+    ] },
+    { "name": "ENV 4", "params": [
+      {"name": "Attack", "cc": 102},
+      {"name": "Decay", "cc": 103},
+      {"name": "Sustain", "cc": 104},
+      {"name": "Release", "cc": 105}
+    ] },
+    { "name": "ENV 5", "params": [
+      {"name": "Attack", "cc": 106},
+      {"name": "Decay", "cc": 107},
+      {"name": "Sustain", "cc": 108},
+      {"name": "Release", "cc": 109}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Level", "cc": 70},
+      {"name": "Rate", "cc": 72},
+      {"name": "Waveform", "cc": 110}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 73},
+      {"name": "Waveform", "cc": 111},
+      {"name": "Level", "cc": 4}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Level", "cc": 75},
+      {"name": "Rate", "cc": 76},
+      {"name": "Waveform", "cc": 112}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Level", "cc": 77},
+      {"name": "Rate", "cc": 78},
+      {"name": "Waveform", "cc": 113}
+    ] },
+    { "name": "LFO 5", "params": [
+      {"name": "Level", "cc": 79},
+      {"name": "Rate", "cc": 80},
+      {"name": "Waveform", "cc": 114}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Feedback", "cc": 14},
+      {"name": "Time", "cc": 15},
+      {"name": "Feedback tone", "cc": 62},
+      {"name": "Wet tone", "cc": 63},
+      {"name": "Dry / wet", "cc": 92}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Time", "cc": 66},
+      {"name": "Tone", "cc": 67},
+      {"name": "Dry / wet", "cc": 91}
+    ] },
+    { "name": "Post-FX", "params": [
+      {"name": "Param1", "cc": 68},
+      {"name": "Param2", "cc": 69},
+      {"name": "Dry / wet", "cc": 94}
+    ] },
+    { "name": "Pre-FX", "params": [
+      {"name": "Param1", "cc": 12},
+      {"name": "Param2", "cc": 13},
+      {"name": "Dry / wet", "cc": 93}
+    ] },
+    { "name": "Macro", "params": [
+      {"name": "1 value", "cc": 16},
+      {"name": "2 value", "cc": 17},
+      {"name": "3 value", "cc": 18},
+      {"name": "4 value", "cc": 19},
+      {"name": "5 value", "cc": 20},
+      {"name": "6 value", "cc": 21},
+      {"name": "7 value", "cc": 22},
+      {"name": "8 value", "cc": 23}
+    ] },
+    { "name": "Multi Edit", "params": [
+      {"name": "Balance", "min": -64, "max": 63, "cc": 8, "add": 64}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Level", "cc": 2},
+      {"name": "LFO 3 amt", "cc": 3}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide time", "cc": 5},
+      {"name": "Polyphony", "cc": 9},
+      {"name": "Density", "cc": 10},
+      {"name": "Glide (toggle)", "cc": 65},
+      {"name": "Detune", "cc": 95}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Master volume", "cc": 7},
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

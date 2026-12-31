@@ -1,0 +1,119 @@
+{
+  "name": "Twisted Electrons TWISTfm",
+  "from": "midi.guide, Twisted Electrons TWISTfm (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Layer 1", "params": [
+      {"name": "Algorithm", "cc": 10},
+      {"name": "Feedback", "cc": 16}
+    ] },
+    { "name": "Operator 1", "params": [
+      {"name": "Op1 level", "cc": 13},
+      {"name": "Op1 waveform", "cc": 19},
+      {"name": "Op1 multiplier", "cc": 22},
+      {"name": "Op1 attack", "cc": 25},
+      {"name": "Op1 decay", "cc": 28},
+      {"name": "Op1 sustain", "cc": 31},
+      {"name": "Op1 release", "cc": 34}
+    ] },
+    { "name": "Operator 2", "params": [
+      {"name": "Op2 level", "cc": 37},
+      {"name": "Op2 waveform", "cc": 40},
+      {"name": "Op2 multiplier", "cc": 43},
+      {"name": "Op2 attack", "cc": 46},
+      {"name": "Op2 decay", "cc": 49},
+      {"name": "Op2 sustain", "cc": 52},
+      {"name": "Op2 release", "cc": 55}
+    ] },
+    { "name": "Operator 3", "params": [
+      {"name": "Op3 level", "cc": 58},
+      {"name": "Op3 waveform", "cc": 61},
+      {"name": "Op3 multiplier", "cc": 48},
+      {"name": "Op3 attack", "cc": 51},
+      {"name": "Op3 decay", "cc": 54},
+      {"name": "Op3 sustain", "cc": 57},
+      {"name": "Op3 release", "cc": 60}
+    ] },
+    { "name": "Operator 4", "params": [
+      {"name": "Op4 level", "cc": 63},
+      {"name": "Op4 waveform", "cc": 45},
+      {"name": "Op4 multiplier", "cc": 42},
+      {"name": "Op4 attack", "cc": 39},
+      {"name": "Op4 decay", "cc": 62},
+      {"name": "Op4 sustain", "cc": 36},
+      {"name": "Op4 release", "cc": 33}
+    ] },
+    { "name": "Layer 2", "params": [
+      {"name": "Algorithm", "cc": 9},
+      {"name": "Feedback", "cc": 15},
+      {"name": "Tune", "cc": 86}
+    ] },
+    { "name": "Operator 5", "params": [
+      {"name": "Op5 level", "cc": 12},
+      {"name": "Op5 waveform", "cc": 18},
+      {"name": "Op5 multiplier", "cc": 21},
+      {"name": "Op5 attack", "cc": 24},
+      {"name": "Op5 decay", "cc": 27},
+      {"name": "Op5 sustain", "cc": 30},
+      {"name": "Op5 release", "cc": 8}
+    ] },
+    { "name": "Operator 6", "params": [
+      {"name": "Op6 level", "cc": 11},
+      {"name": "Op6 waveform", "cc": 14},
+      {"name": "Op6 multiplier", "cc": 17},
+      {"name": "Op6 attack", "cc": 20},
+      {"name": "Op6 decay", "cc": 23},
+      {"name": "Op6 sustain", "cc": 26},
+      {"name": "Op6 release", "cc": 29}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Fat", "cc": 85},
+      {"name": "Glide", "cc": 56},
+      {"name": "Rise", "cc": 59},
+      {"name": "Fall", "cc": 87},
+      {"name": "Vibrato rate", "cc": 66},
+      {"name": "Vibrato depth", "cc": 68}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 32},
+      {"name": "Resonance", "cc": 35},
+      {"name": "Type", "cc": 38},
+      {"name": "Envelope amount", "cc": 41},
+      {"name": "Envelope attack", "cc": 44},
+      {"name": "Envelope decay", "cc": 47},
+      {"name": "Envelope sustain", "cc": 50},
+      {"name": "Envelope release", "cc": 53},
+      {"name": "Heat", "cc": 94}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 70},
+      {"name": "Depth", "cc": 72},
+      {"name": "Shape", "cc": 95}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Shape", "cc": 77},
+      {"name": "Rate", "cc": 78},
+      {"name": "Depth", "cc": 82}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Depth", "cc": 79},
+      {"name": "Rate", "cc": 80},
+      {"name": "Shape", "cc": 83}
+    ] },
+    { "name": "Pressure modulator", "params": [
+      {"name": "Pressure attack", "cc": 65},
+      {"name": "Pressure depth", "cc": 67},
+      {"name": "Pressure release", "cc": 69}
+    ] },
+    { "name": "Modulation envelope", "params": [
+      {"name": "Depth", "cc": 71},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 81},
+      {"name": "Release", "cc": 76}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Ribbon", "cc": 88}
+    ] }
+  ]
+}

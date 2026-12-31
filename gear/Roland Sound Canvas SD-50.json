@@ -1,0 +1,47 @@
+{
+  "name": "Roland Sound Canvas SD-50",
+  "from": "midi.guide, Roland Sound Canvas SD-50 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Tone modification", "params": [
+      {"name": "Tone Modify 1", "cc": 16},
+      {"name": "Tone Modify 2", "cc": 17},
+      {"name": "Tone Modify 3", "cc": 18},
+      {"name": "Tone Modify 4", "cc": 19},
+      {"name": "Tone Modify 5", "cc": 80},
+      {"name": "Tone Modify 6", "cc": 81},
+      {"name": "Tone Modify 7", "cc": 82}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Release time", "cc": 72},
+      {"name": "Attack time", "cc": 73},
+      {"name": "Decay time", "cc": 75}
+    ] },
+    { "name": "Vibrato", "params": [
+      {"name": "Rate", "cc": 76},
+      {"name": "Depth", "cc": 77},
+      {"name": "Delay", "cc": 78}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Reverb", "cc": 91},
+      {"name": "Chorus", "cc": 93}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Hold1", "options": ["OFF", "ON"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft", "cc": 67},
+      {"name": "Legato foot switch", "cc": 68},
+      {"name": "Portamento control", "cc": 84}
+    ] }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Roland VP-03",
+  "from": "midi.guide, Roland VP-03 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Pitch pedal", "cc": 4},
+      {"name": "Portament time", "cc": 5},
+      {"name": "Pitchbend range", "cc": 20},
+      {"name": "Hold", "cc": 64},
+      {"name": "Portament on/off", "cc": 65},
+      {"name": "Release", "cc": 72},
+      {"name": "Strings attack", "cc": 73},
+      {"name": "Strings tone", "cc": 74},
+      {"name": "Human voice attack", "cc": 75},
+      {"name": "Vibrato rate", "cc": 76},
+      {"name": "Vibrato depth", "cc": 77},
+      {"name": "Vibrato delay time", "cc": 78},
+      {"name": "Tune", "cc": 79}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "Time", "cc": 12},
+      {"name": "Set", "cc": 13},
+      {"name": "Shift", "cc": 14},
+      {"name": "Shft mode", "cc": 15}
+    ] },
+    { "name": "Balance", "params": [
+      {"name": "Direct mic", "cc": 16},
+      {"name": "Human voice", "cc": 17},
+      {"name": "Strings", "cc": 18}
+    ] },
+    { "name": "Vocoder", "params": [
+      {"name": "Vocodor formant", "cc": 9},
+      {"name": "Hold", "cc": 66},
+      {"name": "Level", "cc": 70},
+      {"name": "Tone", "cc": 71},
+      {"name": "On/off", "cc": 80}
+    ] },
+    { "name": "Sound options", "params": [
+      {"name": "Human voice male 8'", "cc": 81},
+      {"name": "Vuman voice female 4'", "cc": 82},
+      {"name": "Strings on/off", "cc": 83},
+      {"name": "Vocoder ensemble", "cc": 91},
+      {"name": "Human voice ensemble", "cc": 92}
+    ] }
+  ]
+}

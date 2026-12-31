@@ -1,0 +1,146 @@
+{
+  "name": "IK UNO Synth PRO X",
+  "from": "midi.guide, IK Multimedia UNO Synth PRO X (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "Ring", "cc": 24}
+    ] },
+    { "name": "Osc 1", "params": [
+      {"name": "Wave", "cc": 12},
+      {"name": "Tune", "cc": 15},
+      {"name": "Level", "cc": 18}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Wave", "cc": 13},
+      {"name": "Tune", "cc": 16},
+      {"name": "Level", "cc": 19},
+      {"name": "Sync", "cc": 22},
+      {"name": "FM", "cc": 25}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Wave", "cc": 14},
+      {"name": "Tune", "cc": 17},
+      {"name": "Level", "cc": 20},
+      {"name": "Sync", "cc": 23},
+      {"name": "FM", "cc": 26}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "VCA Level", "cc": 7},
+      {"name": "Noise Level", "cc": 21},
+      {"name": "VCA AMT", "cc": 40}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Loop", "cc": 42},
+      {"name": "Retrig", "cc": 43},
+      {"name": "Attack", "cc": 115},
+      {"name": "Decay", "cc": 116},
+      {"name": "Sustain", "cc": 117},
+      {"name": "Release", "cc": 118}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Wave", "cc": 44},
+      {"name": "Rate", "cc": 45},
+      {"name": "Fade", "cc": 46},
+      {"name": "Sync", "cc": 47},
+      {"name": "Retrig", "cc": 83},
+      {"name": "Fade Curve", "cc": 84}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Wave", "cc": 48},
+      {"name": "Rate", "cc": 49},
+      {"name": "Fade", "cc": 50},
+      {"name": "Sync", "cc": 51},
+      {"name": "Retrig", "cc": 85},
+      {"name": "Fade Curve", "cc": 86}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Matrix1 AMT", "cc": 66},
+      {"name": "Matrix2 AMT", "cc": 67},
+      {"name": "Matrix3 AMT", "cc": 68},
+      {"name": "Matrix4 AMT", "cc": 69},
+      {"name": "Matrix5 AMT", "cc": 70},
+      {"name": "Matrix6 AMT", "cc": 71},
+      {"name": "Matrix7 AMT", "cc": 72},
+      {"name": "Matrix8 AMT", "cc": 73},
+      {"name": "Matrix9 AMT", "cc": 74},
+      {"name": "Matrix10 AMT", "cc": 75},
+      {"name": "Matrix11 AMT", "cc": 76},
+      {"name": "Matrix12 AMT", "cc": 77},
+      {"name": "Matrix13 AMT", "cc": 78},
+      {"name": "Matrix14 AMT", "cc": 79},
+      {"name": "Matrix15 AMT", "cc": 80},
+      {"name": "Matrix16 AMT", "cc": 81},
+      {"name": "Amount", "cc": 93},
+      {"name": "Type", "cc": 95},
+      {"name": "Intensity", "cc": 96},
+      {"name": "Rate", "cc": 97}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide Type", "cc": 3},
+      {"name": "Glide Time", "cc": 5},
+      {"name": "Portamento", "cc": 65}
+    ] },
+    { "name": "FLT 1", "params": [
+      {"name": "Cutoff", "cc": 28},
+      {"name": "RES", "cc": 29},
+      {"name": "Mode", "cc": 30},
+      {"name": "ENV AMT", "cc": 31},
+      {"name": "Keytrk AMT", "cc": 32},
+      {"name": "Phase0180", "cc": 34}
+    ] },
+    { "name": "FLT 2", "params": [
+      {"name": "Cutoff", "cc": 35},
+      {"name": "RES", "cc": 36},
+      {"name": "Mode", "cc": 37},
+      {"name": "ENV AMT", "cc": 38},
+      {"name": "Keytrk AMT", "cc": 39}
+    ] },
+    { "name": "Fltenv", "params": [
+      {"name": "Attack", "cc": 53},
+      {"name": "Decay", "cc": 54},
+      {"name": "Sustain", "cc": 55},
+      {"name": "Release", "cc": 56},
+      {"name": "Loop", "cc": 57},
+      {"name": "Retrig", "cc": 58}
+    ] },
+    { "name": "Ampenv", "params": [
+      {"name": "Attack", "cc": 59},
+      {"name": "Decay", "cc": 60},
+      {"name": "Sustain", "cc": 61},
+      {"name": "Release", "cc": 62},
+      {"name": "Loop", "cc": 63},
+      {"name": "Retrig", "cc": 87}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Amount", "cc": 91},
+      {"name": "Type", "cc": 107},
+      {"name": "Predelay", "cc": 108},
+      {"name": "Time", "cc": 109},
+      {"name": "Time LOW", "cc": 110},
+      {"name": "Time MID", "cc": 111},
+      {"name": "Time HI", "cc": 112},
+      {"name": "Size", "cc": 113},
+      {"name": "Filter", "cc": 114}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Amount", "cc": 92},
+      {"name": "Type", "cc": 100},
+      {"name": "Sync", "cc": 101},
+      {"name": "Time L", "cc": 102},
+      {"name": "Time R", "cc": 103},
+      {"name": "Feedback", "cc": 104},
+      {"name": "Filter", "cc": 105}
+    ] },
+    { "name": "More", "params": [
+      {"name": "FLT SRS PRL", "cc": 27},
+      {"name": "FLT Link", "cc": 41},
+      {"name": "Drive Amount", "cc": 90},
+      {"name": "Chorus Mode", "cc": 98},
+      {"name": "Swing Amount", "cc": 9},
+      {"name": "Extin Routing", "cc": 89},
+      {"name": "Hold BTN", "cc": 64}
+    ] }
+  ]
+}

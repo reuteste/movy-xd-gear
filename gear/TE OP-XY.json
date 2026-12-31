@@ -1,0 +1,90 @@
+{
+  "name": "TE OP-XY",
+  "from": "midi.guide, Teenage Engineering OP-XY (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track", "params": [
+      {"name": "Volume", "cc": 7},
+      {"name": "Mute", "options": ["Unmute", "Mute"], "cc": 9, "send": [0, 127]},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Parameter 1", "cc": 12},
+      {"name": "Parameter 2", "cc": 13},
+      {"name": "Parameter 3", "cc": 14},
+      {"name": "Parameter 4", "cc": 15},
+      {"name": "Parameters", "cc": 46},
+      {"name": "Select", "max": 15, "midi": "B0 66 xx"}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Amp attack", "cc": 20},
+      {"name": "Amp decay", "cc": 21},
+      {"name": "Amp sustain", "cc": 22},
+      {"name": "Amp release", "cc": 23},
+      {"name": "Filter attack", "cc": 24},
+      {"name": "Filter decay", "cc": 25},
+      {"name": "Filter sustain", "cc": 26},
+      {"name": "Filter release", "cc": 27},
+      {"name": "Portamento", "options": ["Off", "On"], "cc": 29, "send": [0, 127]},
+      {"name": "Pitch bend range", "cc": 30},
+      {"name": "Engine volume", "cc": 31}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 32},
+      {"name": "Resonance", "cc": 33},
+      {"name": "Envelope amount", "cc": 34},
+      {"name": "Key tracking", "cc": 35},
+      {"name": "Send to external", "cc": 36},
+      {"name": "Send to tape", "cc": 37},
+      {"name": "Send to FX I", "cc": 38},
+      {"name": "Send to FX II", "cc": 39}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Parameter 1", "cc": 40},
+      {"name": "Parameter 2", "cc": 41},
+      {"name": "Parameter 3", "cc": 42},
+      {"name": "Parameter 4", "cc": 43}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Tempo", "cc": 80},
+      {"name": "Groove", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Scene, delayed change", "max": 98, "cc": 82},
+      {"name": "Previous scene", "cc": 83},
+      {"name": "Next scene", "cc": 84},
+      {"name": "Scene", "max": 98, "cc": 85},
+      {"name": "Project", "cc": 86},
+      {"name": "EQ", "cc": 90}
+    ] },
+    { "name": "Transport", "params": [
+      {"name": "Play", "cc": 104},
+      {"name": "Stop", "cc": 105},
+      {"name": "View Tempo page", "cc": 107}
+    ] },
+    { "name": "Aux - CV Out", "params": [
+      {"name": "HP cutoff", "midi": "BB 20 xx"},
+      {"name": "LP cutoff", "midi": "BB 23 xx"},
+      {"name": "Send to tape", "midi": "BB 25 xx"},
+      {"name": "Send to FX I", "midi": "BB 26 xx"},
+      {"name": "Send to FX II", "midi": "BB 27 xx"}
+    ] },
+    { "name": "Aux - Audio In", "params": [
+      {"name": "HP cutoff", "midi": "BC 20 xx"},
+      {"name": "LP cutoff", "midi": "BC 23 xx"},
+      {"name": "Send to FX I", "midi": "BC 26 xx"},
+      {"name": "Send to FX II", "midi": "BC 27 xx"}
+    ] },
+    { "name": "Aux - Tape", "params": [
+      {"name": "HP cutoff", "midi": "BD 20 xx"},
+      {"name": "LP cutoff", "midi": "BD 23 xx"},
+      {"name": "Send to FX I", "midi": "BD 26 xx"},
+      {"name": "Send to FX II", "midi": "BD 27 xx"}
+    ] },
+    { "name": "Aux - FX 1", "params": [
+      {"name": "HP cutoff", "midi": "BE 20 xx"},
+      {"name": "LP cutoff", "midi": "BE 23 xx"},
+      {"name": "Send to FX II", "midi": "BE 27 xx"}
+    ] },
+    { "name": "Aux - FX 2", "params": [
+      {"name": "HP cutoff", "midi": "BF 20 xx"},
+      {"name": "LP cutoff", "midi": "BF 23 xx"}
+    ] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Manikin Memotron m2k",
+  "from": "midi.guide, Manikin Electronic Memotron m2k (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Controls", "params": [
+      {"name": "Mix", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panorama", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Half speed", "cc": 12},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Tone", "cc": 74}
+    ] }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Korg Electribe ES-1",
+  "from": "midi.guide, KORG Electribe ES-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Part 1", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 640, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 641, "bytes": 1},
+      {"name": "Filter", "nrpn": 642, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 643, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 644, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 645, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 646, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 647, "bytes": 1}
+    ] },
+    { "name": "Part 2", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 648, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 649, "bytes": 1},
+      {"name": "Filter", "nrpn": 650, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 651, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 652, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 653, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 654, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 655, "bytes": 1}
+    ] },
+    { "name": "Part 3", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 656, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 657, "bytes": 1},
+      {"name": "Filter", "nrpn": 658, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 659, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 660, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 661, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 662, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 663, "bytes": 1}
+    ] },
+    { "name": "Part 4", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 664, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 665, "bytes": 1},
+      {"name": "Filter", "nrpn": 666, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 667, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 668, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 669, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 670, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 671, "bytes": 1}
+    ] },
+    { "name": "Part 5", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 672, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 673, "bytes": 1},
+      {"name": "Filter", "nrpn": 674, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 675, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 676, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 677, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 678, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 679, "bytes": 1}
+    ] },
+    { "name": "Part 6A", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 680, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 681, "bytes": 1},
+      {"name": "Filter", "nrpn": 682, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 683, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 684, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 685, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 686, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 687, "bytes": 1}
+    ] },
+    { "name": "Part 6B", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 688, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 689, "bytes": 1},
+      {"name": "Filter", "nrpn": 690, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 691, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 692, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 693, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 694, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 695, "bytes": 1}
+    ] },
+    { "name": "Part 7A", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 696, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 697, "bytes": 1},
+      {"name": "Filter", "nrpn": 698, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 699, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 700, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 701, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 702, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 703, "bytes": 1}
+    ] },
+    { "name": "Part 7B", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 704, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 705, "bytes": 1},
+      {"name": "Filter", "nrpn": 706, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 707, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 708, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 709, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 710, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 711, "bytes": 1}
+    ] },
+    { "name": "Slice", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "nrpn": 712, "bytes": 1, "add": 64},
+      {"name": "Level", "nrpn": 713, "bytes": 1},
+      {"name": "Filter", "nrpn": 714, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 715, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 716, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 717, "bytes": 1},
+      {"name": "Reverse", "options": ["Off", "On"], "nrpn": 718, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 719, "bytes": 1}
+    ] },
+    { "name": "Audio In", "params": [
+      {"name": "Speed", "max": 63, "nrpn": 720, "bytes": 1},
+      {"name": "Level", "nrpn": 721, "bytes": 1},
+      {"name": "Filter", "nrpn": 722, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 723, "bytes": 1, "add": 64},
+      {"name": "Effect send", "options": ["Off", "On"], "nrpn": 724, "bytes": 1},
+      {"name": "Roll", "options": ["Off", "On"], "nrpn": 725, "bytes": 1},
+      {"name": "Motion sequence type", "options": ["Off", "Smooth", "Trig hold"], "nrpn": 727, "bytes": 1}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Depth", "nrpn": 736, "bytes": 1},
+      {"name": "Time", "nrpn": 737, "bytes": 1},
+      {"name": "BPM sync", "options": ["Off", "Tempo delay"], "nrpn": 741, "bytes": 1},
+      {"name": "Motion sequence switch", "options": ["Off", "On"], "nrpn": 742, "bytes": 1}
+    ] },
+    { "name": "Effect", "params": [
+      {"name": "Type", "options": ["Reverb", "Flanger/Chorus", "Phaser", "Ring modulation", "Pitch shifter", "Compressor", "Distortion", "Decimator", "Isolator", "Resonance filter", "Wah"], "nrpn": 738, "bytes": 1},
+      {"name": "Edit 1", "nrpn": 739, "bytes": 1},
+      {"name": "Edit 2", "nrpn": 740, "bytes": 1},
+      {"name": "Motion sequence switch", "options": ["Off", "On"], "nrpn": 743, "bytes": 1}
+    ] },
+    { "name": "Accent", "params": [
+      {"name": "Level", "nrpn": 744, "bytes": 1}
+    ] },
+    { "name": "Mute", "params": [
+      {"name": "Mute 1", "nrpn": 747, "bytes": 1},
+      {"name": "Mute 2", "nrpn": 748, "bytes": 1}
+    ] }
+  ]
+}

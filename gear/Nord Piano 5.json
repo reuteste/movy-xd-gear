@@ -1,0 +1,90 @@
+{
+  "name": "Nord Piano 5",
+  "from": "midi.guide, Nord Piano 5 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Piano", "params": [
+      {"name": "Layer A on/off", "cc": 33},
+      {"name": "Layer B on/off", "cc": 37},
+      {"name": "Level", "cc": 34},
+      {"name": "Octave shift", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "Sustain pedal", "cc": 49},
+      {"name": "Volume pedal", "cc": 50},
+      {"name": "Timbre", "cc": 40},
+      {"name": "Acoustics", "cc": 52},
+      {"name": "Touch", "cc": 51},
+      {"name": "Pedal noise", "cc": 53},
+      {"name": "Layer detune", "min": -64, "max": 63, "cc": 54, "add": 64},
+      {"name": "Keyboard split", "cc": 55}
+    ] },
+    { "name": "Sample synth", "params": [
+      {"name": "Layer A on/off", "cc": 42},
+      {"name": "Layer B on/off", "cc": 57},
+      {"name": "Level", "cc": 43},
+      {"name": "Octave shift", "min": -64, "max": 63, "cc": 44, "add": 64},
+      {"name": "Sustain pedal", "cc": 45},
+      {"name": "Volume pedal", "cc": 46},
+      {"name": "Attack", "cc": 68},
+      {"name": "Decay/Release", "cc": 69},
+      {"name": "Dynamics", "cc": 72},
+      {"name": "Timbre", "cc": 65},
+      {"name": "Vibrato", "cc": 74},
+      {"name": "Unison", "cc": 63},
+      {"name": "Keyboard split", "cc": 77}
+    ] },
+    { "name": "Effect Mod 1", "params": [
+      {"name": "Enable", "cc": 82},
+      {"name": "Type", "cc": 83},
+      {"name": "Source", "cc": 84},
+      {"name": "Control pedal", "cc": 85},
+      {"name": "Rate", "cc": 86}
+    ] },
+    { "name": "Effect Mod 2", "params": [
+      {"name": "Enable", "cc": 91},
+      {"name": "Type", "cc": 87},
+      {"name": "Source", "cc": 88},
+      {"name": "Deep", "cc": 89},
+      {"name": "Rate", "cc": 90}
+    ] },
+    { "name": "Amplifier/Compressor", "params": [
+      {"name": "Enable", "cc": 118},
+      {"name": "Type", "cc": 100},
+      {"name": "Source", "cc": 119},
+      {"name": "Drive", "cc": 117}
+    ] },
+    { "name": "Equalizer", "params": [
+      {"name": "Enable", "cc": 105},
+      {"name": "Source", "cc": 106},
+      {"name": "Bass", "cc": 102},
+      {"name": "Mid", "cc": 103},
+      {"name": "Treble", "cc": 104},
+      {"name": "Mid frequency", "cc": 107}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Enable", "cc": 97},
+      {"name": "Source", "cc": 92},
+      {"name": "Ping pong", "cc": 98},
+      {"name": "Dry/Wet", "cc": 93},
+      {"name": "Rate", "cc": 94},
+      {"name": "Feedback", "cc": 95}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Enable", "cc": 116},
+      {"name": "Type", "cc": 115},
+      {"name": "Dry/Wet", "cc": 113},
+      {"name": "Bright/Dark", "min": -64, "max": 63, "cc": 112, "add": 64},
+      {"name": "Chorale", "cc": 111}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Volume", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Soft pedal", "cc": 67},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Ctrl pedal (Expr)", "cc": 11},
+      {"name": "Keyboard split key", "cc": 5},
+      {"name": "Kbd split crossfade", "cc": 6},
+      {"name": "Transpose on/off", "cc": 9}
+    ] }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Audiothingies Micromonsta",
+  "from": "midi.guide, Audiothingies Micromonsta (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "SUB MIX", "cc": 31},
+      {"name": "Rimo MIX", "cc": 33},
+      {"name": "NS MIX", "cc": 35}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "STP1", "cc": 39},
+      {"name": "STP2", "cc": 40},
+      {"name": "STP3", "cc": 41},
+      {"name": "STP4", "cc": 42},
+      {"name": "STP5", "cc": 43},
+      {"name": "STP6", "cc": 44},
+      {"name": "STP7", "cc": 45},
+      {"name": "STP8", "cc": 46},
+      {"name": "F LFO AM", "cc": 77}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "GB Glide", "cc": 5},
+      {"name": "V Detune", "cc": 118},
+      {"name": "O Detune", "cc": 119}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "GB EQ OF", "cc": 3},
+      {"name": "Speed", "cc": 14},
+      {"name": "Depth", "cc": 15},
+      {"name": "BAL", "cc": 20},
+      {"name": "Cutof", "cc": 21},
+      {"name": "MIX", "cc": 91}
+    ] },
+    { "name": "O 1", "params": [
+      {"name": "Ftune", "cc": 22},
+      {"name": "MOD", "cc": 23},
+      {"name": "L1 AM", "cc": 24},
+      {"name": "MIX", "cc": 25}
+    ] },
+    { "name": "O 2", "params": [
+      {"name": "Range", "cc": 26},
+      {"name": "Ftune", "cc": 27},
+      {"name": "MOD", "cc": 28},
+      {"name": "E3 AMT", "cc": 29},
+      {"name": "MIX", "cc": 30}
+    ] },
+    { "name": "E 1", "params": [
+      {"name": "REL", "cc": 72},
+      {"name": "ATT", "cc": 73},
+      {"name": "DEC", "cc": 75},
+      {"name": "SUS", "cc": 79}
+    ] },
+    { "name": "E 2", "params": [
+      {"name": "ATT", "cc": 80},
+      {"name": "DEC", "cc": 81},
+      {"name": "SUS", "cc": 82},
+      {"name": "REL", "cc": 83}
+    ] },
+    { "name": "E 3", "params": [
+      {"name": "ATT", "cc": 86},
+      {"name": "DEC", "cc": 87},
+      {"name": "SUS", "cc": 89},
+      {"name": "REL", "cc": 90}
+    ] },
+    { "name": "More", "params": [
+      {"name": "OSC Trns", "cc": 9},
+      {"name": "FLT Reso", "cc": 71},
+      {"name": "FLT Freq", "cc": 74},
+      {"name": "F ENV AM", "cc": 85},
+      {"name": "Arpt LEN", "cc": 103},
+      {"name": "DLY Time", "cc": 12},
+      {"name": "DLY FB", "cc": 13},
+      {"name": "NS Color", "cc": 34},
+      {"name": "Amdrive", "cc": 36},
+      {"name": "LFT Stln", "cc": 47},
+      {"name": "L1 Rate", "cc": 52},
+      {"name": "L1 DLY", "cc": 53},
+      {"name": "L1 ATT", "cc": 54},
+      {"name": "L3 Rate", "cc": 55},
+      {"name": "L3 DLY", "cc": 56},
+      {"name": "L3 ATT", "cc": 57},
+      {"name": "PAT1 AMT", "cc": 58},
+      {"name": "PAT2 AMT", "cc": 59},
+      {"name": "PAT3 AMT", "cc": 60},
+      {"name": "PAT4 AMT", "cc": 61},
+      {"name": "PAT5 AMT", "cc": 62},
+      {"name": "PAT6 AMT", "cc": 63},
+      {"name": "SUS PDL", "cc": 64},
+      {"name": "L2 Rate", "cc": 76},
+      {"name": "L2 DLY", "cc": 78},
+      {"name": "L2 ATT", "cc": 88},
+      {"name": "Scal1 AM", "cc": 92},
+      {"name": "Scal2 AM", "cc": 93},
+      {"name": "Scal3 AM", "cc": 94},
+      {"name": "LAG AM", "cc": 95},
+      {"name": "Argate", "cc": 102},
+      {"name": "Pansp AM", "cc": 117},
+      {"name": "MOD WHL", "cc": 1},
+      {"name": "Volume", "cc": 7}
+    ] }
+  ]
+}

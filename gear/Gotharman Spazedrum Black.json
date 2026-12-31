@@ -1,0 +1,108 @@
+{
+  "name": "Gotharman Spazedrum Black",
+  "from": "midi.guide, Gotharman Spazedrum Black (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Part 1", "params": [
+      {"name": "Knob1", "cc": 8},
+      {"name": "Knob2", "cc": 9},
+      {"name": "Knob3", "cc": 10},
+      {"name": "Knob4", "cc": 11}
+    ] },
+    { "name": "Part 2", "params": [
+      {"name": "Knob1", "cc": 12},
+      {"name": "Knob2", "cc": 13},
+      {"name": "Knob3", "cc": 14},
+      {"name": "Knob4", "cc": 15}
+    ] },
+    { "name": "Part 3", "params": [
+      {"name": "Knob1", "cc": 16},
+      {"name": "Knob2", "cc": 17},
+      {"name": "Knob3", "cc": 18},
+      {"name": "Knob4", "cc": 19}
+    ] },
+    { "name": "Part 4", "params": [
+      {"name": "Knob1", "cc": 20},
+      {"name": "Knob2", "cc": 21},
+      {"name": "Knob3", "cc": 22},
+      {"name": "Knob4", "cc": 23}
+    ] },
+    { "name": "Part 5", "params": [
+      {"name": "Knob1", "cc": 24},
+      {"name": "Knob2", "cc": 25},
+      {"name": "Knob3", "cc": 26},
+      {"name": "Knob4", "cc": 27}
+    ] },
+    { "name": "Part 6", "params": [
+      {"name": "Knob1", "cc": 28},
+      {"name": "Knob2", "cc": 29},
+      {"name": "Knob3", "cc": 30},
+      {"name": "Knob4", "cc": 31}
+    ] },
+    { "name": "Part 7", "params": [
+      {"name": "Knob1", "cc": 33},
+      {"name": "Knob2", "cc": 34},
+      {"name": "Knob3", "cc": 35},
+      {"name": "Knob4", "cc": 36}
+    ] },
+    { "name": "Part 8", "params": [
+      {"name": "Knob1", "cc": 37},
+      {"name": "Knob2", "cc": 38},
+      {"name": "Knob3", "cc": 39},
+      {"name": "Knob4", "cc": 40}
+    ] },
+    { "name": "Part 9", "params": [
+      {"name": "Knob1", "cc": 41},
+      {"name": "Knob2", "cc": 42},
+      {"name": "Knob3", "cc": 43},
+      {"name": "Knob4", "cc": 44}
+    ] },
+    { "name": "Part 10", "params": [
+      {"name": "Knob1", "cc": 45},
+      {"name": "Knob2", "cc": 46},
+      {"name": "Knob3", "cc": 47},
+      {"name": "Knob4", "cc": 48}
+    ] },
+    { "name": "Part 11", "params": [
+      {"name": "Knob1", "cc": 49},
+      {"name": "Knob2", "cc": 50},
+      {"name": "Knob3", "cc": 51},
+      {"name": "Knob4", "cc": 52}
+    ] },
+    { "name": "Part 12", "params": [
+      {"name": "Knob1", "cc": 53},
+      {"name": "Knob2", "cc": 54},
+      {"name": "Knob3", "cc": 55},
+      {"name": "Knob4", "cc": 56}
+    ] },
+    { "name": "Part 13", "params": [
+      {"name": "Knob1", "cc": 57},
+      {"name": "Knob2", "cc": 58},
+      {"name": "Knob3", "cc": 59},
+      {"name": "Knob4", "cc": 60}
+    ] },
+    { "name": "Part 14", "params": [
+      {"name": "Knob1", "cc": 61},
+      {"name": "Knob2", "cc": 62},
+      {"name": "Knob3", "cc": 63},
+      {"name": "Knob4", "cc": 65}
+    ] },
+    { "name": "Part 15", "params": [
+      {"name": "Knob1", "cc": 66},
+      {"name": "Knob2", "cc": 67},
+      {"name": "Knob3", "cc": 68},
+      {"name": "Knob4", "cc": 69}
+    ] },
+    { "name": "Part 16", "params": [
+      {"name": "Knob1", "cc": 70},
+      {"name": "Knob2", "cc": 71},
+      {"name": "Knob3", "cc": 72},
+      {"name": "Knob4", "cc": 73}
+    ] },
+    { "name": "More", "params": [
+      {"name": "MOD Source", "cc": 7},
+      {"name": "SEQ Morph Knob", "cc": 2},
+      {"name": "Morph Knob", "cc": 1}
+    ] }
+  ]
+}

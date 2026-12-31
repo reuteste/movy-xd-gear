@@ -1,0 +1,72 @@
+{
+  "name": "Red Sound eleVAta",
+  "from": "midi.guide, RED Sound eleVAta (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "min": -64, "max": 63, "cc": 1, "add": 64},
+      {"name": "Breath", "cc": 2},
+      {"name": "Part volume", "cc": 7},
+      {"name": "Panning", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Paramento time", "cc": 25},
+      {"name": "Pan modulation", "cc": 28},
+      {"name": "Tremelo", "cc": 29},
+      {"name": "Sustain", "cc": 64}
+    ] },
+    { "name": "Joystick", "params": [
+      {"name": "Ext joystick X axis", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Ext joystick Y axis", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "X axis", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Y axis", "min": -64, "max": 63, "cc": 27, "add": 64}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Oscillator mix", "cc": 30},
+      {"name": "Ring mod level", "cc": 31},
+      {"name": "Osc mix modulation", "cc": 33},
+      {"name": "Osc ring Mod", "cc": 34}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 35},
+      {"name": "Freq modulation", "cc": 36},
+      {"name": "Env modulation", "cc": 37},
+      {"name": "Resonance", "cc": 38},
+      {"name": "Resonance Mod", "cc": 39}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "1 attack", "cc": 43},
+      {"name": "1 decay", "cc": 44},
+      {"name": "1 sustain", "cc": 45},
+      {"name": "1 release", "cc": 46},
+      {"name": "2 attack", "cc": 47},
+      {"name": "2 decay", "cc": 48},
+      {"name": "2 sustain", "cc": 49},
+      {"name": "2 release", "cc": 50}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 speed", "cc": 51},
+      {"name": "1 delay", "cc": 52},
+      {"name": "1 shape", "cc": 53},
+      {"name": "1 midi", "cc": 54},
+      {"name": "2 speed", "cc": 55},
+      {"name": "2 delay", "cc": 56},
+      {"name": "2 shape", "cc": 57},
+      {"name": "2 midi", "cc": 58}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "1 pitch", "cc": 65},
+      {"name": "2 pitch", "cc": 66},
+      {"name": "1 detune", "cc": 70},
+      {"name": "2 detune", "cc": 71},
+      {"name": "1 pitch modulation", "cc": 72},
+      {"name": "2 pitch modulation", "cc": 73},
+      {"name": "1 pulse width", "cc": 74},
+      {"name": "2 pulse width", "cc": 75},
+      {"name": "1 pulse width mod", "cc": 76},
+      {"name": "2 pulse width mod", "cc": 77},
+      {"name": "1 waveform", "cc": 78},
+      {"name": "2 waveform", "cc": 79},
+      {"name": "1 waveform mod", "cc": 80},
+      {"name": "2 waveform mod", "cc": 81}
+    ] }
+  ]
+}

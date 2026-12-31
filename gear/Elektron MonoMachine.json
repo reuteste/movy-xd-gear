@@ -1,0 +1,85 @@
+{
+  "name": "Elektron MonoMachine",
+  "from": "midi.guide, Elektron MonoMachine (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 7}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Page", "cc": 88},
+      {"name": "Dest", "cc": 89},
+      {"name": "Trig", "cc": 90},
+      {"name": "Wave", "cc": 91},
+      {"name": "Multiply", "cc": 92},
+      {"name": "Speed", "cc": 93},
+      {"name": "Interlace", "cc": 94},
+      {"name": "Depth", "cc": 95}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Page", "cc": 104},
+      {"name": "Dest", "cc": 105},
+      {"name": "Trig", "cc": 106},
+      {"name": "Wave", "cc": 107},
+      {"name": "Multiply", "cc": 108},
+      {"name": "Speed", "cc": 109},
+      {"name": "Interlace", "cc": 110},
+      {"name": "Depth", "cc": 111}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Page", "cc": 112},
+      {"name": "Dest", "cc": 113},
+      {"name": "Trig", "cc": 114},
+      {"name": "Wave", "cc": 115},
+      {"name": "Multiply", "cc": 116},
+      {"name": "Speed", "cc": 117},
+      {"name": "Interlace", "cc": 118},
+      {"name": "Depth", "cc": 119}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "PAN", "cc": 62},
+      {"name": "Attack", "cc": 56},
+      {"name": "Hold", "cc": 57},
+      {"name": "Decay", "cc": 58},
+      {"name": "Release", "cc": 59},
+      {"name": "Dist", "cc": 60},
+      {"name": "VOL", "cc": 61},
+      {"name": "Porta", "cc": 63}
+    ] },
+    { "name": "Synth", "params": [
+      {"name": "Synth P1", "cc": 48},
+      {"name": "Synth P2", "cc": 49},
+      {"name": "Synth P3", "cc": 50},
+      {"name": "Synth P4", "cc": 51},
+      {"name": "Synth P5", "cc": 52},
+      {"name": "Synth P6", "cc": 53},
+      {"name": "Synth P7", "cc": 54},
+      {"name": "Synth P8", "cc": 55}
+    ] },
+    { "name": "FLT", "params": [
+      {"name": "Base", "cc": 72},
+      {"name": "Width", "cc": 73},
+      {"name": "HP Q", "cc": 74},
+      {"name": "LP Q", "cc": 75},
+      {"name": "Attack", "cc": 76},
+      {"name": "Decay", "cc": 77},
+      {"name": "Base Offset", "cc": 78},
+      {"name": "Width Offset", "cc": 79}
+    ] },
+    { "name": "EFX", "params": [
+      {"name": "EQ Freq", "cc": 80},
+      {"name": "EQ Gain", "cc": 81},
+      {"name": "SRR", "cc": 82},
+      {"name": "Delay Time", "cc": 83},
+      {"name": "Delay Send", "cc": 84},
+      {"name": "Delay Fback", "cc": 85},
+      {"name": "Delay FLT Base", "cc": 86},
+      {"name": "Delay FLT Width", "cc": 87}
+    ] },
+    { "name": "More", "params": [
+      {"name": "JOY UP", "cc": 1},
+      {"name": "JOY Down", "cc": 2},
+      {"name": "Mute", "cc": 3}
+    ] }
+  ]
+}

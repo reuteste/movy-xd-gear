@@ -1,0 +1,555 @@
+{
+  "name": "Elektron Tonverk 2",
+  "from": "midi.guide, Elektron Tonverk (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Sub 8: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 1134, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 1135, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 1136, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 1138, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 1139},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 1140, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1141, "add": 8192}
+    ] },
+    { "name": "Sub 8: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 1142},
+      {"name": "Decay", "max": 16383, "nrpn": 1143},
+      {"name": "Sustain", "max": 16383, "nrpn": 1144},
+      {"name": "Release", "max": 16383, "nrpn": 1145},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 1146, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 1147},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1149, "add": 8192}
+    ] },
+    { "name": "Audio Source", "params": [
+      {"name": "Source: Param A", "cc": 16},
+      {"name": "Source: Param B", "cc": 17},
+      {"name": "Source: Param C", "cc": 18},
+      {"name": "Source: Param D", "cc": 19},
+      {"name": "Source: Param E", "cc": 20},
+      {"name": "Source: Param F", "cc": 21},
+      {"name": "Source: Param G", "cc": 22},
+      {"name": "Source: Param H", "cc": 23}
+    ] },
+    { "name": "Machine: Single Player", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "cc": 17, "send": [0, 47, 79, 127]},
+      {"name": "Loop Crossfade", "cc": 18},
+      {"name": "Sample Slot", "cc": 19},
+      {"name": "Start", "cc": 20},
+      {"name": "Loop Start", "cc": 21},
+      {"name": "Loop End", "cc": 22},
+      {"name": "End", "cc": 23}
+    ] },
+    { "name": "Machine: Multi Player", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Level", "cc": 20},
+      {"name": "Vibrato Depth", "cc": 21},
+      {"name": "Vibrato Speed", "cc": 22},
+      {"name": "Vibrato Fade", "cc": 23}
+    ] },
+    { "name": "Grainer", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Density", "cc": 17},
+      {"name": "Size", "cc": 18},
+      {"name": "Sample Slot", "cc": 19},
+      {"name": "Position", "cc": 20},
+      {"name": "Scan", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Spread", "cc": 22},
+      {"name": "Pan", "cc": 23},
+      {"name": "Grain Amount", "cc": 24},
+      {"name": "Direction", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Window Fade", "cc": 26},
+      {"name": "Window Shape", "cc": 27},
+      {"name": "Play Mode", "options": ["Random", "Sync", "Osc"], "cc": 30, "send": [0, 64, 127]}
+    ] },
+    { "name": "Wavefinder Osc 1", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Level", "cc": 17},
+      {"name": "Position", "cc": 18},
+      {"name": "Wavetable Slot", "cc": 19},
+      {"name": "Speed", "cc": 20},
+      {"name": "Animate Level", "cc": 21},
+      {"name": "Animate Position", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Animate Shape", "options": ["Exp Down", "Ramp Down", "Tri", "Ramp Up", "Exp Up", "Ramp Down Loop", "Tri Loop", "Square Loop", "Ramp Up Loop", "Random", "Sample and Hold", "Wavetable 1/2 Loop"], "cc": 23, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 112, 127]}
+    ] },
+    { "name": "Wavefinder Osc 2", "params": [
+      {"name": "Detune", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "Level", "cc": 25},
+      {"name": "Position", "cc": 26},
+      {"name": "Wavetable Slot", "cc": 27},
+      {"name": "Speed", "cc": 28},
+      {"name": "Animate Level", "cc": 29},
+      {"name": "Animate Position", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Animate Shape", "options": ["Exp Down", "Ramp Down", "Tri", "Ramp Up", "Exp Up", "Ramp Down Loop", "Tri Loop", "Square Loop", "Ramp Up Loop", "Random", "Sample and Hold", "Wavetable 1/2 Loop"], "cc": 31, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 112, 127]}
+    ] },
+    { "name": "Audio Filter", "params": [
+      {"name": "Parameter A", "cc": 70},
+      {"name": "Parameter B", "cc": 71},
+      {"name": "Parameter C", "cc": 72},
+      {"name": "Parameter D", "cc": 73},
+      {"name": "Parameter E", "cc": 74},
+      {"name": "Parameter F", "cc": 75},
+      {"name": "Parameter G", "cc": 76},
+      {"name": "Parameter H", "cc": 77},
+      {"name": "Base", "cc": 78},
+      {"name": "Width", "cc": 79},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 45, "send": [0, 16383]},
+      {"name": "Env Delay", "max": 16383, "nrpn": 46},
+      {"name": "Key Tracking", "max": 16383, "nrpn": 47}
+    ] },
+    { "name": "Audio FX", "params": [
+      {"name": "Send 1 Amount", "cc": 44},
+      {"name": "Send 2 Amount", "cc": 45},
+      {"name": "Send 3 Amount", "cc": 46},
+      {"name": "Routing Dest", "options": ["Mix AB", "Out CD", "Out EF", "Bus 1", "Bus 2", "Bus 3", "Bus 4"], "cc": 47, "send": [0, 27, 45, 64, 82, 100, 127]}
+    ] },
+    { "name": "Audio FX: FX 1", "params": [
+      {"name": "Parameter A", "cc": 48},
+      {"name": "Parameter B", "cc": 49},
+      {"name": "Parameter C", "cc": 50},
+      {"name": "Parameter D", "cc": 51},
+      {"name": "Parameter E", "cc": 52},
+      {"name": "Parameter F", "cc": 53},
+      {"name": "Parameter G", "cc": 54},
+      {"name": "Parameter H", "cc": 55}
+    ] },
+    { "name": "Audio FX: FX 2", "params": [
+      {"name": "Parameter A", "cc": 56},
+      {"name": "Parameter B", "cc": 57},
+      {"name": "Parameter C", "cc": 58},
+      {"name": "Parameter D", "cc": 59},
+      {"name": "Parameter E", "cc": 60},
+      {"name": "Parameter F", "cc": 61},
+      {"name": "Parameter G", "cc": 62},
+      {"name": "Parameter H", "cc": 63}
+    ] },
+    { "name": "Bus Trig", "params": [
+      {"name": "Trig: Note", "cc": 3},
+      {"name": "Trig: Velocity", "cc": 4},
+      {"name": "Trig: Note Length", "cc": 5}
+    ] },
+    { "name": "Bus FX", "params": [
+      {"name": "Send 1 Amount", "cc": 44},
+      {"name": "Send 2 Amount", "cc": 45},
+      {"name": "Send 3 Amount", "cc": 46},
+      {"name": "Routing Dest", "options": ["Mix AB", "Out CD", "Out EF"], "cc": 47, "send": [0, 64, 127]}
+    ] },
+    { "name": "Bus FX: FX 1", "params": [
+      {"name": "Parameter A", "cc": 48},
+      {"name": "Parameter B", "cc": 49},
+      {"name": "Parameter C", "cc": 50},
+      {"name": "Parameter D", "cc": 51},
+      {"name": "Parameter E", "cc": 52},
+      {"name": "Parameter F", "cc": 53},
+      {"name": "Parameter G", "cc": 54},
+      {"name": "Parameter H", "cc": 55}
+    ] },
+    { "name": "Bus FX: FX 2", "params": [
+      {"name": "Parameter A", "cc": 56},
+      {"name": "Parameter B", "cc": 57},
+      {"name": "Parameter C", "cc": 58},
+      {"name": "Parameter D", "cc": 59},
+      {"name": "Parameter E", "cc": 60},
+      {"name": "Parameter F", "cc": 61},
+      {"name": "Parameter G", "cc": 62},
+      {"name": "Parameter H", "cc": 63}
+    ] },
+    { "name": "Bus Mod", "params": [
+      {"name": "LFO 1: Speed", "min": -64, "max": 63, "default": 31, "cc": 111, "add": 64},
+      {"name": "LFO 1: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "cc": 112, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 1: Depth", "min": -64, "max": 63, "default": -1, "cc": 113, "add": 64},
+      {"name": "LFO 2: Speed", "min": -64, "max": 63, "default": 31, "cc": 114, "add": 64},
+      {"name": "LFO 2: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "cc": 115, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 2: Depth", "min": -64, "max": 63, "default": -1, "cc": 116, "add": 64}
+    ] },
+    { "name": "Send Trig", "params": [
+      {"name": "Trig: Note", "cc": 3},
+      {"name": "Trig: Velocity", "cc": 4},
+      {"name": "Trig: Note Length", "cc": 5}
+    ] },
+    { "name": "Send FX", "params": [
+      {"name": "FX: Routing Dest", "options": ["Mix AB", "Out CD", "Out EF"], "cc": 47, "send": [0, 64, 127]},
+      {"name": "FX 1: Parameter A", "cc": 48},
+      {"name": "FX 1: Parameter B", "cc": 49},
+      {"name": "FX 1: Parameter C", "cc": 50},
+      {"name": "FX 1: Parameter D", "cc": 51},
+      {"name": "FX 1: Parameter E", "cc": 52},
+      {"name": "FX 1: Parameter F", "cc": 53},
+      {"name": "FX 1: Parameter G", "cc": 54},
+      {"name": "FX 1: Parameter H", "cc": 55}
+    ] },
+    { "name": "Send Mod", "params": [
+      {"name": "LFO 1: Speed", "min": -64, "max": 63, "default": 31, "cc": 111, "add": 64},
+      {"name": "LFO 1: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "cc": 112, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 1: Depth", "min": -64, "max": 63, "default": -1, "cc": 113, "add": 64},
+      {"name": "LFO 2: Speed", "min": -64, "max": 63, "default": 31, "cc": 114, "add": 64},
+      {"name": "LFO 2: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "cc": 115, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 2: Depth", "min": -64, "max": 63, "default": -1, "cc": 116, "add": 64}
+    ] },
+    { "name": "Mix Trig", "params": [
+      {"name": "Trig: Note", "cc": 3},
+      {"name": "Trig: Velocity", "cc": 4},
+      {"name": "Trig: Note Length", "cc": 5}
+    ] },
+    { "name": "Mix Source", "params": [
+      {"name": "In A: Level", "cc": 16},
+      {"name": "In A: Pan", "min": -64, "max": 63, "default": -64, "cc": 17, "add": 64},
+      {"name": "In A: Routing Dest", "options": ["Mix AB", "Out AB", "Out CD", "Out EF", "Bus 1", "Bus 2", "Bus 3", "Bus 4", "Track 1", "Track 2", "Track 3", "Track 4", "Track 5", "Track 6", "Track 7", "Track 8"], "cc": 18, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "In B: Level", "cc": 20},
+      {"name": "In B: Pan", "min": -64, "max": 63, "default": 63, "cc": 21, "add": 64},
+      {"name": "In B: Routing Dest", "options": ["Mix AB", "Out AB", "Out CD", "Out EF", "Bus 1", "Bus 2", "Bus 3", "Bus 4", "Track 1", "Track 2", "Track 3", "Track 4", "Track 5", "Track 6", "Track 7", "Track 8"], "cc": 22, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]}
+    ] },
+    { "name": "Mix Levels", "params": [
+      {"name": "Track: 1 Level", "cc": 70},
+      {"name": "Track: 2 Level", "cc": 71},
+      {"name": "Track: 3 Level", "cc": 72},
+      {"name": "Track: 4 Level", "cc": 73},
+      {"name": "Track: 5 Level", "cc": 74},
+      {"name": "Track: 6 Level", "cc": 75},
+      {"name": "Track: 7 Level", "cc": 76},
+      {"name": "Track: 8 Level", "cc": 77},
+      {"name": "Bus: 1 Level", "cc": 78},
+      {"name": "Bus: 2 Level", "cc": 79}
+    ] },
+    { "name": "Mix FX", "params": [
+      {"name": "FX 1: Parameter A", "cc": 48},
+      {"name": "FX 1: Parameter B", "cc": 49},
+      {"name": "FX 1: Parameter C", "cc": 50},
+      {"name": "FX 1: Parameter D", "cc": 51},
+      {"name": "FX 1: Parameter E", "cc": 52},
+      {"name": "FX 1: Parameter F", "cc": 53},
+      {"name": "FX 1: Parameter G", "cc": 54},
+      {"name": "FX 1: Parameter H", "cc": 55}
+    ] },
+    { "name": "Mix Mod", "params": [
+      {"name": "LFO 1: Speed", "min": -64, "max": 63, "default": 31, "cc": 111, "add": 64},
+      {"name": "LFO 1: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "cc": 112, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 1: Depth", "min": -64, "max": 63, "default": -1, "cc": 113, "add": 64},
+      {"name": "LFO 2: Speed", "min": -64, "max": 63, "default": 31, "cc": 114, "add": 64},
+      {"name": "LFO 2: Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "cc": 115, "send": [0, 8, 13, 18, 24, 29, 34, 40, 45, 50, 56, 61, 66, 72, 77, 82, 88, 93, 98, 104, 109, 114, 120, 127]},
+      {"name": "LFO 2: Depth", "min": -64, "max": 63, "default": -1, "cc": 116, "add": 64}
+    ] },
+    { "name": "Chrono Pitch: FX 1", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "default": -1, "cc": 48, "add": 64},
+      {"name": "Window", "default": 32, "cc": 49},
+      {"name": "Feedback", "cc": 50},
+      {"name": "LFO Depth", "cc": 51},
+      {"name": "HP Filter", "cc": 52},
+      {"name": "LP Filter", "default": 127, "cc": 53},
+      {"name": "LFO Speed", "min": -64, "max": 63, "cc": 54, "add": 64},
+      {"name": "Dry/Wet", "default": 64, "cc": 55}
+    ] },
+    { "name": "Chrono Pitch: FX 2", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "default": -1, "cc": 56, "add": 64},
+      {"name": "Window", "default": 32, "cc": 57},
+      {"name": "Feedback", "cc": 58},
+      {"name": "LFO Depth", "cc": 59},
+      {"name": "HP Filter", "cc": 60},
+      {"name": "LP Filter", "default": 127, "cc": 61},
+      {"name": "LFO Speed", "min": -64, "max": 63, "cc": 62, "add": 64},
+      {"name": "Dry/Wet", "default": 64, "cc": 63}
+    ] },
+    { "name": "Comb +/- Filter: FX 1", "params": [
+      {"name": "Modulation Speed", "cc": 48},
+      {"name": "Modulation Depth", "default": 64, "cc": 49},
+      {"name": "Start Phase", "cc": 50},
+      {"name": "Detune", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Frequency", "default": 96, "cc": 52},
+      {"name": "Feedback", "cc": 53},
+      {"name": "Lowpass Filter", "default": 127, "cc": 54},
+      {"name": "Mix", "default": 127, "cc": 55}
+    ] },
+    { "name": "Comb +/- Filter: FX 2", "params": [
+      {"name": "Modulation Speed", "cc": 56},
+      {"name": "Modulation Depth", "default": 64, "cc": 57},
+      {"name": "Start Phase", "cc": 58},
+      {"name": "Detune", "min": -64, "max": 63, "default": -1, "cc": 59, "add": 64},
+      {"name": "Frequency", "default": 96, "cc": 60},
+      {"name": "Feedback", "cc": 61},
+      {"name": "Lowpass Filter", "default": 127, "cc": 62},
+      {"name": "Mix", "default": 127, "cc": 63}
+    ] },
+    { "name": "Compressor: FX 1", "params": [
+      {"name": "Threshold", "default": 32, "cc": 48},
+      {"name": "Attack Time", "default": 24, "cc": 49},
+      {"name": "Release Time", "default": 32, "cc": 50},
+      {"name": "Makeup Gain", "default": 63, "cc": 51},
+      {"name": "Ratio", "options": ["1.50", "2.00", "3.00", "4.00", "6.00", "8.00", "16.00", "20.00"], "default": 3, "cc": 52, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Sidechain Filter", "min": -64, "max": 63, "default": -1, "cc": 54, "add": 64},
+      {"name": "Mix", "cc": 55}
+    ] },
+    { "name": "Compressor: FX 2", "params": [
+      {"name": "Threshold", "cc": 56},
+      {"name": "Attack Time", "cc": 57},
+      {"name": "Release Time", "cc": 58},
+      {"name": "Makeup Gain", "cc": 59},
+      {"name": "Ratio", "options": ["1.50", "2.00", "3.00", "4.00", "6.00", "8.00", "16.00", "20.00"], "default": 3, "cc": 60, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Sidechain Filter", "min": -64, "max": 63, "default": -1, "cc": 62, "add": 64},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "Daisy Delay: FX 1", "params": [
+      {"name": "Drive", "default": 32, "cc": 48},
+      {"name": "Delay Time Div", "cc": 49},
+      {"name": "Feedback", "default": 96, "cc": 50},
+      {"name": "Width", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Modulation", "default": 32, "cc": 52},
+      {"name": "Skew", "min": -64, "max": 63, "default": -1, "cc": 53, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 54, "add": 64},
+      {"name": "Mix", "min": -64, "max": 63, "default": -1, "cc": 55, "add": 64}
+    ] },
+    { "name": "Daisy Delay: FX 2", "params": [
+      {"name": "Drive", "default": 32, "cc": 56},
+      {"name": "Delay Time Div", "cc": 57},
+      {"name": "Feedback", "default": 96, "cc": 58},
+      {"name": "Width", "min": -64, "max": 63, "default": -1, "cc": 59, "add": 64},
+      {"name": "Modulation", "default": 32, "cc": 60},
+      {"name": "Skew", "min": -64, "max": 63, "default": -1, "cc": 61, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 62, "add": 64},
+      {"name": "Mix", "min": -64, "max": 63, "default": -1, "cc": 63, "add": 64}
+    ] },
+    { "name": "Degrader: FX 1", "params": [
+      {"name": "Bit Reduction", "cc": 48},
+      {"name": "Overdrive", "cc": 49},
+      {"name": "Sample Rate Redux", "cc": 50},
+      {"name": "Drop-outs", "cc": 51},
+      {"name": "Modulation Rate", "min": -64, "max": 63, "default": -1, "cc": 52, "add": 64},
+      {"name": "Modulation Depth", "cc": 53},
+      {"name": "Freeze", "cc": 54},
+      {"name": "Freeze Time", "cc": 55}
+    ] },
+    { "name": "Degrader: FX 2", "params": [
+      {"name": "Bit Reduction", "cc": 56},
+      {"name": "Overdrive", "cc": 57},
+      {"name": "Sample Rate Redux", "cc": 58},
+      {"name": "Drop-outs", "cc": 59},
+      {"name": "Modulation Rate", "min": -64, "max": 63, "default": -1, "cc": 60, "add": 64},
+      {"name": "Modulation Depth", "cc": 61},
+      {"name": "Freeze", "cc": 62},
+      {"name": "Freeze Time", "cc": 63}
+    ] },
+    { "name": "Dirtshaper: FX 1", "params": [
+      {"name": "Drive", "cc": 48},
+      {"name": "Rectify", "cc": 49},
+      {"name": "HPF", "min": -64, "max": 63, "default": -1, "cc": 50, "add": 64},
+      {"name": "LPF", "default": 127, "cc": 51},
+      {"name": "Noise Amount", "cc": 52},
+      {"name": "Noise Frequency", "default": 63, "cc": 53},
+      {"name": "Noise Resonance", "cc": 54},
+      {"name": "Dry/Wet", "default": 127, "cc": 55}
+    ] },
+    { "name": "Dirtshaper: FX 2", "params": [
+      {"name": "Drive", "cc": 56},
+      {"name": "Rectify", "cc": 57},
+      {"name": "HPF", "min": -64, "max": 63, "default": -1, "cc": 58, "add": 64},
+      {"name": "LPF", "default": 127, "cc": 59},
+      {"name": "Noise Amount", "cc": 60},
+      {"name": "Noise Frequency", "default": 63, "cc": 61},
+      {"name": "Noise Resonance", "cc": 62},
+      {"name": "Dry/Wet", "default": 127, "cc": 63}
+    ] },
+    { "name": "Filter Folder: FX 1", "params": [
+      {"name": "In", "min": -64, "max": 63, "default": -1, "cc": 48, "add": 64},
+      {"name": "High Pass", "cc": 49},
+      {"name": "Folder", "cc": 50},
+      {"name": "Out", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Frequency", "default": 127, "cc": 52},
+      {"name": "Resonance", "cc": 53},
+      {"name": "Type", "options": ["LP4", "LP2", "BP2", "HP2", "LP.N", "NCH1", "NCH2", "OFF"], "cc": 54, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Post Distortion", "cc": 55}
+    ] },
+    { "name": "Filter Folder: FX 2", "params": [
+      {"name": "In", "min": -64, "max": 63, "default": -1, "cc": 56, "add": 64},
+      {"name": "High Pass", "cc": 57},
+      {"name": "Folder", "cc": 58},
+      {"name": "Out", "min": -64, "max": 63, "default": -1, "cc": 59, "add": 64},
+      {"name": "Frequency", "default": 127, "cc": 60},
+      {"name": "Resonance", "cc": 61},
+      {"name": "Type", "options": ["LP4", "LP2", "BP2", "HP2", "LP.N", "NCH1", "NCH2", "OFF"], "cc": 62, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Post Distortion", "cc": 63}
+    ] },
+    { "name": "Filterbank: FX 1", "params": [
+      {"name": "Gain A", "min": -64, "max": 63, "default": -1, "cc": 48, "add": 64},
+      {"name": "Gain B", "min": -64, "max": 63, "default": -1, "cc": 49, "add": 64},
+      {"name": "Gain C", "min": -64, "max": 63, "default": -1, "cc": 50, "add": 64},
+      {"name": "Gain D", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Gain E", "min": -64, "max": 63, "default": -1, "cc": 52, "add": 64},
+      {"name": "Gain F", "min": -64, "max": 63, "default": -1, "cc": 53, "add": 64},
+      {"name": "Gain G", "min": -64, "max": 63, "default": -1, "cc": 54, "add": 64},
+      {"name": "Gain H", "min": -64, "max": 63, "default": -1, "cc": 55, "add": 64}
+    ] },
+    { "name": "Filterbank: FX 2", "params": [
+      {"name": "Gain A", "min": -64, "max": 63, "default": -1, "cc": 56, "add": 64},
+      {"name": "Gain B", "min": -64, "max": 63, "default": -1, "cc": 57, "add": 64},
+      {"name": "Gain C", "min": -64, "max": 63, "default": -1, "cc": 58, "add": 64},
+      {"name": "Gain D", "min": -64, "max": 63, "default": -1, "cc": 59, "add": 64},
+      {"name": "Gain E", "min": -64, "max": 63, "default": -1, "cc": 60, "add": 64},
+      {"name": "Gain F", "min": -64, "max": 63, "default": -1, "cc": 61, "add": 64},
+      {"name": "Gain G", "min": -64, "max": 63, "default": -1, "cc": 62, "add": 64},
+      {"name": "Gain H", "min": -64, "max": 63, "default": -1, "cc": 63, "add": 64}
+    ] },
+    { "name": "Freq Warper: FX 1", "params": [
+      {"name": "LFO Speed", "cc": 48},
+      {"name": "LFO Amount", "cc": 49},
+      {"name": "LFO Start Phase", "cc": 50},
+      {"name": "LFO Phase Offset", "cc": 51},
+      {"name": "Shift Amount", "cc": 52},
+      {"name": "Stereo Spread", "cc": 53},
+      {"name": "Sideband", "default": 127, "cc": 54},
+      {"name": "Mix", "cc": 55}
+    ] },
+    { "name": "Freq Warper: FX 2", "params": [
+      {"name": "LFO Speed", "cc": 56},
+      {"name": "LFO Amount", "cc": 57},
+      {"name": "LFO Start Phase", "cc": 58},
+      {"name": "LFO Phase Offset", "cc": 59},
+      {"name": "Shift Amount", "cc": 60},
+      {"name": "Stereo Spread", "cc": 61},
+      {"name": "Sideband", "default": 127, "cc": 62},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "Infinite Flanger", "params": [
+      {"name": "FX 1: Speed", "min": -64, "max": 63, "default": 63, "cc": 48, "add": 64},
+      {"name": "FX 1: Depth", "default": 127, "cc": 49},
+      {"name": "FX 1: Downtune", "default": 13, "cc": 50},
+      {"name": "FX 1: Feedback", "default": 32, "cc": 51},
+      {"name": "FX 1: Fdbk Filter Cutoff", "default": 63, "cc": 52},
+      {"name": "FX 2: Speed", "min": -64, "max": 63, "default": 63, "cc": 56, "add": 64},
+      {"name": "FX 2: Depth", "default": 127, "cc": 57},
+      {"name": "FX 2: Downtune", "default": 13, "cc": 58},
+      {"name": "FX 2: Feedback", "default": 32, "cc": 59},
+      {"name": "FX 2: Fdbk Filter Cutoff", "default": 63, "cc": 60}
+    ] },
+    { "name": "Low-pass Filter: FX 1", "params": [
+      {"name": "LFO Speed", "cc": 48},
+      {"name": "LFO Depth", "cc": 49},
+      {"name": "LFO Start Phase", "cc": 50},
+      {"name": "LFO Phase Offset", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Cutoff Frequency", "default": 127, "cc": 52},
+      {"name": "Resonance", "cc": 53},
+      {"name": "Stereo Spread", "min": -64, "max": 63, "default": -1, "cc": 55, "add": 64}
+    ] },
+    { "name": "Low-pass Filter: FX 2", "params": [
+      {"name": "LFO Speed", "cc": 56},
+      {"name": "LFO Depth", "cc": 57},
+      {"name": "LFO Start Phase", "cc": 58},
+      {"name": "LFO Phase Offset", "min": -64, "max": 63, "default": -1, "cc": 59, "add": 64},
+      {"name": "Cutoff Frequency", "default": 127, "cc": 60},
+      {"name": "Resonance", "cc": 61},
+      {"name": "Stereo Spread", "min": -64, "max": 63, "default": -1, "cc": 63, "add": 64}
+    ] },
+    { "name": "Multimode Filter: FX 1", "params": [
+      {"name": "Env Attack Time", "cc": 48},
+      {"name": "Env Decay Time", "default": 64, "cc": 49},
+      {"name": "Env Sustain Level", "cc": 50},
+      {"name": "Env Release Time", "default": 64, "cc": 51},
+      {"name": "Cutoff Frequency", "default": 127, "cc": 52},
+      {"name": "Resonance", "cc": 53},
+      {"name": "Type", "cc": 54},
+      {"name": "Envelope Depth", "min": -64, "max": 63, "default": -1, "cc": 55, "add": 64}
+    ] },
+    { "name": "Multimode Filter: FX 2", "params": [
+      {"name": "Env Attack Time", "cc": 56},
+      {"name": "Env Decay Time", "default": 64, "cc": 57},
+      {"name": "Env Sustain Level", "cc": 58},
+      {"name": "Env Release Time", "default": 64, "cc": 59},
+      {"name": "Cutoff Frequency", "default": 127, "cc": 60},
+      {"name": "Resonance", "cc": 61},
+      {"name": "Type", "cc": 62},
+      {"name": "Envelope Depth", "min": -64, "max": 63, "default": -1, "cc": 63, "add": 64}
+    ] },
+    { "name": "Panoramic Chorus", "params": [
+      {"name": "FX 1: Depth", "default": 72, "cc": 48},
+      {"name": "FX 1: Speed", "default": 72, "cc": 49},
+      {"name": "FX 1: High-pass", "cc": 50},
+      {"name": "FX 1: Width", "default": 48, "cc": 51},
+      {"name": "FX 1: Mix", "cc": 55},
+      {"name": "FX 2: Depth", "default": 72, "cc": 56},
+      {"name": "FX 2: Speed", "default": 72, "cc": 57},
+      {"name": "FX 2: High-pass", "cc": 58},
+      {"name": "FX 2: Width", "default": 48, "cc": 59},
+      {"name": "FX 2: Mix", "cc": 63}
+    ] },
+    { "name": "Phase 98: FX 1", "params": [
+      {"name": "LFO Speed", "default": 32, "cc": 48},
+      {"name": "LFO Depth", "default": 16, "cc": 49},
+      {"name": "LFO Shape", "default": 64, "cc": 50},
+      {"name": "LFO Phase Offset", "default": 64, "cc": 51},
+      {"name": "Cutoff Frequency", "default": 72, "cc": 52},
+      {"name": "Feedback", "cc": 53},
+      {"name": "Stage Mix", "default": 127, "cc": 54},
+      {"name": "Mix", "default": 127, "cc": 55}
+    ] },
+    { "name": "Phase 98: FX 2", "params": [
+      {"name": "LFO Speed", "default": 32, "cc": 56},
+      {"name": "LFO Depth", "default": 16, "cc": 57},
+      {"name": "LFO Shape", "default": 64, "cc": 58},
+      {"name": "LFO Phase Offset", "default": 64, "cc": 59},
+      {"name": "Cutoff Frequency", "default": 72, "cc": 60},
+      {"name": "Feedback", "cc": 61},
+      {"name": "Stage Mix", "default": 127, "cc": 62},
+      {"name": "Mix", "default": 127, "cc": 63}
+    ] },
+    { "name": "Rumsklang Reverb", "params": [
+      {"name": "FX 1: Pre Delay", "cc": 48},
+      {"name": "FX 1: Early Reflections", "default": 64, "cc": 49},
+      {"name": "FX 1: Damping", "default": 64, "cc": 50},
+      {"name": "FX 1: Size", "default": 64, "cc": 51},
+      {"name": "FX 1: Lowcut", "default": 25, "cc": 52},
+      {"name": "FX 1: Highcut", "default": 76, "cc": 53},
+      {"name": "FX 2: Pre Delay", "cc": 56},
+      {"name": "FX 2: Early Reflections", "default": 64, "cc": 57},
+      {"name": "FX 2: Damping", "default": 64, "cc": 58},
+      {"name": "FX 2: Size", "default": 64, "cc": 59},
+      {"name": "FX 2: Lowcut", "default": 25, "cc": 60},
+      {"name": "FX 2: Highcut", "default": 76, "cc": 61}
+    ] },
+    { "name": "Saturator Delay: FX 1", "params": [
+      {"name": "Delay Time", "cc": 48},
+      {"name": "Ping Pong", "options": ["Off", "On"], "cc": 49, "send": [0, 127]},
+      {"name": "Stereo Width", "min": -64, "max": 63, "default": -1, "cc": 50, "add": 64},
+      {"name": "Feedback Gain", "default": 78, "cc": 51},
+      {"name": "Feedback HPF", "cc": 52},
+      {"name": "Feedback LPF", "default": 127, "cc": 53},
+      {"name": "Mix", "cc": 55}
+    ] },
+    { "name": "Saturator Delay: FX 2", "params": [
+      {"name": "Delay Time", "cc": 56},
+      {"name": "Ping Pong", "options": ["Off", "On"], "cc": 57, "send": [0, 127]},
+      {"name": "Stereo Width", "min": -64, "max": 63, "default": -1, "cc": 58, "add": 64},
+      {"name": "Feedback Gain", "default": 78, "cc": 59},
+      {"name": "Feedback HPF", "cc": 60},
+      {"name": "Feedback LPF", "default": 127, "cc": 61},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "Steel Box Reverb: FX 1", "params": [
+      {"name": "Pre Delay", "cc": 48},
+      {"name": "Feedback", "default": 32, "cc": 49},
+      {"name": "Brightness", "default": 64, "cc": 50},
+      {"name": "Size", "default": 32, "cc": 51},
+      {"name": "Low Cut", "default": 32, "cc": 52},
+      {"name": "Diffuse", "default": 64, "cc": 53},
+      {"name": "Width", "default": 64, "cc": 54},
+      {"name": "Mix", "cc": 55}
+    ] },
+    { "name": "Steel Box Reverb: FX 2", "params": [
+      {"name": "Pre Delay", "cc": 56},
+      {"name": "Feedback", "default": 32, "cc": 57},
+      {"name": "Brightness", "default": 64, "cc": 58},
+      {"name": "Size", "default": 32, "cc": 59},
+      {"name": "Low Cut", "default": 32, "cc": 60},
+      {"name": "Diffuse", "default": 64, "cc": 61},
+      {"name": "Width", "default": 64, "cc": 62},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "Supervoid Reverb: FX 1", "params": [
+      {"name": "Pre Delay", "cc": 48},
+      {"name": "Decay", "default": 64, "cc": 49},
+      {"name": "Shelving Frequency", "default": 63, "cc": 50},
+      {"name": "Shelving Gain", "default": 63, "cc": 51},
+      {"name": "Highpass", "cc": 52},
+      {"name": "Lowpass", "default": 127, "cc": 53},
+      {"name": "Mix", "cc": 55}
+    ] }
+  ]
+}

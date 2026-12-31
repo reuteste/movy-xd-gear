@@ -1,0 +1,13 @@
+{
+  "name": "Korg ARP 2600 M",
+  "from": "midi.guide, KORG ARP 2600 M (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Portamento", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Hold 2", "options": ["Off", "On"], "cc": 69, "send": [0, 127]}
+    ] }
+  ]
+}

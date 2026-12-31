@@ -1,0 +1,58 @@
+{
+  "name": "Moog Matriarch",
+  "from": "midi.guide, Moog Matriarch (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Octave", "cc": 74}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Freq", "cc": 16},
+      {"name": "Octave", "cc": 75},
+      {"name": "Sync ON OFF", "cc": 81}
+    ] },
+    { "name": "Osc 3", "params": [
+      {"name": "Freq", "cc": 17},
+      {"name": "Octave", "cc": 76},
+      {"name": "Sync ON OFF", "cc": 82}
+    ] },
+    { "name": "Osc 4", "params": [
+      {"name": "Freq", "cc": 18},
+      {"name": "Octave", "cc": 77},
+      {"name": "Sync ON OFF", "cc": 83}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide ON OFF", "cc": 65},
+      {"name": "Glide Time", "cc": 5},
+      {"name": "Glide Type", "cc": 85},
+      {"name": "Gated Glide ON OFF", "cc": 86}
+    ] },
+    { "name": "ARP", "params": [
+      {"name": "Rate", "cc": 8},
+      {"name": "Play ON OFF", "cc": 73},
+      {"name": "Latch ON OFF", "cc": 69},
+      {"name": "Swing", "cc": 14},
+      {"name": "Gate Length", "cc": 15},
+      {"name": "Mode", "cc": 91},
+      {"name": "Pattern", "cc": 92},
+      {"name": "Range Bank", "cc": 93}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 12},
+      {"name": "Spacing", "cc": 13},
+      {"name": "Ping Pong", "cc": 88},
+      {"name": "Sync", "cc": 89}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Filter Cutoff", "cc": 9},
+      {"name": "Square LFO Pol", "cc": 90},
+      {"name": "MOD Rate", "cc": 3},
+      {"name": "Para Voice Mode", "cc": 94},
+      {"name": "Multi Trig ON OFF", "cc": 95},
+      {"name": "Hard Sync ON OFF", "cc": 80},
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Sus Pedal ON OFF", "cc": 64}
+    ] }
+  ]
+}

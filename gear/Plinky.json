@@ -1,0 +1,96 @@
+{
+  "name": "Plinky",
+  "from": "midi.guide, Plinky Plinky (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator", "params": [
+      {"name": "Shape", "min": -64, "max": 63, "cc": 13, "add": 64},
+      {"name": "Distortion", "min": -64, "max": 63, "cc": 4, "add": 64},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 9, "add": 64},
+      {"name": "Interval", "min": -64, "max": 63, "cc": 14, "add": 64},
+      {"name": "Noise level", "cc": 2},
+      {"name": "Glide", "cc": 5},
+      {"name": "Resonance", "cc": 71}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Latch", "options": ["Latch off", "Latch on"], "cc": 101, "send": [0, 127]},
+      {"name": "On/off", "options": ["Arp off", "Arp on"], "cc": 102, "send": [0, 127]},
+      {"name": "Order", "cc": 103},
+      {"name": "Clock division", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Chance", "cc": 105},
+      {"name": "Euclid length", "min": -64, "max": 63, "cc": 106, "add": 64},
+      {"name": "Octaves", "cc": 107}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Order", "cc": 108},
+      {"name": "Clock division", "cc": 109},
+      {"name": "Chance", "cc": 110},
+      {"name": "Euclid length", "min": -64, "max": 63, "cc": 111, "add": 64},
+      {"name": "Gate length", "cc": 11},
+      {"name": "Pattern", "cc": 83},
+      {"name": "Steps", "min": -64, "max": 63, "cc": 85, "add": 64}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Sens (LPF Amt)", "cc": 3},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 74},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Level", "cc": 19},
+      {"name": "Attack", "cc": 20},
+      {"name": "Decay", "cc": 21},
+      {"name": "Sustain", "cc": 22},
+      {"name": "Release", "cc": 23}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Send amt", "cc": 94},
+      {"name": "Time", "min": -64, "max": 63, "cc": 12, "add": 64},
+      {"name": "Pingpong", "cc": 112},
+      {"name": "Wobble", "cc": 113},
+      {"name": "Feedback amt", "cc": 95}
+    ] },
+    { "name": "Modulation A B", "params": [
+      {"name": "A Offset", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "A Depth", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "A Rate", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "B Offset", "min": -64, "max": 63, "cc": 29, "add": 64},
+      {"name": "B Depth", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "B Rate", "min": -64, "max": 63, "cc": 27, "add": 64}
+    ] },
+    { "name": "Modulation X Y", "params": [
+      {"name": "X Rate", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "X Depth", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "X Offset", "min": -64, "max": 63, "cc": 78, "add": 64},
+      {"name": "Y Rate", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Y Depth", "min": -64, "max": 63, "cc": 80, "add": 64},
+      {"name": "Y Offset", "min": -64, "max": 63, "cc": 81, "add": 64}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Send amt", "cc": 91},
+      {"name": "Time", "cc": 92},
+      {"name": "Shimmer", "cc": 93},
+      {"name": "Wobble", "cc": 114}
+    ] },
+    { "name": "Sampler", "params": [
+      {"name": "Scrub", "cc": 15},
+      {"name": "Grain size", "cc": 16},
+      {"name": "Play speed", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Timestretch", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Sample", "cc": 82}
+    ] },
+    { "name": "Sampler Jitter", "params": [
+      {"name": "Jitter position", "cc": 116},
+      {"name": "Jitter grain size", "cc": 117},
+      {"name": "Jitter play speed", "cc": 118}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "External in volume", "cc": 89},
+      {"name": "External in wet/dry", "min": -64, "max": 63, "cc": 90, "add": 64},
+      {"name": "HPF amount", "cc": 31},
+      {"name": "Synth Level", "cc": 7},
+      {"name": "Wet / Dry", "min": -64, "max": 63, "cc": 8, "add": 64}
+    ] }
+  ]
+}

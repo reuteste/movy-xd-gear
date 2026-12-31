@@ -1,0 +1,61 @@
+{
+  "name": "DSI Prophet '08",
+  "from": "midi.guide, Dave Smith Instruments Prophet '08 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "MIX", "cc": 28}
+    ] },
+    { "name": "Osc 1", "params": [
+      {"name": "Frequency", "cc": 20},
+      {"name": "Freq Fine", "cc": 21},
+      {"name": "Shape", "cc": 22}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Frequency", "cc": 24},
+      {"name": "Freq Fine", "cc": 25},
+      {"name": "Shape", "cc": 26}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 102},
+      {"name": "Resonance", "cc": 103},
+      {"name": "KEY AMT", "cc": 104},
+      {"name": "Audio MOD", "cc": 105},
+      {"name": "ENV AMT", "cc": 106},
+      {"name": "ENV VEL AMT", "cc": 107},
+      {"name": "Delay", "cc": 108},
+      {"name": "Attack", "cc": 109},
+      {"name": "Decay", "cc": 110},
+      {"name": "Sustain", "cc": 111},
+      {"name": "Release", "cc": 112}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Destination", "cc": 85},
+      {"name": "AMT", "cc": 86},
+      {"name": "Velocity AMT", "cc": 87},
+      {"name": "Delay", "cc": 88},
+      {"name": "Attack", "cc": 89},
+      {"name": "Decay", "cc": 90},
+      {"name": "Sustain", "cc": 77},
+      {"name": "Release", "cc": 78}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "ENV AMT", "cc": 115},
+      {"name": "Velocity AMT", "cc": 116},
+      {"name": "Delay", "cc": 117},
+      {"name": "Attack", "cc": 118},
+      {"name": "Decay", "cc": 119},
+      {"name": "Sustain", "cc": 75},
+      {"name": "Release", "cc": 76}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Level", "cc": 29},
+      {"name": "VCA Level", "cc": 113},
+      {"name": "Glide1", "cc": 23},
+      {"name": "Glide2", "cc": 27},
+      {"name": "BPM", "cc": 14},
+      {"name": "Clock Divide", "cc": 15},
+      {"name": "PAN Spread", "cc": 114}
+    ] }
+  ]
+}

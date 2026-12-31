@@ -1,0 +1,25 @@
+{
+  "name": "Make Noise 0-Coast",
+  "from": "midi.guide, Make Noise 0-Coast (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Arpeggiator", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 117, "send": [0, 127]},
+      {"name": "Type", "options": ["Traditional", "Latch & shift"], "cc": 119, "send": [0, 127]}
+    ] },
+    { "name": "MIDI and CV control", "params": [
+      {"name": "MIDI block switch", "options": ["Off", "On"], "cc": 114}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Legato switch", "options": ["Off", "On"], "cc": 118, "send": [0, 127]},
+      {"name": "Pitch bend scale A", "cc": 108},
+      {"name": "Pitch bend scale B", "cc": 109},
+      {"name": "Aftertouch scale A", "cc": 110},
+      {"name": "Aftertouch scale B", "cc": 111},
+      {"name": "Velocity scale A", "cc": 112},
+      {"name": "Velocity scale B", "cc": 113},
+      {"name": "Tempo in divisor", "cc": 116}
+    ] }
+  ]
+}

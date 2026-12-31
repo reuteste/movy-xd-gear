@@ -1,0 +1,101 @@
+{
+  "name": "Enjoy The GodFather",
+  "from": "midi.guide, Enjoy Electronics The GodFather (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Channel 1, delay", "params": [
+      {"name": "Delay amount", "cc": 4},
+      {"name": "Delay time", "cc": 90},
+      {"name": "Delay offset", "cc": 94},
+      {"name": "Delay feedback", "cc": 98}
+    ] },
+    { "name": "Channel 1, double pulse dela", "params": [
+      {"name": "Double pulse delay level", "cc": 5},
+      {"name": "Double pulse delay line 1 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 82, "send": [0, 25, 41, 58, 75, 91, 108, 127]},
+      {"name": "Double pulse delay line 2 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 86, "send": [0, 25, 41, 58, 75, 91, 108, 127]}
+    ] },
+    { "name": "Channel 1, mixer", "params": [
+      {"name": "Volume level", "max": 100, "cc": 70},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Width", "max": 100, "cc": 78}
+    ] },
+    { "name": "Channel 2, delay", "params": [
+      {"name": "Delay amount", "cc": 9},
+      {"name": "Delay time", "cc": 91},
+      {"name": "Delay offset", "cc": 95},
+      {"name": "Delay feedback", "cc": 99}
+    ] },
+    { "name": "Channel 2, double pulse dela", "params": [
+      {"name": "Double pulse delay level", "cc": 10},
+      {"name": "Double pulse delay line 1 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 83, "send": [0, 25, 41, 58, 75, 91, 108, 127]},
+      {"name": "Double pulse delay line 2 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 87, "send": [0, 25, 41, 58, 75, 91, 108, 127]}
+    ] },
+    { "name": "Channel 2, mixer", "params": [
+      {"name": "Volume level", "max": 100, "cc": 71},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 75, "add": 64},
+      {"name": "Width", "max": 100, "cc": 79}
+    ] },
+    { "name": "Channel 3, delay", "params": [
+      {"name": "Delay amount", "cc": 14},
+      {"name": "Delay time", "cc": 92},
+      {"name": "Delay offset", "cc": 96},
+      {"name": "Delay feedback", "cc": 100}
+    ] },
+    { "name": "Channel 3, double pulse dela", "params": [
+      {"name": "Double pulse delay level", "cc": 15},
+      {"name": "Double pulse delay line 1 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 84, "send": [0, 25, 41, 58, 75, 91, 108, 127]},
+      {"name": "Double pulse delay line 2 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 88, "send": [0, 25, 41, 58, 75, 91, 108, 127]}
+    ] },
+    { "name": "Channel 3, mixer", "params": [
+      {"name": "Volume level", "max": 100, "cc": 72},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Width", "max": 100, "cc": 80}
+    ] },
+    { "name": "Channel 4, delay", "params": [
+      {"name": "Delay amount", "cc": 19},
+      {"name": "Delay time", "cc": 93},
+      {"name": "Delay offset", "cc": 97},
+      {"name": "Delay feedback", "cc": 101}
+    ] },
+    { "name": "Channel 4, double pulse dela", "params": [
+      {"name": "Double pulse delay level", "cc": 20},
+      {"name": "Double pulse delay line 1 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 85, "send": [0, 25, 41, 58, 75, 91, 108, 127]},
+      {"name": "Double pulse delay line 2 Pos", "options": ["Position 0", "Position 1", "Position 2", "Position 3", "Position 4", "Position 5", "Position 6", "Position 7"], "cc": 89, "send": [0, 25, 41, 58, 75, 91, 108, 127]}
+    ] },
+    { "name": "Channel 4, mixer", "params": [
+      {"name": "Volume level", "max": 100, "cc": 73},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "Width", "max": 100, "cc": 81}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Reverb size", "cc": 23},
+      {"name": "Reverb amount", "cc": 24},
+      {"name": "Reverb filter", "cc": 25},
+      {"name": "LFO 1 amount", "cc": 26},
+      {"name": "LFO 2 amount", "cc": 27},
+      {"name": "Master", "cc": 28}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Channel 1, trigger Trigger", "options": ["Off", "Trigger"], "cc": 32},
+      {"name": "Channel 1, saturator Saturator", "cc": 3},
+      {"name": "Channel 1, filter Filter", "min": -64, "max": 63, "cc": 7, "add": 64},
+      {"name": "Channel 1, filter FDP filter", "max": 21, "cc": 104},
+      {"name": "Channel 1, reverb Reverb send", "cc": 6},
+      {"name": "Channel 2, trigger Trigger", "options": ["Off", "Trigger"], "cc": 33},
+      {"name": "Channel 2, saturator Saturator", "cc": 8},
+      {"name": "Channel 2, filter Filter", "min": -64, "max": 63, "cc": 12, "add": 64},
+      {"name": "Channel 2, filter FDP filter", "max": 21, "cc": 105},
+      {"name": "Channel 2, reverb Reverb send", "cc": 11},
+      {"name": "Channel 3, trigger Trigger", "options": ["Off", "Trigger"], "cc": 34},
+      {"name": "Channel 3, saturator Saturator", "cc": 13},
+      {"name": "Channel 3, filter Filter", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Channel 3, filter FDP filter", "max": 21, "cc": 106},
+      {"name": "Channel 3, reverb Reverb send", "cc": 16},
+      {"name": "Channel 4, trigger Trigger", "options": ["Off", "Trigger"], "cc": 35},
+      {"name": "Channel 4, saturator Saturator", "cc": 18},
+      {"name": "Channel 4, filter Filter", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Channel 4, filter FDP filter", "max": 21, "cc": 107},
+      {"name": "Channel 4, reverb Reverb send", "cc": 21}
+    ] }
+  ]
+}

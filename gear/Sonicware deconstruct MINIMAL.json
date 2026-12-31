@@ -1,0 +1,68 @@
+{
+  "name": "Sonicware deconstruct MINIMAL",
+  "from": "midi.guide, Sonicware deconstruct MINIMAL (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track", "params": [
+      {"name": "Sound", "cc": 12},
+      {"name": "Tune", "cc": 13},
+      {"name": "Tone", "cc": 14},
+      {"name": "Move", "cc": 15},
+      {"name": "Attack", "cc": 16},
+      {"name": "Decay", "cc": 17},
+      {"name": "Reverb send", "cc": 18},
+      {"name": "Delay send", "cc": 19},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Level", "cc": 21},
+      {"name": "Random velocity", "cc": 22},
+      {"name": "Mute", "cc": 23},
+      {"name": "Sound bank", "cc": 24},
+      {"name": "Octave", "cc": 42},
+      {"name": "Swing", "cc": 43},
+      {"name": "Swing resolution", "cc": 44}
+    ] },
+    { "name": "Drums", "params": [
+      {"name": "Accent hard", "cc": 25},
+      {"name": "Accent soft", "cc": 26}
+    ] },
+    { "name": "Samples", "params": [
+      {"name": "Accent hard", "cc": 25},
+      {"name": "Accent soft", "cc": 26},
+      {"name": "Repitch", "cc": 27}
+    ] },
+    { "name": "Loop", "params": [
+      {"name": "Accent", "cc": 25}
+    ] },
+    { "name": "Bass", "params": [
+      {"name": "Filter cutoff", "cc": 33},
+      {"name": "Filter resonance", "cc": 34},
+      {"name": "Filter Env depth", "cc": 35},
+      {"name": "Filter Env decay", "cc": 36},
+      {"name": "Accent", "cc": 37},
+      {"name": "Drive", "cc": 38},
+      {"name": "Level", "cc": 39},
+      {"name": "Drive bypass", "cc": 40},
+      {"name": "Glide curve", "cc": 41}
+    ] },
+    { "name": "Pattern", "params": [
+      {"name": "Isolator low", "min": -64, "max": 63, "cc": 51, "add": 64},
+      {"name": "Isolator mid", "min": -64, "max": 63, "cc": 52, "add": 64},
+      {"name": "Isolator high", "min": -64, "max": 63, "cc": 53, "add": 64},
+      {"name": "Reverb type", "cc": 54},
+      {"name": "Reverb", "cc": 55},
+      {"name": "Delay mix", "cc": 56},
+      {"name": "Delay time", "cc": 57},
+      {"name": "Delay feedback", "cc": 58},
+      {"name": "Delay ping pong", "cc": 59},
+      {"name": "Delay sync", "cc": 60},
+      {"name": "Delay to reverb", "cc": 61},
+      {"name": "Master FX bypass", "cc": 62},
+      {"name": "Master effect type", "cc": 63},
+      {"name": "Master FX Param", "cc": 64},
+      {"name": "Swing", "cc": 65},
+      {"name": "Swing resolution", "cc": 66},
+      {"name": "Feel", "cc": 67},
+      {"name": "Level", "cc": 68}
+    ] }
+  ]
+}

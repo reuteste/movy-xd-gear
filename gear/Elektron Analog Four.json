@@ -1,0 +1,55 @@
+{
+  "name": "Elektron Analog Four",
+  "from": "midi.guide, Elektron Analog Four (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "1 Wave", "cc": 70},
+      {"name": "1 PW", "cc": 72},
+      {"name": "2 Wave", "cc": 79},
+      {"name": "2 PW", "cc": 81}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Track Level", "cc": 95},
+      {"name": "Noise LVL", "cc": 77}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "F1 Reso", "cc": 89},
+      {"name": "F2 Reso", "cc": 90}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Bend AMT", "cc": 85}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Chorus SND", "cc": 91},
+      {"name": "Reverb SND", "cc": 93}
+    ] },
+    { "name": "Perf", "params": [
+      {"name": "Perf A", "cc": 3},
+      {"name": "Perf B", "cc": 4},
+      {"name": "Perf C", "cc": 8},
+      {"name": "Perf D", "cc": 9},
+      {"name": "Perf E", "cc": 11},
+      {"name": "Perf F", "cc": 64},
+      {"name": "Perf G", "cc": 65},
+      {"name": "Perf H", "cc": 66},
+      {"name": "Perf I", "cc": 67},
+      {"name": "Perf J", "cc": 68}
+    ] },
+    { "name": "Enva", "params": [
+      {"name": "Enva A", "cc": 104},
+      {"name": "Enva D", "cc": 105},
+      {"name": "Enva S", "cc": 106},
+      {"name": "Enva R", "cc": 107}
+    ] },
+    { "name": "More", "params": [
+      {"name": "F1 Freq", "cc": 18},
+      {"name": "F1 OD", "cc": 86},
+      {"name": "F2 Freq", "cc": 19},
+      {"name": "Sync AMT", "cc": 84},
+      {"name": "Slide Time", "cc": 5},
+      {"name": "VIB SPD", "cc": 88},
+      {"name": "DEL SND", "cc": 92}
+    ] }
+  ]
+}

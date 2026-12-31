@@ -1,0 +1,20 @@
+{
+  "name": "Roland TB-03",
+  "from": "midi.guide, Roland TB-03 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "All CCs", "params": [
+      {"name": "Env modulation", "cc": 12},
+      {"name": "Accent level", "cc": 16},
+      {"name": "Overdrive", "cc": 17},
+      {"name": "Delay time", "cc": 18},
+      {"name": "Delay feedback", "cc": 19},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Filter cutoff Freq", "cc": 74},
+      {"name": "Decay", "cc": 75},
+      {"name": "Slide status", "cc": 102},
+      {"name": "Tuning", "cc": 104}
+    ] }
+  ]
+}

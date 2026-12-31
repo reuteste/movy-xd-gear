@@ -1,0 +1,70 @@
+{
+  "name": "Korg TRITON",
+  "from": "midi.guide, KORG TRITON (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Controllers", "params": [
+      {"name": "Modulation 1", "cc": 1},
+      {"name": "Modulation 2", "cc": 2},
+      {"name": "Foot pedal", "cc": 4},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Post IFX panpot", "min": -64, "max": 63, "cc": 8, "add": 64},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Effect control 1", "cc": 12},
+      {"name": "Effect control 2", "cc": 13},
+      {"name": "Ribbon controller", "cc": 16},
+      {"name": "Knob Mod 1", "cc": 17},
+      {"name": "Value slider", "cc": 18},
+      {"name": "Knob Mod 2", "cc": 19},
+      {"name": "Knob Mod 3", "cc": 20},
+      {"name": "Knob Mod 4", "cc": 21},
+      {"name": "Damper", "cc": 64},
+      {"name": "Portamento switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Sostenuto", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Soft pedal", "cc": 67},
+      {"name": "SW1 Mod", "cc": 80},
+      {"name": "SW2 Mod", "cc": 81},
+      {"name": "Foot switch", "cc": 82}
+    ] },
+    { "name": "Sound controllers", "params": [
+      {"name": "Sustain level", "cc": 70},
+      {"name": "Reso/HPF cutoff", "cc": 71},
+      {"name": "Release time", "cc": 72},
+      {"name": "Attack time", "cc": 73},
+      {"name": "LPF cutoff", "cc": 74},
+      {"name": "Decay time", "cc": 75},
+      {"name": "LFO1 speed", "cc": 76},
+      {"name": "LFO1 pitch depth", "cc": 77},
+      {"name": "LFO1 delay", "cc": 78},
+      {"name": "Filter EG intensity", "cc": 79}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Send 2 level", "cc": 91},
+      {"name": "All insert FX off/on", "options": ["Off", "On"], "cc": 92, "send": [0, 127]},
+      {"name": "Send 1 level", "cc": 93},
+      {"name": "Master FX1 off/on", "options": ["Off", "On"], "cc": 94, "send": [0, 127]},
+      {"name": "Master FX2 off/on", "options": ["Off", "On"], "cc": 95, "send": [0, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "On/off", "options": ["Off", "On"], "nrpn": 2, "bytes": 1, "send": [0, 127]},
+      {"name": "Gate", "nrpn": 10, "bytes": 1},
+      {"name": "Velocity", "nrpn": 11, "bytes": 1}
+    ] },
+    { "name": "Vibrato", "params": [
+      {"name": "Rate", "nrpn": 136, "bytes": 1},
+      {"name": "Depth", "nrpn": 137, "bytes": 1},
+      {"name": "Delay", "nrpn": 138, "bytes": 1}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "nrpn": 160, "bytes": 1},
+      {"name": "Resonance", "nrpn": 161, "bytes": 1}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "Attack time", "nrpn": 227, "bytes": 1},
+      {"name": "Decay time", "nrpn": 228, "bytes": 1},
+      {"name": "Release time", "nrpn": 230, "bytes": 1}
+    ] }
+  ]
+}

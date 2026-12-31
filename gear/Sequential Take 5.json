@@ -1,0 +1,123 @@
+{
+  "name": "Sequential Take 5",
+  "from": "midi.guide, Sequential Take 5 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "Sync01", "cc": 39},
+      {"name": "SUB OSC Level", "cc": 42}
+    ] },
+    { "name": "OSC 1", "params": [
+      {"name": "Octave04", "cc": 8},
+      {"name": "Fine Freq", "cc": 9},
+      {"name": "Shape", "cc": 10},
+      {"name": "Level", "cc": 40},
+      {"name": "Glide Rate", "cc": 65},
+      {"name": "KEY Track ON Off01", "cc": 87}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Octave04", "cc": 13},
+      {"name": "Fine Freq", "cc": 14},
+      {"name": "Shape", "cc": 15},
+      {"name": "Level", "cc": 41},
+      {"name": "Glide Rate", "cc": 66},
+      {"name": "KEY Track ON Off01", "cc": 88}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 33},
+      {"name": "Resonance", "cc": 34},
+      {"name": "Drive", "cc": 35},
+      {"name": "KEY Tracking", "cc": 36}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Routing02", "cc": 69}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "Delay", "cc": 45},
+      {"name": "Attack", "cc": 46},
+      {"name": "Decay", "cc": 47},
+      {"name": "Sustain", "cc": 48},
+      {"name": "Release", "cc": 49},
+      {"name": "Amount", "cc": 50},
+      {"name": "VEL ON Off01", "cc": 51}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "DEL", "cc": 52},
+      {"name": "Attack", "cc": 53},
+      {"name": "Decay", "cc": 54},
+      {"name": "Sustain", "cc": 55},
+      {"name": "Release", "cc": 56},
+      {"name": "Amount", "cc": 57},
+      {"name": "VEL ON Off01", "cc": 58}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Freq", "cc": 75},
+      {"name": "Amount", "cc": 76},
+      {"name": "Shape04", "cc": 77},
+      {"name": "Sync ON Off01", "cc": 78},
+      {"name": "Note Reset01", "cc": 79}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Freq", "cc": 80},
+      {"name": "Amount", "cc": 81},
+      {"name": "Shape04", "cc": 82},
+      {"name": "Sync ON Off01", "cc": 83},
+      {"name": "Note Reset01", "cc": 84}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "ON Off01", "cc": 16},
+      {"name": "Type08", "cc": 17},
+      {"name": "Depth MIX", "cc": 18},
+      {"name": "Time", "cc": 19},
+      {"name": "Feedback Misc", "cc": 20},
+      {"name": "Clock Sync ON Off01", "cc": 21},
+      {"name": "Clock Sync Rate010", "cc": 22},
+      {"name": "Distortion", "cc": 67}
+    ] },
+    { "name": "ARP", "params": [
+      {"name": "ON Off01", "cc": 59},
+      {"name": "Mode02", "cc": 60},
+      {"name": "Octave02", "cc": 61},
+      {"name": "Repeats03", "cc": 62}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "ON Off01", "cc": 23},
+      {"name": "WET DRY MIX", "cc": 24},
+      {"name": "Size", "cc": 25},
+      {"name": "Predelay", "cc": 26},
+      {"name": "Decay", "cc": 27},
+      {"name": "Tone", "cc": 28}
+    ] },
+    { "name": "Unison", "params": [
+      {"name": "ON Off01", "cc": 31},
+      {"name": "Voice Count05", "cc": 70},
+      {"name": "Detune07", "cc": 71},
+      {"name": "KEY Mode02", "cc": 72},
+      {"name": "Retrigger01", "cc": 73}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "Foot Controller", "cc": 4},
+      {"name": "Expression Pedal", "cc": 11},
+      {"name": "Sustain Pedal", "cc": 64},
+      {"name": "Pitch Bend Range Up012", "cc": 85},
+      {"name": "Pitch Bend Range Down024", "cc": 86}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Level", "cc": 43},
+      {"name": "Glide Mode", "cc": 5},
+      {"name": "Voice Volume", "cc": 12},
+      {"name": "Glide ON Off01", "cc": 68},
+      {"name": "BPM", "cc": 3},
+      {"name": "Clock Divide07", "cc": 63},
+      {"name": "Master Volume", "cc": 7},
+      {"name": "1 Oct01", "cc": 29},
+      {"name": "2 Oct01", "cc": 30},
+      {"name": "Vintage", "cc": 37},
+      {"name": "FM ON OF01", "cc": 44},
+      {"name": "Brightness", "cc": 74},
+      {"name": "KEY Split Note044", "cc": 89}
+    ] }
+  ]
+}

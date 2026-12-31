@@ -1,0 +1,39 @@
+{
+  "name": "Bastl Kastle 2 Wave Bard",
+  "from": "midi.guide, Bastl Instruments Kastle 2 Wave Bard (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Pitch", "params": [
+      {"name": "Pitch", "cc": 14},
+      {"name": "Modulation", "min": -64, "max": 63, "cc": 15, "add": 64},
+      {"name": "Scale", "cc": 27},
+      {"name": "Root", "cc": 28},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 29, "add": 64}
+    ] },
+    { "name": "Sample", "params": [
+      {"name": "Bank modulation", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Sample", "cc": 16},
+      {"name": "Modulation", "min": -64, "max": 63, "cc": 17, "add": 64}
+    ] },
+    { "name": "Length", "params": [
+      {"name": "Length", "cc": 18},
+      {"name": "Modulation", "min": -64, "max": 63, "cc": 19, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Filter", "cc": 20},
+      {"name": "FX", "cc": 21}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "LFO", "cc": 22},
+      {"name": "Modulation", "min": -64, "max": 63, "cc": 23, "add": 64}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Tempo", "cc": 24},
+      {"name": "Rhythm", "cc": 25}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Output volume", "cc": 7},
+      {"name": "Input gain", "cc": 9}
+    ] }
+  ]
+}

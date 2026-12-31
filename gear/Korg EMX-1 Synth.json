@@ -1,0 +1,72 @@
+{
+  "name": "Korg EMX-1 Synth",
+  "from": "midi.guide, KORG EMX-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Synth OSC", "params": [
+      {"name": "OSC type", "options": ["Wave form", "Dual OSC", "Chord OSC", "Unison OSC", "Ring mod", "OSC sync", "Cross mod", "VPM OSC", "WS", "Additive OSC", "Comb OSC", "Formant OSC", "Noise OSC", "PCM OSC + Comb", "PCM OSC + WS", "Audio in + Comb"], "cc": 70, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "OSC edit 1", "cc": 14},
+      {"name": "OSC edit 2", "cc": 15},
+      {"name": "Synth wave", "max": 75, "nrpn": 1025, "bytes": 1},
+      {"name": "Synth tune", "min": -64, "max": 63, "nrpn": 1026, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Synth Modulation", "params": [
+      {"name": "Mod speed", "cc": 89},
+      {"name": "Mod depth", "min": -64, "max": 63, "cc": 90, "add": 64},
+      {"name": "Mod type", "options": ["Saw", "Square", "Triangle", "S&H", "EG"], "cc": 87, "send": [0, 23, 39, 55, 127]},
+      {"name": "Mod destination", "options": ["Pitch", "OSC edit 1", "OSC edit 2", "Cutoff", "Amp", "Pan"], "cc": 88, "send": [0, 23, 39, 55, 71, 127]},
+      {"name": "Mod BPM sync", "options": ["Off", "On"], "cc": 82, "send": [0, 127]}
+    ] },
+    { "name": "Synth Filter", "params": [
+      {"name": "Filter type", "options": ["LPF", "HPF", "BPF", "BPF+"], "cc": 83, "send": [0, 47, 79, 127]},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "EG intensity", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Drive", "cc": 84}
+    ] },
+    { "name": "Synth Common", "params": [
+      {"name": "Glide", "cc": 5},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "EG time", "cc": 75},
+      {"name": "Level", "cc": 7},
+      {"name": "Amp EG", "options": ["Gate", "EG"], "cc": 86, "send": [0, 127]},
+      {"name": "Roll", "options": ["Off", "On"], "cc": 85, "send": [0, 127]},
+      {"name": "FX send", "options": ["Off", "On"], "cc": 91, "send": [0, 127]},
+      {"name": "FX select", "options": ["FX1", "FX2", "FX3"], "cc": 81, "send": [0, 64, 127]},
+      {"name": "Motion sequence switch", "options": ["Off", "Smooth", "Trig hold"], "cc": 80, "send": [0, 64, 127]}
+    ] },
+    { "name": "FX1", "params": [
+      {"name": "Type", "options": ["Reverb", "BPM sync delay", "Short delay", "Mod delay", "Grain shifter", "Chorus/Flanger", "Phaser", "Ring mod", "Talking mod", "Pitch shifter", "Compressor", "Distortion", "Decimator", "EQ", "LPF", "HPF"], "cc": 12, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Edit 1", "cc": 92},
+      {"name": "Edit 2", "cc": 93},
+      {"name": "Motion sequence switch", "options": ["Off", "On"], "cc": 20, "send": [0, 127]}
+    ] },
+    { "name": "FX2", "params": [
+      {"name": "Type", "options": ["Reverb", "BPM sync delay", "Short delay", "Mod delay", "Grain shifter", "Chorus/Flanger", "Phaser", "Ring mod", "Talking mod", "Pitch shifter", "Compressor", "Distortion", "Decimator", "EQ", "LPF", "HPF"], "cc": 13, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Edit 1", "cc": 94},
+      {"name": "Edit 2", "cc": 95},
+      {"name": "Motion sequence switch", "options": ["Off", "On"], "cc": 21, "send": [0, 127]}
+    ] },
+    { "name": "FX3", "params": [
+      {"name": "Type", "options": ["Reverb", "BPM sync delay", "Short delay", "Mod delay", "Grain shifter", "Chorus/Flanger", "Phaser", "Ring mod", "Talking mod", "Pitch shifter", "Compressor", "Distortion", "Decimator", "EQ", "LPF", "HPF"], "cc": 24, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Edit 1", "cc": 25},
+      {"name": "Edit 2", "cc": 26},
+      {"name": "Motion sequence switch", "options": ["Off", "On"], "cc": 22, "send": [0, 127]}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Chain", "options": ["None", "FX1-FX2", "FX2-FX3", "FX1-FX2-FX3"], "cc": 23, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Accent", "params": [
+      {"name": "Synth accent level", "nrpn": 1504, "bytes": 1},
+      {"name": "Synth accent motion sequence switch", "options": ["Off", "Trig hold"], "nrpn": 1505, "bytes": 1, "send": [0, 127]},
+      {"name": "Drum accent level", "nrpn": 1506, "bytes": 1},
+      {"name": "Drum accent motion sequence switch", "options": ["Off", "Trig hold"], "nrpn": 1507, "bytes": 1, "send": [0, 127]}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Swing", "nrpn": 1520, "bytes": 1},
+      {"name": "Roll type", "options": ["2", "3", "4"], "nrpn": 1521, "bytes": 1, "send": [0, 64, 127]},
+      {"name": "Synth mute/solo", "nrpn": 1527, "bytes": 1},
+      {"name": "Drum mute", "nrpn": 1528, "bytes": 1}
+    ] }
+  ]
+}

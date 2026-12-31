@@ -1,0 +1,17 @@
+{
+  "name": "Sonicware LIVEN BASS&BEAT Pattern",
+  "from": "midi.guide, Sonicware LIVEN BASS&BEAT (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Pattern", "params": [
+      {"name": "Velocity", "cc": 5},
+      {"name": "Effect on/off", "cc": 20},
+      {"name": "Effect type", "cc": 21},
+      {"name": "Effect amount", "cc": 22},
+      {"name": "Level", "cc": 23},
+      {"name": "Ducking", "cc": 24},
+      {"name": "Sequencer mode", "cc": 25},
+      {"name": "Line in to effect", "cc": 26}
+    ] }
+  ]
+}

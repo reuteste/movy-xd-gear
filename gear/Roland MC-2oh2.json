@@ -1,0 +1,60 @@
+{
+  "name": "Roland MC-2oh2",
+  "from": "midi.guide, Roland MC-2oh2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "LFO Amount", "cc": 33},
+      {"name": "LFO Freq", "cc": 34},
+      {"name": "LFO Shape", "cc": 35},
+      {"name": "LFO Sync", "cc": 36},
+      {"name": "LFO DLY", "cc": 38},
+      {"name": "LFO Divider", "cc": 37},
+      {"name": "LFO Reset", "cc": 39},
+      {"name": "ADSR Amount", "cc": 21},
+      {"name": "ADSR DLY", "cc": 22},
+      {"name": "ADSR Attack", "cc": 23},
+      {"name": "ADSR Decay", "cc": 24},
+      {"name": "ADSR Sustain", "cc": 25},
+      {"name": "ADSR Release", "cc": 26},
+      {"name": "ADSR Loop", "cc": 27},
+      {"name": "ADSR Invert", "cc": 28},
+      {"name": "Accent Amount", "cc": 29},
+      {"name": "Accent Attack", "cc": 30},
+      {"name": "Accent Decay", "cc": 31}
+    ] },
+    { "name": "Pulsewidth", "params": [
+      {"name": "PW ADSR Amount", "cc": 40},
+      {"name": "PW ADSR DLY", "cc": 41},
+      {"name": "PW ADSR Attack", "cc": 42},
+      {"name": "PW ADSR Decay", "cc": 43},
+      {"name": "PW ADSR Sustain", "cc": 44},
+      {"name": "PW ADSR Release", "cc": 45},
+      {"name": "PW ADSR Loop", "cc": 46},
+      {"name": "PW ADSR Invert", "cc": 47}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Accent", "cc": 48},
+      {"name": "Filter Accent", "cc": 49},
+      {"name": "Porta", "cc": 50},
+      {"name": "Noise", "cc": 51}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Amount", "cc": 52},
+      {"name": "Attack", "cc": 53},
+      {"name": "Decay", "cc": 54},
+      {"name": "Quality", "cc": 55}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Velocity Link", "cc": 60},
+      {"name": "PW Amount", "cc": 70},
+      {"name": "Filter Amount", "cc": 74},
+      {"name": "Clock Source", "cc": 102},
+      {"name": "Clock Divider CH1", "cc": 103},
+      {"name": "Clock Divider CH2", "cc": 104},
+      {"name": "Clock Divider CH3", "cc": 105},
+      {"name": "Clock Divider ALL CH", "cc": 107},
+      {"name": "Speaker ON OFF", "cc": 109}
+    ] }
+  ]
+}

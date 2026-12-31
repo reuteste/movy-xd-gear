@@ -1,0 +1,95 @@
+{
+  "name": "Studiologic Sledge",
+  "from": "midi.guide, Studiologic Sledge (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mod wheel", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Shape", "cc": 23},
+      {"name": "Speed", "cc": 24},
+      {"name": "Destination", "cc": 25},
+      {"name": "Depth", "cc": 26}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Glide rate", "cc": 5},
+      {"name": "Master volume", "cc": 7},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Glide on/off", "cc": 65}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 shape", "cc": 15},
+      {"name": "1 speed", "cc": 16},
+      {"name": "1 destination", "cc": 17},
+      {"name": "1 depth", "cc": 18},
+      {"name": "2 shape", "cc": 19},
+      {"name": "2 speed", "cc": 20},
+      {"name": "2 destination", "cc": 21},
+      {"name": "2 depth", "cc": 22}
+    ] },
+    { "name": "OSC 1", "params": [
+      {"name": "Octave", "cc": 27},
+      {"name": "Semitone", "cc": 28},
+      {"name": "Waveform", "cc": 31},
+      {"name": "Wave/PW", "cc": 33},
+      {"name": "Wavetable", "cc": 34}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Octave", "cc": 35},
+      {"name": "Semitone", "cc": 36},
+      {"name": "Detune", "cc": 37},
+      {"name": "Waveform", "cc": 39},
+      {"name": "FM/PW", "cc": 40},
+      {"name": "Sync to OSC 3", "cc": 49}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Octave", "cc": 42},
+      {"name": "Semitone", "cc": 43},
+      {"name": "Detune", "cc": 44},
+      {"name": "Waveform", "cc": 46},
+      {"name": "FM / PW", "cc": 47}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "OSC 1 volume", "cc": 52},
+      {"name": "OSC 1 on/off", "cc": 53},
+      {"name": "OSC 2 volume", "cc": 56},
+      {"name": "OSC 2 on/off", "cc": 57},
+      {"name": "OSC 3 volume", "cc": 58},
+      {"name": "OSC 3 on/off", "cc": 59},
+      {"name": "Noise volume", "cc": 60},
+      {"name": "Noise on/off", "cc": 61},
+      {"name": "Noise color", "cc": 62}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type/slope", "cc": 68},
+      {"name": "Cutoff", "cc": 69},
+      {"name": "Resonance", "cc": 70},
+      {"name": "Drive", "cc": 71},
+      {"name": "Keytrack", "cc": 72},
+      {"name": "Amount", "cc": 73},
+      {"name": "Attack", "cc": 95},
+      {"name": "Decay", "cc": 96},
+      {"name": "Sustain", "cc": 97},
+      {"name": "Release", "cc": 100}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "1 type", "cc": 79},
+      {"name": "1 rate", "cc": 80},
+      {"name": "1 depth", "cc": 81},
+      {"name": "2 time", "cc": 86},
+      {"name": "2 level", "cc": 87},
+      {"name": "2 type", "cc": 88},
+      {"name": "1 on/off", "cc": 93}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Velocity", "cc": 91},
+      {"name": "Attack", "cc": 100},
+      {"name": "Decay", "cc": 101},
+      {"name": "Sustain", "cc": 103},
+      {"name": "Release", "cc": 106}
+    ] },
+    { "name": "Mode", "params": [
+      {"name": "Trigger mode", "cc": 98}
+    ] }
+  ]
+}

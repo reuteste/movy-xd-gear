@@ -1,0 +1,112 @@
+{
+  "name": "Dreadbox Artemis",
+  "from": "midi.guide, Dreadbox Artemis (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modwheel mod source", "cc": 1},
+      {"name": "LPF FFM noise source", "options": ["VCO 2", "Noise"], "cc": 3, "send": [0, 127]},
+      {"name": "Volume", "cc": 7},
+      {"name": "LFO 1 VCO target", "options": ["VCO 1 and 2", "VCO 1", "VCO 2"], "cc": 18, "send": [0, 65, 127]},
+      {"name": "LFO 1 wave", "options": ["Sine", "Tri", "Saw", "Ramp", "Square", "Random", "Env+", "Env-"], "cc": 24, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "LFO 2 wave", "options": ["Sine", "Tri", "Saw", "Ramp", "Square", "Random", "Env+", "Env-"], "cc": 27, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "LFO sync mode", "options": ["Free", "Key", "BPM", "BPM key"], "cc": 29, "send": [0, 47, 79, 127]},
+      {"name": "Play mode", "options": ["Poly", "Tri", "Duo", "Unison", "Mono"], "cc": 30, "send": [0, 38, 64, 91, 127]},
+      {"name": "Distortions type", "options": ["Exp", "Parabolic", "Sine clip", "S-curve", "Soft-clip", "Hard-clip", "Tri-clip", "Tri-fold", "Single-fold", "Multi-fold", "Sine-bend", "Sine-fold", "Sine-shred", "Bin-shred", "Sym-wrap"], "cc": 38, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Modulations type", "options": ["Chorus", "Ensemble", "Tape chorus", "BBD chorus", "Flanger", "BBD flanger", "TZ flanger", "Phaser", "B-pole phaser", "Double notch", "Pitch shifter"], "cc": 44, "send": [0, 17, 29, 41, 53, 65, 77, 89, 101, 113, 127]},
+      {"name": "Delays type", "options": ["Stereo", "Ping-pong", "BBD", "Rnd repeater"], "cc": 50, "send": [0, 47, 79, 127]},
+      {"name": "Reverbs type", "options": ["Small", "Large", "Huge", "Cloud", "Shimmer"], "cc": 56, "send": [0, 37, 62, 87, 127]},
+      {"name": "Sustain", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Glide mode", "options": ["On", "Auto"], "cc": 65, "send": [0, 127]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 68, "send": [0, 127]},
+      {"name": "Mod source", "cc": 74},
+      {"name": "VCO FM mode", "options": ["Manual", "EG"], "cc": 80, "send": [0, 127]},
+      {"name": "VCO 2 sync", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "LPF track", "options": ["Off", "Mid", "High"], "cc": 82, "send": [0, 63, 127]},
+      {"name": "LPF poles", "options": ["24dB", "12dB"], "cc": 83, "send": [0, 127]},
+      {"name": "Drive mode", "options": ["Off", "Low", "Mid", "High"], "cc": 93, "send": [0, 47, 79, 127]},
+      {"name": "Preset level", "cc": 94},
+      {"name": "Amp velocity", "cc": 95},
+      {"name": "Instability depth", "cc": 96},
+      {"name": "Selector", "cc": 31}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Sequencers Param 1", "cc": 86},
+      {"name": "Sequencers Param 2", "cc": 87},
+      {"name": "Sequencers Param 3", "cc": 88},
+      {"name": "Sequencers Param 4", "cc": 89},
+      {"name": "Sequencers Param 5", "cc": 90},
+      {"name": "Sequencers Param type", "options": ["Off", "Seq", "Arp"], "cc": 91, "send": [0, 63, 127]},
+      {"name": "BPM", "cc": 92}
+    ] },
+    { "name": "Selectable: VCA EG", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 9},
+      {"name": "Sustain", "cc": 11},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Selectable: EG", "params": [
+      {"name": "Attack", "cc": 12},
+      {"name": "Decay", "cc": 13},
+      {"name": "Sustain", "cc": 14},
+      {"name": "Release", "cc": 15}
+    ] },
+    { "name": "Selectable: Filter", "params": [
+      {"name": "HPF cutoff", "cc": 16},
+      {"name": "HPF resonance", "cc": 17},
+      {"name": "LPF cutoff", "cc": 75},
+      {"name": "LPF resonance", "cc": 71},
+      {"name": "LPF cut EG amount", "cc": 6},
+      {"name": "LPF FFM", "cc": 4}
+    ] },
+    { "name": "Selectable: LFO", "params": [
+      {"name": "1 VCO amount", "cc": 19},
+      {"name": "1 VCF amount", "cc": 20},
+      {"name": "2 morph amount", "cc": 21},
+      {"name": "2 PW amount", "cc": 22},
+      {"name": "1 rate", "cc": 23},
+      {"name": "1 fade", "cc": 25},
+      {"name": "2 rate", "cc": 26},
+      {"name": "XMOD", "cc": 28}
+    ] },
+    { "name": "Selectable: Dist parameters", "params": [
+      {"name": "Distortions Param 1", "cc": 33},
+      {"name": "Distortions Param 2", "cc": 34},
+      {"name": "Distortions Param 3", "cc": 35},
+      {"name": "Distortions Param 4", "cc": 36},
+      {"name": "Distortions Param 5", "cc": 37}
+    ] },
+    { "name": "Selectable: Mod parameters", "params": [
+      {"name": "Modulations Param 1", "cc": 39},
+      {"name": "Modulations Param 2", "cc": 40},
+      {"name": "Modulations Param 3", "cc": 41},
+      {"name": "Modulations Param 4", "cc": 42},
+      {"name": "Modulations Param 5", "cc": 43}
+    ] },
+    { "name": "Selectable: Delay parameters", "params": [
+      {"name": "Delays parameter 1", "cc": 45},
+      {"name": "Delays parameter 2", "cc": 46},
+      {"name": "Delays parameter 3", "cc": 47},
+      {"name": "Delays parameter 4", "cc": 48},
+      {"name": "Delays parameter 5", "cc": 49}
+    ] },
+    { "name": "Selectable: Reverb parameter", "params": [
+      {"name": "Reverbs Param 1", "cc": 51},
+      {"name": "Reverbs Param 2", "cc": 52},
+      {"name": "Reverbs Param 3", "cc": 53},
+      {"name": "Reverbs Param 4", "cc": 54},
+      {"name": "Reverbs Param 5", "cc": 55}
+    ] },
+    { "name": "Selectable: VCO", "params": [
+      {"name": "Morph", "cc": 70},
+      {"name": "Sub / noise", "cc": 76},
+      {"name": "2 tune", "cc": 78},
+      {"name": "Detune", "cc": 79},
+      {"name": "FM", "cc": 84},
+      {"name": "Pulse width", "cc": 85},
+      {"name": "Glide", "cc": 5},
+      {"name": "Mix", "cc": 8},
+      {"name": "Spread", "cc": 10}
+    ] }
+  ]
+}

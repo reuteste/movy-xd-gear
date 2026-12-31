@@ -1,0 +1,45 @@
+{
+  "name": "Elektron Model Cycles",
+  "from": "midi.guide, Elektron Model Cycles (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track", "params": [
+      {"name": "Note", "cc": 3},
+      {"name": "Mute", "cc": 94},
+      {"name": "Level", "cc": 95},
+      {"name": "Pan", "cc": 10},
+      {"name": "Pitch", "cc": 65},
+      {"name": "Decay Time", "cc": 80},
+      {"name": "Color", "cc": 16},
+      {"name": "Shape", "cc": 17},
+      {"name": "Sweep", "cc": 18},
+      {"name": "Contour", "cc": 19},
+      {"name": "Delay Send", "cc": 12},
+      {"name": "Reverb Send", "cc": 13},
+      {"name": "Vol and Distortion", "cc": 7},
+      {"name": "Swing", "cc": 15},
+      {"name": "Chance", "cc": 14},
+      {"name": "Machine Selection", "cc": 70}
+    ] },
+    { "name": "Playback", "params": [
+      {"name": "Punch", "cc": 66},
+      {"name": "Gate", "cc": 67}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Speed", "cc": 102},
+      {"name": "Multiplier", "cc": 103},
+      {"name": "Fade In/Out", "cc": 104},
+      {"name": "Destination", "cc": 105},
+      {"name": "Waveform", "cc": 106},
+      {"name": "Start Phase", "cc": 107},
+      {"name": "Reset", "cc": 108},
+      {"name": "Depth", "cc": 109}
+    ] },
+    { "name": "FX Parameters", "params": [
+      {"name": "Delay Time", "cc": 85},
+      {"name": "Delay Feedback", "cc": 86},
+      {"name": "Reverb Size", "cc": 87},
+      {"name": "Reverb Tone", "cc": 88}
+    ] }
+  ]
+}

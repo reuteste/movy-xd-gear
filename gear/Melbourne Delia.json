@@ -1,0 +1,86 @@
+{
+  "name": "Melbourne Delia",
+  "from": "midi.guide, Melbourne Instruments Delia (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Glide rate", "cc": 5},
+      {"name": "Layer volume", "cc": 7},
+      {"name": "Tempo", "cc": 9},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Morph", "cc": 85},
+      {"name": "Sustain", "cc": 86}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Wheel", "cc": 1},
+      {"name": "Matrix MIDI source", "cc": 2},
+      {"name": "Expression source", "cc": 11}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 coarse tune", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "1 tune", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "1 shape", "cc": 26},
+      {"name": "1 level", "cc": 28},
+      {"name": "2 coarse tune", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "2 tune", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "2 shape", "cc": 27},
+      {"name": "2 level", "cc": 29},
+      {"name": "3 coarse tune", "min": -64, "max": 63, "cc": 32, "add": 64},
+      {"name": "3 tune", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "3 position", "cc": 33},
+      {"name": "3 level", "cc": 35},
+      {"name": "4 noise type", "cc": 31},
+      {"name": "4 tone", "cc": 34},
+      {"name": "4 level", "cc": 36}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "High-pass filter cutoff", "cc": 43},
+      {"name": "High-pass filter Reso", "cc": 46},
+      {"name": "Low-pass filter cutoff", "cc": 44},
+      {"name": "Low-pass filter Reso", "cc": 47},
+      {"name": "Drive", "cc": 45}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Level", "cc": 48},
+      {"name": "Attack", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "Sustain", "cc": 51},
+      {"name": "Release", "cc": 52}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Level", "cc": 53},
+      {"name": "Attack", "cc": 54},
+      {"name": "Decay", "cc": 55},
+      {"name": "Sustain", "cc": 56},
+      {"name": "Release", "cc": 57}
+    ] },
+    { "name": "Auxiliary envelope", "params": [
+      {"name": "Level", "cc": 58},
+      {"name": "Attack", "cc": 59},
+      {"name": "Decay", "cc": 60},
+      {"name": "Sustain", "cc": 61},
+      {"name": "Release", "cc": 62}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 rate", "cc": 37},
+      {"name": "1 level", "cc": 38},
+      {"name": "2 rate", "cc": 39},
+      {"name": "2 level", "cc": 40},
+      {"name": "3 rate", "cc": 41},
+      {"name": "3 level", "cc": 42}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Level", "cc": 12},
+      {"name": "1 mix", "cc": 13},
+      {"name": "2 mix", "cc": 14},
+      {"name": "Delay feedback", "cc": 15},
+      {"name": "Delay time", "cc": 16},
+      {"name": "Delay tone", "cc": 17},
+      {"name": "Reverb time", "cc": 18},
+      {"name": "Reverb delay", "cc": 19},
+      {"name": "Reverb tone", "cc": 20},
+      {"name": "Reverb shimmer", "cc": 21},
+      {"name": "Spin", "cc": 63}
+    ] }
+  ]
+}

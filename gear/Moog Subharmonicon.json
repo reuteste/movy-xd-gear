@@ -1,0 +1,29 @@
+{
+  "name": "Moog Subharmonicon",
+  "from": "midi.guide, Moog Subharmonicon (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "VCO 1", "params": [
+      {"name": "Frequency", "min": -8192, "max": 8191, "default": -8192, "cc": [4, 36], "add": 8192},
+      {"name": "SUB 1 frequency", "cc": 103},
+      {"name": "SUB 2 frequency", "cc": 104}
+    ] },
+    { "name": "VCO 2", "params": [
+      {"name": "Frequency", "min": -8192, "max": 8191, "default": -8192, "cc": [12, 44], "add": 8192},
+      {"name": "SUB 1 frequency", "cc": 105},
+      {"name": "SUB 2 frequency", "cc": 106}
+    ] },
+    { "name": "VCF EG", "params": [
+      {"name": "Attack", "max": 16383, "cc": [23, 55]},
+      {"name": "Decay", "max": 16383, "cc": [24, 56]}
+    ] },
+    { "name": "VCA EG", "params": [
+      {"name": "Attack", "max": 16383, "cc": [28, 60]},
+      {"name": "Decay", "max": 16383, "cc": [29, 61]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Rhythm generator logic", "options": ["OR (advance the sequencer on ei", "XOR (advance the sequencer on e"], "cc": 113, "send": [0, 127]}
+    ] }
+  ]
+}

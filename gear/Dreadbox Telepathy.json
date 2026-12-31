@@ -1,0 +1,71 @@
+{
+  "name": "Dreadbox Telepathy",
+  "from": "midi.guide, Dreadbox Telepathy (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 16},
+      {"name": "Wave", "cc": 17},
+      {"name": "Fade in", "cc": 18},
+      {"name": "Mode", "cc": 19},
+      {"name": "Pitch LFO amount", "cc": 1},
+      {"name": "Cutoff LFO amount", "cc": 9},
+      {"name": "PW LFO Amt", "cc": 12},
+      {"name": "Noise LFO amount", "cc": 22},
+      {"name": "Wave LFO amount", "cc": 20}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 14, "add": 64},
+      {"name": "Quantized", "cc": 15},
+      {"name": "Wave", "cc": 70},
+      {"name": "Pulse width", "cc": 11},
+      {"name": "Noise level", "cc": 10},
+      {"name": "Level", "min": -64, "max": 63, "cc": 7, "add": 64},
+      {"name": "Pitch Env amount", "cc": 13},
+      {"name": "PW Env Amt", "cc": 21}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "High-pass filter", "cc": 81},
+      {"name": "Tracking", "cc": 4},
+      {"name": "Cutoff Env amount", "cc": 3},
+      {"name": "Freq Mod amount", "cc": 23},
+      {"name": "Noise Freq Mod Amt", "cc": 24}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Wave", "cc": 25},
+      {"name": "Time", "cc": 26},
+      {"name": "Sustain", "cc": 29},
+      {"name": "Loop", "cc": 30}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Wave", "cc": 27},
+      {"name": "Time", "cc": 28},
+      {"name": "Amplifier sustain", "cc": 31},
+      {"name": "Drone", "cc": 33}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Velocity amount", "cc": 32}
+    ] },
+    { "name": "CV modulation", "params": [
+      {"name": "LFO rate Ctrl voltage Amt", "cc": 34},
+      {"name": "LFO wave Ctrl voltage Amt", "cc": 35},
+      {"name": "Pitch LFO Amt Ctrl voltage Amt", "cc": 36},
+      {"name": "Cutoff LFO Amt Ctrl voltage Amt", "cc": 37},
+      {"name": "Tune Ctrl voltage Amt", "cc": 39},
+      {"name": "Osc wave Ctrl voltage Amt", "cc": 40},
+      {"name": "PW Ctrl voltage Amt", "cc": 41},
+      {"name": "Noise level Ctrl voltage Amt", "cc": 42},
+      {"name": "Cutoff Ctrl voltage Amt", "cc": 43},
+      {"name": "High-pass filter Ctrl voltage Amt", "cc": 44},
+      {"name": "Reso Ctrl voltage Amt", "cc": 45},
+      {"name": "Cutoff Env Amt Ctrl voltage Amt", "cc": 46},
+      {"name": "Filter Env wave Ctrl voltage Amt", "cc": 47},
+      {"name": "Filter Env time Ctrl voltage Amt", "cc": 48},
+      {"name": "Amplifier Env wave Ctrl voltage Amt", "cc": 49},
+      {"name": "Amplifier Env time Ctrl voltage Amt", "cc": 50}
+    ] }
+  ]
+}

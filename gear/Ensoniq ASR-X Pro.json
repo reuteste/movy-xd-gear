@@ -1,0 +1,25 @@
+{
+  "name": "Ensoniq ASR-X Pro",
+  "from": "midi.guide, Ensoniq ASR-X Pro (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Foot Pedal", "cc": 4},
+      {"name": "Glide ON OFF", "cc": 65},
+      {"name": "Glide Time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "PAN", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "AMP ENV ATK", "cc": 73},
+      {"name": "AMP ENV DCY", "cc": 76},
+      {"name": "AMP ENV SUS", "cc": 64},
+      {"name": "AMP ENV REL", "cc": 72},
+      {"name": "Filter Cutoff", "cc": 74},
+      {"name": "Filter Resonance", "cc": 77},
+      {"name": "LFO Rate", "cc": 75},
+      {"name": "Mute Track", "cc": 119},
+      {"name": "Patch Select", "options": ["Neither", "Left Patch Select button", "Right Patch Select button", "Both Patch Select buttons"], "cc": 70, "send": [0, 32, 64, 123]}
+    ] }
+  ]
+}

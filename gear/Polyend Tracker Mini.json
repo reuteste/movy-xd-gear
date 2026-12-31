@@ -1,0 +1,117 @@
+{
+  "name": "Polyend Tracker Mini",
+  "from": "midi.guide, Polyend Tracker Mini (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance patterns", "params": [
+      {"name": "Track 1 pattern Sel", "cc": 41},
+      {"name": "Track 2 pattern Sel", "cc": 42},
+      {"name": "Track 3 pattern Sel", "cc": 43},
+      {"name": "Track 4 pattern Sel", "cc": 44},
+      {"name": "Track 5 pattern Sel", "cc": 45},
+      {"name": "Track 6 pattern Sel", "cc": 46},
+      {"name": "Track 7 pattern Sel", "cc": 47},
+      {"name": "Track 8 pattern Sel", "cc": 48}
+    ] },
+    { "name": "Performance effects", "params": [
+      {"name": "Slot 1 value", "cc": 51},
+      {"name": "Slot 2 value", "cc": 52},
+      {"name": "Slot 3 value", "cc": 53},
+      {"name": "Slot 4 value", "cc": 54},
+      {"name": "Slot 5 value", "cc": 55},
+      {"name": "Slot 6 value", "cc": 56},
+      {"name": "Slot 7 value", "cc": 57},
+      {"name": "Slot 8 value", "cc": 58},
+      {"name": "Slot 9 value", "cc": 59},
+      {"name": "Slot 10 value", "cc": 60},
+      {"name": "Slot 11 value", "cc": 61},
+      {"name": "Slot 12 value", "cc": 62}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Track 1 volume", "cc": 71},
+      {"name": "Track 2 volume", "cc": 72},
+      {"name": "Track 3 volume", "cc": 73},
+      {"name": "Track 4 volume", "cc": 74},
+      {"name": "Track 5 volume", "cc": 75},
+      {"name": "Track 6 volume", "cc": 76},
+      {"name": "Track 7 volume", "cc": 77},
+      {"name": "Track 8 volume", "cc": 78},
+      {"name": "Delay mix", "cc": 79},
+      {"name": "Reverb mix", "cc": 80},
+      {"name": "Dry mix", "cc": 81},
+      {"name": "Line input", "cc": 82}
+    ] },
+    { "name": "Instrument", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 5, "add": 64},
+      {"name": "Finetune", "min": -64, "max": 63, "cc": 3, "add": 64},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panning", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Filter type", "cc": 9},
+      {"name": "Cutoff", "cc": 1},
+      {"name": "Resonance", "cc": 11},
+      {"name": "Overdrive", "cc": 12},
+      {"name": "Bit depth", "cc": 13},
+      {"name": "Reverb send", "cc": 14},
+      {"name": "Delay send", "cc": 15}
+    ] },
+    { "name": "Volume automation", "params": [
+      {"name": "Automation type", "cc": 20},
+      {"name": "Envelope attack", "cc": 21},
+      {"name": "LFO shape", "cc": 21},
+      {"name": "Envelope decay", "cc": 22},
+      {"name": "LFO speed", "cc": 22},
+      {"name": "Sustain", "cc": 23},
+      {"name": "Release", "cc": 24},
+      {"name": "Amount", "cc": 25}
+    ] },
+    { "name": "Panning automation", "params": [
+      {"name": "Automation type", "cc": 26},
+      {"name": "Envelope attack", "cc": 27},
+      {"name": "LFO shape", "cc": 27},
+      {"name": "Envelope decay", "cc": 28},
+      {"name": "LFO speed", "cc": 28},
+      {"name": "Sustain", "cc": 29},
+      {"name": "Release", "cc": 30},
+      {"name": "Amount", "cc": 31}
+    ] },
+    { "name": "Cutoff automation", "params": [
+      {"name": "Automation type", "cc": 83},
+      {"name": "Envelope attack", "cc": 84},
+      {"name": "LFO shape", "cc": 84},
+      {"name": "Envelope decay", "cc": 85},
+      {"name": "LFO speed", "cc": 85},
+      {"name": "Sustain", "cc": 86},
+      {"name": "Release", "cc": 87},
+      {"name": "Amount", "cc": 88}
+    ] },
+    { "name": "Wavetable Pos automation", "params": [
+      {"name": "Automation type", "cc": 102},
+      {"name": "Envelope attack", "cc": 103},
+      {"name": "LFO shape", "cc": 103},
+      {"name": "Envelope decay", "cc": 104},
+      {"name": "LFO speed", "cc": 104},
+      {"name": "Sustain", "cc": 105},
+      {"name": "Release", "cc": 106},
+      {"name": "Amount", "cc": 107}
+    ] },
+    { "name": "Granular Pos automation", "params": [
+      {"name": "Automation type", "cc": 108},
+      {"name": "Envelope attack", "cc": 109},
+      {"name": "LFO shape", "cc": 109},
+      {"name": "Envelope decay", "cc": 110},
+      {"name": "LFO speed", "cc": 110},
+      {"name": "Sustain", "cc": 111},
+      {"name": "Release", "cc": 112},
+      {"name": "Amount", "cc": 113}
+    ] },
+    { "name": "Finetune automation", "params": [
+      {"name": "Automation type", "cc": 114},
+      {"name": "Envelope attack", "cc": 115},
+      {"name": "LFO shape", "cc": 115},
+      {"name": "Envelope decay", "cc": 116},
+      {"name": "LFO speed", "cc": 116},
+      {"name": "Sustain", "cc": 117},
+      {"name": "Release", "cc": 118}
+    ] }
+  ]
+}

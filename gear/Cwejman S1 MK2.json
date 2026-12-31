@@ -1,0 +1,32 @@
+{
+  "name": "Cwejman S1 MK2",
+  "from": "midi.guide, Cwejman S1 MK2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Global", "params": [
+      {"name": "Base note", "default": 24, "nrpn": 1, "bytes": 1}
+    ] },
+    { "name": "CV outputs", "params": [
+      {"name": "Ctrl voltage 1 function", "nrpn": 2, "bytes": 1},
+      {"name": "Ctrl voltage 2 function", "default": 121, "nrpn": 3, "bytes": 1},
+      {"name": "Ctrl voltage 3 function", "default": 1, "nrpn": 4, "bytes": 1},
+      {"name": "Ctrl voltage 4 function", "default": 124, "nrpn": 5, "bytes": 1},
+      {"name": "Ctrl voltage 5 function", "default": 5, "nrpn": 6, "bytes": 1},
+      {"name": "Ctrl voltage 6 function", "nrpn": 7, "bytes": 1},
+      {"name": "Ctrl voltage 2 range (scaling)", "max": 63, "default": 32, "nrpn": 9, "bytes": 1},
+      {"name": "Ctrl voltage 2 range (accent Thresh)", "nrpn": 9, "bytes": 1},
+      {"name": "Ctrl voltage 3 range (scaling)", "max": 63, "default": 32, "nrpn": 10, "bytes": 1},
+      {"name": "Ctrl voltage 3 range (accent Thresh)", "nrpn": 10, "bytes": 1},
+      {"name": "Ctrl voltage 4 range (scaling)", "max": 63, "default": 32, "nrpn": 11, "bytes": 1},
+      {"name": "Ctrl voltage 4 range (accent Thresh)", "nrpn": 11, "bytes": 1},
+      {"name": "Ctrl voltage 5 range (scaling)", "max": 63, "default": 32, "nrpn": 12, "bytes": 1},
+      {"name": "Ctrl voltage 5 range (accent Thresh)", "nrpn": 12, "bytes": 1},
+      {"name": "Ctrl voltage 6 range", "max": 24, "default": 24, "nrpn": 13, "bytes": 1}
+    ] },
+    { "name": "Pedals", "params": [
+      {"name": "Hold pedal", "cc": 64},
+      {"name": "Legato pedal", "cc": 68}
+    ] }
+  ]
+}

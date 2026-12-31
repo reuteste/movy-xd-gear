@@ -1,0 +1,15 @@
+{
+  "name": "Roland GAIA SH-01",
+  "from": "midi.guide, Roland GAIA SH-01 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panpot", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "Hold 1", "cc": 64}
+    ] }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Mutable Shruthi",
+  "from": "midi.guide, Mutable Instruments Shruthi (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "1 shape", "cc": 20},
+      {"name": "1 parameter", "cc": 21},
+      {"name": "1 range", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Mod operator", "cc": 28},
+      {"name": "2 shape", "cc": 24},
+      {"name": "2 parameter", "cc": 25},
+      {"name": "2 range", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "2 detune", "cc": 27},
+      {"name": "Balance", "cc": 29},
+      {"name": "Sub Osc volume", "cc": 30},
+      {"name": "Noise volume", "cc": 31},
+      {"name": "Sub Osc/transient generator shape", "cc": 23}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 15},
+      {"name": "Resonance", "cc": 15},
+      {"name": "Env to cutoff Mod Amt", "cc": 102},
+      {"name": "LFO to cutoff Mod Amt", "cc": 103}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "1 attack", "cc": 104},
+      {"name": "1 decay", "cc": 105},
+      {"name": "1 sustain", "cc": 106},
+      {"name": "1 release", "cc": 107},
+      {"name": "2 attack", "cc": 108},
+      {"name": "2 decay", "cc": 109},
+      {"name": "2 sustain", "cc": 110},
+      {"name": "2 release", "cc": 111}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 waveform", "cc": 112},
+      {"name": "1 rate", "cc": 113},
+      {"name": "1 rise time", "cc": 114},
+      {"name": "1 master/slave", "cc": 115},
+      {"name": "2 waveform", "cc": 116},
+      {"name": "2 rate", "cc": 117},
+      {"name": "2 rise time", "cc": 118},
+      {"name": "2 master/slave", "cc": 119}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Mode", "cc": 75},
+      {"name": "Clock division", "cc": 81}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Groove template", "cc": 76},
+      {"name": "Groove amount", "cc": 77}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Direction", "cc": 78},
+      {"name": "Range", "cc": 79},
+      {"name": "Pattern", "cc": 80}
+    ] }
+  ]
+}

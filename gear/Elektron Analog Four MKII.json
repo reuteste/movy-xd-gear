@@ -1,0 +1,293 @@
+{
+  "name": "Elektron Analog Four MKII",
+  "from": "midi.guide, Elektron Analog Four MKII (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Parameter A", "cc": 3},
+      {"name": "Parameter B", "cc": 4},
+      {"name": "Parameter C", "cc": 8},
+      {"name": "Parameter D", "cc": 9},
+      {"name": "Parameter E", "cc": 11},
+      {"name": "Parameter F", "cc": 64},
+      {"name": "Parameter G", "cc": 65},
+      {"name": "Parameter H", "cc": 66},
+      {"name": "Parameter I", "cc": 67},
+      {"name": "Parameter J", "cc": 68}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Modwheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Breath", "max": 16383, "cc": [2, 34]}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Mute", "options": ["Off", "On"], "cc": 94},
+      {"name": "Level", "default": 100, "cc": 95}
+    ] },
+    { "name": "Synth: OSC1", "params": [
+      {"name": "Pitch", "min": -8192, "max": 8191, "cc": [16, 48], "add": 8192},
+      {"name": "Linear Detune", "min": -64, "max": 63, "nrpn": 130, "bytes": 1, "add": 64},
+      {"name": "Keytracking", "options": ["Off", "On"], "default": 1, "nrpn": 131, "bytes": 1},
+      {"name": "Level", "default": 100, "cc": 69},
+      {"name": "Waveform", "options": ["Sawtooth", "Transistor Pulse", "Pulse", "Triangle", "Input Left", "Input Right", "Filter Feedback", "Off"], "cc": 70},
+      {"name": "Sub Oscillator", "options": ["Off", "Square -1 Octave", "Square -2 Octave", "25% Pulse -2", "33% Pulse 5th"], "cc": 71},
+      {"name": "Pulsewidth", "min": -64, "max": 63, "cc": 72, "add": 64},
+      {"name": "PWM Speed", "default": 10, "cc": 73},
+      {"name": "PWM Depth", "cc": 74},
+      {"name": "AM", "options": ["Off", "On"], "nrpn": 158, "bytes": 1}
+    ] },
+    { "name": "Synth: OSC2", "params": [
+      {"name": "Pitch", "min": -8192, "max": 8191, "cc": [17, 49], "add": 8192},
+      {"name": "Detune", "min": -64, "max": 63, "nrpn": 150, "bytes": 1, "add": 64},
+      {"name": "Keytracking", "options": ["Off", "On"], "default": 1, "nrpn": 151, "bytes": 1},
+      {"name": "Level", "cc": 78},
+      {"name": "Waveform", "options": ["Sawtooth", "Transistor Pulse", "Pulse", "Triangle", "In Left", "In Right", "Neighbor", "Off"], "cc": 79},
+      {"name": "Sub Oscillator", "options": ["Off", "1 Octave", "2 Octave", "2 Pulse", "5th"], "cc": 80},
+      {"name": "Pulsewidth", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "PWM Speed", "default": 37, "cc": 82},
+      {"name": "PWM Depth", "cc": 83},
+      {"name": "AM", "options": ["Off", "On"], "nrpn": 163, "bytes": 1}
+    ] },
+    { "name": "Synth: OSC", "params": [
+      {"name": "Sync Mode", "options": ["Off", "Osc1->Osc2", "Osc2->Osc1", "Metal Sync"], "nrpn": 159, "bytes": 1},
+      {"name": "Sync Amount", "default": 127, "cc": 84},
+      {"name": "Bend Amount", "min": -64, "max": 63, "cc": 85, "add": 64},
+      {"name": "Slide Time", "default": 32, "cc": 5},
+      {"name": "Oscillator Retrig", "options": ["Off", "On"], "nrpn": 164, "bytes": 1},
+      {"name": "Vibrato Fade", "min": -64, "max": 63, "nrpn": 165, "bytes": 1, "add": 64},
+      {"name": "Vibrato Speed", "default": 32, "cc": 87},
+      {"name": "Vibrato Depth", "cc": 88}
+    ] },
+    { "name": "Synth: Noise", "params": [
+      {"name": "Noise: S&H", "cc": 75},
+      {"name": "Color", "min": -64, "max": 63, "nrpn": 139, "bytes": 1, "add": 64},
+      {"name": "Fade", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Level", "cc": 77}
+    ] },
+    { "name": "Filters", "params": [
+      {"name": "1: Frequency", "max": 16383, "default": 16256, "cc": [18, 50]},
+      {"name": "1: Resonance", "default": 20, "cc": 89},
+      {"name": "1: Overdrive", "default": 64, "cc": 86},
+      {"name": "1: Keytracking", "min": -64, "max": 63, "nrpn": 171, "bytes": 1, "add": 64},
+      {"name": "1: Envelope Depth", "min": -64, "max": 63, "cc": 102, "add": 64},
+      {"name": "2: Frequency", "max": 16383, "cc": [19, 51]},
+      {"name": "2: Resonance", "default": 12, "cc": 90},
+      {"name": "2: Type", "options": ["2-pole Lowpass", "1-pole Lowpass", "Bandpass", "1-pole Highpass", "2-pole Highpass", "Bandstop", "Peak"], "default": 4, "nrpn": 175, "bytes": 1},
+      {"name": "2: Keytracking", "min": -64, "max": 63, "nrpn": 176, "bytes": 1, "add": 64},
+      {"name": "2: Envelope Depth", "min": -64, "max": 63, "cc": 103, "add": 64}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Chorus Send", "cc": 91},
+      {"name": "Delay Send", "cc": 92},
+      {"name": "Reverb Send", "cc": 93},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Volume", "default": 100, "cc": 7}
+    ] },
+    { "name": "Amp Env", "params": [
+      {"name": "Attack", "cc": 104},
+      {"name": "Decay", "default": 64, "cc": 105},
+      {"name": "Sustain", "default": 100, "cc": 106},
+      {"name": "Release", "default": 8, "cc": 107},
+      {"name": "Shape", "options": ["Linear ADR", "Linear ADR (R)", "Standard", "Standard (R)", "E.A / L.DR", "E.A / L.DR (R)", "Exp. ADR", "Exp. ADR (R)", "Full ADR", "Full ADR (R)", "F.A / E.DR", "F.A / E.DR (R)"], "default": 2, "nrpn": 182, "bytes": 1}
+    ] },
+    { "name": "Filter Env", "params": [
+      {"name": "Attack", "cc": 108},
+      {"name": "Decay", "default": 64, "cc": 109},
+      {"name": "Sustain", "default": 64, "cc": 110},
+      {"name": "Release", "default": 8, "cc": 111},
+      {"name": "Shape", "options": ["Linear ADR", "Linear ADR (R)", "Standard", "Standard (R)", "E.A / L.DR", "E.A / L.DR (R)", "Exp. ADR", "Exp. ADR (R)", "Full ADR", "Full ADR (R)", "F.A / E.DR", "F.A / E.DR (R)"], "default": 2, "nrpn": 192, "bytes": 1},
+      {"name": "Gate Length", "nrpn": 193, "bytes": 1},
+      {"name": "Destination A", "nrpn": 194, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [20, 52], "add": 8192},
+      {"name": "Destination B", "nrpn": 196, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [21, 53], "add": 8192}
+    ] },
+    { "name": "AUX Env", "params": [
+      {"name": "Attack", "cc": 112},
+      {"name": "Decay", "default": 64, "cc": 113},
+      {"name": "Sustain", "default": 64, "cc": 114},
+      {"name": "Release", "default": 8, "cc": 115},
+      {"name": "Shape", "options": ["Linear ADR", "Linear ADR (R)", "Standard", "Standard (R)", "E.A / L.DR", "E.A / L.DR (R)", "Exp. ADR", "Exp. ADR (R)", "Full ADR", "Full ADR (R)", "F.A / E.DR", "F.A / E.DR (R)"], "default": 2, "nrpn": 202, "bytes": 1},
+      {"name": "Gate Length", "nrpn": 203, "bytes": 1},
+      {"name": "Destination A", "nrpn": 204, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [22, 54], "add": 8192},
+      {"name": "Destination B", "nrpn": 206, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [23, 55], "add": 8192}
+    ] },
+    { "name": "CV Env1", "params": [
+      {"name": "Attack", "cc": 108},
+      {"name": "Decay", "default": 64, "cc": 109},
+      {"name": "Sustain", "default": 64, "cc": 110},
+      {"name": "Release", "default": 8, "cc": 111},
+      {"name": "Shape", "options": ["Linear ADR", "Linear ADR (R)", "Standard", "Standard (R)", "E.A / L.DR", "E.A / L.DR (R)", "Exp. ADR", "Exp. ADR (R)", "Full ADR", "Full ADR (R)", "F.A / E.DR", "F.A / E.DR (R)"], "nrpn": 448, "bytes": 1},
+      {"name": "Gate Length", "nrpn": 449, "bytes": 1},
+      {"name": "Destination A", "max": 68, "nrpn": 450, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [20, 52], "add": 8192},
+      {"name": "Destination B", "max": 68, "nrpn": 452, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [21, 53], "add": 8192}
+    ] },
+    { "name": "CV Env2", "params": [
+      {"name": "Attack", "cc": 112},
+      {"name": "Decay", "default": 64, "cc": 113},
+      {"name": "Sustain", "default": 64, "cc": 114},
+      {"name": "Release", "default": 8, "cc": 115},
+      {"name": "Shape", "options": ["Linear ADR", "Linear ADR (R)", "Standard", "Standard (R)", "E.A / L.DR", "E.A / L.DR (R)", "Exp. ADR", "Exp. ADR (R)", "Full ADR", "Full ADR (R)", "F.A / E.DR", "F.A / E.DR (R)"], "nrpn": 458, "bytes": 1},
+      {"name": "Gate Length", "nrpn": 459, "bytes": 1},
+      {"name": "Destination A", "max": 68, "nrpn": 460, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [22, 54], "add": 8192},
+      {"name": "Destination B", "max": 68, "nrpn": 462, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [23, 55], "add": 8192}
+    ] },
+    { "name": "LFO1", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 48, "cc": 116, "add": 64},
+      {"name": "Multiplier", "options": ["x1", "x2", "x4", "x8", "x16", "x32", "x64", "x128", "x256", "x512", "x1024", "x2048", ".1", ".2", ".4", ".8", ".16", ".32", ".64", ".128", ".256", ".512", ".1024", ".2048", "f1", "f2", "f4", "f8", "f16", "f32", "f64", "f128", "f256", "f512", "f1024", "f2048"], "default": 4, "cc": 117},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 210, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 211, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 212, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 213, "bytes": 1},
+      {"name": "Destination A", "nrpn": 214, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [24, 56], "add": 8192},
+      {"name": "Destination B", "nrpn": 216, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [25, 57], "add": 8192}
+    ] },
+    { "name": "LFO2", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 32, "cc": 118, "add": 64},
+      {"name": "Multiplier", "options": ["x1", "x2", "x4", "x8", "x16", "x32", "x64", "x128", "x256", "x512", "x1024", "x2048", ".1", ".2", ".4", ".8", ".16", ".32", ".64", ".128", ".256", ".512", ".1024", ".2048", "f1", "f2", "f4", "f8", "f16", "f32", "f64", "f128", "f256", "f512", "f1024", "f2048"], "default": 4, "cc": 119},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 220, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 221, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 222, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 223, "bytes": 1},
+      {"name": "Destination A", "nrpn": 224, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [26, 58], "add": 8192},
+      {"name": "Destination B", "nrpn": 226, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [27, 59], "add": 8192}
+    ] },
+    { "name": "CV LFO1", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 48, "cc": 116, "add": 64},
+      {"name": "Multiplier", "max": 23, "default": 4, "cc": 117},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 466, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 467, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 468, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 469, "bytes": 1},
+      {"name": "Destination A", "max": 68, "nrpn": 470, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [24, 56], "add": 8192},
+      {"name": "Destination B", "max": 68, "nrpn": 472, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [25, 57], "add": 8192}
+    ] },
+    { "name": "CV LFO2", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 48, "cc": 118, "add": 64},
+      {"name": "Multiplier", "max": 23, "default": 4, "cc": 119},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 476, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 477, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 478, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 479, "bytes": 1},
+      {"name": "Destination A", "max": 68, "nrpn": 480, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [26, 58], "add": 8192},
+      {"name": "Destination B", "max": 68, "nrpn": 482, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [27, 59], "add": 8192}
+    ] },
+    { "name": "FX: Extern In", "params": [
+      {"name": "Ext In: Left Chorus", "nrpn": 256, "bytes": 1},
+      {"name": "Ext In: Left Delay", "cc": 13},
+      {"name": "Ext In: Left Reverb", "cc": 14},
+      {"name": "Ext In: Left Pan", "min": -64, "max": 63, "default": -64, "cc": 10, "add": 64},
+      {"name": "Ext In: Left Level", "cc": 7},
+      {"name": "Ext In: Right Chorus", "cc": 28},
+      {"name": "Ext In: Right Delay", "cc": 29},
+      {"name": "Ext In: Right Reverb", "cc": 30},
+      {"name": "Ext In: Right Pan", "min": -64, "max": 63, "default": 63, "cc": 5, "add": 64},
+      {"name": "Ext In: Right Level", "cc": 31}
+    ] },
+    { "name": "FX: Chorus", "params": [
+      {"name": "Pre-Delay", "default": 117, "cc": 69},
+      {"name": "Speed", "default": 51, "cc": 70},
+      {"name": "Depth", "default": 90, "cc": 71},
+      {"name": "Width", "default": 127, "cc": 72},
+      {"name": "Feedback", "default": 96, "cc": 73},
+      {"name": "HP Filter", "cc": 74},
+      {"name": "LP Filter", "default": 127, "cc": 75},
+      {"name": "Delay Send", "cc": 76},
+      {"name": "Reverb Send", "cc": 77},
+      {"name": "Mix Volume", "default": 127, "cc": 91}
+    ] },
+    { "name": "FX: Delay", "params": [
+      {"name": "Time", "default": 23, "cc": 78},
+      {"name": "PingPong", "max": 1, "cc": 79},
+      {"name": "Stereo Width", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Feedback", "default": 32, "cc": 82},
+      {"name": "HP Filter", "cc": 83},
+      {"name": "LP Filter", "default": 127, "cc": 84},
+      {"name": "Overdrive", "cc": 85},
+      {"name": "Reverb Send", "cc": 86},
+      {"name": "Mix Volume", "default": 45, "cc": 92}
+    ] },
+    { "name": "FX: Reverb", "params": [
+      {"name": "Pre-Delay", "default": 8, "cc": 87},
+      {"name": "Decay Time", "default": 32, "cc": 88},
+      {"name": "Shelving Freq", "default": 64, "cc": 89},
+      {"name": "Shelving Gain", "default": 64, "cc": 90},
+      {"name": "HP Filter", "cc": 102},
+      {"name": "LP Filter", "default": 127, "cc": 103},
+      {"name": "Mix Volume", "default": 64, "cc": 93}
+    ] },
+    { "name": "FX LFO1", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 32, "cc": 116, "add": 64},
+      {"name": "Multiplier", "options": ["x1", "x2", "x4", "x8", "x16", "x32", "x64", "x128", "x256", "x512", "x1024", "x2048", ".1", ".2", ".4", ".8", ".16", ".32", ".64", ".128", ".256", ".512", ".1024", ".2048"], "default": 4, "cc": 117},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 338, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 339, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 340, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 341, "bytes": 1},
+      {"name": "Destination A", "max": 73, "nrpn": 342, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [24, 56], "add": 8192},
+      {"name": "Destination B", "max": 73, "nrpn": 344, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [25, 57], "add": 8192}
+    ] },
+    { "name": "FX LFO2", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 32, "cc": 118, "add": 64},
+      {"name": "Multiplier", "options": ["x1", "x2", "x4", "x8", "x16", "x32", "x64", "x128", "x256", "x512", "x1024", "x2048", ".1", ".2", ".4", ".8", ".16", ".32", ".64", ".128", ".256", ".512", ".1024", ".2048"], "default": 4, "cc": 119},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "nrpn": 348, "bytes": 1, "add": 64},
+      {"name": "Start Phase", "nrpn": 349, "bytes": 1},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 350, "bytes": 1},
+      {"name": "Waveform", "options": ["Triangle", "Sinus", "Square", "Sawtooth", "Exponential", "Linear Ramp", "Random Levels"], "nrpn": 351, "bytes": 1},
+      {"name": "Destination A", "max": 73, "nrpn": 352, "bytes": 1},
+      {"name": "Depth A", "min": -8192, "max": 8191, "cc": [26, 58], "add": 8192},
+      {"name": "Destination B", "max": 73, "nrpn": 354, "bytes": 1},
+      {"name": "Depth B", "min": -8192, "max": 8191, "cc": [27, 59], "add": 8192}
+    ] },
+    { "name": "CV A", "params": [
+      {"name": "Coarse Tune", "min": -64, "max": 63, "nrpn": 384, "bytes": 1, "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 13, "add": 64},
+      {"name": "Value", "default": 64, "cc": 14},
+      {"name": "Clock", "max": 11, "default": 7, "cc": 15},
+      {"name": "Source", "options": ["Track 1", "Track 2", "Track 3", "Track 4", "FX", "CV"], "default": 5, "cc": 69},
+      {"name": "Bend Depth", "min": -64, "max": 63, "nrpn": 389, "bytes": 1, "add": 64},
+      {"name": "Note Slide Time", "default": 32, "nrpn": 390, "bytes": 1}
+    ] },
+    { "name": "CV B", "params": [
+      {"name": "Coarse Tune", "min": -64, "max": 63, "cc": 70, "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 71, "add": 64},
+      {"name": "Value", "default": 64, "cc": 72},
+      {"name": "Clock", "max": 11, "default": 7, "cc": 73},
+      {"name": "Source", "options": ["Track 1", "Track 2", "Track 3", "Track 4", "FX", "CV"], "default": 5, "cc": 74},
+      {"name": "Bend Depth", "min": -64, "max": 63, "nrpn": 409, "bytes": 1, "add": 64},
+      {"name": "Note Slide Time", "default": 32, "nrpn": 410, "bytes": 1}
+    ] },
+    { "name": "CV C", "params": [
+      {"name": "Coarse Tune", "min": -64, "max": 63, "cc": 75, "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Value", "default": 64, "cc": 77},
+      {"name": "Clock", "max": 11, "default": 7, "cc": 78},
+      {"name": "Source", "options": ["Track 1", "Track 2", "Track 3", "Track 4", "FX", "CV"], "default": 5, "cc": 79},
+      {"name": "Bend Depth", "min": -64, "max": 63, "nrpn": 429, "bytes": 1, "add": 64},
+      {"name": "Note Slide Time", "default": 32, "nrpn": 430, "bytes": 1}
+    ] },
+    { "name": "CV D", "params": [
+      {"name": "Coarse Tune", "min": -64, "max": 63, "cc": 80, "add": 64},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Value", "default": 64, "cc": 82},
+      {"name": "Clock", "max": 11, "default": 7, "cc": 83},
+      {"name": "Source", "options": ["Track 1", "Track 2", "Track 3", "Track 4", "FX", "CV"], "default": 5, "cc": 84},
+      {"name": "Bend Depth", "min": -64, "max": 63, "nrpn": 439, "bytes": 1, "add": 64},
+      {"name": "Note Slide Time", "default": 32, "nrpn": 440, "bytes": 1}
+    ] }
+  ]
+}

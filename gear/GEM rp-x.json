@@ -1,0 +1,35 @@
+{
+  "name": "GEM rp-x",
+  "from": "midi.guide, GEM rp-x (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Pan pot", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft", "cc": 67},
+      {"name": "Vibrato rate", "cc": 76},
+      {"name": "Vibrato depth", "cc": 77},
+      {"name": "Vibrato delay", "cc": 78},
+      {"name": "Portamento control", "cc": 84}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cut off", "cc": 74}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "Release time", "cc": 72},
+      {"name": "Attack time", "cc": 73},
+      {"name": "Decay time", "cc": 75}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Reverb send level", "cc": 91},
+      {"name": "Chorus send level", "cc": 93}
+    ] }
+  ]
+}

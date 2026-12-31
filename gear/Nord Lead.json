@@ -1,0 +1,58 @@
+{
+  "name": "Nord Lead",
+  "from": "midi.guide, Nord Lead (Rack) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Attack", "cc": 38},
+      {"name": "Decay", "cc": 39},
+      {"name": "Sustain", "cc": 40},
+      {"name": "Release", "cc": 41},
+      {"name": "Resonance", "cc": 42},
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Decay", "cc": 27},
+      {"name": "AMT", "cc": 29},
+      {"name": "F Mode", "cc": 44}
+    ] },
+    { "name": "L 1", "params": [
+      {"name": "Rate", "cc": 19},
+      {"name": "Wave", "cc": 20},
+      {"name": "Destination", "cc": 21},
+      {"name": "AMT", "cc": 22}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "Decay", "cc": 36},
+      {"name": "Sustain", "cc": 37},
+      {"name": "Release", "cc": 72},
+      {"name": "Attack", "cc": 73}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Gain", "cc": 7},
+      {"name": "MOS Attack", "cc": 26},
+      {"name": "LFO2 AMT ARP Rate", "cc": 25},
+      {"name": "Porta Time", "cc": 5},
+      {"name": "Unison", "cc": 16},
+      {"name": "L2 ARP Rate", "cc": 23},
+      {"name": "L2 Dest ARP Mode", "cc": 24},
+      {"name": "O Balance", "cc": 8},
+      {"name": "PO LM", "cc": 15},
+      {"name": "OCT Shift", "cc": 17},
+      {"name": "MW Destination", "cc": 18},
+      {"name": "M Destination", "cc": 28},
+      {"name": "O1 Wave", "cc": 30},
+      {"name": "O2 Wave", "cc": 31},
+      {"name": "O Fine Tune", "cc": 33},
+      {"name": "O2 KBD Track", "cc": 34},
+      {"name": "O Sync", "cc": 35},
+      {"name": "F AMT", "cc": 43},
+      {"name": "F Velocity", "cc": 45},
+      {"name": "KBD Track", "cc": 46},
+      {"name": "P Auto", "cc": 65},
+      {"name": "FM Depth", "cc": 70},
+      {"name": "SEM Tones", "cc": 78},
+      {"name": "OS PW", "cc": 79}
+    ] }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Korg microKORG2",
+  "from": "midi.guide, KORG microKORG2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Pitch", "params": [
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Portamento mode", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 36, "add": 64}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Wave", "cc": 8},
+      {"name": "Shape", "cc": 9},
+      {"name": "Modulation amount", "cc": 15},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Level", "cc": 23}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Wave", "cc": 18},
+      {"name": "Shape", "cc": 19},
+      {"name": "Modulation amount", "cc": 20},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Level", "cc": 24}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Wave", "cc": 48},
+      {"name": "Shape", "cc": 49},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 51, "add": 64},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 52, "add": 64},
+      {"name": "Level", "cc": 25}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Type", "cc": 29},
+      {"name": "Color", "cc": 30},
+      {"name": "Level", "cc": 26}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 27},
+      {"name": "Keytrack", "cc": 28},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Drive", "cc": 83}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72},
+      {"name": "Vel sensitivity", "cc": 79}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Attack", "cc": 85},
+      {"name": "Decay", "cc": 86},
+      {"name": "Sustain", "cc": 87},
+      {"name": "Release", "cc": 88},
+      {"name": "Intensity", "cc": 84}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Wave", "cc": 89},
+      {"name": "Frequency", "cc": 90},
+      {"name": "Smooth", "cc": 91}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Wave", "cc": 102},
+      {"name": "Frequency", "cc": 76},
+      {"name": "Delay", "cc": 92}
+    ] },
+    { "name": "Virtual patches", "params": [
+      {"name": "Patch 1 intensity", "cc": 103},
+      {"name": "Patch 2 intensity", "cc": 104},
+      {"name": "Patch 3 intensity", "cc": 105},
+      {"name": "Patch 4 intensity", "cc": 106},
+      {"name": "Patch 5 intensity", "cc": 107},
+      {"name": "Patch 6 intensity", "cc": 108}
+    ] },
+    { "name": "Modulation effect", "params": [
+      {"name": "Control 1", "cc": 12},
+      {"name": "Control 2", "cc": 111},
+      {"name": "Control 3", "cc": 112}
+    ] },
+    { "name": "Delay effect", "params": [
+      {"name": "Control 1", "cc": 115},
+      {"name": "Control 2", "cc": 13},
+      {"name": "Control 3", "cc": 113},
+      {"name": "Control 4", "cc": 114}
+    ] },
+    { "name": "Reverb effect", "params": [
+      {"name": "Control 1", "cc": 118},
+      {"name": "Control 2", "cc": 14},
+      {"name": "Control 3", "cc": 116},
+      {"name": "Control 4", "cc": 117}
+    ] },
+    { "name": "EQ", "params": [
+      {"name": "Low frequency", "cc": 95},
+      {"name": "Low gain", "cc": 110},
+      {"name": "High frequency", "cc": 94},
+      {"name": "High gain", "cc": 109},
+      {"name": "Output feedback", "cc": 93}
+    ] },
+    { "name": "More", "params": [
+      {"name": "MIDI Mod wheel", "cc": 1},
+      {"name": "MIDI Damper pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Timbre level", "cc": 7},
+      {"name": "Timbre pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Unison detune", "cc": 33},
+      {"name": "Unison spread", "cc": 34}
+    ] }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dreadbox Abyss",
+  "from": "midi.guide, Dreadbox Abyss (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Portamento on/off", "options": ["Off", "On"], "cc": 63, "send": [0, 127]},
+      {"name": "Sustain", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Yamaha reface DX",
+  "from": "midi.guide, Yamaha reface DX (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Algorithm", "options": ["Algo 1", "Algo 2", "Algo 3", "Algo 4", "Algo 5", "Algo 6", "Algo 7", "Algo 8", "Algo 9", "Algo 10", "Algo 11", "Algo 12"], "cc": 80, "send": [0, 16, 27, 37, 48, 59, 69, 80, 90, 101, 111, 127]}
+    ] },
+    { "name": "Operator 1", "params": [
+      {"name": "Op 1 output level", "cc": 85},
+      {"name": "Op 1 Fdbk level", "cc": 86},
+      {"name": "Op 1 feedback type", "options": ["Sawtooth", "Square"], "cc": 87, "send": [0, 127]},
+      {"name": "Op 1 Freq mode", "options": ["Frequency/ratio", "Fixed frequency/Hz"], "cc": 88, "send": [0, 127]},
+      {"name": "Op 1 Freq ratio/freq (coarse)", "cc": 89},
+      {"name": "Op 1 Freq ratio/freq (fine)", "cc": 90}
+    ] },
+    { "name": "Operator 2", "params": [
+      {"name": "Op 2 output level", "cc": 102},
+      {"name": "Op 2 Fdbk level", "cc": 103},
+      {"name": "Op 2 feedback type", "options": ["Sawtooth", "Square"], "cc": 104, "send": [0, 127]},
+      {"name": "Op 2 Freq mode", "options": ["Frequency/ratio", "Fixed frequency/Hz"], "cc": 105, "send": [0, 127]},
+      {"name": "Op 2 Freq ratio/freq (coarse)", "cc": 106},
+      {"name": "Op 2 Freq ratio/freq (fine)", "cc": 107}
+    ] },
+    { "name": "Operator 3", "params": [
+      {"name": "Op 3 output level", "cc": 108},
+      {"name": "Op 3 Fdbk level", "cc": 109},
+      {"name": "Op 3 feedback type", "options": ["Sawtooth", "Square"], "cc": 110, "send": [0, 127]},
+      {"name": "Op 3 Freq mode", "options": ["Frequency/ratio", "Fixed frequency/Hz"], "cc": 111, "send": [0, 127]},
+      {"name": "Op 3 Freq ratio/freq (coarse)", "cc": 112},
+      {"name": "Op 3 Freq ratio/freq (fine)", "cc": 113}
+    ] },
+    { "name": "Operator 4", "params": [
+      {"name": "Op 4 output level", "cc": 114},
+      {"name": "Op 4 Fdbk level", "cc": 115},
+      {"name": "Op 4 feedback type", "options": ["Sawtooth", "Square"], "cc": 116, "send": [0, 127]},
+      {"name": "Op 4 Freq mode", "options": ["Frequency/ratio", "Fixed frequency/Hz"], "cc": 117, "send": [0, 127]},
+      {"name": "Op 4 Freq ratio/freq (coarse)", "cc": 118},
+      {"name": "Op 4 Freq ratio/freq (fine)", "cc": 119}
+    ] }
+  ]
+}

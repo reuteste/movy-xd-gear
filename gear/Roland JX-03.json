@@ -1,0 +1,67 @@
+{
+  "name": "Roland JX-03",
+  "from": "midi.guide, Roland JX-03 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Hold", "cc": 64},
+      {"name": "Portamento time", "cc": 65},
+      {"name": "Assign mode", "cc": 86},
+      {"name": "Bend range", "cc": 87},
+      {"name": "Chorus SW", "cc": 93}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 3},
+      {"name": "Delay time", "cc": 9},
+      {"name": "Wave form", "cc": 12}
+    ] },
+    { "name": "Digitally controlled Osc 1", "params": [
+      {"name": "DCO 1 range", "cc": 13},
+      {"name": "DCO 1 wave form", "cc": 14},
+      {"name": "DCO 1 Freq Mod LFO SW", "cc": 15},
+      {"name": "DCO 1 Freq Mod Env SW", "cc": 16}
+    ] },
+    { "name": "Digitally controlled Osc 2", "params": [
+      {"name": "DCO 2 range", "cc": 17},
+      {"name": "DCO 2 wave form", "cc": 18},
+      {"name": "DCO 2 tune", "cc": 19},
+      {"name": "DCO 2 tfine tune", "cc": 20},
+      {"name": "DCO 2 cross mod sel", "cc": 21},
+      {"name": "DCO 2 Freq Mod LFO SW", "cc": 22},
+      {"name": "DCO 2 Freq Mod Env SW", "cc": 23}
+    ] },
+    { "name": "DCO settings", "params": [
+      {"name": "DCO LFO depth", "cc": 24},
+      {"name": "DCO envelope depth", "cc": 25},
+      {"name": "DCO Env polarity", "cc": 26}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Source mix", "cc": 27},
+      {"name": "LFO Mod depth", "cc": 28},
+      {"name": "Pitch follow", "cc": 29},
+      {"name": "Hi-pass filter cutoff", "cc": 30},
+      {"name": "Env Mod depth", "cc": 31},
+      {"name": "Env polarity SW", "cc": 35},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Mode SW", "cc": 46},
+      {"name": "Level", "cc": 47}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack time", "cc": 73},
+      {"name": "Decay time", "cc": 75},
+      {"name": "Sustain level", "cc": 53},
+      {"name": "Release time", "cc": 72}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 82},
+      {"name": "Feedback", "cc": 83},
+      {"name": "Level", "cc": 91}
+    ] }
+  ]
+}

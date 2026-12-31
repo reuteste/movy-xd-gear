@@ -1,0 +1,111 @@
+{
+  "name": "Black Deckard's Dream MK2",
+  "from": "midi.guide, Black Corporation Deckard's Dream MK2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Layer I oscillator", "params": [
+      {"name": "PW Mod speed I", "cc": 40},
+      {"name": "PW Mod Amt I", "cc": 41},
+      {"name": "Pulse width I", "cc": 42},
+      {"name": "Square I", "options": ["Off", "On"], "cc": 43, "send": [0, 127]},
+      {"name": "Saw I", "options": ["Off", "On"], "cc": 44, "send": [0, 127]},
+      {"name": "Noise Level I", "cc": 45}
+    ] },
+    { "name": "Layer I filter", "params": [
+      {"name": "HPF Bril I", "cc": 46},
+      {"name": "HPF Reso I", "cc": 47},
+      {"name": "LPF Bril I", "cc": 48},
+      {"name": "LPF Reso I", "cc": 49},
+      {"name": "Filter EG Init level I", "cc": 50},
+      {"name": "Filter EG after level I", "cc": 51},
+      {"name": "Filter attack I", "cc": 52},
+      {"name": "Filter decay I", "cc": 53},
+      {"name": "Filter release I", "cc": 54},
+      {"name": "Init brilliance I", "cc": 62},
+      {"name": "AT brilliance I", "cc": 65}
+    ] },
+    { "name": "Layer I VCA", "params": [
+      {"name": "VCF level I", "cc": 55},
+      {"name": "Sine level I", "cc": 56},
+      {"name": "VCA Ittack I", "cc": 57},
+      {"name": "VCA Decay I", "cc": 58},
+      {"name": "VCA Sustain I", "cc": 59},
+      {"name": "VCA Release I", "cc": 60},
+      {"name": "VCA Level I", "cc": 61},
+      {"name": "Initial level I", "cc": 63},
+      {"name": "Aftertouch level I", "cc": 66}
+    ] },
+    { "name": "Layer II oscillator", "params": [
+      {"name": "PW Mod speed II", "cc": 67},
+      {"name": "PW Mod Amt II", "cc": 68},
+      {"name": "Pulse width II", "cc": 69},
+      {"name": "Square II", "options": ["Off", "On"], "cc": 70, "send": [0, 127]},
+      {"name": "Saw II", "options": ["Off", "On"], "cc": 71, "send": [0, 127]},
+      {"name": "Noise Level II", "cc": 72}
+    ] },
+    { "name": "Layer II filter", "params": [
+      {"name": "HPF Bril II", "cc": 73},
+      {"name": "HPF Reso II", "cc": 119},
+      {"name": "LPF Bril II", "cc": 75},
+      {"name": "LPF Reso II", "cc": 76},
+      {"name": "Filter EG Init level II", "cc": 77},
+      {"name": "Filter EG after level II", "cc": 78},
+      {"name": "Filter attack II", "cc": 79},
+      {"name": "Filter decay II", "cc": 80},
+      {"name": "Filter release II", "cc": 81},
+      {"name": "Init brilliance II", "cc": 89},
+      {"name": "AT brilliance II", "cc": 91}
+    ] },
+    { "name": "Layer II VCA", "params": [
+      {"name": "VCF level II", "cc": 82},
+      {"name": "Sine level II", "cc": 83},
+      {"name": "VCA Attack II", "cc": 84},
+      {"name": "VCA Decay II", "cc": 85},
+      {"name": "VCA Sustain II", "cc": 86},
+      {"name": "VCA Release II", "cc": 87},
+      {"name": "VCA Level II", "cc": 88},
+      {"name": "Initial level II", "cc": 90},
+      {"name": "AT level II", "cc": 92}
+    ] },
+    { "name": "Global pitch", "params": [
+      {"name": "Coarse pitch", "min": -64, "max": 63, "cc": 93, "add": 64},
+      {"name": "Fine pitch", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "Detune osc II", "min": -64, "max": 63, "cc": 95, "add": 64},
+      {"name": "Feet I", "options": ["Octave below (16')", "Default range (8')", "Fifth above (5 1/3')", "Octave above (4')", "Octave and fifth above (2 1/3')", "2 octaves above (2')"], "cc": 102, "send": [0, 32, 53, 74, 95, 127]},
+      {"name": "Feet II", "options": ["Octave below (16')", "Default range (8')", "Fifth above (5 1/3')", "Octave above (4')", "Octave and fifth above (2 1/3')", "2 octaves above (2')"], "cc": 103, "send": [0, 32, 53, 74, 95, 127]}
+    ] },
+    { "name": "Sub oscillator", "params": [
+      {"name": "Waveform", "options": ["Sine", "Saw", "Ramp", "Square", "Random (sample & hold)", "External CV"], "cc": 104, "send": [0, 32, 53, 74, 95, 127]},
+      {"name": "Speed", "cc": 105},
+      {"name": "To VCO amount", "cc": 106},
+      {"name": "To V amount", "cc": 107},
+      {"name": "To VCA amount", "cc": 108}
+    ] },
+    { "name": "Tone", "params": [
+      {"name": "Mix I / II", "min": -64, "max": 63, "cc": 8, "add": 64},
+      {"name": "Master brilliance", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "Master resonance", "cc": 110}
+    ] },
+    { "name": "Touch response", "params": [
+      {"name": "Initial pitchbend", "cc": 111},
+      {"name": "AT to sub Osc speed", "cc": 112},
+      {"name": "AT to VCO Amt", "cc": 113},
+      {"name": "AT to VCF Amt", "cc": 114}
+    ] },
+    { "name": "Keyboard control", "params": [
+      {"name": ", brilliance low", "min": -64, "max": 63, "cc": 115, "add": 64},
+      {"name": ", brilliance high", "min": -64, "max": 63, "cc": 116, "add": 64},
+      {"name": ", level low", "min": -64, "max": 63, "cc": 117, "add": 64},
+      {"name": ", level high", "min": -64, "max": 63, "cc": 118, "add": 64}
+    ] },
+    { "name": "Portamento", "params": [
+      {"name": "Glide time", "cc": 5},
+      {"name": "Glide mode", "options": ["Mode 1", "Mode 2", "Mode 3"], "cc": 120, "send": [0, 63, 127]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Global volume", "cc": 7},
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

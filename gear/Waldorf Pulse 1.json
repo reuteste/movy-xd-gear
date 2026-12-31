@@ -1,0 +1,90 @@
+{
+  "name": "Waldorf Pulse 1",
+  "from": "midi.guide, Waldorf Pulse 1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Shape", "max": 2, "cc": 34},
+      {"name": "PWM", "cc": 35},
+      {"name": "Semitone", "min": 16, "max": 112, "default": 16, "cc": 32},
+      {"name": "Detune", "cc": 33}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Shape", "max": 3, "cc": 38},
+      {"name": "PWM", "cc": 39},
+      {"name": "Semitone", "min": 16, "max": 112, "default": 16, "cc": 36},
+      {"name": "Detune", "cc": 37},
+      {"name": "Keytrack", "max": 1, "cc": 40}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Shape", "max": 2, "cc": 44},
+      {"name": "Sync", "max": 1, "cc": 41},
+      {"name": "Semitone", "min": 16, "max": 112, "default": 16, "cc": 42},
+      {"name": "Detune", "cc": 43}
+    ] },
+    { "name": "Oscillator levels", "params": [
+      {"name": "OSC1 Level", "cc": 45},
+      {"name": "OSC2 Level", "cc": 46},
+      {"name": "OSC3 Level", "cc": 47},
+      {"name": "Noise", "cc": 48}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "ENV AMP Attack", "cc": 18},
+      {"name": "ENV AMP Decay", "cc": 19},
+      {"name": "ENV AMP Sustain", "cc": 20},
+      {"name": "ENV AMP Release", "cc": 21},
+      {"name": "VCA Volume", "cc": 57},
+      {"name": "VCA Velocity", "cc": 58},
+      {"name": "ENV AMP Trig", "max": 3, "cc": 31}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "ENV VCF Attack", "cc": 14},
+      {"name": "ENV VCF Decay", "cc": 15},
+      {"name": "ENV VCF Sustain", "cc": 16},
+      {"name": "ENV VCF Release", "cc": 17},
+      {"name": "Cutoff", "cc": 50},
+      {"name": "RES", "cc": 56},
+      {"name": "Keytrack", "cc": 51},
+      {"name": "Velocity", "cc": 53},
+      {"name": "ENV Amount", "cc": 52},
+      {"name": "ENV VCF Trig", "max": 3, "cc": 29}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 Speed", "cc": 24},
+      {"name": "1 SHP", "max": 7, "cc": 25},
+      {"name": "2 Speed", "cc": 26},
+      {"name": "2 Delay", "cc": 27}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Glide Rate", "cc": 5},
+      {"name": "Glidemod", "cc": 62},
+      {"name": "Volume", "cc": 7},
+      {"name": "PAN", "cc": 10},
+      {"name": "Bend UP", "max": 24, "cc": 63},
+      {"name": "Bend Down", "max": 24, "cc": 63}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Switch", "max": 2, "cc": 102},
+      {"name": "Range", "max": 9, "cc": 103},
+      {"name": "Tempo", "cc": 105},
+      {"name": "Clock", "max": 31, "cc": 104},
+      {"name": "Mode", "max": 6, "cc": 106}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "1 Source", "max": 15, "cc": 108},
+      {"name": "1 Amount", "cc": 109},
+      {"name": "1 Target", "max": 15, "cc": 110},
+      {"name": "2 Source", "max": 15, "cc": 111},
+      {"name": "2 Amount", "cc": 112},
+      {"name": "2 Target", "max": 15, "cc": 113},
+      {"name": "3 Source", "max": 15, "cc": 114},
+      {"name": "3 Amount", "cc": 115},
+      {"name": "3 Target", "max": 15, "cc": 116},
+      {"name": "4 Source", "max": 15, "cc": 117},
+      {"name": "4 Amount", "cc": 118},
+      {"name": "4 Target", "max": 15, "cc": 119}
+    ] }
+  ]
+}

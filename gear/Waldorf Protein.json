@@ -1,0 +1,13 @@
+{
+  "name": "Waldorf Protein",
+  "from": "midi.guide, Waldorf Protein (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Expression control", "cc": 11},
+      {"name": "Breath control", "cc": 2}
+    ] }
+  ]
+}

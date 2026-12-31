@@ -1,0 +1,92 @@
+{
+  "name": "Moog Sub Phatty",
+  "from": "midi.guide, Moog Sub Phatty (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Amplifier EG", "params": [
+      {"name": "Attack", "max": 16383, "cc": [28, 60]},
+      {"name": "Decay", "max": 16383, "cc": [29, 61]},
+      {"name": "Sustain", "max": 16383, "cc": [30, 62]},
+      {"name": "Release", "max": 16383, "cc": [31, 63]},
+      {"name": "Vel to amplitude", "cc": 92},
+      {"name": "Reset", "options": ["Off", "On"], "cc": 83, "send": [0, 64]},
+      {"name": "Delay", "cc": 104},
+      {"name": "Hold", "cc": 106},
+      {"name": "Repeat", "options": ["Off", "On"], "cc": 113, "send": [0, 64]},
+      {"name": "Velocity to time", "cc": 87},
+      {"name": "KB amount", "cc": 80},
+      {"name": "Trigger mode", "options": ["Off", "On"], "cc": 115, "send": [0, 64]}
+    ] },
+    { "name": "Filter EG", "params": [
+      {"name": "Attack", "max": 16383, "cc": [23, 55]},
+      {"name": "Decay", "max": 16383, "cc": [24, 56]},
+      {"name": "Sustain", "max": 16383, "cc": [25, 57]},
+      {"name": "Release", "max": 16383, "cc": [26, 58]},
+      {"name": "Vel to amplitude", "cc": 110},
+      {"name": "Reset", "options": ["Off", "On"], "cc": 82, "send": [0, 64]},
+      {"name": "Delay", "cc": 103},
+      {"name": "Hold", "cc": 105},
+      {"name": "Repeat", "options": ["Off", "On"], "cc": 112, "send": [0, 64]},
+      {"name": "Velocity to time", "cc": 86},
+      {"name": "KB amount", "cc": 79},
+      {"name": "Gate source", "options": ["Gate on", "Keys only", "Gate only", "Keys or gate input"], "cc": 90, "send": [0, 32, 64, 96]},
+      {"name": "Trigger mode", "options": ["Off", "On"], "cc": 114, "send": [0, 64]}
+    ] },
+    { "name": "VCOs", "params": [
+      {"name": "VCO 1 level", "max": 16383, "cc": [15, 47]},
+      {"name": "VCO 2 level", "max": 16383, "cc": [16, 48]},
+      {"name": "Noise level", "max": 16383, "cc": [8, 40]},
+      {"name": "VCO 1 sub level", "max": 16383, "cc": [17, 49]},
+      {"name": "VCO 1 wave", "max": 16383, "cc": [9, 41]},
+      {"name": "VCO 2 wave", "max": 16383, "cc": [14, 46]},
+      {"name": "VCO 2 frequency", "max": 16383, "cc": [12, 44]},
+      {"name": "VCO 2 beat Freq", "max": 16383, "cc": [13, 45]},
+      {"name": "VCO 2 hard sync", "options": ["Off", "On"], "cc": 77, "send": [0, 64]},
+      {"name": "VCO gate reset", "options": ["Off", "On"], "cc": 81, "send": [0, 64]},
+      {"name": "Pitch mod, Osc 2 only", "options": ["Off", "On"], "cc": 70, "send": [0, 64]},
+      {"name": "VCO 1 octave", "cc": 74},
+      {"name": "VCO 2 octave", "cc": 75}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff frequency", "max": 16383, "cc": [19, 51]},
+      {"name": "Resonance", "max": 16383, "cc": [21, 53]},
+      {"name": "KB tracking amount", "max": 16383, "cc": [27, 59]},
+      {"name": "EG amount", "max": 16383, "cc": [22, 54]},
+      {"name": "Poles", "options": ["1 pole", "2 poles", "3 poles", "4 poles"], "cc": 109, "send": [0, 32, 64, 94]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Multidrive amount", "max": 16383, "cc": [18, 50]},
+      {"name": "Note priority", "options": ["Global", "Low note", "High note", "Last note"], "cc": 111, "send": [0, 32, 64, 96]},
+      {"name": "Release on/off", "options": ["Off", "On"], "cc": 88, "send": [0, 64]},
+      {"name": "Modulation source", "options": ["Triangle LFO", "Square LFO", "Saw LFO", "Ramp LFO", "S&H", "Filter envelope"], "cc": 71, "send": [0, 16, 32, 48, 64, 80]},
+      {"name": "Filter mod amount", "max": 16383, "cc": [2, 34]},
+      {"name": "Pitch mod amount", "max": 16383, "cc": [4, 36]},
+      {"name": "Wave mod amount", "max": 16383, "cc": [20, 52]},
+      {"name": "Pitch bend up", "cc": 107},
+      {"name": "Pitch bend down", "cc": 108},
+      {"name": "Output level", "max": 16383, "cc": [7, 39]},
+      {"name": "Keyboard octave", "options": ["-2 oct", "-1 oct", "+0 oct", "+1 oct", "+2 oct"], "cc": 89, "send": [0, 16, 32, 48, 64]},
+      {"name": "External input level", "cc": 116},
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Wave mod Dest", "cc": 72},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 68, "send": [0, 64]},
+      {"name": "Keyboard transpose", "min": -64, "max": 63, "cc": 119, "add": 64},
+      {"name": "Vol EG gate source", "options": ["Gate on", "Keys only", "Gate only", "Keys or gate input"], "cc": 91, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "max": 16383, "cc": [3, 35]},
+      {"name": "MIDI sync", "options": ["Off", "On"], "cc": 102, "send": [0, 64]},
+      {"name": "Gate reset", "options": ["Off", "On"], "cc": 93, "send": [0, 64]},
+      {"name": "KB tracking amount", "cc": 78},
+      {"name": "Range", "cc": 76}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "On/off", "options": ["Off", "On"], "cc": 65, "send": [0, 64]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 94, "send": [0, 64]},
+      {"name": "Rate", "max": 16383, "cc": [5, 37]},
+      {"name": "Type", "cc": 85},
+      {"name": "Gated glide", "options": ["Off", "On"], "cc": 73, "send": [0, 64]}
+    ] }
+  ]
+}

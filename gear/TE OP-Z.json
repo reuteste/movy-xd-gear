@@ -1,0 +1,62 @@
+{
+  "name": "TE OP-Z",
+  "from": "midi.guide, Teenage Engineering OP-Z (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Absolute parameters", "params": [
+      {"name": "Param 1 absolute", "cc": 1},
+      {"name": "Param 2 absolute", "cc": 2},
+      {"name": "Filter cutoff absolute", "cc": 3},
+      {"name": "Filter Reso absolute", "cc": 4},
+      {"name": "Env attack absolute", "cc": 5},
+      {"name": "Env decay absolute", "cc": 6},
+      {"name": "Env Sus absolute", "cc": 7},
+      {"name": "Env release absolute", "cc": 8},
+      {"name": "LFO depth absolute", "cc": 9},
+      {"name": "LFO speed absolute", "cc": 10},
+      {"name": "LFO target absolute", "cc": 11},
+      {"name": "LFO shape absolute", "cc": 12},
+      {"name": "FX 1 send absolute", "cc": 13},
+      {"name": "FX 2 send absolute", "cc": 14},
+      {"name": "Pan absolute", "cc": 15},
+      {"name": "Volume absolute", "cc": 16},
+      {"name": "Porta absolute", "cc": 17},
+      {"name": "Note style absolute", "cc": 18}
+    ] },
+    { "name": "Relative parameters", "params": [
+      {"name": "Param 1 relative", "min": 1, "default": 1, "cc": 32},
+      {"name": "Param 2 relative", "min": 1, "default": 1, "cc": 33},
+      {"name": "Filter cutoff relative", "min": 1, "default": 1, "cc": 34},
+      {"name": "Filter Reso relative", "min": 1, "default": 1, "cc": 35},
+      {"name": "Env attack relative", "min": 1, "default": 1, "cc": 36},
+      {"name": "Env decay relative", "min": 1, "default": 1, "cc": 37},
+      {"name": "Env Sus relative", "min": 1, "default": 1, "cc": 38},
+      {"name": "Env release relative", "min": 1, "default": 1, "cc": 39},
+      {"name": "LFO depth relative", "min": 1, "default": 1, "cc": 40},
+      {"name": "LFO speed relative", "min": 1, "default": 1, "cc": 41},
+      {"name": "LFO target relative", "min": 1, "default": 1, "cc": 42},
+      {"name": "LFO shape relative", "min": 1, "default": 1, "cc": 43},
+      {"name": "FX 1 send relative", "min": 1, "default": 1, "cc": 44},
+      {"name": "FX 2 send relative", "min": 1, "default": 1, "cc": 45},
+      {"name": "Pan relative", "min": 1, "default": 1, "cc": 46},
+      {"name": "Volume relative", "min": 1, "default": 1, "cc": 47},
+      {"name": "Porta relative", "min": 1, "default": 1, "cc": 48},
+      {"name": "Note style relative", "min": 1, "default": 1, "cc": 49}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Track gain absolute", "cc": 50},
+      {"name": "Track gain relative", "min": 1, "default": 1, "cc": 51},
+      {"name": "Mute", "max": 1, "cc": 53},
+      {"name": "Audio mute", "max": 1, "cc": 54},
+      {"name": "Mute group", "max": 9, "cc": 55},
+      {"name": "Tempo", "cc": 56},
+      {"name": "Swing", "cc": 57}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Step count", "min": 1, "max": 16, "default": 1, "cc": 60},
+      {"name": "Step length", "min": 1, "max": 16, "default": 1, "cc": 61},
+      {"name": "Quantize", "min": 1, "max": 16, "default": 1, "cc": 62},
+      {"name": "Note length", "min": 1, "max": 16, "default": 1, "cc": 63}
+    ] }
+  ]
+}

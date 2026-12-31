@@ -1,0 +1,20 @@
+{
+  "name": "Syntecno TeeBee Mark 1",
+  "from": "midi.guide, Syntecno TeeBee Mark 1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Tuning", "params": [
+      {"name": "Tuning", "cc": 10}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 11},
+      {"name": "Resonance", "cc": 12},
+      {"name": "The Slide", "options": ["Off", "On"], "cc": 0}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Envelope", "cc": 13},
+      {"name": "Decay", "cc": 14}
+    ] }
+  ]
+}

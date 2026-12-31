@@ -1,0 +1,38 @@
+{
+  "name": "Korg volca beats",
+  "from": "midi.guide, KORG volca beats (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "Levels", "params": [
+      {"name": "Kick level", "cc": 40},
+      {"name": "Snare level", "cc": 41},
+      {"name": "Lo tom level", "cc": 42},
+      {"name": "Hi tom level", "cc": 43},
+      {"name": "Closed hat level", "cc": 44},
+      {"name": "Open hat level", "cc": 45},
+      {"name": "Clap level", "cc": 46},
+      {"name": "Claves level", "cc": 47},
+      {"name": "Agogo level", "cc": 48},
+      {"name": "Crash level", "cc": 49}
+    ] },
+    { "name": "PCM speed", "params": [
+      {"name": "Clap PCM speed", "cc": 50},
+      {"name": "Claves PCM speed", "cc": 51},
+      {"name": "Agogo PCM speed", "cc": 52},
+      {"name": "Crash PCM speed", "cc": 53}
+    ] },
+    { "name": "Stutter", "params": [
+      {"name": "Time", "cc": 54},
+      {"name": "Depth", "cc": 55}
+    ] },
+    { "name": "Decay", "params": [
+      {"name": "Tom decay", "cc": 56},
+      {"name": "Closed hat decay", "cc": 57},
+      {"name": "Open hat decay", "cc": 58}
+    ] },
+    { "name": "Other", "params": [
+      {"name": "Hat grain", "cc": 59}
+    ] }
+  ]
+}

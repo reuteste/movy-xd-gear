@@ -1,0 +1,108 @@
+{
+  "name": "Korg drumlogue",
+  "from": "midi.guide, KORG drumlogue (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Master", "params": [
+      {"name": "Volume", "max": 16383, "cc": [7, 39]}
+    ] },
+    { "name": "Bass drum", "params": [
+      {"name": "Tune", "cc": 20},
+      {"name": "Drive", "cc": 21},
+      {"name": "Attack", "cc": 22},
+      {"name": "Decay", "cc": 23},
+      {"name": "Level", "cc": 24}
+    ] },
+    { "name": "Snare drum", "params": [
+      {"name": "Tune", "cc": 25},
+      {"name": "Snappy level", "cc": 26},
+      {"name": "Snappy decay", "cc": 27},
+      {"name": "Decay", "cc": 28},
+      {"name": "Level", "cc": 29}
+    ] },
+    { "name": "Low tom", "params": [
+      {"name": "Tune", "cc": 46},
+      {"name": "Detune", "cc": 47},
+      {"name": "Decay", "cc": 48},
+      {"name": "Level", "cc": 49}
+    ] },
+    { "name": "High tom", "params": [
+      {"name": "Tune", "cc": 50},
+      {"name": "Detune", "cc": 51},
+      {"name": "Decay", "cc": 52},
+      {"name": "Level", "cc": 53}
+    ] },
+    { "name": "Closed hi-hat", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 61, "add": 64},
+      {"name": "Decay", "cc": 62},
+      {"name": "Level", "cc": 63}
+    ] },
+    { "name": "Open hi-hat", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 80, "add": 64},
+      {"name": "Decay", "cc": 81},
+      {"name": "Level", "cc": 82}
+    ] },
+    { "name": "Rimshot", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 55, "add": 64},
+      {"name": "Decay", "cc": 56},
+      {"name": "Level", "cc": 57}
+    ] },
+    { "name": "Clap", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 58, "add": 64},
+      {"name": "Decay", "cc": 59},
+      {"name": "Level", "cc": 60}
+    ] },
+    { "name": "Sample 1", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 102, "add": 64},
+      {"name": "Attack", "cc": 103},
+      {"name": "Decay", "cc": 104},
+      {"name": "Level", "cc": 105}
+    ] },
+    { "name": "Sample 2", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 106, "add": 64},
+      {"name": "Attack", "cc": 107},
+      {"name": "Decay", "cc": 108},
+      {"name": "Level", "cc": 109}
+    ] },
+    { "name": "Multi", "params": [
+      {"name": "Part level", "cc": 54}
+    ] },
+    { "name": "VPM", "params": [
+      {"name": "Note", "cc": 110},
+      {"name": "Index", "cc": 111},
+      {"name": "Ratio", "cc": 112},
+      {"name": "Envelope type", "cc": 113},
+      {"name": "Attack", "cc": 114},
+      {"name": "Release", "cc": 115}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Color", "cc": 116},
+      {"name": "Attack", "cc": 117},
+      {"name": "Release", "cc": 118},
+      {"name": "Peak", "cc": 119}
+    ] },
+    { "name": "User synth", "params": [
+      {"name": "Parameter 1", "cc": 16},
+      {"name": "Parameter 2", "cc": 17},
+      {"name": "Parameter 3", "cc": 18},
+      {"name": "Parameter 4", "cc": 19}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Parameter 1", "cc": 12},
+      {"name": "Parameter 2", "cc": 13},
+      {"name": "Parameter 3", "cc": 14},
+      {"name": "Return", "cc": 44},
+      {"name": "Reverb send", "cc": 45},
+      {"name": "Level", "cc": 92}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Parameter 1", "cc": 85},
+      {"name": "Parameter 2", "cc": 86},
+      {"name": "Parameter 3", "cc": 87},
+      {"name": "Parameter 4", "cc": 89},
+      {"name": "Return", "cc": 83},
+      {"name": "Level", "cc": 91}
+    ] }
+  ]
+}

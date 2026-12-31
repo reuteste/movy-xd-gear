@@ -1,0 +1,116 @@
+{
+  "name": "Roland JD-XA",
+  "from": "midi.guide, Roland JD-XA (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Pitch", "cc": 19},
+      {"name": "Fine", "cc": 22},
+      {"name": "Cross MOD", "cc": 25},
+      {"name": "P ENV Depth", "cc": 26},
+      {"name": "Level", "cc": 29},
+      {"name": "Cutoff", "cc": 102},
+      {"name": "Resonance", "cc": 105},
+      {"name": "Filt ENV Depth", "cc": 108},
+      {"name": "KEY Follow", "cc": 111},
+      {"name": "HPF Cutoff", "cc": 114}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "PWM", "cc": 2},
+      {"name": "PW", "cc": 4},
+      {"name": "Pitch", "cc": 20},
+      {"name": "Fine", "cc": 23},
+      {"name": "P ENV Depth", "cc": 27},
+      {"name": "Level", "cc": 30},
+      {"name": "Cutoff Fine OSC2 Cutoff", "cc": 103},
+      {"name": "Resonance", "cc": 106},
+      {"name": "Filt ENV Depth", "cc": 109},
+      {"name": "KEY Follow Fine", "cc": 112},
+      {"name": "Drive OSC2 HPF Cutoff", "cc": 115}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Pitch", "cc": 21},
+      {"name": "Fine", "cc": 24},
+      {"name": "P ENV Depth", "cc": 28},
+      {"name": "Cutoff", "cc": 104},
+      {"name": "Resonance", "cc": 107},
+      {"name": "Filt ENV Depth", "cc": 110},
+      {"name": "KEY Follow", "cc": 113},
+      {"name": "HPF Cutoff", "cc": 116}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "AUX Level", "cc": 31},
+      {"name": "MIC Level", "cc": 83},
+      {"name": "AMP Level", "cc": 117}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Atck Pitch ENV", "cc": 70},
+      {"name": "Release Time", "cc": 72},
+      {"name": "Attack Time", "cc": 73},
+      {"name": "Decay Time", "cc": 75},
+      {"name": "Decay Pitch ENV", "cc": 95}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Pitch Depth", "cc": 92},
+      {"name": "Filter Depth", "cc": 93},
+      {"name": "AMP Depth", "cc": 94}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 16}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 17}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Rate", "cc": 18}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Reverb Level", "cc": 12},
+      {"name": "Delay Level", "cc": 13},
+      {"name": "Vibrato Delay", "cc": 78},
+      {"name": "Delay Time", "cc": 82},
+      {"name": "TFX Reverb Send LEV", "cc": 91}
+    ] },
+    { "name": "P 1", "params": [
+      {"name": "LFO Shape", "options": ["Triangle", "Sine", "Sawtooth", "Square", "Sample and hold", "Random"], "nrpn": 3, "bytes": 1},
+      {"name": "LFO Pitch Depth", "min": -64, "max": 63, "nrpn": 15, "bytes": 1, "add": 64},
+      {"name": "LFO Filter Depth", "min": -64, "max": 63, "nrpn": 18, "bytes": 1, "add": 64},
+      {"name": "LFO AMP Depth", "min": -64, "max": 63, "nrpn": 21, "bytes": 1, "add": 64},
+      {"name": "Envelope", "nrpn": 124, "bytes": 1}
+    ] },
+    { "name": "P 2", "params": [
+      {"name": "LFO Shape", "options": ["Triangle", "Sine", "Sawtooth", "Square", "Sample and hold", "Random"], "nrpn": 4, "bytes": 1},
+      {"name": "LFO Pitch Depth", "min": -64, "max": 63, "nrpn": 16, "bytes": 1, "add": 64},
+      {"name": "LFO Filter Depth", "min": -64, "max": 63, "nrpn": 19, "bytes": 1, "add": 64},
+      {"name": "LFO AMP Depth", "min": -64, "max": 63, "nrpn": 22, "bytes": 1, "add": 64},
+      {"name": "Envelope", "nrpn": 125, "bytes": 1}
+    ] },
+    { "name": "P 3", "params": [
+      {"name": "LFO Shape", "options": ["Triangle", "Sine", "Sawtooth", "Square", "Sample and hold", "Random"], "nrpn": 5, "bytes": 1},
+      {"name": "LFO Pitch Depth", "min": -64, "max": 63, "nrpn": 17, "bytes": 1, "add": 64},
+      {"name": "LFO Filter Depth", "min": -64, "max": 63, "nrpn": 20, "bytes": 1, "add": 64},
+      {"name": "LFO AMP Depth", "min": -64, "max": 63, "nrpn": 23, "bytes": 1, "add": 64},
+      {"name": "Envelope", "nrpn": 126, "bytes": 1}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panpot", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "Hold", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Portamento", "cc": 65},
+      {"name": "TFX1 Control", "cc": 14},
+      {"name": "TFX2 Control", "cc": 15},
+      {"name": "Vibrato Rate", "cc": 76},
+      {"name": "Vibrato Depth", "cc": 77},
+      {"name": "TFX1 Select", "cc": 80},
+      {"name": "TFX2 Select", "cc": 81},
+      {"name": "Analog Pulse Width", "nrpn": 37, "bytes": 1}
+    ] }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "M-VAVE FM1 Community",
+  "from": "midi.guide, M-VAVE FM1 Community (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "All engines", "params": [
+      {"name": "Track volume", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Reverb send", "cc": 91}
+    ] },
+    { "name": "FM engine", "params": [
+      {"name": "Vibrato", "cc": 1},
+      {"name": "Breath amplitude", "cc": 2},
+      {"name": "Foot amplitude", "cc": 4},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "303 engine", "params": [
+      {"name": "Env mod", "cc": 1},
+      {"name": "Slide time", "cc": 5},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "PSG engine", "params": [
+      {"name": "LFO depth", "cc": 1},
+      {"name": "Release", "cc": 72},
+      {"name": "Noise", "cc": 74},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "Pluck engine", "params": [
+      {"name": "LFO depth", "cc": 1},
+      {"name": "Release", "cc": 72},
+      {"name": "Brightness", "cc": 74},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "808 engine", "params": [
+      {"name": "LFO depth", "cc": 1}
+    ] },
+    { "name": "Sampler engine", "params": [
+      {"name": "LFO depth", "cc": 1}
+    ] }
+  ]
+}

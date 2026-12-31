@@ -1,0 +1,145 @@
+{
+  "name": "Novation Nova",
+  "from": "midi.guide, Novation Nova (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Env", "params": [
+      {"name": "Noise MIX ENV2", "cc": 39}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "Attack", "cc": 108},
+      {"name": "Decay", "cc": 109},
+      {"name": "Sustain", "cc": 110},
+      {"name": "Release", "cc": 111},
+      {"name": "Velocity", "cc": 112}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "O1 Pitch", "cc": 20},
+      {"name": "O2 Pitch", "cc": 25},
+      {"name": "O3 Pitch", "cc": 40},
+      {"name": "O1 Width", "cc": 43},
+      {"name": "O2 Width", "cc": 44},
+      {"name": "O3 Width", "cc": 45},
+      {"name": "O1 Sync", "cc": 52},
+      {"name": "O2 Sync", "cc": 53},
+      {"name": "O3 Sync", "cc": 54},
+      {"name": "O1 Soften", "cc": 61},
+      {"name": "O2 Soften", "cc": 62},
+      {"name": "O3 Soften", "cc": 63},
+      {"name": "Filt RES", "cc": 72},
+      {"name": "Delay", "cc": 113},
+      {"name": "Attack", "cc": 114},
+      {"name": "Decay", "cc": 115},
+      {"name": "Sustain", "cc": 116},
+      {"name": "Release", "cc": 117},
+      {"name": "Velocity", "cc": 118}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Filt Freq", "cc": 59},
+      {"name": "O1 Pitch", "cc": 66},
+      {"name": "O2 Pitch", "cc": 67},
+      {"name": "O3 Pitch", "cc": 68},
+      {"name": "Delay", "cc": 74},
+      {"name": "Attack", "cc": 75},
+      {"name": "Decay", "cc": 76},
+      {"name": "Sustain", "cc": 77},
+      {"name": "Release", "cc": 78},
+      {"name": "Velocity", "cc": 79},
+      {"name": "LFO1 Speed", "cc": 80},
+      {"name": "LFO2 Speed", "cc": 81},
+      {"name": "Filt RES", "cc": 85}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Speed", "cc": 16},
+      {"name": "Delay", "cc": 17},
+      {"name": "O1 Pitch", "cc": 21},
+      {"name": "O2 Pitch", "cc": 26},
+      {"name": "O3 Pitch", "cc": 41},
+      {"name": "O1 Width", "cc": 46},
+      {"name": "O2 Width", "cc": 47},
+      {"name": "O3 Width", "cc": 48},
+      {"name": "O1 Sync", "cc": 55},
+      {"name": "O2 Sync", "cc": 56},
+      {"name": "O3 Sync", "cc": 57},
+      {"name": "Filt Freq", "cc": 60},
+      {"name": "Filt RES", "cc": 73},
+      {"name": "Offset", "cc": 82}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Speed", "cc": 18},
+      {"name": "Delay", "cc": 19},
+      {"name": "Filt Freq", "cc": 35},
+      {"name": "O1 Width", "cc": 69},
+      {"name": "O2 Width", "cc": 70},
+      {"name": "O3 Width", "cc": 71},
+      {"name": "Offset", "cc": 83},
+      {"name": "Filt RES", "cc": 86}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Morph", "cc": 8},
+      {"name": "MOD W Distrt", "cc": 58},
+      {"name": "MOD W Reverb Depth", "cc": 84},
+      {"name": "Distrt LVL", "cc": 90},
+      {"name": "Reverb Send LVL", "cc": 91},
+      {"name": "MOD W Chorus Depth", "cc": 94},
+      {"name": "Reverb Decay", "cc": 95},
+      {"name": "Reverb HF Damp", "cc": 96},
+      {"name": "Filter Overdrive", "cc": 104},
+      {"name": "MOD W Delay Depth", "cc": 119}
+    ] },
+    { "name": "O 1", "params": [
+      {"name": "Fine", "cc": 11},
+      {"name": "Soften", "cc": 13},
+      {"name": "Pulse Width", "cc": 22},
+      {"name": "MIX LVL", "cc": 28},
+      {"name": "MIX ENV2", "cc": 36},
+      {"name": "Sync", "cc": 49}
+    ] },
+    { "name": "O 3", "params": [
+      {"name": "Fine", "cc": 12},
+      {"name": "Soften", "cc": 15},
+      {"name": "MIX LVL", "cc": 33},
+      {"name": "MIX ENV2", "cc": 38},
+      {"name": "Pulse Width", "cc": 42},
+      {"name": "Sync", "cc": 51}
+    ] },
+    { "name": "O 2", "params": [
+      {"name": "Soften", "cc": 14},
+      {"name": "Fine", "cc": 23},
+      {"name": "Pulse Width", "cc": 27},
+      {"name": "MIX LVL", "cc": 29},
+      {"name": "MIX ENV2", "cc": 37},
+      {"name": "Sync", "cc": 50}
+    ] },
+    { "name": "Filt", "params": [
+      {"name": "Tracking", "cc": 34},
+      {"name": "Freq", "cc": 105},
+      {"name": "RES", "cc": 106},
+      {"name": "Freq ENV2", "cc": 107}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Speed", "cc": 87},
+      {"name": "MOD Depth", "cc": 88},
+      {"name": "Feedback", "cc": 89},
+      {"name": "Send LVL", "cc": 93}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Send LVL", "cc": 92},
+      {"name": "Time", "cc": 101},
+      {"name": "Feedback", "cc": 102},
+      {"name": "HF Damp", "cc": 103}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Soften", "cc": 24},
+      {"name": "Noise MIX LVL", "cc": 30},
+      {"name": "Ring Mod2x3 MIX", "cc": 4},
+      {"name": "Ring Mod1x3 MIX", "cc": 31},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "ARP Pattern", "cc": 3},
+      {"name": "ARP Speed", "cc": 9},
+      {"name": "Part Volume", "cc": 7},
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "PAN", "cc": 10}
+    ] }
+  ]
+}

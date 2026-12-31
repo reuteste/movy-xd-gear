@@ -1,0 +1,114 @@
+{
+  "name": "Plinky 12",
+  "from": "midi.guide, Plinky Plinky 12 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "XY pad", "params": [
+      {"name": "X position", "cc": 1},
+      {"name": "Y position", "cc": 2}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "High-pass cutoff", "cc": 16},
+      {"name": "Low-pass cutoff", "cc": 17},
+      {"name": "Resonance", "cc": 18}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 19},
+      {"name": "Decay", "cc": 20},
+      {"name": "Sustain", "cc": 21},
+      {"name": "Release", "cc": 22}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "Glide", "cc": 23},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "Octave", "min": -64, "max": 63, "cc": 25, "add": 64}
+    ] },
+    { "name": "Sound", "params": [
+      {"name": "Sub Osc / noise", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Wavefold / saturation", "min": -64, "max": 63, "cc": 27, "add": 64},
+      {"name": "Timestretch", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "Sample start", "cc": 34},
+      {"name": "Sample length", "cc": 35},
+      {"name": "Chorus / wobble", "min": -64, "max": 63, "cc": 36, "add": 64}
+    ] },
+    { "name": "Voice mix", "params": [
+      {"name": "Stereo spread", "cc": 28},
+      {"name": "Delay send", "cc": 29},
+      {"name": "Reverb send", "cc": 30},
+      {"name": "Toad factor", "cc": 31},
+      {"name": "Volume", "cc": 32},
+      {"name": "Sidechain amount", "min": -64, "max": 63, "cc": 37, "add": 64}
+    ] },
+    { "name": "Random range", "params": [
+      {"name": "High-pass cutoff range", "cc": 44},
+      {"name": "Low-pass cutoff range", "cc": 45},
+      {"name": "Resonance range", "cc": 46},
+      {"name": "Attack range", "cc": 47},
+      {"name": "Decay range", "cc": 48},
+      {"name": "Sustain range", "cc": 49},
+      {"name": "Release range", "cc": 50},
+      {"name": "Glide range", "cc": 51},
+      {"name": "Pitch range", "cc": 52},
+      {"name": "Octave range", "cc": 53},
+      {"name": "Sub Osc / noise range", "cc": 54},
+      {"name": "Wavefold / saturation range", "cc": 55},
+      {"name": "Stereo spread range", "cc": 56},
+      {"name": "Delay send range", "cc": 57},
+      {"name": "Reverb send range", "cc": 58},
+      {"name": "Toad factor range", "cc": 59},
+      {"name": "Volume range", "cc": 60},
+      {"name": "Timestretch range", "cc": 61},
+      {"name": "Sample start range", "cc": 62},
+      {"name": "Sample length range", "cc": 63},
+      {"name": "Chorus / wobble range", "cc": 64},
+      {"name": "Sidechain Amt range", "cc": 65}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Bass EQ / Comp", "cc": 16},
+      {"name": "Mid EQ / Comp", "cc": 17},
+      {"name": "Treble EQ / Comp", "cc": 18},
+      {"name": "Tape dry", "cc": 19},
+      {"name": "Audio in dry", "cc": 20},
+      {"name": "Tape delay send", "cc": 21},
+      {"name": "Tape reverb send", "cc": 22},
+      {"name": "Audio in delay send", "cc": 23},
+      {"name": "Audio in reverb send", "cc": 24},
+      {"name": "Reverb shimmer", "cc": 25},
+      {"name": "Reverb feedback", "cc": 26},
+      {"name": "Delay time", "cc": 27},
+      {"name": "Delay feedback", "cc": 28},
+      {"name": "Reverb return", "cc": 29},
+      {"name": "Delay return", "cc": 30},
+      {"name": "Output level", "cc": 31},
+      {"name": "Audio in sidechain", "cc": 32},
+      {"name": "Reverb sidechain", "cc": 33},
+      {"name": "Delay sidechain", "cc": 34}
+    ] },
+    { "name": "Mix random range", "params": [
+      {"name": "Bass EQ / Comp range", "cc": 44},
+      {"name": "Mid EQ / Comp range", "cc": 45},
+      {"name": "Treble EQ / Comp range", "cc": 46},
+      {"name": "Tape dry range", "cc": 47},
+      {"name": "Audio in dry range", "cc": 48}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Tempo", "max": 16383, "nrpn": 1528},
+      {"name": "Raw XY position X", "nrpn": 4100, "bytes": 1},
+      {"name": "Raw XY position Y", "nrpn": 4101, "bytes": 1},
+      {"name": "Panel page select", "nrpn": 4400, "bytes": 1}
+    ] },
+    { "name": "Musical state", "params": [
+      {"name": "Key root", "nrpn": 4300, "bytes": 1},
+      {"name": "Scale mask", "max": 4095, "nrpn": 4301},
+      {"name": "Chord root", "nrpn": 4302, "bytes": 1},
+      {"name": "Chord note mask", "max": 4095, "nrpn": 4303},
+      {"name": "Chord scale mask", "max": 4095, "nrpn": 4304},
+      {"name": "Voicing note 1", "nrpn": 4305, "bytes": 1},
+      {"name": "Voicing note 2", "nrpn": 4306, "bytes": 1},
+      {"name": "Voicing note 3", "nrpn": 4307, "bytes": 1},
+      {"name": "Voicing note 4", "nrpn": 4308, "bytes": 1},
+      {"name": "Voicing note 5", "nrpn": 4309, "bytes": 1},
+      {"name": "Voicing note 6", "nrpn": 4310, "bytes": 1}
+    ] }
+  ]
+}

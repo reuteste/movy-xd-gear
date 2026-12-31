@@ -1,0 +1,55 @@
+{
+  "name": "VONGON replay",
+  "from": "midi.guide, VONGON replay (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Amp", "params": [
+      {"name": "Mode", "cc": 80},
+      {"name": "Level", "cc": 91}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "Range", "options": ["1 octave", "2 octaves", "3 octaves"], "cc": 100},
+      {"name": "Mode", "options": ["Off", "Keyed", "latch"], "cc": 101},
+      {"name": "Rate", "cc": 102},
+      {"name": "Order", "options": ["Up/down", "Order", "Random"], "cc": 103}
+    ] },
+    { "name": "Controls", "params": [
+      {"name": "Octave up key", "cc": 10},
+      {"name": "Octave down key", "cc": 11},
+      {"name": "Alt button", "cc": 14}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 76},
+      {"name": "Decay", "cc": 77},
+      {"name": "Sustain", "cc": 78},
+      {"name": "Release", "cc": 79}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Envelope", "cc": 75},
+      {"name": "LFO", "cc": 86},
+      {"name": "Keyboard tracking", "cc": 81},
+      {"name": "Envelope polarity", "options": ["Normal", "Inverted"], "cc": 44}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 85},
+      {"name": "Delay", "cc": 88},
+      {"name": "Waveform", "options": ["Sine", "Tri", "Saw", "Ramp", "Square", "S&H", "Smooth S&H"], "cc": 41},
+      {"name": "Clock mode", "options": ["Free running", "Sync to arp"], "cc": 42}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Waveform", "options": ["Saw", "Off", "Square", "Tri", "Sine"], "cc": 83},
+      {"name": "Noise", "cc": 84},
+      {"name": "LFO", "cc": 87},
+      {"name": "PWM", "cc": 92},
+      {"name": "PWM mode", "options": ["Manual", "LFO"], "cc": 43},
+      {"name": "Noise mode", "options": ["Noise knob controls white noise", "Noise knob controls ext in leve"], "cc": 45}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Main volume", "cc": 104},
+      {"name": "MIDI clock mode", "options": ["Enabled (MIDI clock affects arp", "Disabled (arp rate is normal)"], "cc": 56},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

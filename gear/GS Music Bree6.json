@@ -1,0 +1,71 @@
+{
+  "name": "GS Music Bree6",
+  "from": "midi.guide, GS Music Bree6 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator", "params": [
+      {"name": "Waveform", "options": ["Saw", "Pulse", "Saw + Pulse", "Sub", "Saw + Sub", "Pulse + Sub", "Saw + Pulse + Sub"], "cc": 14, "send": [23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Pulse width", "cc": 15},
+      {"name": "Level", "cc": 41},
+      {"name": "Detune", "min": -64, "max": 63, "cc": 37, "add": 64},
+      {"name": "Glide time", "cc": 5},
+      {"name": "Transpose", "min": -48, "max": 48, "cc": 43, "add": 64},
+      {"name": "Pitch bend range", "cc": 40},
+      {"name": "LFO to pitch", "cc": 22},
+      {"name": "LFO to PW Mod", "cc": 26},
+      {"name": "AT to Osc LFO depth", "cc": 42},
+      {"name": "Mod wheel to Osc LFO depth", "cc": 39}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Env 1 to cutoff", "cc": 89},
+      {"name": "LFO to cutoff", "cc": 90},
+      {"name": "Mod wheel to cutoff", "cc": 88},
+      {"name": "Key Track to cutoff", "cc": 85},
+      {"name": "Velocity to cutoff", "cc": 86},
+      {"name": "AT to cutoff", "cc": 87}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Key Track to amplifier", "cc": 93},
+      {"name": "LFO to amplifier", "cc": 103},
+      {"name": "Vel to amplifier", "cc": 94}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 16},
+      {"name": "Decay", "cc": 17},
+      {"name": "Sustain", "cc": 18},
+      {"name": "Release", "cc": 19}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Sustain", "cc": 82},
+      {"name": "Release", "cc": 83}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Shape", "options": ["Triangle", "Ramp up", "Ramp down", "Square", "Noise / Sample-and-hold"], "cc": 53, "send": [0, 23, 39, 55, 127]},
+      {"name": "Rate", "cc": 76}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Delay time", "cc": 111},
+      {"name": "Delay feedback", "cc": 112},
+      {"name": "Delay mix", "cc": 12},
+      {"name": "Chorus amount", "cc": 13}
+    ] },
+    { "name": "MPE", "params": [
+      {"name": "Y-axis to filter", "cc": 50},
+      {"name": "Y-axis to amplifier", "cc": 51},
+      {"name": "Pressure to amplifier", "cc": 52},
+      {"name": "Pressure to filter", "cc": 55}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Output volume", "cc": 7},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Voice mode", "options": ["Poly Stereo", "Poly", "Mono", "Unison"], "cc": 36, "send": [0, 47, 79, 127]},
+      {"name": "Unison interval", "min": -12, "max": 12, "cc": 35, "add": 64}
+    ] }
+  ]
+}

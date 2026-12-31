@@ -1,0 +1,227 @@
+{
+  "name": "Tasty Chips GR-Mega",
+  "from": "midi.guide, Tasty Chips GR-Mega (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Layer", "params": [
+      {"name": "Enable and focus layer", "options": ["Disable", "Enable", "Enable and focus"], "cc": 3},
+      {"name": "Volume", "cc": 7}
+    ] },
+    { "name": "Multitimbral", "params": [
+      {"name": "Layer 1 preset", "nrpn": 175},
+      {"name": "Layer 2 preset", "nrpn": 176},
+      {"name": "Layer 3 preset", "nrpn": 177},
+      {"name": "Layer 4 preset", "nrpn": 178},
+      {"name": "Scan layer 1", "max": 16383, "nrpn": 140},
+      {"name": "Scan layer 2", "max": 16383, "nrpn": 141},
+      {"name": "Scan layer 3", "max": 16383, "nrpn": 142},
+      {"name": "Scan layer 4", "max": 16383, "nrpn": 143},
+      {"name": "Layer bias", "nrpn": 500},
+      {"name": "Layer spray", "nrpn": 501}
+    ] },
+    { "name": "Sub-oscillator", "params": [
+      {"name": "Pitch", "cc": 4},
+      {"name": "Amplitude", "cc": 5}
+    ] },
+    { "name": "Granular engine", "params": [
+      {"name": "Granular mode", "options": ["Free", "Density-size", "Density-rate", "Scan-rate", "Scan-overlap"], "cc": 49},
+      {"name": "Rate mode", "nrpn": 291},
+      {"name": "Window type", "cc": 48},
+      {"name": "Grain window sides", "cc": 44},
+      {"name": "Grain window tilt", "min": -64, "max": 63, "cc": 45, "add": 64},
+      {"name": "Grain window curve", "min": -64, "max": 63, "cc": 46, "add": 64},
+      {"name": "Grain window amplitude Mod", "cc": 47},
+      {"name": "Position", "cc": 8},
+      {"name": "Rate or density", "cc": 9},
+      {"name": "Grain rate", "max": 16383, "nrpn": 1006},
+      {"name": "Grain size", "cc": 12},
+      {"name": "Spray", "cc": 13},
+      {"name": "Pan spray", "cc": 11},
+      {"name": "Panning", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Mid-side", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Direction", "options": ["100% reverse", "50% reverse / 50% forward", "100% forward"], "cc": 14, "send": [0, 64, 127]},
+      {"name": "Scan", "min": -64, "max": 63, "cc": 15, "add": 64},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Start position", "cc": 28},
+      {"name": "Stop position", "cc": 29},
+      {"name": "Loop start", "cc": 30},
+      {"name": "Loop end", "cc": 31},
+      {"name": "Scan mode", "cc": 32},
+      {"name": "Patch polyphony", "options": ["1 voice (monophonic)", "20 voices"], "cc": 23, "send": [0, 19]},
+      {"name": "Grain Arp mode", "options": ["Up", "Down", "Up-down", "Down-up", "Random", "Shuffle", "Forward", "Reverse", "Forward-reverse", "Reverse-forward"], "cc": 27},
+      {"name": "Pitch per grain", "options": ["Same pitch for each grain in th", "New pitch per grain"], "cc": 26},
+      {"name": "Grain clock sync", "max": 1, "cc": 19},
+      {"name": "Scan clock sync", "max": 1, "cc": 20},
+      {"name": "Grain key sync", "max": 1, "cc": 21},
+      {"name": "Scan key sync", "options": ["Off", "On", "Legato", "Poly"], "cc": 22},
+      {"name": "Glide time", "cc": 24},
+      {"name": "Glide always", "max": 1, "cc": 25},
+      {"name": "Glide / portamento", "cc": 84}
+    ] },
+    { "name": "Sampling", "params": [
+      {"name": "Dry audio input Vol", "cc": 42},
+      {"name": "Wet (granulated) Vol", "cc": 43},
+      {"name": "Record trigger level", "cc": 40},
+      {"name": "Record sample", "cc": 41},
+      {"name": "Input level", "max": 16383, "nrpn": 294},
+      {"name": "Anti-alias", "max": 1, "nrpn": 210},
+      {"name": "Tape slew", "max": 16383, "nrpn": 211}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Low-pass filter cutoff", "cc": 50},
+      {"name": "Low-pass filter Reso", "cc": 51},
+      {"name": "High-pass filter cutoff", "cc": 52},
+      {"name": "High-pass filter Reso", "cc": 53},
+      {"name": "Bypass filter", "options": ["Filter active", "Filter bypassed"], "nrpn": 289},
+      {"name": "Routing", "options": ["LPF only", "LPF and HPF", "HPF"], "nrpn": 293}
+    ] },
+    { "name": "Pitch envelope", "params": [
+      {"name": "Amount", "min": -64, "max": 63, "cc": 54, "add": 64},
+      {"name": "Attack time", "cc": 55},
+      {"name": "Decay time", "cc": 56},
+      {"name": "Sustain level", "cc": 57},
+      {"name": "Release time", "cc": 58},
+      {"name": "Attack curve", "max": 16383, "nrpn": 156},
+      {"name": "Decay curve", "max": 16383, "nrpn": 157},
+      {"name": "Release curve", "max": 16383, "nrpn": 158},
+      {"name": "Invert", "max": 1, "nrpn": 159}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Amount", "min": -64, "max": 63, "cc": 59, "add": 64},
+      {"name": "Attack time", "cc": 60},
+      {"name": "Decay time", "cc": 61},
+      {"name": "Sustain level", "cc": 62},
+      {"name": "Release time", "cc": 63},
+      {"name": "Attack curve", "max": 16383, "nrpn": 161},
+      {"name": "Decay curve", "max": 16383, "nrpn": 162},
+      {"name": "Release curve", "max": 16383, "nrpn": 163},
+      {"name": "Invert", "max": 1, "nrpn": 164}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Amount", "min": -64, "max": 63, "cc": 65, "add": 64},
+      {"name": "Attack time", "cc": 66},
+      {"name": "Decay time", "cc": 67},
+      {"name": "Sustain level", "cc": 68},
+      {"name": "Release time", "cc": 69},
+      {"name": "Attack curve", "max": 16383, "nrpn": 166},
+      {"name": "Decay curve", "max": 16383, "nrpn": 167},
+      {"name": "Release curve", "max": 16383, "nrpn": 168}
+    ] },
+    { "name": "Aux envelope", "params": [
+      {"name": "Amount", "min": -64, "max": 63, "cc": 70, "add": 64},
+      {"name": "Attack time", "cc": 71},
+      {"name": "Decay time", "cc": 72},
+      {"name": "Sustain level", "cc": 73},
+      {"name": "Release time", "cc": 75},
+      {"name": "Attack curve", "max": 16383, "nrpn": 171},
+      {"name": "Decay curve", "max": 16383, "nrpn": 172},
+      {"name": "Release curve", "max": 16383, "nrpn": 173},
+      {"name": "Invert", "max": 1, "nrpn": 174}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Clock sync", "options": ["Free", "MIDI", "Sequencer"], "cc": 88},
+      {"name": "Frequency", "cc": 89},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse saw", "Square", "Random"], "cc": 90},
+      {"name": "Amount", "min": -64, "max": 63, "cc": 91, "add": 64},
+      {"name": "Destination", "max": 90, "cc": 92},
+      {"name": "Phase", "max": 16383, "nrpn": 188},
+      {"name": "Amplitude quantization", "max": 16383, "nrpn": 192},
+      {"name": "Polarity", "options": ["Unipolar +", "Unipolar -", "Bipolar +", "Bipolar -"], "nrpn": 196},
+      {"name": "Key sync", "max": 1, "nrpn": 184}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Clock sync", "options": ["Free", "MIDI", "Sequencer"], "cc": 93},
+      {"name": "Frequency", "cc": 94},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse saw", "Square", "Random"], "cc": 95},
+      {"name": "Amount", "min": -64, "max": 63, "cc": 96, "add": 64},
+      {"name": "Destination", "max": 90, "cc": 97},
+      {"name": "Phase", "max": 16383, "nrpn": 189},
+      {"name": "Amplitude quantization", "max": 16383, "nrpn": 193},
+      {"name": "Polarity", "options": ["Unipolar +", "Unipolar -", "Bipolar +", "Bipolar -"], "nrpn": 197},
+      {"name": "Key sync", "max": 1, "nrpn": 185}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Clock sync", "options": ["Free", "MIDI", "Sequencer"], "cc": 102},
+      {"name": "Frequency", "cc": 103},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse saw", "Square", "Random"], "cc": 104},
+      {"name": "Amount", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Destination", "max": 90, "cc": 107},
+      {"name": "Phase", "max": 16383, "nrpn": 190},
+      {"name": "Amplitude quantization", "max": 16383, "nrpn": 194},
+      {"name": "Polarity", "options": ["Unipolar +", "Unipolar -", "Bipolar +", "Bipolar -"], "nrpn": 198},
+      {"name": "Key sync", "max": 1, "nrpn": 186},
+      {"name": "Clock multiplier", "nrpn": 1010},
+      {"name": "Clock divisor", "nrpn": 1012}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Clock sync", "options": ["Free", "MIDI", "Sequencer"], "cc": 108},
+      {"name": "Frequency", "cc": 109},
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Saw", "Reverse saw", "Square", "Random"], "cc": 110},
+      {"name": "Amount", "min": -64, "max": 63, "cc": 111, "add": 64},
+      {"name": "Destination", "max": 90, "cc": 112},
+      {"name": "Phase", "max": 16383, "nrpn": 191},
+      {"name": "Amplitude quantization", "max": 16383, "nrpn": 195},
+      {"name": "Polarity", "options": ["Unipolar +", "Unipolar -", "Bipolar +", "Bipolar -"], "nrpn": 199},
+      {"name": "Key sync", "max": 1, "nrpn": 187},
+      {"name": "Clock multiplier", "nrpn": 1011},
+      {"name": "Clock divisor", "nrpn": 1013}
+    ] },
+    { "name": "Modulation matrix", "params": [
+      {"name": "Mod list row", "max": 49, "cc": 76},
+      {"name": "Mod row enable", "max": 1, "cc": 77},
+      {"name": "Modulation source", "max": 18, "cc": 78},
+      {"name": "Modulation curve", "cc": 79},
+      {"name": "Modulation amount", "cc": 80},
+      {"name": "Mod polarity", "options": ["Unipolar +", "Unipolar -", "Bipolar +", "Bipolar -"], "cc": 81},
+      {"name": "Mod destination", "max": 90, "cc": 82}
+    ] },
+    { "name": "Control voltage", "params": [
+      {"name": "CV1 destination", "cc": 83},
+      {"name": "CV1 amount", "cc": 85},
+      {"name": "CV2 destination", "cc": 86},
+      {"name": "CV2 amount", "cc": 87}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "BPM", "cc": 34},
+      {"name": "Rate", "max": 21, "cc": 35},
+      {"name": "Position", "max": 63, "cc": 36},
+      {"name": "Length", "max": 63, "cc": 37},
+      {"name": "Mode", "options": ["Forward", "Reverse", "Ping-pong", "Random"], "cc": 39},
+      {"name": "Record", "max": 1, "nrpn": 128},
+      {"name": "Clock multiplier", "nrpn": 1014},
+      {"name": "Clock divisor", "nrpn": 1007}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Focus layer FX", "options": ["FX 1", "FX 2", "FX 3", "FX 4"], "cc": 113},
+      {"name": "Set layer FX type", "options": ["None", "Compressor", "Delay", "Ping-pong delay", "Distortion", "Large reverb", "Reducer", "Reverb"], "cc": 114},
+      {"name": "Dry", "cc": 115},
+      {"name": "Wet", "cc": 116},
+      {"name": "1 knob assign", "cc": 117},
+      {"name": "1 value", "cc": 118},
+      {"name": "2 knob assign", "cc": 119},
+      {"name": "2 value", "cc": 124},
+      {"name": "Delay time", "max": 16383, "nrpn": 250},
+      {"name": "Delay feedback", "max": 16383, "nrpn": 249},
+      {"name": "Reverb time", "max": 16383, "nrpn": 253},
+      {"name": "Reverb width", "max": 16383, "nrpn": 279},
+      {"name": "Reverb dampening", "max": 16383, "nrpn": 280},
+      {"name": "Distortion level", "max": 16383, "nrpn": 261},
+      {"name": "Reducer bit", "max": 16383, "nrpn": 269},
+      {"name": "Reducer rate", "max": 16383, "nrpn": 270}
+    ] },
+    { "name": "Navigation", "params": [
+      {"name": "Navigate up", "max": 16383, "nrpn": 286},
+      {"name": "Navigate down", "max": 16383, "nrpn": 284},
+      {"name": "Navigate left", "max": 16383, "nrpn": 285},
+      {"name": "Navigate right", "max": 16383, "nrpn": 283}
+    ] },
+    { "name": "MIDI", "params": [
+      {"name": "Mod wheel MSB", "cc": 1},
+      {"name": "Mod wheel LSB", "cc": 33},
+      {"name": "Pitchbend range", "cc": 2},
+      {"name": "MPE timbre MSB", "cc": 74},
+      {"name": "MPE timbre LSB", "cc": 106},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

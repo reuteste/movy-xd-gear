@@ -1,0 +1,69 @@
+{
+  "name": "Roland TR-06",
+  "from": "midi.guide, Roland TR-06 (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Shuffle", "cc": 9},
+      {"name": "Mix in level", "cc": 12},
+      {"name": "Overdrive", "cc": 17},
+      {"name": "Mix in delay", "cc": 111},
+      {"name": "Master probability", "cc": 113},
+      {"name": "Accent", "cc": 71}
+    ] },
+    { "name": "Bass drum", "params": [
+      {"name": "Tune", "cc": 20},
+      {"name": "Attack", "cc": 21},
+      {"name": "Compression", "cc": 22},
+      {"name": "Decay", "cc": 23},
+      {"name": "Level", "cc": 24},
+      {"name": "Delay", "cc": 96}
+    ] },
+    { "name": "Snare drum", "params": [
+      {"name": "Tune", "cc": 25},
+      {"name": "Snappy", "cc": 26},
+      {"name": "Compression", "cc": 27},
+      {"name": "Decay", "cc": 28},
+      {"name": "Level", "cc": 29},
+      {"name": "Delay", "cc": 97}
+    ] },
+    { "name": "Low tom", "params": [
+      {"name": "Tune", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "Level", "cc": 51},
+      {"name": "Color", "cc": 92},
+      {"name": "Delay", "cc": 103}
+    ] },
+    { "name": "High tom", "params": [
+      {"name": "Tune", "cc": 52},
+      {"name": "Decay", "cc": 53},
+      {"name": "Level", "cc": 54},
+      {"name": "Color", "cc": 94},
+      {"name": "Delay", "cc": 104}
+    ] },
+    { "name": "Closed hi hat", "params": [
+      {"name": "Tune", "cc": 61},
+      {"name": "Decay", "cc": 62},
+      {"name": "Level", "cc": 63},
+      {"name": "Delay", "cc": 107}
+    ] },
+    { "name": "Open hi hat", "params": [
+      {"name": "Tune", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Level", "cc": 82},
+      {"name": "Delay", "cc": 108}
+    ] },
+    { "name": "Cymbal", "params": [
+      {"name": "Tune", "cc": 83},
+      {"name": "Decay", "cc": 84},
+      {"name": "Level", "cc": 85},
+      {"name": "Delay", "cc": 109}
+    ] },
+    { "name": "Cow bell", "params": [
+      {"name": "Tune", "cc": 86},
+      {"name": "Decay", "cc": 87},
+      {"name": "Level", "cc": 88}
+    ] }
+  ]
+}

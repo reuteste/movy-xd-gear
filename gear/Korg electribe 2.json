@@ -1,0 +1,39 @@
+{
+  "name": "Korg electribe 2",
+  "from": "midi.guide, KORG electribe 2 (EMX 2) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Amp", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay/release", "cc": 72}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "EG intensity", "min": -64, "max": 63, "cc": 83, "add": 64}
+    ] },
+    { "name": "Insert FX", "params": [
+      {"name": "Off/on", "options": ["Off", "On"], "cc": 104, "send": [0, 127]},
+      {"name": "Edit", "cc": 87}
+    ] },
+    { "name": "Master FX", "params": [
+      {"name": "Master FX X", "cc": 102},
+      {"name": "Master FX Y", "cc": 103},
+      {"name": "Send on/off", "options": ["Off", "On"], "cc": 105, "send": [0, 127]},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 106, "send": [0, 127]}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Depth", "cc": 85},
+      {"name": "Speed", "cc": 86}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 80, "add": 64},
+      {"name": "Glide", "cc": 81},
+      {"name": "Edit", "cc": 82}
+    ] }
+  ]
+}

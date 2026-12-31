@@ -1,0 +1,101 @@
+{
+  "name": "Yamaha AN1x",
+  "from": "midi.guide, Yamaha AN1x (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Main Volume", "cc": 7},
+      {"name": "Pan Position", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Scene Select", "options": ["Scene 1", "Scene 2", "Scenes 1+2"], "cc": 3, "send": [0, 64, 127]},
+      {"name": "Layer Mode", "options": ["Single", "Unison", "Dual", "Dual Unison", "Split", "Split Unison"], "cc": 8, "send": [0, 32, 53, 74, 96, 127]},
+      {"name": "Poly/Mono Mode", "options": ["Poly", "Mono", "Legato"], "cc": 9, "send": [0, 64, 127]},
+      {"name": "Portamento Switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Portamento Mode", "options": ["Normal", "Sustain+Key"], "cc": 85, "send": [0, 127]},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Sustain Switch", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Mod Wheel", "cc": 1},
+      {"name": "Expression", "default": 127, "cc": 11},
+      {"name": "Foot Controller", "cc": 4},
+      {"name": "Ribbon Z Ctrl", "min": -64, "max": 63, "cc": 12, "add": 64},
+      {"name": "Ribbon X Ctrl", "cc": 13},
+      {"name": "Arpeggio/Step Seq Switch", "options": ["Off", "On"], "cc": 90, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "VCO 1 Wave Type", "options": ["Saw", "Pulse", "Saw 2", "Mix"], "cc": 50, "send": [0, 47, 79, 127]},
+      {"name": "VCO 1 Pitch Coarse Tune", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "VCO 1 Pitch Fine Tune", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "VCO 1 Pitch Mod Depth", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "VCO 1 Edge", "cc": 76},
+      {"name": "VCO 1 Pulse Width", "cc": 78},
+      {"name": "VCO 1 PWM Source", "options": ["Fixed", "PEG", "FEG", "LFO 1", "LFO 2", "LFO 2 Phase", "LFO 2 Fast"], "cc": 86, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "VCO 1 PWM Depth", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "VCO Sync Algorithm", "options": ["FM", "Sync + FM Both", "Sync + FM Master", "Sync + FM Slave"], "cc": 33, "send": [0, 47, 79, 127]},
+      {"name": "VCO Sync Pitch", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "VCO Sync Pitch Source", "options": ["Fixed", "PEG", "FEG", "LFO 1", "LFO 2"], "cc": 24, "send": [0, 38, 64, 89, 127]},
+      {"name": "VCO Sync Pitch Depth", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "VCO Sync Pitch Mod Switch", "options": ["Master", "Slave", "Both"], "cc": 34, "send": [0, 64, 127]},
+      {"name": "FM Depth", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "FM Source 1", "options": ["Fixed", "PEG", "FEG", "LFO 1", "LFO 2"], "cc": 36, "send": [0, 38, 64, 89, 127]},
+      {"name": "FM Source 2", "options": ["VCO 2", "VCO 1", "VCO 1 Sub Osc", "PEG", "FEG", "LFO 1", "LFO 2"], "cc": 37, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "VCO 2 Wave Type", "options": ["Saw", "Pulse", "Saw 2", "Mix"], "cc": 51, "send": [0, 47, 79, 127]},
+      {"name": "VCO 2 Pitch Coarse Tune", "min": -64, "max": 63, "cc": 52, "add": 64},
+      {"name": "VCO 2 Pitch Fine Tune", "min": -64, "max": 63, "cc": 53, "add": 64},
+      {"name": "VCO 2 Pitch Mod Depth", "min": -64, "max": 63, "cc": 57, "add": 64},
+      {"name": "VCO 2 Edge", "cc": 54},
+      {"name": "VCO 2 Pulse Width", "cc": 55},
+      {"name": "VCO 2 PWM Source", "options": ["Fixed", "PEG", "FEG", "LFO 1", "LFO 2", "LFO 2 Phase", "LFO 2 Fast"], "cc": 87, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "VCO 2 PWM Depth", "min": -64, "max": 63, "cc": 56, "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "VCO 1 Level", "cc": 68},
+      {"name": "VCO 2 Level", "cc": 69},
+      {"name": "Ring Mod Level", "cc": 70},
+      {"name": "Noise Level", "cc": 39}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF HPF Cutoff", "cc": 58},
+      {"name": "VCF Type", "options": ["Low Pass 24dB", "Low Pass 18dB", "Low Pass 12dB", "Band Pass", "High Pass 12dB", "Band Eliminate"], "cc": 59, "send": [0, 32, 53, 74, 96, 127]},
+      {"name": "VCF Cutoff (Brightness)", "cc": 74},
+      {"name": "VCF Reso (Harmonic Content)", "cc": 71},
+      {"name": "VCF Filter Mod Depth", "min": -64, "max": 63, "cc": 19, "add": 64},
+      {"name": "VCF Cutoff Kbd Track", "cc": 30}
+    ] },
+    { "name": "Filter Envelope", "params": [
+      {"name": "Atack", "cc": 82},
+      {"name": "Decay", "cc": 83},
+      {"name": "Sustain Level", "cc": 28},
+      {"name": "Release", "cc": 29},
+      {"name": "Depth", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Vel Sensitivity", "min": -64, "max": 63, "cc": 60, "add": 64}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "VCA Volume", "cc": 62},
+      {"name": "VCA Feedback Level", "cc": 63},
+      {"name": "VCA Mod Depth", "min": -64, "max": 63, "cc": 80, "add": 64}
+    ] },
+    { "name": "Amp Envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Amo EG Sus Level", "cc": 31},
+      {"name": "Release", "cc": 72},
+      {"name": "Vel Sensitivity", "min": -64, "max": 63, "cc": 61, "add": 64}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 Wave", "options": ["Sine", "Sine ^", "Sine ^^", "Sine 180 ^", "Sine 180 ^^", "Triangle", "Triangle ^", "Triangle ^^", "Triangle 180 ^", "Triangle 180 ^^", "Square", "Square ^^", "Square 180 ^^", "Saw Down", "Saw Down ^^", "Saw Up", "Saw Up ^^", "Sample & Hold", "Sample & Hold ^^", "Sample & Hold 2", "Sample & Hold 2 ^^"], "cc": 15, "send": [0, 9, 15, 21, 27, 33, 39, 45, 51, 57, 64, 70, 76, 82, 88, 94, 100, 106, 112, 118, 127]},
+      {"name": "1 Speed", "cc": 16},
+      {"name": "1 Delay", "cc": 20},
+      {"name": "2 Speed", "cc": 17},
+      {"name": "Reset Mode", "options": ["Off", "Key On"], "cc": 14, "send": [0, 127]}
+    ] },
+    { "name": "PEG", "params": [
+      {"name": "Decay", "min": -64, "max": 63, "cc": 27, "add": 64},
+      {"name": "Depth", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Switch", "options": ["VCO 1", "VCO 2", "Both"], "cc": 26, "send": [0, 64, 127]}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Reverb Depth", "cc": 91},
+      {"name": "Chorus (Variation) Depth", "cc": 93},
+      {"name": "Delay Depth", "cc": 94}
+    ] }
+  ]
+}

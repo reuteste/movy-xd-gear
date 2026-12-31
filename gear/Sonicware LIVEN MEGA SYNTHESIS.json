@@ -1,0 +1,44 @@
+{
+  "name": "Sonicware LIVEN MEGA SYNTHESIS",
+  "from": "midi.guide, Sonicware LIVEN MEGA SYNTHESIS (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Velocity", "cc": 5},
+      {"name": "Pattern level", "cc": 24},
+      {"name": "Sequencer mode", "cc": 25}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Active", "cc": 20},
+      {"name": "Type", "cc": 21},
+      {"name": "Speed", "cc": 22},
+      {"name": "Amount", "cc": 23}
+    ] },
+    { "name": "Sweep", "params": [
+      {"name": "Curve", "cc": 32},
+      {"name": "Speed", "cc": 33},
+      {"name": "Range", "cc": 34}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Track pan", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "Track level", "cc": 36},
+      {"name": "Effects send", "cc": 37},
+      {"name": "Track mute", "cc": 45}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Swing", "cc": 41},
+      {"name": "Random step", "cc": 43},
+      {"name": "Parameter lock", "cc": 44}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Sound", "cc": 28},
+      {"name": "Sound Legacy", "cc": 38},
+      {"name": "Envelope Attack", "cc": 29},
+      {"name": "Env Release and gate", "cc": 30},
+      {"name": "Pitch Octave", "cc": 31},
+      {"name": "Pitch Transpose", "min": -64, "max": 63, "cc": 42, "add": 64},
+      {"name": "Voice mode", "cc": 39},
+      {"name": "Voice adjust", "cc": 40}
+    ] }
+  ]
+}

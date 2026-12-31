@@ -1,0 +1,43 @@
+{
+  "name": "Waldorf Rocket",
+  "from": "midi.guide, Waldorf Rocket (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "Shape", "cc": 31},
+      {"name": "Wave", "cc": 70},
+      {"name": "Tune", "cc": 79}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF Resonance", "cc": 71},
+      {"name": "VCF Cutoff", "cc": 74},
+      {"name": "VCF Keytrack", "cc": 83}
+    ] },
+    { "name": "ENV", "params": [
+      {"name": "Sustain Switch", "cc": 103},
+      {"name": "Release", "cc": 72},
+      {"name": "MOD", "cc": 73},
+      {"name": "Decay", "cc": 75}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Target", "cc": 18},
+      {"name": "Speed", "cc": 76},
+      {"name": "Depth", "cc": 77},
+      {"name": "Shape", "cc": 78}
+    ] },
+    { "name": "Arp Seq", "params": [
+      {"name": "ARP Range", "cc": 12},
+      {"name": "ARP Direction", "cc": 13},
+      {"name": "ARP Tempo", "cc": 14}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Vibr MOD", "cc": 80},
+      {"name": "Detune", "cc": 29},
+      {"name": "Glide", "cc": 5},
+      {"name": "Semitone", "cc": 28},
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Sustain", "cc": 64}
+    ] }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "name": "Elektron Digitone",
+  "from": "midi.guide, Elektron Digitone (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track parameters", "params": [
+      {"name": "Mute", "cc": 94},
+      {"name": "Track level", "cc": 95}
+    ] },
+    { "name": "Trig parameters", "params": [
+      {"name": "Root", "cc": 3},
+      {"name": "Velocity", "cc": 4},
+      {"name": "Length", "cc": 5},
+      {"name": "Filter trig", "cc": 13},
+      {"name": "LFO trig", "cc": 14},
+      {"name": "Protamento time", "cc": 15},
+      {"name": "Portamento on", "cc": 16}
+    ] },
+    { "name": "FM parameters (syn 1)", "params": [
+      {"name": "Algorithm", "cc": 90},
+      {"name": "Ratio C", "cc": 91},
+      {"name": "Ratio A", "cc": 92},
+      {"name": "Ratio B", "max": 16383, "cc": [16, 48]},
+      {"name": "Harmonics", "max": 16383, "cc": [17, 49]},
+      {"name": "Detune", "max": 16383, "cc": [18, 50]},
+      {"name": "Feedback", "max": 16383, "cc": [19, 51]},
+      {"name": "Mix", "min": -8192, "max": 8191, "cc": [20, 52], "add": 8192},
+      {"name": "Ratio C offset", "nrpn": 223, "bytes": 1},
+      {"name": "Ratio A offset", "nrpn": 224, "bytes": 1},
+      {"name": "Ratio B1 offset", "nrpn": 225, "bytes": 1},
+      {"name": "Ratio B2 offset", "nrpn": 226, "bytes": 1}
+    ] },
+    { "name": "FM parameters (syn 2)", "params": [
+      {"name": "A env attack", "cc": 75},
+      {"name": "A env decay", "cc": 76},
+      {"name": "A env end", "cc": 77},
+      {"name": "A level", "cc": 78},
+      {"name": "B env attack", "cc": 79},
+      {"name": "B env decay", "cc": 80},
+      {"name": "B env end", "cc": 81},
+      {"name": "B level", "cc": 82},
+      {"name": "A delay", "cc": 83},
+      {"name": "A trig", "cc": 84},
+      {"name": "A env reset", "cc": 85},
+      {"name": "B delay", "cc": 86},
+      {"name": "B trig", "cc": 87},
+      {"name": "B env reset", "cc": 88},
+      {"name": "Phase reset", "cc": 89}
+    ] },
+    { "name": "Filter parameters", "params": [
+      {"name": "Filter frequency", "max": 16383, "cc": [23, 55]},
+      {"name": "Resonance", "max": 16383, "cc": [24, 56]},
+      {"name": "Filter type", "cc": 74},
+      {"name": "Attack time", "cc": 70},
+      {"name": "Decay time", "cc": 71},
+      {"name": "Sustain level", "cc": 72},
+      {"name": "Release time", "cc": 73},
+      {"name": "Env depth", "max": 16383, "cc": [25, 57]},
+      {"name": "Env delay", "cc": 43},
+      {"name": "Base", "max": 16383, "cc": [26, 58]},
+      {"name": "Width", "max": 16383, "cc": [27, 59]}
+    ] },
+    { "name": "Amp parameters", "params": [
+      {"name": "Attack time", "cc": 104},
+      {"name": "Decay time", "cc": 105},
+      {"name": "Sustain level", "cc": 106},
+      {"name": "Release time", "cc": 107},
+      {"name": "Drive", "max": 16383, "cc": [9, 41]},
+      {"name": "Pan", "min": -8192, "max": 8191, "cc": [10, 42], "add": 8192},
+      {"name": "Volume", "max": 16383, "cc": [7, 39]},
+      {"name": "Chorus send", "max": 16383, "cc": [12, 44]},
+      {"name": "Delay send", "max": 16383, "cc": [13, 45]},
+      {"name": "Reverb send", "max": 16383, "cc": [14, 46]},
+      {"name": "Amp env reset", "cc": 102}
+    ] },
+    { "name": "LFO parameters", "params": [
+      {"name": "Speed LFO 1", "max": 16383, "cc": [28, 60]},
+      {"name": "Multiplier LFO 1", "cc": 108},
+      {"name": "Fade in/out LFO 1", "cc": 109},
+      {"name": "Destination LFO 1", "cc": 110},
+      {"name": "Waveform LFO 1", "cc": 111},
+      {"name": "Start phase LFO 1", "cc": 112},
+      {"name": "Trig mode LFO 1", "cc": 113},
+      {"name": "Depth LFO 1", "max": 16383, "cc": [29, 61]},
+      {"name": "Speed LFO 2", "max": 16383, "cc": [30, 62]},
+      {"name": "Multiplier LFO 2", "cc": 114},
+      {"name": "Fade in/out LFO 2", "cc": 115},
+      {"name": "Destination LFO 2", "cc": 116},
+      {"name": "Waveform LFO 2", "cc": 117},
+      {"name": "Start phase LFO 2", "cc": 118},
+      {"name": "Trig mode LFO 2", "cc": 119},
+      {"name": "Depth LFO 2", "max": 16383, "cc": [31, 63]}
+    ] },
+    { "name": "MIDI track parameters", "params": [
+      {"name": "CC val 1", "cc": 70},
+      {"name": "CC val 2", "cc": 71},
+      {"name": "CC val 3", "cc": 72},
+      {"name": "CC val 4", "cc": 73},
+      {"name": "CC val 5", "cc": 74},
+      {"name": "CC val 6", "cc": 75},
+      {"name": "CC val 7", "cc": 76},
+      {"name": "CC val 8", "cc": 77}
+    ] },
+    { "name": "FX parameters", "params": [
+      {"name": "Depth", "max": 16383, "cc": [3, 35]},
+      {"name": "Speed", "max": 16383, "cc": [9, 41]},
+      {"name": "High-pass", "cc": 70},
+      {"name": "Width", "cc": 71},
+      {"name": "Delay send", "max": 16383, "cc": [12, 44]},
+      {"name": "Reverb send", "max": 16383, "cc": [13, 45]},
+      {"name": "Mix volume", "cc": 14}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "max": 16383, "cc": [15, 47]},
+      {"name": "Pingpong", "min": -8192, "max": 8191, "cc": [16, 48], "add": 8192},
+      {"name": "Stereo width", "max": 16383, "cc": [17, 49]},
+      {"name": "Feedback", "max": 16383, "cc": [18, 50]},
+      {"name": "Highpass filter", "cc": 72},
+      {"name": "Lowpass filter", "cc": 73},
+      {"name": "Reverb send", "max": 16383, "cc": [19, 51]},
+      {"name": "Mix volume", "cc": 20}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Predelay", "max": 16383, "cc": [21, 53]},
+      {"name": "Decay time", "cc": 74},
+      {"name": "Shelving freq", "cc": 75},
+      {"name": "Shelving gain", "max": 16383, "cc": [22, 54]},
+      {"name": "Highpass filter", "cc": 76},
+      {"name": "Lowpass filter", "cc": 77},
+      {"name": "Mix volume", "cc": 23}
+    ] },
+    { "name": "Master", "params": [
+      {"name": "Overdrive", "max": 16383, "cc": [29, 61]},
+      {"name": "Dual mono", "cc": 83},
+      {"name": "Input L volume", "max": 16383, "cc": [24, 56]},
+      {"name": "Input R volume", "max": 16383, "cc": [25, 57]},
+      {"name": "Pan L", "cc": 78},
+      {"name": "Pan R", "cc": 79},
+      {"name": "Chorus send L", "max": 16383, "cc": [26, 58]},
+      {"name": "Chorus send R", "max": 16383, "cc": [30, 62]},
+      {"name": "Delay send L", "max": 16383, "cc": [27, 59]},
+      {"name": "Delay send R", "max": 16383, "cc": [31, 63]},
+      {"name": "Reverb send L", "max": 16383, "cc": [28, 60]},
+      {"name": "Reverb send R", "cc": 82},
+      {"name": "Chorus send L/R", "max": 16383, "cc": [26, 58]},
+      {"name": "Delay send L/R", "max": 16383, "cc": [27, 59]},
+      {"name": "Reverb send L/R", "max": 16383, "cc": [28, 60]},
+      {"name": "Pattern volume", "max": 16383, "cc": [29, 61]},
+      {"name": "Pattern volume", "cc": 95}
+    ] },
+    { "name": "Misc parameters", "params": [
+      {"name": "Pattern mute", "nrpn": 232, "bytes": 1},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Sostenuto", "cc": 66}
+    ] }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "UDO Audio Super Gemini",
+  "from": "midi.guide, UDO Audio Super Gemini (Super 8) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "DDS 1", "params": [
+      {"name": "Waveform", "options": ["Sine", "Sawtooth", "Square", "Triangle", "White noise", "Alternative waveform"], "cc": 29, "send": [0, 21, 43, 64, 85, 107]},
+      {"name": "Range", "options": ["64'", "32'", "16'", "8'", "4'", "2'"], "cc": 30, "send": [0, 21, 43, 64, 85, 107]}
+    ] },
+    { "name": "DDS 2", "params": [
+      {"name": "Waveform", "options": ["Sine", "Sawtooth", "Square", "Triangle", "White noise", "Alternative waveform"], "cc": 31, "send": [0, 21, 43, 64, 85, 107]},
+      {"name": "Range", "options": ["LFO", "32'", "16'", "8'", "4'", "2'"], "cc": 106, "send": [0, 21, 43, 64, 85, 107]},
+      {"name": "Tune", "cc": 35},
+      {"name": "Mode", "max": 85, "cc": 36}
+    ] },
+    { "name": "DDS modulator", "params": [
+      {"name": "Mod destination", "max": 85, "cc": 23},
+      {"name": "LFO 1 amount", "cc": 21},
+      {"name": "Envelope 1 amount", "cc": 22},
+      {"name": "LFO 2 amount", "cc": 70},
+      {"name": "Cross modulation", "cc": 28},
+      {"name": "PW / Detune", "cc": 25},
+      {"name": "PWM / Wave Mod", "cc": 26},
+      {"name": "PWM / Wave Mod source", "max": 85, "cc": 27},
+      {"name": "Pitch bend amount", "cc": 76},
+      {"name": "Drift", "cc": 94}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Delay time", "cc": 12},
+      {"name": "Delay feedback", "cc": 13},
+      {"name": "Delay freeze", "options": ["Off", "On"], "cc": 69, "send": [0, 64]},
+      {"name": "Delay send", "cc": 91},
+      {"name": "Chorus", "options": ["Off", "Chorus 1", "Chorus 2", "Chorus 1 & 2"], "cc": 93, "send": [0, 32, 64, 96]}
+    ] },
+    { "name": "Enevelope 1", "params": [
+      {"name": "Mode", "max": 85, "cc": 50},
+      {"name": "Keytrack", "options": ["Off", "1/2", "On"], "cc": 51, "send": [0, 43, 85]},
+      {"name": "Attack hold", "cc": 52},
+      {"name": "Attack", "cc": 53},
+      {"name": "Decay", "cc": 54},
+      {"name": "Decay hold", "cc": 32},
+      {"name": "Sustain", "cc": 55},
+      {"name": "Release", "cc": 56}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 57},
+      {"name": "Decay hold", "cc": 33},
+      {"name": "Sustain", "cc": 58},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform / HF mode", "options": ["Triangle", "Rev sawtooth", "Random", "Square", "HF", "HF TRK"], "cc": 16, "send": [0, 21, 43, 64, 85, 107]},
+      {"name": "Rate", "cc": 17},
+      {"name": "Delay", "cc": 18},
+      {"name": "LR phase / pan spread", "min": -64, "max": 63, "cc": 19, "add": 64},
+      {"name": "Mode", "cc": 20}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Trigger source", "max": 85, "cc": 60},
+      {"name": "Rate", "cc": 62},
+      {"name": "Delay", "cc": 63},
+      {"name": "Waveform", "options": ["Sine", "Rev sawtooth", "Sample & hold", "Square", "Sawtooth", "Noise"], "cc": 105, "send": [0, 21, 43, 64, 85, 107]},
+      {"name": "Rate modulation", "cc": 110}
+    ] },
+    { "name": "Arpeggiator / Seq", "params": [
+      {"name": "Arpeggiator range", "options": ["1 octave", "2 octaves", "3 octaves", "4 octaves"], "cc": 82, "send": [0, 32, 64, 96]},
+      {"name": "Swing", "options": ["Swing 0", "Swing 1", "Swing 2", "Swing 3", "Swing 4"], "cc": 83, "send": [0, 26, 51, 77, 102]},
+      {"name": "External clock", "options": ["Off", "On"], "cc": 84, "send": [0, 64]},
+      {"name": "Mode", "options": ["Up", "Down", "Up & Down", "Random", "Sequencer"], "cc": 85, "send": [0, 26, 51, 77, 102]},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 86, "send": [0, 64]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 87, "send": [0, 64]}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Envelope level", "cc": 7},
+      {"name": "LFO 2 amount", "cc": 42},
+      {"name": "Dynamics", "options": ["Off", "1/2", "On"], "cc": 48, "send": [0, 43, 85]},
+      {"name": "Envelope mode", "max": 85, "cc": 49},
+      {"name": "LFO 1 amount", "cc": 92},
+      {"name": "DDS 2 amount", "cc": 109}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Filter cutoff Freq", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Drive", "options": ["Off", "1", "2"], "cc": 41, "send": [0, 43, 85]},
+      {"name": "Keytrack", "options": ["Off", "1/2", "On"], "cc": 43, "send": [0, 43, 85]},
+      {"name": "Envelope source", "max": 85, "cc": 44},
+      {"name": "Envelope amount", "cc": 45},
+      {"name": "LFO 1 amount", "cc": 46},
+      {"name": "DDS 2 amount", "cc": 47},
+      {"name": "LFO 2 amount", "cc": 75},
+      {"name": "Pitch bend amount", "cc": 77},
+      {"name": "HPF cutoff Freq", "cc": 95}
+    ] },
+    { "name": "Clock", "params": [
+      {"name": "Tempo", "cc": 3},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 81, "send": [0, 64]},
+      {"name": "Divider", "options": ["Whole notes", "Half notes", "Quarter notes", "Eighth notes", "Sixteenth noets", "Thirty-second notes", "Quarter notes triplets", "Eighth notes triplets"], "cc": 107, "send": [0, 16, 32, 48, 64, 70, 96, 102]}
+    ] },
+    { "name": "Controller", "params": [
+      {"name": "Modulation lever", "cc": 1},
+      {"name": "Ribbon coarse", "cc": 2},
+      {"name": "Ribbon fine", "cc": 34},
+      {"name": "Foot controller", "cc": 4},
+      {"name": "Mod Amt / Fine adjust", "cc": 9},
+      {"name": "Expression", "cc": 11},
+      {"name": "Performance Ctrl Dest", "max": 85, "cc": 61},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 64]},
+      {"name": "Octave select", "options": ["-2", "-1", "0", "+1", "+2"], "cc": 67, "send": [0, 26, 51, 77, 102]},
+      {"name": "Performance detune", "cc": 111}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Porta layer select", "max": 85, "cc": 65},
+      {"name": "Modulation layer", "max": 85, "cc": 104}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Pan", "cc": 10},
+      {"name": "Oscillator mix", "cc": 37}
+    ] },
+    { "name": "Special", "params": [
+      {"name": "Super mode", "options": ["Off", "1/2", "On"], "cc": 24, "send": [0, 43, 85]},
+      {"name": "Manual mode", "min": 64, "max": 64, "default": 64, "cc": 59},
+      {"name": "Binaural mode", "options": ["Off", "On"], "cc": 80, "send": [0, 64]},
+      {"name": "Lower layer detune", "cc": 108}
+    ] },
+    { "name": "Voicing", "params": [
+      {"name": "Voice assign mode", "options": ["Solo", "Legato", "Poly 1", "Poly 2"], "cc": 78, "send": [0, 32, 64, 96]},
+      {"name": "Unison size", "options": ["Half of all available voices", "All available voices", "Octave", "Fifth + octave"], "cc": 79, "send": [1, 2, 3, 4]}
+    ] }
+  ]
+}

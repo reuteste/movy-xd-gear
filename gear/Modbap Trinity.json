@@ -1,0 +1,26 @@
+{
+  "name": "Modbap Trinity",
+  "from": "midi.guide, Modbap Trinity (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Sweep Knob", "cc": 75},
+      {"name": "Time Knob", "cc": 19},
+      {"name": "Ratchet Amount", "cc": 75},
+      {"name": "Ratchet Duration", "cc": 19},
+      {"name": "EQ Knob", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Volume Knob", "cc": 7},
+      {"name": "Character Knob", "cc": 70},
+      {"name": "Clipper Knob", "cc": 77},
+      {"name": "Hold Knob", "cc": 16},
+      {"name": "Shape Knob", "cc": 79},
+      {"name": "Grit Knob", "cc": 78},
+      {"name": "Decay Knob", "cc": 72},
+      {"name": "Stack Spread Knob", "cc": 86},
+      {"name": "Cycle Button", "options": ["Off", "Round Robin", "Random"], "cc": 17, "send": [0, 63, 127]},
+      {"name": "Type Button", "options": ["Block", "Heap", "Neon", "Arcade"], "cc": 18, "send": [0, 47, 78, 127]},
+      {"name": "Stack Button", "options": ["Off", "2-Stack", "3-Stack"], "cc": 85, "send": [0, 63, 127]}
+    ] }
+  ]
+}

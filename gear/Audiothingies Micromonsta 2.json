@@ -1,0 +1,87 @@
+{
+  "name": "Audiothingies Micromonsta 2",
+  "from": "midi.guide, Audiothingies Micromonsta 2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "1 shape", "cc": 39},
+      {"name": "1 tune", "cc": 40},
+      {"name": "1 fine tune", "cc": 41},
+      {"name": "2 shape", "cc": 42},
+      {"name": "2 tune", "cc": 43},
+      {"name": "2 fine tune", "cc": 44},
+      {"name": "3 shape", "cc": 45},
+      {"name": "3 tune", "cc": 46},
+      {"name": "3 fine tune", "cc": 47}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "1 attack", "cc": 73},
+      {"name": "1 decay", "cc": 75},
+      {"name": "1 sustain", "cc": 79},
+      {"name": "1 release", "cc": 72},
+      {"name": "2 attack", "cc": 80},
+      {"name": "2 decay", "cc": 81},
+      {"name": "2 sustain", "cc": 82},
+      {"name": "2 release", "cc": 83},
+      {"name": "3 attack", "cc": 84},
+      {"name": "3 decay", "cc": 85},
+      {"name": "3 sustain", "cc": 86},
+      {"name": "3 release", "cc": 87}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Envelope", "cc": 88},
+      {"name": "Tracking", "cc": 89},
+      {"name": "FM", "cc": 90}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Delay time", "cc": 26},
+      {"name": "Delay feedback", "cc": 27},
+      {"name": "Delay level", "cc": 28},
+      {"name": "Reverb decay", "cc": 29},
+      {"name": "Reverb mod", "cc": 30},
+      {"name": "Reverb level", "cc": 31}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 speed", "cc": 76},
+      {"name": "2 speed", "cc": 77},
+      {"name": "3 speed", "cc": 78}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Osc 1 level", "cc": 48},
+      {"name": "Osc 2 level", "cc": 49},
+      {"name": "Osc 3 level", "cc": 50},
+      {"name": "Noise level", "cc": 51}
+    ] },
+    { "name": "Mod matrix", "params": [
+      {"name": "Level 1", "cc": 52},
+      {"name": "Level 2", "cc": 53},
+      {"name": "Level 3", "cc": 54},
+      {"name": "Level 4", "cc": 55},
+      {"name": "Level 5", "cc": 56},
+      {"name": "Level 6", "cc": 57},
+      {"name": "Level 7", "cc": 58},
+      {"name": "Level 8", "cc": 59},
+      {"name": "Level 9", "cc": 60},
+      {"name": "Level 10", "cc": 61}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Detune", "cc": 33},
+      {"name": "Drive", "cc": 91},
+      {"name": "Glide", "cc": 5}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "EQ", "cc": 25},
+      {"name": "Osc detune", "cc": 34},
+      {"name": "Pan spread", "cc": 35},
+      {"name": "VCA env Vel Sens", "cc": 36},
+      {"name": "Filter env Vel Sens", "cc": 37},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Mod knob", "cc": 70},
+      {"name": "Lag level 1", "cc": 62}
+    ] }
+  ]
+}

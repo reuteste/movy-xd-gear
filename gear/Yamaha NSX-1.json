@@ -1,0 +1,36 @@
+{
+  "name": "Yamaha NSX-1",
+  "from": "midi.guide, Yamaha NSX-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Voice control", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Main Volume", "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft Pedal", "cc": 67}
+    ] },
+    { "name": "Sound parameters", "params": [
+      {"name": "Harmonic Content", "min": -64, "max": 63, "cc": 71, "add": 64},
+      {"name": "Release Time", "min": -64, "max": 63, "cc": 72, "add": 64},
+      {"name": "Attack Time", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "Brightness", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Decay Time", "min": -64, "max": 63, "cc": 75, "add": 64},
+      {"name": "Vibrato Rate", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Vibrato Depth", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "Vibrato Delay", "min": -64, "max": 63, "cc": 78, "add": 64},
+      {"name": "Articulation 1", "cc": 80},
+      {"name": "Articulation 2", "cc": 81},
+      {"name": "Vibrato Delay", "min": -64, "max": 63, "cc": 84, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Reverb Send Level", "cc": 91},
+      {"name": "Chorus Send Level", "cc": 93},
+      {"name": "Variation Send Level", "cc": 94}
+    ] }
+  ]
+}

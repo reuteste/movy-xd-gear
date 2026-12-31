@@ -1,0 +1,106 @@
+{
+  "name": "Arturia MatrixBrute",
+  "from": "midi.guide, Arturia MatrixBrute (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Macro", "params": [
+      {"name": "Knob 2 (M2)", "cc": 2},
+      {"name": "Knob 4 (M4) / Expr Pedal 2", "cc": 3},
+      {"name": "Knob 3 (M3) / Expr Pedal 1", "cc": 4},
+      {"name": "Knob 1 (M1)", "cc": 11}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Steiner Filter Out Level", "cc": 7},
+      {"name": "Ladder Filter Out Level", "cc": 8},
+      {"name": "VCO 1 Sub Osc Level", "cc": 9},
+      {"name": "VCO 1 Saw Level", "cc": 10},
+      {"name": "VCO 1 Square Level", "cc": 12},
+      {"name": "VCO 1 Triangle Level", "cc": 13},
+      {"name": "VCO 2 Sub Osc Level", "cc": 14},
+      {"name": "VCO 2 Saw Level", "cc": 15},
+      {"name": "VCO 2 Square Level", "cc": 16},
+      {"name": "VCO 2 Triangle Level", "cc": 17},
+      {"name": "VCO 1 Level", "cc": 18},
+      {"name": "VCO 2 Level", "cc": 19},
+      {"name": "VCO 3 Level", "cc": 20},
+      {"name": "Noise Level", "cc": 21},
+      {"name": "External Input Level", "cc": 89}
+    ] },
+    { "name": "VCO", "params": [
+      {"name": "3 / LFO 3 Coarse", "cc": 22},
+      {"name": "1 Fine", "cc": 65},
+      {"name": "1 Coarse", "cc": 66},
+      {"name": "1 Waveform Selection", "cc": 67},
+      {"name": "1 Ultrasaw", "cc": 68},
+      {"name": "1 Pulse Width", "cc": 69},
+      {"name": "1 Metalizer", "cc": 70},
+      {"name": "2 Fine", "cc": 71},
+      {"name": "2 Coarse", "cc": 72},
+      {"name": "2 Waveform Selection", "cc": 73},
+      {"name": "2 Ultrasaw", "cc": 74},
+      {"name": "2 Pulse Width", "cc": 75},
+      {"name": "2 Metalizer", "cc": 76}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Steiner Filter Cutoff", "cc": 23},
+      {"name": "Steiner Filter Env 1 Amt", "cc": 24},
+      {"name": "Ladder Filter Cutoff", "cc": 25},
+      {"name": "Ladder Filter Env Amt", "cc": 26},
+      {"name": "Master Cutoff", "cc": 27},
+      {"name": "Steiner Filter Drive", "cc": 81},
+      {"name": "Steiner Brute Factor", "cc": 82},
+      {"name": "Steiner Resonance", "cc": 83},
+      {"name": "Ladder Filter Drive", "cc": 85},
+      {"name": "Ladder Brute Factor", "cc": 86},
+      {"name": "Ladder Resonance", "cc": 87}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "1 (VCF) Sustain", "cc": 28},
+      {"name": "2 (VCA) Sustain", "cc": 29},
+      {"name": "3 Sustain", "cc": 30},
+      {"name": "1 (VCF) Vel Amt", "cc": 94},
+      {"name": "2 (VCA) Vel Amt", "cc": 95},
+      {"name": "1 (VCF) Attack", "cc": 102},
+      {"name": "1 (VCF) Decay", "cc": 103},
+      {"name": "1 (VCF) Release", "cc": 104},
+      {"name": "2 (VCA) Attack", "cc": 105},
+      {"name": "2 (VCA) Decay", "cc": 106},
+      {"name": "2 (VCA) Release", "cc": 107},
+      {"name": "3 Delay", "cc": 108},
+      {"name": "3 Attack", "cc": 109},
+      {"name": "3 Decay", "cc": 110},
+      {"name": "3 Release", "cc": 111}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Analog FX Dry/Wet", "cc": 31},
+      {"name": "Analog FX Delay Time", "cc": 112},
+      {"name": "Analog FX Regeneration", "cc": 113},
+      {"name": "Analog FX Tone/Rate", "cc": 114},
+      {"name": "Analog FX Width/Depth", "cc": 115}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Audio Mod VCO1 > VCO2", "cc": 77},
+      {"name": "Audio Mod VCO1 < VCO3 > VCO2", "cc": 78},
+      {"name": "Audio Mod VCF1 < VCO3 > VCF2", "cc": 79},
+      {"name": "Audio Mod VCO1 < Noise > VCF1", "cc": 80}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Phase", "cc": 90},
+      {"name": "1 Rate", "cc": 91},
+      {"name": "2 Delay", "cc": 92},
+      {"name": "2 Rate", "cc": 93}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Rate", "cc": 116},
+      {"name": "Swing", "cc": 117},
+      {"name": "Gate", "cc": 118}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Modulation Wheel", "cc": 1},
+      {"name": "Global Glide (Porta Time)", "cc": 5},
+      {"name": "Global Pitch Bend Range", "cc": 119},
+      {"name": "Sustain Pedal", "cc": 64}
+    ] }
+  ]
+}

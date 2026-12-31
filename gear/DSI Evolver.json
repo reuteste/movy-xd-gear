@@ -1,0 +1,74 @@
+{
+  "name": "DSI Evolver",
+  "from": "midi.guide, Dave Smith Instruments Evolver (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "FRQ", "cc": 20},
+      {"name": "LVL", "cc": 24},
+      {"name": "SHP", "cc": 28}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "FRQ", "cc": 21},
+      {"name": "LVL", "cc": 25},
+      {"name": "SHP", "cc": 29}
+    ] },
+    { "name": "Osc 3", "params": [
+      {"name": "FRQ", "cc": 22},
+      {"name": "LVL", "cc": 26},
+      {"name": "SHP", "cc": 30}
+    ] },
+    { "name": "Osc 4", "params": [
+      {"name": "FRQ", "cc": 23},
+      {"name": "LVL", "cc": 27},
+      {"name": "SHP", "cc": 31}
+    ] },
+    { "name": "FLT", "params": [
+      {"name": "Freq", "cc": 52},
+      {"name": "Reso", "cc": 53},
+      {"name": "Enva", "cc": 54},
+      {"name": "Attk", "cc": 55},
+      {"name": "Dcay", "cc": 56},
+      {"name": "SUS", "cc": 57},
+      {"name": "REL", "cc": 58},
+      {"name": "Amod", "cc": 59},
+      {"name": "Splt", "cc": 60},
+      {"name": "Keya", "cc": 61}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "Attk", "cc": 75},
+      {"name": "Dcay", "cc": 76},
+      {"name": "SUS", "cc": 77},
+      {"name": "REL", "cc": 78}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "Footctrl", "cc": 4},
+      {"name": "Volume", "cc": 7},
+      {"name": "Sustain", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noiz LVL", "cc": 62},
+      {"name": "FDB LVL", "cc": 86},
+      {"name": "HPF FRQ", "cc": 13},
+      {"name": "Distortn", "cc": 12},
+      {"name": "Xprssion", "cc": 11},
+      {"name": "FM43", "cc": 40},
+      {"name": "FM34", "cc": 41},
+      {"name": "RM43", "cc": 42},
+      {"name": "RM34", "cc": 43},
+      {"name": "Brghtnss", "cc": 74},
+      {"name": "FDB Freq", "cc": 85},
+      {"name": "DLY1 TIM", "cc": 102},
+      {"name": "DLY2 TIM", "cc": 103},
+      {"name": "DLY3 TIM", "cc": 104},
+      {"name": "DLY1 AMT", "cc": 105},
+      {"name": "DLY2 AMT", "cc": 106},
+      {"name": "DLY3 AMT", "cc": 107},
+      {"name": "DLY FDB1", "cc": 108},
+      {"name": "DLY FDB2", "cc": 109}
+    ] }
+  ]
+}

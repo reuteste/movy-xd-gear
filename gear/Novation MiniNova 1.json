@@ -1,0 +1,444 @@
+{
+  "name": "Novation MiniNova 1",
+  "from": "midi.guide, Novation MiniNova (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Patch", "params": [
+      {"name": "Category", "options": ["None", "Arp", "Bass", "Bell", "Classic", "Drum", "Keyboard", "Lead", "Movement", "Pad", "Poly", "SFX", "String", "ExtInput", "Voc/Tune"], "nrpn": 320, "bytes": 1},
+      {"name": "Genre", "options": ["None", "Classic", "D&B-Brks", "House", "Industrl", "Jazz", "R&B-HHop", "Rock-Pop", "Techno", "Dubstep"], "nrpn": 321, "bytes": 1}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Polyphony mode", "options": ["Mono", "Mono AG", "Poly 1", "Poly 2", "Mono 2"], "cc": 3},
+      {"name": "Portamento rate", "cc": 5},
+      {"name": "Pre glide", "min": -12, "max": 12, "cc": 9, "add": 64},
+      {"name": "Portamento mode", "options": ["Expo", "Linear"], "cc": 12},
+      {"name": "Keyboard octave", "options": ["0 octave", "+1 octave", "+2 octaves", "+3 octaves", "+4 octaves", "-4 octaves", "-3 octaves", "-2 octaves", "-1 octaves"], "cc": 13, "send": [0, 1, 2, 3, 4, 124, 125, 126, 127]},
+      {"name": "Unison", "options": ["Off", "1 voice", "2 voices", "3 voices", "4 voices"], "cc": 14},
+      {"name": "Unison detune", "cc": 15}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Wet level", "cc": 8},
+      {"name": "Oscillator 1 level", "cc": 51},
+      {"name": "Oscillator 2 level", "cc": 52},
+      {"name": "Oscillator 3 level", "cc": 53},
+      {"name": "Ring mod level 1x3", "cc": 54},
+      {"name": "Ring mod level 2x3", "cc": 55},
+      {"name": "Noise level", "cc": 56},
+      {"name": "Noise colour", "options": ["White", "High", "Band", "Hi-band"], "cc": 57},
+      {"name": "Pre-FX level", "min": -15, "max": 15, "default": -3, "cc": 58, "add": 67},
+      {"name": "Post-FX level", "min": -15, "max": 15, "default": -3, "cc": 59, "add": 67}
+    ] },
+    { "name": "Animate", "params": [
+      {"name": "1 hold", "nrpn": 7680, "bytes": 1},
+      {"name": "2 hold", "nrpn": 7681, "bytes": 1},
+      {"name": "3 hold", "nrpn": 7682, "bytes": 1},
+      {"name": "4 hold", "nrpn": 7683, "bytes": 1},
+      {"name": "5 hold", "nrpn": 7684, "bytes": 1},
+      {"name": "6 hold", "nrpn": 7685, "bytes": 1},
+      {"name": "7 hold", "nrpn": 7686, "bytes": 1},
+      {"name": "8 hold", "nrpn": 7687, "bytes": 1},
+      {"name": "Hold button on", "options": ["Animate hold off", "Animate hold on"], "nrpn": 7696, "bytes": 1}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "On", "options": ["Off", "On"], "nrpn": 122, "bytes": 1, "send": [46, 47]},
+      {"name": "Key latch", "options": ["Latch off", "Latch on"], "nrpn": 122, "bytes": 1, "send": [50, 51]},
+      {"name": "Octaves", "max": 3, "nrpn": 190, "bytes": 1},
+      {"name": "Rate sync", "max": 18, "nrpn": 191, "bytes": 1},
+      {"name": "Gate", "min": 1, "default": 1, "nrpn": 192, "bytes": 1},
+      {"name": "Mode", "options": ["Up", "Down", "UpDown", "UpDown2", "Played", "Random", "Chord"], "nrpn": 193, "bytes": 1},
+      {"name": "Pattern", "options": ["32ndT", "32nd", "16thT", "16th", "8thT", "16thD", "8th", "4thT", "8thD", "4th", "1+1/3", "4thD", "2nd", "2+2/3", "3beats", "4beats", "5+1/3", "6beats", "8beats", "Undefined"], "nrpn": 194, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 32]},
+      {"name": "Swing", "min": 1, "max": 99, "default": 1, "nrpn": 196, "bytes": 1},
+      {"name": "Step 1", "options": ["Arp step off", "Arp step on"], "nrpn": 7712, "bytes": 1},
+      {"name": "Step 2", "options": ["Arp step off", "Arp step on"], "nrpn": 7713, "bytes": 1},
+      {"name": "Step 3", "options": ["Arp step off", "Arp step on"], "nrpn": 7714, "bytes": 1},
+      {"name": "Step 4", "options": ["Arp step off", "Arp step on"], "nrpn": 7715, "bytes": 1},
+      {"name": "Step 5", "options": ["Arp step off", "Arp step on"], "nrpn": 7716, "bytes": 1},
+      {"name": "Step 6", "options": ["Arp step off", "Arp step on"], "nrpn": 7717, "bytes": 1},
+      {"name": "Step 7", "options": ["Arp step off", "Arp step on"], "nrpn": 7718, "bytes": 1},
+      {"name": "Step 8", "options": ["Arp step off", "Arp step on"], "nrpn": 7719, "bytes": 1},
+      {"name": "Length", "min": 2, "max": 8, "default": 2, "nrpn": 7720, "bytes": 1},
+      {"name": "Mininova", "max": 1, "nrpn": 16383, "bytes": 1}
+    ] },
+    { "name": "Chorder", "params": [
+      {"name": "Transpose", "min": -11, "max": 11, "nrpn": 206, "bytes": 1, "add": 64},
+      {"name": "On", "options": ["Off", "On"], "nrpn": 207, "bytes": 1},
+      {"name": "Count", "max": 10, "nrpn": 912, "bytes": 1},
+      {"name": "Key 2", "nrpn": 913, "bytes": 1},
+      {"name": "Key 3", "nrpn": 914, "bytes": 1},
+      {"name": "Key 4", "nrpn": 915, "bytes": 1},
+      {"name": "Key 5", "nrpn": 916, "bytes": 1},
+      {"name": "Key 6", "nrpn": 917, "bytes": 1},
+      {"name": "Key 7", "nrpn": 918, "bytes": 1},
+      {"name": "Key 8", "nrpn": 919, "bytes": 1},
+      {"name": "Key 9", "nrpn": 920, "bytes": 1},
+      {"name": "Key 10", "nrpn": 921, "bytes": 1}
+    ] },
+    { "name": "Chorus 1", "params": [
+      {"name": "Type", "options": ["Phaser", "Chorus"], "nrpn": 152, "bytes": 1},
+      {"name": "Rate", "nrpn": 153, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 154, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feedback", "min": -64, "max": 63, "nrpn": 155, "bytes": 1, "add": 64},
+      {"name": "Mod depth", "nrpn": 156, "bytes": 1},
+      {"name": "Delay", "nrpn": 157, "bytes": 1}
+    ] },
+    { "name": "Chorus 2", "params": [
+      {"name": "Type", "options": ["Phaser", "Chorus"], "nrpn": 158, "bytes": 1},
+      {"name": "Rate", "nrpn": 159, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 160, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feedback", "min": -64, "max": 63, "nrpn": 161, "bytes": 1, "add": 64},
+      {"name": "Mod depth", "nrpn": 162, "bytes": 1},
+      {"name": "Delay", "nrpn": 163, "bytes": 1}
+    ] },
+    { "name": "Chorus 3", "params": [
+      {"name": "Type", "options": ["Phaser", "Chorus"], "nrpn": 164, "bytes": 1},
+      {"name": "Rate", "nrpn": 165, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 166, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feedback", "min": -64, "max": 63, "nrpn": 167, "bytes": 1, "add": 64},
+      {"name": "Mod depth", "nrpn": 168, "bytes": 1},
+      {"name": "Delay", "nrpn": 169, "bytes": 1}
+    ] },
+    { "name": "Chorus 4", "params": [
+      {"name": "Type", "options": ["Phaser", "Chorus"], "nrpn": 170, "bytes": 1},
+      {"name": "Rate", "nrpn": 171, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 172, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feedback", "min": -64, "max": 63, "nrpn": 173, "bytes": 1, "add": 64},
+      {"name": "Mod depth", "nrpn": 174, "bytes": 1},
+      {"name": "Delay", "nrpn": 175, "bytes": 1}
+    ] },
+    { "name": "Compressor 1", "params": [
+      {"name": "Ratio", "nrpn": 110, "bytes": 1},
+      {"name": "Threshold", "max": 60, "nrpn": 111, "bytes": 1},
+      {"name": "Attack", "nrpn": 112, "bytes": 1},
+      {"name": "Release", "nrpn": 113, "bytes": 1},
+      {"name": "Hold", "nrpn": 114, "bytes": 1},
+      {"name": "Gain", "nrpn": 115, "bytes": 1}
+    ] },
+    { "name": "Compressor 2", "params": [
+      {"name": "Ratio", "nrpn": 116, "bytes": 1},
+      {"name": "Threshold", "max": 60, "nrpn": 117, "bytes": 1},
+      {"name": "Attack", "nrpn": 118, "bytes": 1},
+      {"name": "Release", "nrpn": 119, "bytes": 1},
+      {"name": "Hold", "nrpn": 120, "bytes": 1},
+      {"name": "Gain", "nrpn": 121, "bytes": 1}
+    ] },
+    { "name": "Delay 1", "params": [
+      {"name": "Time", "nrpn": 134, "bytes": 1},
+      {"name": "Time sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 135, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feedback", "nrpn": 136, "bytes": 1},
+      {"name": "L/R ratio", "options": ["L 1-1 R", "L 4-3 R", "L 3-4 R", "L 3-2 R", "L 2-3 R", "L 2-1 R", "L 1-2 R", "L 3-1R", "L 1-3 R", "L 4-1 R", "L 1-4 R", "L 1-Off", "Off-1 R"], "nrpn": 138, "bytes": 1},
+      {"name": "Slew rate", "nrpn": 139, "bytes": 1},
+      {"name": "Width", "nrpn": 147, "bytes": 1}
+    ] },
+    { "name": "Delay 2", "params": [
+      {"name": "Time", "nrpn": 140, "bytes": 1},
+      {"name": "Time sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 141, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Feeedback", "nrpn": 142, "bytes": 1},
+      {"name": "Width", "nrpn": 143, "bytes": 1},
+      {"name": "L/R ratio", "options": ["L 1-1 R", "L 4-3 R", "L 3-4 R", "L 3-2 R", "L 2-3 R", "L 2-1 R", "L 1-2 R", "L 3-1R", "L 1-3 R", "L 4-1 R", "L 1-4 R", "L 1-Off", "Off-1 R"], "nrpn": 144, "bytes": 1},
+      {"name": "Slew rate", "nrpn": 145, "bytes": 1}
+    ] },
+    { "name": "Distortion 1", "params": [
+      {"name": "Type", "options": ["Diode", "Valve", "Clipper", "XOver", "Rectify", "BitsDown", "RateDown"], "nrpn": 128, "bytes": 1},
+      {"name": "Compensation", "nrpn": 129, "bytes": 1},
+      {"name": "Level", "min": -15, "max": 15, "nrpn": 130, "bytes": 1, "add": 67}
+    ] },
+    { "name": "Distortion 2", "params": [
+      {"name": "Type", "options": ["Diode", "Valve", "Clipper", "XOver", "Rectify", "BitsDown", "RateDown"], "nrpn": 131, "bytes": 1},
+      {"name": "Compensation", "nrpn": 132, "bytes": 1},
+      {"name": "Level", "min": -15, "max": 15, "nrpn": 133, "bytes": 1, "add": 67}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Track centre", "cc": 106}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Velocity", "min": -64, "max": 63, "cc": 108, "add": 64},
+      {"name": "Sustain rate", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "Sustain time", "cc": 110},
+      {"name": "AD repeats", "cc": 111},
+      {"name": "Attack track", "min": -64, "max": 63, "cc": 112, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "cc": 113, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "cc": 114, "add": 64},
+      {"name": "Attack slope", "cc": 115},
+      {"name": "Decay slope", "cc": 116},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig"], "cc": 117},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Velocity", "min": -64, "max": 63, "nrpn": 0, "bytes": 1, "add": 64},
+      {"name": "Attack", "nrpn": 1, "bytes": 1},
+      {"name": "Decay", "nrpn": 2, "bytes": 1},
+      {"name": "Sustain", "nrpn": 3, "bytes": 1},
+      {"name": "Release", "nrpn": 4, "bytes": 1},
+      {"name": "Sustain rate", "min": -64, "max": 63, "nrpn": 5, "bytes": 1, "add": 64},
+      {"name": "Sustain time", "nrpn": 6, "bytes": 1},
+      {"name": "AD repeats", "nrpn": 7, "bytes": 1},
+      {"name": "Attack track", "min": -64, "max": 63, "nrpn": 8, "bytes": 1, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "nrpn": 9, "bytes": 1, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "nrpn": 10, "bytes": 1, "add": 64},
+      {"name": "Attack slope", "nrpn": 11, "bytes": 1},
+      {"name": "Decay slope", "nrpn": 12, "bytes": 1},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig", "A1 trigger", "A2 trigger", "A3 trigger", "A4 trigger", "A5 trigger", "A6 trigger", "A1 enable", "A2 enable", "A3 enable", "A4 enable", "A5 enable", "A6 enable", "A7 enable", "A8 enable"], "nrpn": 13, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [2, 3]}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Delay", "nrpn": 14, "bytes": 1},
+      {"name": "Attack", "nrpn": 15, "bytes": 1},
+      {"name": "Decay", "nrpn": 16, "bytes": 1},
+      {"name": "Sustain", "nrpn": 17, "bytes": 1},
+      {"name": "Release", "nrpn": 18, "bytes": 1},
+      {"name": "Sustain rate", "min": -64, "max": 63, "nrpn": 19, "bytes": 1, "add": 64},
+      {"name": "Sustain time", "nrpn": 20, "bytes": 1},
+      {"name": "AD repeats", "nrpn": 21, "bytes": 1},
+      {"name": "Attack track", "min": -64, "max": 63, "nrpn": 22, "bytes": 1, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "nrpn": 23, "bytes": 1, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "nrpn": 24, "bytes": 1, "add": 64},
+      {"name": "Attack slope", "nrpn": 25, "bytes": 1},
+      {"name": "Decay slope", "nrpn": 26, "bytes": 1},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig", "A1 trigger", "A2 trigger", "A3 trigger", "A4 trigger", "A5 trigger", "A6 trigger", "A1 enable", "A2 enable", "A3 enable", "A4 enable", "A5 enable", "A6 enable", "A7 enable", "A8 enable"], "nrpn": 27, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [4, 5]}
+    ] },
+    { "name": "Envelope 4", "params": [
+      {"name": "Delay", "nrpn": 28, "bytes": 1},
+      {"name": "Attack", "nrpn": 29, "bytes": 1},
+      {"name": "Decay", "nrpn": 30, "bytes": 1},
+      {"name": "Sustain", "nrpn": 31, "bytes": 1},
+      {"name": "Release", "nrpn": 32, "bytes": 1},
+      {"name": "Sustain rate", "min": -64, "max": 63, "nrpn": 33, "bytes": 1, "add": 64},
+      {"name": "Sustain time", "nrpn": 34, "bytes": 1},
+      {"name": "AD repeats", "nrpn": 35, "bytes": 1},
+      {"name": "Attack track", "min": -64, "max": 63, "nrpn": 36, "bytes": 1, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "nrpn": 37, "bytes": 1, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "nrpn": 38, "bytes": 1, "add": 64},
+      {"name": "Attack slope", "nrpn": 39, "bytes": 1},
+      {"name": "Decay slope", "nrpn": 40, "bytes": 1},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig", "A1 trigger", "A2 trigger", "A3 trigger", "A4 trigger", "A5 trigger", "A6 trigger", "A1 enable", "A2 enable", "A3 enable", "A4 enable", "A5 enable", "A6 enable", "A7 enable", "A8 enable"], "nrpn": 41, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [6, 7]}
+    ] },
+    { "name": "Envelope 5", "params": [
+      {"name": "Delay", "nrpn": 42, "bytes": 1},
+      {"name": "Attack", "nrpn": 43, "bytes": 1},
+      {"name": "Decay", "nrpn": 44, "bytes": 1},
+      {"name": "Sustain", "nrpn": 45, "bytes": 1},
+      {"name": "Release", "nrpn": 46, "bytes": 1},
+      {"name": "Sustain rate", "min": -64, "max": 63, "nrpn": 47, "bytes": 1, "add": 64},
+      {"name": "Sustain time", "nrpn": 48, "bytes": 1},
+      {"name": "AD repeats", "nrpn": 49, "bytes": 1},
+      {"name": "Attack track", "min": -64, "max": 63, "nrpn": 50, "bytes": 1, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "nrpn": 51, "bytes": 1, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "nrpn": 52, "bytes": 1, "add": 64},
+      {"name": "Attack slope", "nrpn": 53, "bytes": 1},
+      {"name": "Decay slope", "nrpn": 54, "bytes": 1},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig", "A1 trigger", "A2 trigger", "A3 trigger", "A4 trigger", "A5 trigger", "A6 trigger", "A1 enable", "A2 enable", "A3 enable", "A4 enable", "A5 enable", "A6 enable", "A7 enable", "A8 enable"], "nrpn": 55, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [8, 9]}
+    ] },
+    { "name": "Envelope 6", "params": [
+      {"name": "Delay", "nrpn": 56, "bytes": 1},
+      {"name": "Attack", "nrpn": 57, "bytes": 1},
+      {"name": "Decay", "nrpn": 58, "bytes": 1},
+      {"name": "Sustain", "nrpn": 59, "bytes": 1},
+      {"name": "Release", "nrpn": 60, "bytes": 1},
+      {"name": "Sustain rate", "min": -64, "max": 63, "nrpn": 61, "bytes": 1, "add": 64},
+      {"name": "Sustain time", "nrpn": 62, "bytes": 1},
+      {"name": "AD repeats", "nrpn": 63, "bytes": 1},
+      {"name": "Attack track", "min": -64, "max": 63, "nrpn": 64, "bytes": 1, "add": 64},
+      {"name": "Decay track", "min": -64, "max": 63, "nrpn": 65, "bytes": 1, "add": 64},
+      {"name": "Level track", "min": -64, "max": 63, "nrpn": 66, "bytes": 1, "add": 64},
+      {"name": "Attack slope", "nrpn": 67, "bytes": 1},
+      {"name": "Decay slope", "nrpn": 68, "bytes": 1},
+      {"name": "Animation trigger", "options": ["Off", "A1 retrig", "A2 retrig", "A3 retrig", "A4 retrig", "A5 retrig", "A6 retrig", "A7 retrig", "A8 retrig", "A1 trigger", "A2 trigger", "A3 trigger", "A4 trigger", "A5 trigger", "A6 trigger", "A1 enable", "A2 enable", "A3 enable", "A4 enable", "A5 enable", "A6 enable", "A7 enable", "A8 enable"], "nrpn": 69, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24]},
+      {"name": "Trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [10, 11]}
+    ] },
+    { "name": "Equalizer", "params": [
+      {"name": "Bass frequncy", "nrpn": 104, "bytes": 1},
+      {"name": "Bass level", "min": -64, "max": 63, "nrpn": 105, "bytes": 1, "add": 64},
+      {"name": "Mid frequency", "nrpn": 106, "bytes": 1},
+      {"name": "Mid level", "min": -64, "max": 63, "nrpn": 107, "bytes": 1, "add": 64},
+      {"name": "Treble frequency", "nrpn": 108, "bytes": 1},
+      {"name": "Treble level", "min": -64, "max": 63, "nrpn": 109, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Filters", "params": [
+      {"name": "Routing", "options": ["Bypass", "Single", "Series", "Parallel", "Parallel 2", "Drum"], "cc": 60},
+      {"name": "Balance", "min": -64, "max": 63, "cc": 61, "add": 64},
+      {"name": "Frequency link", "options": ["Frequency link off", "Frequency link on"], "nrpn": 122, "bytes": 1, "send": [42, 43]},
+      {"name": "Resonance link", "options": ["Off", "On"], "nrpn": 122, "bytes": 1, "send": [44, 45]}
+    ] },
+    { "name": "Filter 1", "params": [
+      {"name": "Drive type", "options": ["Diode", "Valve", "Clippers", "XOver", "Rectify", "BitsDown", "RateDown"], "cc": 65},
+      {"name": "Type", "options": ["LP6NoRes", "LP12", "LP18", "LP24", "BP6-6", "BP12-12", "BP6-12", "BP12-6", "BP6-18", "BP18-6", "HP6NoRes", "HP12", "HP18", "HP24"], "cc": 68},
+      {"name": "Track", "cc": 69},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Frequency", "cc": 74},
+      {"name": "Q normalize", "cc": 78},
+      {"name": "Env to frequency", "min": -64, "max": 63, "cc": 78, "add": 64}
+    ] },
+    { "name": "Filter 2", "params": [
+      {"name": "Drive", "cc": 80},
+      {"name": "Drive type", "options": ["Diode", "Valve", "Clippers", "XOver", "Rectify", "BitsDown", "RateDown"], "cc": 81},
+      {"name": "Type", "options": ["LP6NoRes", "LP12", "LP18", "LP24", "BP6-6", "BP12-12", "BP6-12", "BP12-6", "BP6-18", "BP18-6", "HP6NoRes", "HP12", "HP18", "HP24"], "cc": 82},
+      {"name": "Frequency", "max": 13, "cc": 83},
+      {"name": "Track", "max": 13, "cc": 84},
+      {"name": "Resonance", "max": 13, "cc": 85},
+      {"name": "Q normalize", "max": 13, "cc": 86},
+      {"name": "Env to frequency", "min": -64, "max": 63, "cc": 87, "add": 64}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Pan position", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Pan rate", "cc": 88},
+      {"name": "Pan sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "cc": 89, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Pan mod depth", "cc": 90},
+      {"name": "Routing", "max": 7, "nrpn": 97, "bytes": 1},
+      {"name": "Feedback", "nrpn": 1250, "bytes": 1}
+    ] },
+    { "name": "FX 1", "params": [
+      {"name": "Level", "cc": 91},
+      {"name": "Select", "options": ["Bypass", "EQ", "Compres1", "Compres2", "Distort1", "Distort2", "Delay1", "Delay2", "Reverb1", "Reverb2", "Chorus1", "Chorus2", "Chorus3", "Chorus4", "Gator"], "nrpn": 99, "bytes": 1}
+    ] },
+    { "name": "FX 2", "params": [
+      {"name": "Level", "cc": 92},
+      {"name": "Select", "options": ["Bypass", "EQ", "Compres1", "Compres2", "Distort1", "Distort2", "Delay1", "Delay2", "Reverb1", "Reverb2", "Chorus1", "Chorus2", "Chorus3", "Chorus4", "Gator"], "nrpn": 100, "bytes": 1}
+    ] },
+    { "name": "FX 3", "params": [
+      {"name": "Level", "cc": 93},
+      {"name": "Select", "options": ["Bypass", "EQ", "Compres1", "Compres2", "Distort1", "Distort2", "Delay1", "Delay2", "Reverb1", "Reverb2", "Chorus1", "Chorus2", "Chorus3", "Chorus4", "Gator"], "nrpn": 101, "bytes": 1}
+    ] },
+    { "name": "FX 4", "params": [
+      {"name": "Level", "cc": 94},
+      {"name": "Select", "options": ["Bypass", "EQ", "Compres1", "Compres2", "Distort1", "Distort2", "Delay1", "Delay2", "Reverb1", "Reverb2", "Chorus1", "Chorus2", "Chorus3", "Chorus4", "Gator"], "nrpn": 102, "bytes": 1}
+    ] },
+    { "name": "FX 5", "params": [
+      {"name": "Level", "cc": 95},
+      {"name": "Select", "options": ["Bypass", "EQ", "Compres1", "Compres2", "Distort1", "Distort2", "Delay1", "Delay2", "Reverb1", "Reverb2", "Chorus1", "Chorus2", "Chorus3", "Chorus4", "Gator"], "nrpn": 103, "bytes": 1}
+    ] },
+    { "name": "Gator", "params": [
+      {"name": "On", "options": ["Off", "On"], "nrpn": 122, "bytes": 1, "send": [52, 53]},
+      {"name": "Key sync", "options": ["Free run", "Key sync"], "nrpn": 122, "bytes": 1, "send": [54, 55]},
+      {"name": "Key latch", "options": ["Latch off", "Latch on"], "nrpn": 122, "bytes": 1, "send": [56, 57]},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 177, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Mode", "options": ["Mono16", "MonoAlt1", "MonoAlt2", "Stereo16", "SterAlt1", "SterAlt2"], "nrpn": 178, "bytes": 1},
+      {"name": "Edge slew", "nrpn": 180, "bytes": 1},
+      {"name": "Hold", "nrpn": 181, "bytes": 1},
+      {"name": "L/R delay", "min": -64, "max": 63, "nrpn": 182, "bytes": 1, "add": 64},
+      {"name": "Step 1 level", "max": 7, "nrpn": 640, "bytes": 1},
+      {"name": "Step 2 level", "max": 7, "nrpn": 641, "bytes": 1},
+      {"name": "Step 3 level", "max": 7, "nrpn": 642, "bytes": 1},
+      {"name": "Step 4 level", "max": 7, "nrpn": 643, "bytes": 1},
+      {"name": "Step 5 level", "max": 7, "nrpn": 644, "bytes": 1},
+      {"name": "Step 6 level", "max": 7, "nrpn": 645, "bytes": 1},
+      {"name": "Step 7 level", "max": 7, "nrpn": 646, "bytes": 1},
+      {"name": "Step 8 level", "max": 7, "nrpn": 647, "bytes": 1},
+      {"name": "Step 9 level", "max": 7, "nrpn": 648, "bytes": 1},
+      {"name": "Step 10 level", "max": 7, "nrpn": 649, "bytes": 1},
+      {"name": "Step 11 level", "max": 7, "nrpn": 650, "bytes": 1},
+      {"name": "Step 12 level", "max": 7, "nrpn": 651, "bytes": 1},
+      {"name": "Step 13 level", "max": 7, "nrpn": 652, "bytes": 1},
+      {"name": "Step 14 level", "max": 7, "nrpn": 653, "bytes": 1},
+      {"name": "Step 15 level", "max": 7, "nrpn": 654, "bytes": 1},
+      {"name": "Step 16 level", "max": 7, "nrpn": 655, "bytes": 1},
+      {"name": "Step 17 level", "max": 7, "nrpn": 656, "bytes": 1},
+      {"name": "Step 18 level", "max": 7, "nrpn": 657, "bytes": 1},
+      {"name": "Step 19 level", "max": 7, "nrpn": 658, "bytes": 1},
+      {"name": "Step 20 level", "max": 7, "nrpn": 659, "bytes": 1},
+      {"name": "Step 21 level", "max": 7, "nrpn": 660, "bytes": 1},
+      {"name": "Step 22 level", "max": 7, "nrpn": 661, "bytes": 1},
+      {"name": "Step 23 level", "max": 7, "nrpn": 662, "bytes": 1},
+      {"name": "Step 24 level", "max": 7, "nrpn": 663, "bytes": 1},
+      {"name": "Step 25 level", "max": 7, "nrpn": 664, "bytes": 1},
+      {"name": "Step 26 level", "max": 7, "nrpn": 665, "bytes": 1},
+      {"name": "Step 27 level", "max": 7, "nrpn": 666, "bytes": 1},
+      {"name": "Step 28 level", "max": 7, "nrpn": 667, "bytes": 1},
+      {"name": "Step 29 level", "max": 7, "nrpn": 668, "bytes": 1},
+      {"name": "Step 30 level", "max": 7, "nrpn": 669, "bytes": 1},
+      {"name": "Step 31 level", "max": 7, "nrpn": 670, "bytes": 1},
+      {"name": "Step 32 level", "max": 7, "nrpn": 671, "bytes": 1}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Sawtooth", "Square", "Rand S/H", "Time S/H", "PianoEnv", "Seq 1", "Seq 2", "Seq 3", "Seq 4", "Seq 5", "Seq 6", "Seq7", "Altern 1", "Altern 2", "Altern 3", "Altern 4", "Altern 5", "Altern6", "Altern 7", "Altern 8", "Chromat", "Chrom 16", "Major", "Major7", "Minor7", "MinArp1", "MinArp2", "Diminish", "DecMinor", "Minor3rd", "Pedal", "4ths", "4ths x12", "1625 Maj", "1625 Min", "2511"], "nrpn": 70, "bytes": 1},
+      {"name": "Phase offset", "max": 119, "nrpn": 71, "bytes": 1},
+      {"name": "Slew rate", "nrpn": 72, "bytes": 1},
+      {"name": "Delay", "nrpn": 74, "bytes": 1},
+      {"name": "Delay sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 75, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Rate", "nrpn": 76, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 77, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "One shot", "options": ["Normal", "One shot"], "nrpn": 122, "bytes": 1, "send": [12, 13]},
+      {"name": "Key sync", "options": ["Free run", "Key sync"], "nrpn": 122, "bytes": 1, "send": [14, 15]},
+      {"name": "Common sync", "options": ["Normal", "Common"], "nrpn": 122, "bytes": 1, "send": [16, 17]},
+      {"name": "Delay trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [18, 19]},
+      {"name": "Fade mode", "options": ["Fade in", "Fade out", "Gate in", "Gate out"], "nrpn": 251, "bytes": 1}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Waveform", "options": ["Sine", "Triangle", "Sawtooth", "Square", "Rand S/H", "Time S/H", "PianoEnv", "Seq 1", "Seq 2", "Seq 3", "Seq 4", "Seq 5", "Seq 6", "Seq7", "Altern 1", "Altern 2", "Altern 3", "Altern 4", "Altern 5", "Altern6", "Altern 7", "Altern 8", "Chromat", "Chrom 16", "Major", "Major7", "Minor7", "MinArp1", "MinArp2", "Diminish", "DecMinor", "Minor3rd", "Pedal", "4ths", "4ths x12", "1625 Maj", "1625 Min", "2511"], "nrpn": 79, "bytes": 1},
+      {"name": "Phase offset", "max": 119, "nrpn": 80, "bytes": 1},
+      {"name": "Slew rate", "nrpn": 81, "bytes": 1},
+      {"name": "Delay", "nrpn": 83, "bytes": 1},
+      {"name": "Delay sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 84, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "Rate", "nrpn": 85, "bytes": 1},
+      {"name": "Rate sync", "options": ["Off", "32nd T", "32nd", "16th T", "16th", "8th T", "16th D", "8th 8: 4th T", "8th D", "4th", "1 + 1/3", "4th D", "2nd", "2 + 2/3", "3 beats", "4 beats", "5 + 1/3", "6 beats", "8 beats", "10 + 2/3", "12 beats", "13 + 1/3", "16 beats", "18 beats", "18 + 2/3", "20 beats", "21 + 1/3", "24 beats", "28 beats", "30 beats", "32 beats", "36 beats", "42 beats", "48 beats", "64 beats"], "nrpn": 86, "bytes": 1, "send": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]},
+      {"name": "One shot", "options": ["Normal", "One shot"], "nrpn": 122, "bytes": 1, "send": [22, 23]},
+      {"name": "Key sync", "options": ["Free run", "Key sync"], "nrpn": 122, "bytes": 1, "send": [24, 25]},
+      {"name": "Common sync", "options": ["Normal", "Common"], "nrpn": 122, "bytes": 1, "send": [26, 27]},
+      {"name": "Delay trigger", "options": ["Single", "Multi"], "nrpn": 122, "bytes": 1, "send": [28, 29]},
+      {"name": "Fade mode", "options": ["Fade in", "Fade out", "Gate in", "Gate out"], "nrpn": 251, "bytes": 1, "send": [4, 5, 6, 7]}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Sawtooth", "Saw9 1PW", "Saw8 2PW", "Saw7 3PW", "Saw6 4PW", "Saw5 5PW", "SaW4 6PW", "Saw3 7PW", "Saw2 8PW", "Saw1 9PW", "PW", "Square 14: BassCamp", "Bass_FM", "EP_Dull", "EP_ Bell", "Clav 19: DoubReed", "Retro 21: StrnMch1", "StrnMch2", "Organ_1", "Organ 2", "Evilorg", "HiStuff", "Bell _FM1", "Bell_FM2", "DigBell1", "DigBell2", "DigBell3", "DigBell4", "DigiPad", "Wtable 1", "Wtable 2", "Wtable 3", "Wtable 4", "Wtable 5", "Wtable 6", "Wtable 7", "Wtable 8", "Wtable 9", "Wtable10", "Wtable11", "Wtable12", "Wtable13", "Wtable14", "Wtable15", "Wtable16", "Wtable17", "Wtable18", "Wtable19", "Wtable20", "Wtable21", "Wtable22", "Wtable23", "Wtable24", "Wtable25", "Wtable26", "Wtable27", "Wtable28", "Wtable29", "Wtable30", "Wtable31", "Wtable32", "Wtable33", "Wtable34", "Wtable35", "Wtable36", "AudInL/M", "AudioInR"], "cc": 19, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71]},
+      {"name": "Wave interpolate", "cc": 20},
+      {"name": "Pulse width index", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Virtual sync depth", "cc": 22},
+      {"name": "Hardness", "cc": 23},
+      {"name": "Density", "cc": 24},
+      {"name": "Density detune", "cc": 25},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Cents", "min": -64, "max": 63, "cc": 27, "add": 64},
+      {"name": "Pitch bend", "min": -12, "max": 12, "cc": 28, "add": 64}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Sawtooth", "Saw9 1PW", "Saw8 2PW", "Saw7 3PW", "Saw6 4PW", "Saw5 5PW", "SaW4 6PW", "Saw3 7PW", "Saw2 8PW", "Saw1 9PW", "PW", "Square 14: BassCamp", "Bass_FM", "EP_Dull", "EP_ Bell", "Clav 19: DoubReed", "Retro 21: StrnMch1", "StrnMch2", "Organ_1", "Organ 2", "Evilorg", "HiStuff", "Bell _FM1", "Bell_FM2", "DigBell1", "DigBell2", "DigBell3", "DigBell4", "DigiPad", "Wtable 1", "Wtable 2", "Wtable 3", "Wtable 4", "Wtable 5", "Wtable 6", "Wtable 7", "Wtable 8", "Wtable 9", "Wtable10", "Wtable11", "Wtable12", "Wtable13", "Wtable14", "Wtable15", "Wtable16", "Wtable17", "Wtable18", "Wtable19", "Wtable20", "Wtable21", "Wtable22", "Wtable23", "Wtable24", "Wtable25", "Wtable26", "Wtable27", "Wtable28", "Wtable29", "Wtable30", "Wtable31", "Wtable32", "Wtable33", "Wtable34", "Wtable35", "Wtable36", "AudInL/M", "AudioInR"], "cc": 29, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71]},
+      {"name": "Wave interpolate", "cc": 30},
+      {"name": "Pulse width index", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Virtual sync depth", "cc": 33},
+      {"name": "Hardness", "cc": 34},
+      {"name": "Density", "cc": 35},
+      {"name": "Density detune", "cc": 36},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 37, "add": 64},
+      {"name": "Cents", "min": -64, "max": 63, "cc": 39, "add": 64},
+      {"name": "Pitch bend", "min": -12, "max": 12, "cc": 40, "add": 64}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Sawtooth", "Saw9 1PW", "Saw8 2PW", "Saw7 3PW", "Saw6 4PW", "Saw5 5PW", "SaW4 6PW", "Saw3 7PW", "Saw2 8PW", "Saw1 9PW", "PW", "Square 14: BassCamp", "Bass_FM", "EP_Dull", "EP_ Bell", "Clav 19: DoubReed", "Retro 21: StrnMch1", "StrnMch2", "Organ_1", "Organ 2", "Evilorg", "HiStuff", "Bell _FM1", "Bell_FM2", "DigBell1", "DigBell2", "DigBell3", "DigBell4", "DigiPad", "Wtable 1", "Wtable 2", "Wtable 3", "Wtable 4", "Wtable 5", "Wtable 6", "Wtable 7", "Wtable 8", "Wtable 9", "Wtable10", "Wtable11", "Wtable12", "Wtable13", "Wtable14", "Wtable15", "Wtable16", "Wtable17", "Wtable18", "Wtable19", "Wtable20", "Wtable21", "Wtable22", "Wtable23", "Wtable24", "Wtable25", "Wtable26", "Wtable27", "Wtable28", "Wtable29", "Wtable30", "Wtable31", "Wtable32", "Wtable33", "Wtable34", "Wtable35", "Wtable36", "AudInL/M", "AudioInR"], "cc": 41, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71]},
+      {"name": "Wave interpolate", "cc": 42},
+      {"name": "Pulse width index", "min": -64, "max": 63, "cc": 43, "add": 64},
+      {"name": "Virtual sync depth", "cc": 44},
+      {"name": "Hardness", "cc": 45},
+      {"name": "Density", "cc": 46},
+      {"name": "Density detune", "cc": 47},
+      {"name": "Semitones", "min": -64, "max": 63, "cc": 47, "add": 64},
+      {"name": "Cents", "min": -64, "max": 63, "cc": 49, "add": 64},
+      {"name": "Pitch bend", "min": -12, "max": 12, "cc": 50, "add": 64}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "Drift", "cc": 16},
+      {"name": "Phase", "max": 120, "cc": 17},
+      {"name": "Fixed transpose", "cc": 18},
+      {"name": "Vibrato speed", "cc": 76},
+      {"name": "Vibrato depth", "cc": 77}
+    ] },
+    { "name": "Reverb 1", "params": [
+      {"name": "Type", "options": ["Chamber", "Small room", "Large room", "Small hall", "Large hall", "Great hall"], "nrpn": 146, "bytes": 1},
+      {"name": "Decay", "nrpn": 147, "bytes": 1},
+      {"name": "Damping", "nrpn": 148, "bytes": 1}
+    ] },
+    { "name": "Reverb 2", "params": [
+      {"name": "Type", "options": ["Chamber", "Small room", "Large room", "Small hall", "Large hall", "Great hall"], "nrpn": 149, "bytes": 1},
+      {"name": "Decay", "nrpn": 150, "bytes": 1},
+      {"name": "Damping", "nrpn": 151, "bytes": 1}
+    ] },
+    { "name": "Vocal tune", "params": [
+      {"name": "Shift", "min": -24, "max": 24, "nrpn": 208, "bytes": 1, "add": 64},
+      {"name": "Bend", "min": -24, "max": 24, "nrpn": 209, "bytes": 1, "add": 64}
+    ] }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Roland MC-707",
+  "from": "midi.guide, Roland MC-707 GROOVEBOX (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Envelope", "params": [
+      {"name": "Attack time", "cc": 73},
+      {"name": "Decay time", "cc": 75},
+      {"name": "Release time", "cc": 72}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71}
+    ] },
+    { "name": "Knobs", "params": [
+      {"name": "Filter knob", "cc": 80},
+      {"name": "Mod knob", "cc": 81},
+      {"name": "FX knob", "cc": 82},
+      {"name": "Sound knob", "cc": 83}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Reverb send level", "cc": 91},
+      {"name": "Chorus send level", "cc": 92}
+    ] },
+    { "name": "Vibrato", "params": [
+      {"name": "Rate", "cc": 76},
+      {"name": "Depth", "cc": 77},
+      {"name": "Delay", "cc": 78}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Hold 1", "cc": 64},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft", "cc": 67},
+      {"name": "Legato foot switch", "cc": 68},
+      {"name": "Portamento control", "cc": 84}
+    ] }
+  ]
+}

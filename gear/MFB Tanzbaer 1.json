@@ -1,0 +1,91 @@
+{
+  "name": "MFB Tanzbaer 1",
+  "from": "midi.guide, MFB Tanzbar 1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "TOM Noise", "cc": 84}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "BD2 Decay", "cc": 8},
+      {"name": "CY Decay", "cc": 70},
+      {"name": "OH Decay", "cc": 72},
+      {"name": "HH Decay", "cc": 74},
+      {"name": "CL Decay", "cc": 17},
+      {"name": "CB Decay", "cc": 86},
+      {"name": "MA Decay", "cc": 87}
+    ] },
+    { "name": "BD 1", "params": [
+      {"name": "Attack", "cc": 2},
+      {"name": "Decay", "cc": 64},
+      {"name": "Pitch", "cc": 65},
+      {"name": "Tune", "cc": 3},
+      {"name": "Noise", "cc": 4},
+      {"name": "Filter", "cc": 5},
+      {"name": "Dist", "cc": 6},
+      {"name": "Trigger", "cc": 66}
+    ] },
+    { "name": "SD", "params": [
+      {"name": "Tune", "cc": 11},
+      {"name": "D Tune", "cc": 12},
+      {"name": "Snappy", "cc": 13},
+      {"name": "SN Decay", "cc": 67},
+      {"name": "Tone", "cc": 14},
+      {"name": "Tone Decay", "cc": 68},
+      {"name": "Pitch", "cc": 69}
+    ] },
+    { "name": "CP", "params": [
+      {"name": "Decay", "cc": 75},
+      {"name": "Filter", "cc": 18},
+      {"name": "Attack", "cc": 76},
+      {"name": "Trigger", "cc": 77}
+    ] },
+    { "name": "HTC", "params": [
+      {"name": "Tune", "cc": 19},
+      {"name": "Decay", "cc": 20},
+      {"name": "Noise ON OFF", "cc": 78},
+      {"name": "TOM Conga", "cc": 79}
+    ] },
+    { "name": "MTC", "params": [
+      {"name": "Tune", "cc": 21},
+      {"name": "Decay", "cc": 22},
+      {"name": "Noise ON OFF", "cc": 80},
+      {"name": "TOM Conga", "cc": 81}
+    ] },
+    { "name": "LTC", "params": [
+      {"name": "Tune", "cc": 23},
+      {"name": "Decay", "cc": 24},
+      {"name": "Noise ON OFF", "cc": 82},
+      {"name": "TOM Conga", "cc": 83}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Delay CV1", "cc": 89},
+      {"name": "Delay CV23", "cc": 90},
+      {"name": "Delay BD1", "cc": 91},
+      {"name": "Delay BD2", "cc": 92},
+      {"name": "Delay SD", "cc": 93},
+      {"name": "Delay RS", "cc": 94},
+      {"name": "Delay CY", "cc": 95},
+      {"name": "Delay OH", "cc": 96},
+      {"name": "Track HH", "cc": 97},
+      {"name": "Delay CL", "cc": 98},
+      {"name": "Delay CP", "cc": 99},
+      {"name": "Delay LTC", "cc": 100},
+      {"name": "Delay MTC", "cc": 101},
+      {"name": "Delay HTC", "cc": 102},
+      {"name": "Delay CB", "cc": 103},
+      {"name": "Delay MA", "cc": 104}
+    ] },
+    { "name": "More", "params": [
+      {"name": "BD2 Tune", "cc": 9},
+      {"name": "BD2 Tone", "cc": 10},
+      {"name": "RS Tune", "cc": 88},
+      {"name": "CY Tone", "cc": 15},
+      {"name": "CY Tune", "cc": 71},
+      {"name": "HH Tune", "cc": 73},
+      {"name": "CL Tune", "cc": 16},
+      {"name": "CB Tune", "cc": 85}
+    ] }
+  ]
+}

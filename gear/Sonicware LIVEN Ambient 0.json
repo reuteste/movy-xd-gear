@@ -1,0 +1,71 @@
+{
+  "name": "Sonicware LIVEN Ambient 0",
+  "from": "midi.guide, Sonicware LIVEN Ambient O (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Velocity", "cc": 5},
+      {"name": "Dice", "cc": 56},
+      {"name": "Parameter lock", "cc": 62}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Structure", "cc": 28},
+      {"name": "Wave", "cc": 29},
+      {"name": "Harmonic", "cc": 30},
+      {"name": "Balance", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 32, "add": 64},
+      {"name": "Detune", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "Octave", "cc": 57}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Shape", "cc": 34},
+      {"name": "Amount", "cc": 35},
+      {"name": "Depth", "cc": 36}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 37},
+      {"name": "Cutoff", "cc": 38},
+      {"name": "Resonance", "cc": 39}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Shape", "cc": 42},
+      {"name": "Assign", "cc": 43},
+      {"name": "Trigger", "cc": 44},
+      {"name": "Rate", "cc": 45},
+      {"name": "Depth", "cc": 46}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Shape", "cc": 47},
+      {"name": "Assign", "cc": 48},
+      {"name": "Trigger", "cc": 49},
+      {"name": "Rate", "cc": 50},
+      {"name": "Depth", "cc": 51}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Track level", "cc": 52},
+      {"name": "Track pan", "min": -64, "max": 63, "cc": 53, "add": 64},
+      {"name": "Reverb send", "cc": 54},
+      {"name": "Shimmer send", "cc": 55},
+      {"name": "Track mute", "cc": 63}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Type", "cc": 21},
+      {"name": "Speed", "cc": 22},
+      {"name": "Amount", "cc": 23}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Pattern level", "cc": 26},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 60, "add": 64},
+      {"name": "Random step", "cc": 61}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Amplifier attack", "cc": 40},
+      {"name": "Amplifier release", "cc": 41},
+      {"name": "Voice mode", "cc": 58},
+      {"name": "Voice adjust", "cc": 59},
+      {"name": "Reverb type", "cc": 24},
+      {"name": "Reverb level", "cc": 25},
+      {"name": "Global Tune all", "min": -64, "max": 63, "cc": 20, "add": 64}
+    ] }
+  ]
+}

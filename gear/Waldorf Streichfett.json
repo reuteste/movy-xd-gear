@@ -1,0 +1,34 @@
+{
+  "name": "Waldorf Streichfett",
+  "from": "midi.guide, Waldorf Streichfett (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "FX", "params": [
+      {"name": "Type", "cc": 91},
+      {"name": "Animate Amount", "cc": 92},
+      {"name": "Phaser Amount", "cc": 93},
+      {"name": "Reverb Amount", "cc": 94}
+    ] },
+    { "name": "STR", "params": [
+      {"name": "Registration", "cc": 70},
+      {"name": "Octaves", "cc": 71},
+      {"name": "Release", "cc": 72},
+      {"name": "Crescendo", "cc": 73},
+      {"name": "ENS Type", "cc": 74},
+      {"name": "Ensemble", "cc": 75}
+    ] },
+    { "name": "Solo", "params": [
+      {"name": "Tone", "cc": 76},
+      {"name": "Tremolo", "cc": 77},
+      {"name": "Split", "cc": 78},
+      {"name": "Sustain", "cc": 79},
+      {"name": "Attack", "cc": 80},
+      {"name": "Decay", "cc": 81}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Balance", "cc": 82}
+    ] }
+  ]
+}

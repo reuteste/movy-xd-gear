@@ -1,0 +1,16 @@
+{
+  "name": "Critter Guitari Organelle S2",
+  "from": "midi.guide, Critter & Guitari Organelle S2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Knob 1", "cc": 21},
+      {"name": "Knob 2", "cc": 22},
+      {"name": "Knob 3", "cc": 23},
+      {"name": "Knob 4", "cc": 24},
+      {"name": "Aux button", "options": ["Aux button released", "Aux button pressed"], "cc": 25, "send": [0, 127]},
+      {"name": "Expression pedal", "cc": 26},
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

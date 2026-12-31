@@ -1,0 +1,123 @@
+{
+  "name": "PWM Mantis",
+  "from": "midi.guide, PWM Mantis (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Standard controls", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain pedal", "cc": 64}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Wave", "max": 5, "nrpn": 14, "bytes": 1},
+      {"name": "Shape", "max": 255, "cc": [12, 44]},
+      {"name": "Shape Mod amount", "min": -64, "max": 63, "nrpn": 21, "bytes": 1, "add": 64},
+      {"name": "Pitch Mod amount", "min": -64, "max": 63, "nrpn": 22, "bytes": 1, "add": 64},
+      {"name": "Octave", "min": -3, "max": 2, "nrpn": 24, "bytes": 1, "add": 3}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Wave", "max": 5, "nrpn": 23, "bytes": 1},
+      {"name": "Shape", "max": 255, "cc": [19, 51]},
+      {"name": "Shape Mod amount", "min": -64, "max": 63, "nrpn": 30, "bytes": 1, "add": 64},
+      {"name": "Pitch Mod amount", "min": -64, "max": 63, "nrpn": 31, "bytes": 1, "add": 64},
+      {"name": "Octave", "min": -3, "max": 2, "nrpn": 32, "bytes": 1, "add": 3},
+      {"name": "Semitone", "min": -12, "max": 12, "nrpn": 28, "bytes": 1, "add": 64},
+      {"name": "Cents", "nrpn": 29, "bytes": 1},
+      {"name": "Density", "nrpn": 26, "bytes": 1},
+      {"name": "Density rate", "nrpn": 27, "bytes": 1}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "Sub oscillator", "cc": 24},
+      {"name": "Drift", "nrpn": 10, "bytes": 1}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Oscillator balance", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Noise balance", "cc": 27},
+      {"name": "Ring Mod balance", "cc": 26},
+      {"name": "Osc level trim", "cc": 7},
+      {"name": "Noise density", "nrpn": 123, "bytes": 1}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Filter cutoff", "max": 255, "cc": [29, 61]},
+      {"name": "Filter cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Width", "cc": 75},
+      {"name": "Drive", "cc": 80},
+      {"name": "Type", "max": 7, "nrpn": 46, "bytes": 1},
+      {"name": "Keytrack", "nrpn": 48, "bytes": 1},
+      {"name": "Cutoff Mod amount", "min": -64, "max": 63, "nrpn": 49, "bytes": 1, "add": 64},
+      {"name": "Width Mod amount", "min": -64, "max": 63, "nrpn": 50, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 82},
+      {"name": "Decay", "cc": 83},
+      {"name": "Sustain", "cc": 84},
+      {"name": "Release", "cc": 85},
+      {"name": "Sustain fall", "nrpn": 57, "bytes": 1},
+      {"name": "Velocity", "min": -64, "max": 63, "nrpn": 55, "bytes": 1, "add": 64},
+      {"name": "Repeat", "options": ["Off", "On"], "nrpn": 25, "bytes": 1},
+      {"name": "Legato", "options": ["Off", "On"], "nrpn": 56, "bytes": 1}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 86},
+      {"name": "Decay", "cc": 87},
+      {"name": "Sustain", "cc": 88},
+      {"name": "Release", "cc": 89},
+      {"name": "Sustain fall", "nrpn": 62, "bytes": 1},
+      {"name": "Velocity", "min": -64, "max": 63, "nrpn": 60, "bytes": 1, "add": 64},
+      {"name": "Repeat", "options": ["Off", "On"], "nrpn": 33, "bytes": 1},
+      {"name": "Legato", "options": ["Off", "On"], "nrpn": 61, "bytes": 1}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Wave", "max": 5, "nrpn": 69, "bytes": 1},
+      {"name": "Sync mode", "options": ["Free", "Sync", "One shot"], "nrpn": 68, "bytes": 1},
+      {"name": "Rate (sync off)", "nrpn": 70, "bytes": 1},
+      {"name": "Rate (sync on)", "nrpn": 71, "bytes": 1},
+      {"name": "Fade", "min": -64, "max": 63, "nrpn": 67, "bytes": 1, "add": 64},
+      {"name": "Retrigger", "options": ["Off", "On"], "nrpn": 74, "bytes": 1}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Wave", "max": 5, "nrpn": 78, "bytes": 1},
+      {"name": "Sync mode", "options": ["Free", "Sync", "One shot"], "nrpn": 77, "bytes": 1},
+      {"name": "Rate (sync off)", "nrpn": 79, "bytes": 1},
+      {"name": "Rate (sync on)", "nrpn": 80, "bytes": 1},
+      {"name": "Fade", "min": -64, "max": 63, "nrpn": 76, "bytes": 1, "add": 64},
+      {"name": "Retrigger", "options": ["Off", "On"], "nrpn": 83, "bytes": 1}
+    ] },
+    { "name": "Modulation routing", "params": [
+      {"name": "Osc 1 shape Mod source", "max": 5, "nrpn": 128, "bytes": 1},
+      {"name": "Osc 1 shape Mod scale", "max": 5, "nrpn": 129, "bytes": 1},
+      {"name": "Osc 2 shape Mod source", "max": 5, "nrpn": 256, "bytes": 1},
+      {"name": "Osc 2 shape Mod scale", "max": 5, "nrpn": 257, "bytes": 1},
+      {"name": "Osc 1 pitch Mod source", "max": 5, "nrpn": 384, "bytes": 1},
+      {"name": "Osc 1 pitch Mod scale", "max": 5, "nrpn": 385, "bytes": 1},
+      {"name": "Osc 2 pitch Mod source", "max": 5, "nrpn": 512, "bytes": 1},
+      {"name": "Osc 2 pitch Mod scale", "max": 5, "nrpn": 513, "bytes": 1},
+      {"name": "Filter cutoff Mod source", "max": 5, "nrpn": 640, "bytes": 1},
+      {"name": "Filter cutoff Mod scale", "max": 5, "nrpn": 641, "bytes": 1},
+      {"name": "Filter width Mod source", "max": 5, "nrpn": 768, "bytes": 1},
+      {"name": "Filter width Mod scale", "max": 5, "nrpn": 769, "bytes": 1}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Enable", "options": ["Off", "On"], "nrpn": 121, "bytes": 1},
+      {"name": "Mode", "max": 5, "nrpn": 117, "bytes": 1},
+      {"name": "Octave", "max": 5, "nrpn": 119, "bytes": 1},
+      {"name": "Swing", "min": -64, "max": 63, "nrpn": 120, "bytes": 1, "add": 64},
+      {"name": "Sync", "min": 3, "max": 15, "default": 3, "nrpn": 116, "bytes": 1}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Reverb level", "cc": 91},
+      {"name": "Reverb type", "max": 7, "nrpn": 102, "bytes": 1},
+      {"name": "Reverb time", "nrpn": 103, "bytes": 1},
+      {"name": "Chorus level", "cc": 93},
+      {"name": "Chorus type", "max": 3, "nrpn": 111, "bytes": 1}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Voicing mode", "options": ["Off", "Duophonic", "Quadphonic"], "nrpn": 66, "bytes": 1},
+      {"name": "Voicing Voice spread", "nrpn": 51, "bytes": 1},
+      {"name": "Keyboard octave", "min": -4, "max": 3, "nrpn": 5, "bytes": 1, "add": 64},
+      {"name": "Glide time", "cc": 5},
+      {"name": "Glide auto", "options": ["Off", "On"], "cc": 35}
+    ] }
+  ]
+}

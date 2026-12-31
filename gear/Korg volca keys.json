@@ -1,0 +1,35 @@
+{
+  "name": "Korg volca keys",
+  "from": "midi.guide, KORG volca keys (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "VCO", "params": [
+      {"name": "Portamento", "cc": 5},
+      {"name": "Detune", "cc": 42},
+      {"name": "EG depth", "cc": 43}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Expression", "cc": 11},
+      {"name": "Voice", "options": ["Poly", "Unison", "Octave", "Fifth", "Unison ring", "Poly ring"], "cc": 40, "send": [0, 25, 50, 75, 100, 127]},
+      {"name": "Octave", "options": ["32'", "16'", "8'", "4'", "2'", "1'"], "cc": 41, "send": [0, 32, 54, 76, 98, 127]}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "Attack", "cc": 49},
+      {"name": "Decay/release", "cc": 50},
+      {"name": "Sustain", "cc": 51}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 44},
+      {"name": "EG intensity", "cc": 45}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 46},
+      {"name": "Pitch intensity", "cc": 47},
+      {"name": "Cutoff intensity", "cc": 48}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 52},
+      {"name": "Feedback", "cc": 53}
+    ] }
+  ]
+}

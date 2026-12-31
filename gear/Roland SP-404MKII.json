@@ -1,0 +1,70 @@
+{
+  "name": "Roland SP-404MKII",
+  "from": "midi.guide, Roland SP-404MKII (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Bus 1, Effects", "params": [
+      {"name": "Effect switch", "options": ["Off", "On"], "midi": "B0 13 xx", "send": [0, 127]},
+      {"name": "Effect number", "options": ["Off", "Direct FX1", "Direct FX2", "Direct FX3", "Direct FX4", "Direct FX5", "Scatter", "Downer", "Ha-Dou", "Ko-Da-Ma", "Zan-Zou", "To-Gu-Ro", "SBF", "Stopper", "Tape Echo", "TimeCtrlDly", "Super Filter", "WrmSaturator", "303 VinylSim", "404 VinylSim", "Cassette Sim", "Lo-fi", "Reverb", "Chorus", "JUNO Chorus", "Flanger", "Phaser", "Wah", "Slicer", "Tremolo/Pan", "Chromatic PS", "Hyper-Reso", "Ring Mod", "Crusher", "Overdrive", "Distortion", "Equalizer", "Compressor", "SX Reverb", "SX Delay", "Cloud Delay", "Back Spin", "DJFX Delay"], "midi": "B0 53 xx"},
+      {"name": "Control 1", "midi": "B0 10 xx"},
+      {"name": "Control 2", "midi": "B0 11 xx"},
+      {"name": "Control 3", "midi": "B0 12 xx"},
+      {"name": "Control 4", "midi": "B0 50 xx"},
+      {"name": "Control 5", "midi": "B0 51 xx"},
+      {"name": "Control 6", "midi": "B0 52 xx"}
+    ] },
+    { "name": "Bus 2, Effects", "params": [
+      {"name": "Effect switch", "options": ["Off", "On"], "midi": "B1 13 xx", "send": [0, 127]},
+      {"name": "Effect number", "options": ["Off", "Direct FX1", "Direct FX2", "Direct FX3", "Direct FX4", "Direct FX5", "Scatter", "Downer", "Ha-Dou", "Ko-Da-Ma", "Zan-Zou", "To-Gu-Ro", "SBF", "Stopper", "Tape Echo", "TimeCtrlDly", "Super Filter", "WrmSaturator", "303 VinylSim", "404 VinylSim", "Cassette Sim", "Lo-fi", "Reverb", "Chorus", "JUNO Chorus", "Flanger", "Phaser", "Wah", "Slicer", "Tremolo/Pan", "Chromatic PS", "Hyper-Reso", "Ring Mod", "Crusher", "Overdrive", "Distortion", "Equalizer", "Compressor", "SX Reverb", "SX Delay", "Cloud Delay", "Back Spin", "DJFX Delay"], "midi": "B1 53 xx"},
+      {"name": "Control 1", "midi": "B1 10 xx"},
+      {"name": "Control 2", "midi": "B1 11 xx"},
+      {"name": "Control 3", "midi": "B1 12 xx"},
+      {"name": "Control 4", "midi": "B1 50 xx"},
+      {"name": "Control 5", "midi": "B1 51 xx"},
+      {"name": "Control 6", "midi": "B1 52 xx"}
+    ] },
+    { "name": "Bus 3, Effects", "params": [
+      {"name": "Effect switch", "options": ["Off", "On"], "midi": "B2 13 xx", "send": [0, 127]},
+      {"name": "Effect number", "options": ["Off", "303 VinylSim", "404 VinylSim", "Cassette Sim", "Lo-fi", "Downer", "Compressor", "Equalizer", "Isolator", "Super Filter", "Filter+Drive", "WrmSaturator", "Overdrive", "Distortion", "Crusher", "Ring Mod", "SBF", "Resonator", "Hyper-Reso", "Chromatic PS", "Reverb", "Ha-Dou", "Zan-Zou", "Sync Delay", "TimeCtrlDly", "Ko-Da-Ma", "Tape Echo", "Chorus", "JUNO Chorus", "Flanger", "Phaser", "Wah", "Slicer", "Tremolo/Pan", "To-Gu-Ro", "DJFX Looper", "Scatter", "SX Reverb", "SX Delay", "Cloud Delay", "DJFX Delay"], "midi": "B2 53 xx"},
+      {"name": "Control 1", "midi": "B2 10 xx"},
+      {"name": "Control 2", "midi": "B2 11 xx"},
+      {"name": "Control 3", "midi": "B2 12 xx"},
+      {"name": "Control 4", "midi": "B2 50 xx"},
+      {"name": "Control 5", "midi": "B2 51 xx"},
+      {"name": "Control 6", "midi": "B2 52 xx"}
+    ] },
+    { "name": "Bus 4, Effects", "params": [
+      {"name": "Effect switch", "options": ["Off", "On"], "midi": "B3 13 xx", "send": [0, 127]},
+      {"name": "Effect number", "options": ["Off", "303 VinylSim", "404 VinylSim", "Cassette Sim", "Lo-fi", "Downer", "Compressor", "Equalizer", "Isolator", "Super Filter", "Filter+Drive", "WrmSaturator", "Overdrive", "Distortion", "Crusher", "Ring Mod", "SBF", "Resonator", "Hyper-Reso", "Chromatic PS", "Reverb", "Ha-Dou", "Zan-Zou", "Sync Delay", "TimeCtrlDly", "Ko-Da-Ma", "Tape Echo", "Chorus", "JUNO Chorus", "Flanger", "Phaser", "Wah", "Slicer", "Tremolo/Pan", "To-Gu-Ro", "DJFX Looper", "Scatter", "SX Reverb", "SX Delay", "Cloud Delay", "DJFX Delay"], "midi": "B3 53 xx"},
+      {"name": "Control 1", "midi": "B3 10 xx"},
+      {"name": "Control 2", "midi": "B3 11 xx"},
+      {"name": "Control 3", "midi": "B3 12 xx"},
+      {"name": "Control 4", "midi": "B3 50 xx"},
+      {"name": "Control 5", "midi": "B3 51 xx"},
+      {"name": "Control 6", "midi": "B3 52 xx"}
+    ] },
+    { "name": "Input, Effects", "params": [
+      {"name": "Effect switch", "options": ["Off", "On"], "midi": "B4 13 xx", "send": [0, 127]},
+      {"name": "Effect number", "options": ["Off", "Auto Pitch", "Vocoder", "Harmony", "Gt Amp Sim", "Chorus", "JUNO Chorus", "Reverb", "TimeCtrlDly", "Chromatic PS", "Downer", "WrmSaturator", "303 VinylSim", "404 VinylSim", "Cassette Sim", "Lo-fi", "Equalizer", "Compressor"], "midi": "B4 53 xx"},
+      {"name": "Control 1", "midi": "B4 10 xx"},
+      {"name": "Control 2", "midi": "B4 11 xx"},
+      {"name": "Control 3", "midi": "B4 12 xx"},
+      {"name": "Control 4", "midi": "B4 50 xx"},
+      {"name": "Control 5", "midi": "B4 51 xx"},
+      {"name": "Control 6", "midi": "B4 52 xx"}
+    ] },
+    { "name": "DJ mode", "params": [
+      {"name": "Channel 1 volume", "midi": "B0 07 xx"},
+      {"name": "Channel 2 volume", "midi": "B1 07 xx"},
+      {"name": "Pattern Seq volume", "midi": "B2 07 xx"},
+      {"name": "Crossfader", "min": -64, "max": 63, "midi": "B0 08 xx", "add": 64}
+    ] },
+    { "name": "Looper", "params": [
+      {"name": "Stop all samples", "midi": "B0 55 xx"},
+      {"name": "Reset tempo", "midi": "B0 56 xx"},
+      {"name": "Record", "options": ["Stop sampling", "Start sampling"], "midi": "B0 58 xx", "send": [0, 127]},
+      {"name": "Overdub", "midi": "B0 59 xx"},
+      {"name": "BPM / play rate", "midi": "B0 5A xx"}
+    ] }
+  ]
+}

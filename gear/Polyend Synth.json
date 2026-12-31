@@ -1,0 +1,150 @@
+{
+  "name": "Polyend Synth",
+  "from": "midi.guide, Polyend Synth (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "ACD engine", "params": [
+      {"name": "Saw mix", "cc": 20},
+      {"name": "Square mix", "cc": 21},
+      {"name": "Sub mix", "cc": 22},
+      {"name": "Noise", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Pulse width", "cc": 24},
+      {"name": "Pulse width LFO", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Pulse width Env", "cc": 26},
+      {"name": "Pitch LFO", "cc": 27}
+    ] },
+    { "name": "FAT engine", "params": [
+      {"name": "Timbre", "cc": 20},
+      {"name": "Noise", "cc": 21},
+      {"name": "Brightness", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Fatness", "cc": 27},
+      {"name": "Fatness LFO", "cc": 24}
+    ] },
+    { "name": "WAVS engine P1", "params": [
+      {"name": "Position 1", "cc": 22},
+      {"name": "Position 2", "cc": 27},
+      {"name": "Mix", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Warp 1", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Warp 2", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Noise", "cc": 29}
+    ] },
+    { "name": "WAVS engine P2", "params": [
+      {"name": "Tune 1", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Tune 2", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Detune", "cc": 31}
+    ] },
+    { "name": "WAVS engine P3", "params": [
+      {"name": "Finetune", "min": -64, "max": 63, "cc": 26, "add": 64}
+    ] },
+    { "name": "VAP engine P1", "params": [
+      {"name": "Shape 1", "cc": 22},
+      {"name": "Shape 2", "cc": 27},
+      {"name": "Mix", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Pulse width 1", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "Pulse width 2", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Tune 1", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Tune 2", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Detune", "cc": 26}
+    ] },
+    { "name": "VAP engine P2", "params": [
+      {"name": "Noise", "cc": 23},
+      {"name": "Finetune", "min": -64, "max": 63, "cc": 31, "add": 64}
+    ] },
+    { "name": "WTFM engine P1", "params": [
+      {"name": "Ratio 1", "cc": 23},
+      {"name": "Ratio 2", "cc": 24},
+      {"name": "Freq modulation", "cc": 20},
+      {"name": "Shape 1", "cc": 22},
+      {"name": "Shape 2", "cc": 27},
+      {"name": "Feedback 1", "cc": 21},
+      {"name": "Feedback 2", "cc": 28},
+      {"name": "Feedback 2 to 1", "cc": 29}
+    ] },
+    { "name": "WTFM engine P2", "params": [
+      {"name": "Finetune 1", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Finetune 2", "min": -64, "max": 63, "cc": 25, "add": 64}
+    ] },
+    { "name": "PMD exciter", "params": [
+      {"name": "Bow level", "cc": 20},
+      {"name": "Bow timbre", "cc": 21},
+      {"name": "Air level", "cc": 22},
+      {"name": "Air flow", "cc": 23},
+      {"name": "Air timbre", "cc": 24},
+      {"name": "Strike level", "cc": 25},
+      {"name": "Strike mallet", "cc": 26},
+      {"name": "Strike timbre", "cc": 27}
+    ] },
+    { "name": "PMD exciter envelope", "params": [
+      {"name": "Attack", "cc": 75},
+      {"name": "Decay", "cc": 72},
+      {"name": "Sustain", "cc": 76},
+      {"name": "Release", "cc": 73}
+    ] },
+    { "name": "PMD resonator", "params": [
+      {"name": "Form", "cc": 70},
+      {"name": "Damping", "cc": 71},
+      {"name": "Brightness", "cc": 74},
+      {"name": "Position", "cc": 85},
+      {"name": "Space", "cc": 86}
+    ] },
+    { "name": "PHZ engine P1", "params": [
+      {"name": "Shape 1", "cc": 22},
+      {"name": "Shape 2", "cc": 27},
+      {"name": "Mix", "cc": 20},
+      {"name": "Osc 1 X modulation", "cc": 21},
+      {"name": "Osc 2 X modulation", "cc": 28},
+      {"name": "Osc 1 Y modulation", "cc": 23},
+      {"name": "Osc 2 Y modulation", "cc": 29}
+    ] },
+    { "name": "PHZ engine P2", "params": [
+      {"name": "Detune", "cc": 24},
+      {"name": "Tune 1", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Tune 2", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Finetune", "min": -64, "max": 63, "cc": 26, "add": 64}
+    ] },
+    { "name": "GRAIN engine P1", "params": [
+      {"name": "Position", "cc": 20},
+      {"name": "Position spread", "cc": 21},
+      {"name": "Grain size", "cc": 24},
+      {"name": "Density", "cc": 23},
+      {"name": "Time spread", "cc": 22},
+      {"name": "Grain shape", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Pan spread", "cc": 27}
+    ] },
+    { "name": "GRAIN engine P2", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Detune spread", "cc": 26},
+      {"name": "Finetune", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Size spread", "cc": 87},
+      {"name": "Direction", "min": -64, "max": 63, "cc": 86, "add": 64},
+      {"name": "Space", "cc": 85}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Envelope amount", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "LFO", "min": -64, "max": 63, "cc": 78, "add": 64}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Frequency", "cc": 54}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "cc": 75},
+      {"name": "Decay", "cc": 72},
+      {"name": "Sustain", "cc": 76},
+      {"name": "Release", "cc": 73}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Attack", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Sustain", "cc": 82},
+      {"name": "Release", "cc": 83}
+    ] },
+    { "name": "Auxiliary envelope", "params": [
+      {"name": "Attack", "cc": 46},
+      {"name": "Decay", "cc": 47},
+      {"name": "Sustain", "cc": 48},
+      {"name": "Release", "cc": 49}
+    ] }
+  ]
+}

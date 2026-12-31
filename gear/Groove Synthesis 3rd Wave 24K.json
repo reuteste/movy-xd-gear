@@ -1,0 +1,142 @@
+{
+  "name": "Groove Synthesis 3rd Wave 24K",
+  "from": "midi.guide, Groove Synthesis 3rd Wave 24K (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Pitch", "cc": 24},
+      {"name": "Fine", "cc": 25},
+      {"name": "Wavetable", "cc": 26},
+      {"name": "Wave offset", "max": 63, "cc": 27},
+      {"name": "Level", "cc": 28}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Pitch", "cc": 29},
+      {"name": "Fine", "cc": 30},
+      {"name": "Wavetable", "cc": 31},
+      {"name": "Wave offset", "max": 63, "cc": 33},
+      {"name": "Level", "cc": 34}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Pitch", "cc": 35},
+      {"name": "Fine", "cc": 36},
+      {"name": "Wavetable", "cc": 40},
+      {"name": "Wave offset", "max": 63, "cc": 41},
+      {"name": "Level", "cc": 42}
+    ] },
+    { "name": "Effect 1", "params": [
+      {"name": "Effect on/off", "options": ["Off", "On"], "cc": 95, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 102, "send": [0, 127]},
+      {"name": "Type", "options": ["Bypass", "BBD delay", "Stereo delay", "Chorus 4: Phaser", "Flanger", "Distortion", "Leslie speaker", "Ring mod"], "cc": 103, "send": [0, 1, 2, 3, 5, 6, 7, 8]},
+      {"name": "Mix", "cc": 104},
+      {"name": "Param 1", "cc": 105},
+      {"name": "Param 2", "cc": 106},
+      {"name": "Param 3", "cc": 107}
+    ] },
+    { "name": "Effect 2", "params": [
+      {"name": "Effect on/off", "options": ["Off", "On"], "cc": 108, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 109, "send": [0, 127]},
+      {"name": "Type", "options": ["Bypass", "BBD delay", "Stereo delay", "Echoplex", "Chorus", "Phaser", "Flanger", "Distortion", "Leslie speaker", "Ring mod", "Room reverb", "Hall reverb", "Plate reverb"], "cc": 110},
+      {"name": "Mix", "cc": 111},
+      {"name": "Param 1", "cc": 112},
+      {"name": "Param 2", "cc": 113},
+      {"name": "Param 3", "cc": 114}
+    ] },
+    { "name": "Amp env", "params": [
+      {"name": "Attack", "cc": 118},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 76},
+      {"name": "Release", "cc": 77}
+    ] },
+    { "name": "Filter env", "params": [
+      {"name": "Attack", "cc": 70},
+      {"name": "Decay", "cc": 71},
+      {"name": "Sustain", "cc": 72},
+      {"name": "Release", "cc": 73}
+    ] },
+    { "name": "LPF", "params": [
+      {"name": "Cutoff", "cc": 9},
+      {"name": "Resonance", "cc": 37},
+      {"name": "Env amount", "cc": 39},
+      {"name": "Saturation", "cc": 63},
+      {"name": "Velocity", "cc": 68}
+    ] },
+    { "name": "SVF", "params": [
+      {"name": "Bandpass on/off", "options": ["Off", "On"], "cc": 57, "send": [0, 127]},
+      {"name": "Mode", "cc": 58},
+      {"name": "Cutoff", "cc": 59},
+      {"name": "Resonance", "cc": 60},
+      {"name": "Env amount", "cc": 61},
+      {"name": "Velocity", "cc": 62}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 on/off", "options": ["Off", "On"], "cc": 43, "send": [0, 127]},
+      {"name": "2 on/off", "options": ["Off", "On"], "cc": 44, "send": [0, 127]},
+      {"name": "3 on/off", "options": ["Off", "On"], "cc": 45, "send": [0, 127]},
+      {"name": "4 on/off", "options": ["Off", "On"], "cc": 46, "send": [0, 127]},
+      {"name": "Rate", "cc": 47},
+      {"name": "Amount", "cc": 48},
+      {"name": "Waveshape", "options": ["Triangle", "Sawtooth", "Reverse sawtooth", "Square", "Pulse1", "Pulse2", "Pulse3", "Random", "Sine"], "cc": 49},
+      {"name": "Destination", "max": 117, "cc": 50},
+      {"name": "Delay", "cc": 51}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "3 on/off", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "4 on/off", "options": ["Off", "On"], "cc": 82, "send": [0, 127]},
+      {"name": "3/4 attack", "cc": 83},
+      {"name": "3/4 decay", "cc": 84},
+      {"name": "3/4 sustain", "cc": 85},
+      {"name": "3/4 release", "cc": 86},
+      {"name": "3/4 destination", "max": 117, "cc": 87},
+      {"name": "3/4 amount", "cc": 88},
+      {"name": "3/4 velocity", "cc": 89},
+      {"name": "Wave env time 1/4 pot", "cc": 117}
+    ] },
+    { "name": "Wave", "params": [
+      {"name": "Flow on/off", "options": ["Off", "On"], "cc": 3, "send": [0, 127]},
+      {"name": "Env time 2/5 pot", "cc": 12},
+      {"name": "Env time 3/6 pot", "cc": 13},
+      {"name": "Env pos 1/4 enc", "max": 63, "cc": 14},
+      {"name": "Env pos 2/5 enc", "max": 63, "cc": 15},
+      {"name": "Env pos 3/6 enc", "max": 63, "cc": 16},
+      {"name": "Env 4-6 trigger", "options": ["Off", "On"], "cc": 17, "send": [0, 127]},
+      {"name": "Env osc1 on/off", "options": ["Off", "On"], "cc": 18, "send": [0, 127]},
+      {"name": "Env osc2 on/off", "options": ["Off", "On"], "cc": 19, "send": [0, 127]},
+      {"name": "Env osc3 on/off", "options": ["Off", "On"], "cc": 20, "send": [0, 127]},
+      {"name": "Env on/off", "options": ["Off", "On"], "cc": 21, "send": [0, 127]},
+      {"name": "Surfer encoder", "min": -63, "max": 63, "cc": 22, "add": 63},
+      {"name": "Surfer reset", "options": ["Off", "On"], "cc": 23, "send": [0, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "On/off", "options": ["Off", "On"], "cc": 78, "send": [0, 127]},
+      {"name": "Mode", "options": ["Up", "Down", "Up down", "Assign", "Random"], "cc": 79},
+      {"name": "Range", "options": ["1 octave", "2 octaves", "3 octaves"], "cc": 80}
+    ] },
+    { "name": "Parts", "params": [
+      {"name": "Multi-part mode on/off", "options": ["Off", "On"], "cc": 90, "send": [0, 127]},
+      {"name": "Part 1 on/off", "options": ["Off", "On"], "cc": 91, "send": [0, 127]},
+      {"name": "Part 2 on/off", "options": ["Off", "On"], "cc": 92, "send": [0, 127]},
+      {"name": "Part 3 on/off", "options": ["Off", "On"], "cc": 93, "send": [0, 127]},
+      {"name": "Part 4 on/off", "options": ["Off", "On"], "cc": 94, "send": [0, 127]}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Tempo", "cc": 52},
+      {"name": "Swing", "max": 100, "cc": 53},
+      {"name": "Quantize", "max": 6, "cc": 54},
+      {"name": "Record", "options": ["Off", "On"], "cc": 55, "send": [0, 127]},
+      {"name": "Play", "options": ["Off", "On"], "cc": 56, "send": [0, 127]}
+    ] },
+    { "name": "Voicing", "params": [
+      {"name": "Unison on/off", "options": ["Off", "On"], "cc": 115, "send": [0, 127]},
+      {"name": "Pan spread", "cc": 116},
+      {"name": "Unison Detune", "cc": 119}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Breath control", "cc": 2},
+      {"name": "Volume", "cc": 7},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Hold on/off", "options": ["Off", "On"], "cc": 69, "send": [0, 127]}
+    ] }
+  ]
+}

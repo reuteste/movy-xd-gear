@@ -1,0 +1,58 @@
+{
+  "name": "Sonicware LIVEN 8bit warps",
+  "from": "midi.guide, Sonicware LIVEN 8bit warps (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Synth", "params": [
+      {"name": "Engine", "cc": 20},
+      {"name": "Octave", "cc": 21},
+      {"name": "Velocity", "cc": 22},
+      {"name": "Detune", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Parameter 1", "cc": 24},
+      {"name": "Parameter 2", "cc": 25},
+      {"name": "Parameter 3", "cc": 26},
+      {"name": "Parameter 4", "cc": 27},
+      {"name": "Parameter 5", "cc": 28},
+      {"name": "Parameter 6", "cc": 29},
+      {"name": "Alias noise", "cc": 30}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Active", "cc": 31},
+      {"name": "Type", "cc": 32},
+      {"name": "Cutoff", "cc": 33},
+      {"name": "Resonance", "cc": 34},
+      {"name": "CO", "cc": 35}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 38},
+      {"name": "Decay", "cc": 39},
+      {"name": "Sustain", "cc": 40},
+      {"name": "Release", "cc": 41}
+    ] },
+    { "name": "Sweep", "params": [
+      {"name": "Sweep", "cc": 42},
+      {"name": "Speed", "cc": 43},
+      {"name": "Shift", "cc": 44}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Type", "cc": 45},
+      {"name": "Speed", "cc": 46},
+      {"name": "Amount", "cc": 47}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Gate time", "cc": 50},
+      {"name": "Swing", "cc": 51},
+      {"name": "Mode", "cc": 53},
+      {"name": "Mem level", "cc": 54},
+      {"name": "Parameter lock", "cc": 55}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Performance Glide/Arp type", "cc": 5},
+      {"name": "Performance Voice mode", "cc": 52},
+      {"name": "LFO rate", "cc": 36},
+      {"name": "LFO pitch", "cc": 37},
+      {"name": "Reverb type", "cc": 48},
+      {"name": "Reverb", "cc": 49}
+    ] }
+  ]
+}

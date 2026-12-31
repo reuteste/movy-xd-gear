@@ -1,0 +1,160 @@
+{
+  "name": "Moog Subsequent 37",
+  "from": "midi.guide, Moog Subsequent 37 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 74, "send": [0, 47, 79, 127]},
+      {"name": "Wave", "max": 16383, "cc": [9, 41]}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 75, "send": [0, 47, 79, 127]},
+      {"name": "Wave", "max": 16383, "cc": [14, 46]},
+      {"name": "Frequency", "min": -8192, "max": 8191, "cc": [12, 44], "add": 8192},
+      {"name": "Frequency mode", "max": 2, "nrpn": 487},
+      {"name": "Beat frequency", "min": -8192, "max": 8191, "cc": [13, 45], "add": 8192},
+      {"name": "Beat mode", "options": ["Off", "On"], "nrpn": 488},
+      {"name": "Hard sync", "options": ["Off", "On"], "cc": 77, "send": [0, 127]},
+      {"name": "Keyboard control", "options": ["Neither", "Low", "High"], "cc": 111, "send": [0, 47, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "Duo mode", "options": ["Off", "On"], "cc": 110, "send": [0, 127]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1 on", "options": ["Off", "On"], "nrpn": 490},
+      {"name": "Oscillator 1 level", "cc": 114},
+      {"name": "Sub oscillator on", "options": ["Off", "On"], "nrpn": 491},
+      {"name": "Sub Osc level", "cc": 115},
+      {"name": "Oscillator 2 on", "options": ["Off", "On"], "nrpn": 494},
+      {"name": "Oscillator 2 level", "cc": 116},
+      {"name": "Noise on", "options": ["Off", "On"], "nrpn": 495},
+      {"name": "Noise level", "cc": 117},
+      {"name": "Fdbk/external on", "options": ["Off", "On"], "nrpn": 498},
+      {"name": "Fdbk/external level", "cc": 118}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 16383, "cc": [19, 51]},
+      {"name": "Resonance", "max": 16383, "cc": [21, 53]},
+      {"name": "Multidrive", "max": 16383, "cc": [18, 50]},
+      {"name": "Slope", "options": ["-6 dB/oct", "-12 dB/oct", "-18 dB/oct", "-24 dB/oct"], "cc": 109, "send": [0, 47, 79, 127]},
+      {"name": "Envelope amount", "min": -8192, "max": 8191, "cc": [27, 59], "add": 8192},
+      {"name": "Keyboard amount", "max": 16383, "cc": [22, 54]}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Attack", "max": 16383, "cc": [23, 55]},
+      {"name": "Decay", "max": 16383, "cc": [24, 56]},
+      {"name": "Sustain", "max": 16383, "cc": [25, 57]},
+      {"name": "Release", "max": 16383, "cc": [26, 58]},
+      {"name": "Delay", "cc": 103},
+      {"name": "Hold", "cc": 105},
+      {"name": "Velocity amount", "cc": 86},
+      {"name": "Keyboard tracking", "cc": 79},
+      {"name": "Multi trigger", "options": ["Off", "On"], "cc": 112, "send": [0, 127]},
+      {"name": "Reset", "options": ["Off", "On"], "cc": 82, "send": [0, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 515},
+      {"name": "Loop", "options": ["Off", "On"], "nrpn": 516},
+      {"name": "Latch", "options": ["Off", "On"], "nrpn": 517},
+      {"name": "Clock divider", "max": 20, "nrpn": 518},
+      {"name": "Attack exponential", "options": ["Off", "On"], "nrpn": 520}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "max": 16383, "cc": [28, 60]},
+      {"name": "Decay", "max": 16383, "cc": [29, 61]},
+      {"name": "Sustain", "max": 16383, "cc": [30, 62]},
+      {"name": "Release", "max": 16383, "cc": [31, 63]},
+      {"name": "Delay", "cc": 104},
+      {"name": "Hold", "cc": 106},
+      {"name": "Velocity amount", "cc": 87},
+      {"name": "Keyboard amount", "cc": 80},
+      {"name": "Multi trigger", "options": ["Off", "On"], "cc": 113, "send": [0, 127]},
+      {"name": "Reset", "options": ["Off", "On"], "cc": 83, "send": [0, 127]}
+    ] },
+    { "name": "Modulation 1", "params": [
+      {"name": "Source", "options": ["Triangle LFO", "Square LFO", "Sawtooth LFO", "Ramp LFO", "Sample & hold LFO", "Filter envelope/programmable"], "cc": 71, "send": [0, 31, 53, 74, 95, 127]},
+      {"name": "Destination", "options": ["LFO 2 rate", "Amplifier level", "Oscillator 1 wave", "Oscillator 1 + 2 wave", "Oscillator 2 wave", "Noise level", "Envelope time/programmable"], "cc": 91, "send": [0, 27, 45, 63, 81, 100, 127]},
+      {"name": "Pitch destination", "options": ["Oscillator 1 + 2", "Oscillator 1", "Oscillator 2"], "cc": 70, "send": [0, 63, 127]},
+      {"name": "Pitch amount", "min": -8192, "max": 8191, "cc": [4, 36], "add": 8192},
+      {"name": "Filter amount", "min": -8192, "max": 8191, "cc": [11, 43], "add": 8192},
+      {"name": "Programmable Dest Amt", "min": -8192, "max": 8191, "cc": [20, 52], "add": 8192},
+      {"name": "Programmable source", "max": 7, "nrpn": 441},
+      {"name": "Programmable Dest", "max": 88, "nrpn": 443},
+      {"name": "Mod wheel amount", "min": -8192, "max": 8191, "nrpn": 435, "add": 8192},
+      {"name": "Velocity amount", "min": -8192, "max": 8191, "nrpn": 436, "add": 8192},
+      {"name": "Pressure amount", "min": -8192, "max": 8191, "nrpn": 437, "add": 8192},
+      {"name": "Controller 4 Amt", "min": -8192, "max": 8191, "nrpn": 438, "add": 8192}
+    ] },
+    { "name": "Modulation 2", "params": [
+      {"name": "Source", "options": ["Triangle LFO", "Square LFO", "Sawtooth LFO", "Ramp LFO", "Sample & hold LFO", "Filter envelope/programmable"], "cc": 72, "send": [0, 31, 53, 74, 95, 127]},
+      {"name": "Destination", "options": ["LFO 1 rate", "Amplifier level", "Oscillator 1 wave", "Oscillator 1 + 2 wave", "Oscillator 2 wave", "Noise level", "Envelope time/programmable"], "cc": 92, "send": [0, 27, 45, 63, 81, 100, 127]},
+      {"name": "Pitch destination", "options": ["Oscillator 1 + 2", "Oscillator 1", "Oscillator 2"], "cc": 88, "send": [0, 63, 127]},
+      {"name": "Pitch amount", "min": -8192, "max": 8191, "cc": [15, 47], "add": 8192},
+      {"name": "Filter amount", "min": -8192, "max": 8191, "cc": [16, 48], "add": 8192},
+      {"name": "Programmable Dest Amt", "min": -8192, "max": 8191, "cc": [17, 49], "add": 8192},
+      {"name": "Programmable source", "max": 7, "nrpn": 466},
+      {"name": "Programmable Dest", "max": 88, "nrpn": 468},
+      {"name": "Mod wheel amount", "min": -8192, "max": 8191, "nrpn": 460, "add": 8192},
+      {"name": "Velocity amount", "min": -8192, "max": 8191, "nrpn": 461, "add": 8192},
+      {"name": "Pressure amount", "min": -8192, "max": 8191, "nrpn": 462, "add": 8192},
+      {"name": "Controller 4 Amt", "min": -8192, "max": 8191, "nrpn": 463, "add": 8192}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "max": 16383, "cc": [3, 35]},
+      {"name": "Clock divider", "options": ["4 whole notes", "3 whole notes", "2 whole notes", "Whole + half note", "Whole note", "Dotted half note", "Whole note triplet", "Half note", "Dotted quarter note", "Half note triplet", "Quarter note", "Dotted 8th note", "Quarter note triplet", "8th note", "Dotted 16th note", "8th note triplet", "16th note", "16th note triplet", "32nd note", "32nd note triplet", "64th note triplet"], "cc": 3, "send": [0, 9, 15, 21, 27, 33, 39, 45, 51, 57, 64, 70, 76, 82, 88, 94, 100, 106, 112, 118, 127]},
+      {"name": "Range", "options": ["Low", "Medium", "High"], "cc": 76, "send": [0, 63, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 425},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 93, "send": [0, 127]},
+      {"name": "Clock source", "max": 1, "nrpn": 428},
+      {"name": "Keyboard tracking", "max": 16383, "nrpn": 430}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "max": 16383, "cc": [8, 40]},
+      {"name": "Clock divider", "options": ["4 whole notes", "3 whole notes", "2 whole notes", "Whole + half note", "Whole note", "Dotted half note", "Whole note triplet", "Half note", "Dotted quarter note", "Half note triplet", "Quarter note", "Dotted 8th note", "Quarter note triplet", "8th note", "Dotted 16th note", "8th note triplet", "16th note", "16th note triplet", "32nd note", "32nd note triplet", "64th note triplet"], "cc": 8, "send": [0, 9, 15, 21, 27, 33, 39, 45, 51, 57, 64, 70, 76, 82, 88, 94, 100, 106, 112, 118, 127]},
+      {"name": "Range", "options": ["Low", "Medium", "High"], "cc": 78, "send": [0, 63, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 450},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 95, "send": [0, 127]},
+      {"name": "Clock source", "max": 1, "nrpn": 453},
+      {"name": "Keyboard tracking", "max": 16383, "nrpn": 455}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "On", "options": ["Off", "On"], "cc": 73, "send": [0, 127]},
+      {"name": "Run", "options": ["Off", "On"], "nrpn": 410},
+      {"name": "Latch", "options": ["Off", "On"], "cc": 69, "send": [0, 127]},
+      {"name": "Rate", "max": 16383, "nrpn": 403},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 404},
+      {"name": "Range", "max": 6, "nrpn": 405},
+      {"name": "Back/forth", "options": ["Off", "On"], "nrpn": 406},
+      {"name": "Back/forth mode", "max": 1, "nrpn": 407},
+      {"name": "Invert", "options": ["Off", "On"], "nrpn": 408},
+      {"name": "Pattern", "max": 5, "nrpn": 409},
+      {"name": "Gate length", "max": 16383, "nrpn": 412},
+      {"name": "Clock divider", "options": ["4 whole notes", "3 whole notes", "2 whole notes", "Whole + half note", "Whole note", "Dotted half note", "Whole note triplet", "Half note", "Dotted quarter note", "Half note triplet", "Quarter note", "Dotted 8th note", "Quarter note triplet", "8th note", "Dotted 16th note", "8th note triplet", "16th note", "16th note triplet", "32nd note", "32nd note triplet", "64th note triplet"], "nrpn": 413},
+      {"name": "Step 1 reset", "options": ["Off", "On"], "nrpn": 416}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "On", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Time", "max": 16383, "cc": [5, 37]},
+      {"name": "Type", "options": ["Linear constant rate", "Linear constant time", "Exponential"], "cc": 85, "send": [0, 63, 127]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 94, "send": [0, 127]},
+      {"name": "Destination Osc", "options": ["Oscillator 1 + 2", "Oscillator 1", "Oscillator 2"], "cc": 102, "send": [0, 63, 127]},
+      {"name": "Gate", "options": ["Off", "On"], "nrpn": 420}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Master volume", "max": 16383, "cc": [7, 39]},
+      {"name": "Keyboard octave", "options": ["-2 octaves", "-1 octave", "0", "+1 octave", "+2 octaves"], "cc": 89, "send": [0, 38, 63, 89, 127]},
+      {"name": "Keyboard transpose", "min": -64, "max": 63, "cc": 119, "add": 64}
+    ] },
+    { "name": "Reserved", "params": [
+      {"name": "MIDI breath Ctrl", "max": 16383, "cc": [2, 34]},
+      {"name": "MIDI pan", "max": 16383, "cc": [10, 42]},
+      {"name": "Portamento control", "cc": 84}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Mod wheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Hold pedal/sustain", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Pitch bend up Amt", "max": 24, "cc": 107},
+      {"name": "Pitch bend down Amt", "max": 24, "cc": 108}
+    ] }
+  ]
+}

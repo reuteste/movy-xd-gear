@@ -1,0 +1,60 @@
+{
+  "name": "Sonicware LIVEN XFM",
+  "from": "midi.guide, Sonicware LIVEN XFM (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 37},
+      {"name": "Cutoff", "cc": 38},
+      {"name": "Resonance", "cc": 39},
+      {"name": "ENV Depth", "cc": 40},
+      {"name": "ENV Time", "cc": 41}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Shape", "cc": 42},
+      {"name": "Delay", "cc": 43},
+      {"name": "Rate", "cc": 44},
+      {"name": "Pitch", "cc": 45},
+      {"name": "Filter Depth", "cc": 46}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Type", "cc": 20},
+      {"name": "Speed", "cc": 21},
+      {"name": "Amount", "cc": 22},
+      {"name": "Line IN FX", "cc": 25},
+      {"name": "FX", "cc": 50}
+    ] },
+    { "name": "Synth", "params": [
+      {"name": "Synth", "cc": 27},
+      {"name": "Param1", "cc": 29},
+      {"name": "Param2", "cc": 30},
+      {"name": "Param3", "cc": 31},
+      {"name": "Param4", "cc": 32},
+      {"name": "Param5", "cc": 33},
+      {"name": "Param6", "cc": 34},
+      {"name": "Param7", "cc": 35},
+      {"name": "Param8", "cc": 36}
+    ] },
+    { "name": "More", "params": [
+      {"name": "PTN Level", "cc": 23},
+      {"name": "Track Level", "cc": 60},
+      {"name": "Release Gate", "cc": 47},
+      {"name": "Voice Mode", "cc": 55},
+      {"name": "Voice ADJ", "cc": 56},
+      {"name": "SEQ Mode", "cc": 24},
+      {"name": "Swing", "cc": 49},
+      {"name": "Velocity", "cc": 5},
+      {"name": "Octave", "cc": 28},
+      {"name": "Dice", "cc": 48},
+      {"name": "Sweep", "cc": 51},
+      {"name": "Sweep Speed", "cc": 52},
+      {"name": "Sweep Range", "cc": 53},
+      {"name": "Sweet Curve", "cc": 54},
+      {"name": "Transpose", "cc": 57},
+      {"name": "Random Step", "cc": 58},
+      {"name": "PRM Lock", "cc": 59},
+      {"name": "Track PAN", "cc": 61},
+      {"name": "Track Mute", "cc": 62}
+    ] }
+  ]
+}

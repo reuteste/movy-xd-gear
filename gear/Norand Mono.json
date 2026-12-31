@@ -1,0 +1,51 @@
+{
+  "name": "Norand Mono",
+  "from": "midi.guide, Norand Mono (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Freq", "cc": 48},
+      {"name": "Detune", "cc": 49},
+      {"name": "WAV", "cc": 50},
+      {"name": "VOL", "cc": 51}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Freq", "cc": 54},
+      {"name": "Detune", "cc": 55},
+      {"name": "WAV", "cc": 56},
+      {"name": "Volume", "cc": 57}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 7}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Follow Filter", "cc": 77}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Attack", "cc": 43},
+      {"name": "Decay", "cc": 44},
+      {"name": "Sustain", "cc": 45},
+      {"name": "Release", "cc": 46},
+      {"name": "Filter ENV Amount", "cc": 47},
+      {"name": "X ENV Attack", "cc": 80},
+      {"name": "X ENV Decay", "cc": 81},
+      {"name": "X ENV Amount", "cc": 82},
+      {"name": "X ENV Type", "cc": 83}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Reset Mod Phase", "cc": 14},
+      {"name": "X MOD Rate", "cc": 78},
+      {"name": "X MOD Amount", "cc": 79},
+      {"name": "X MOD WAV", "cc": 84}
+    ] },
+    { "name": "More", "params": [
+      {"name": "GO TO Step", "cc": 15},
+      {"name": "FM Amount", "cc": 52},
+      {"name": "Sync", "cc": 53},
+      {"name": "RES", "cc": 75},
+      {"name": "Color", "cc": 76}
+    ] }
+  ]
+}

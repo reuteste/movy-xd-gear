@@ -1,0 +1,22 @@
+{
+  "name": "Korg volca sample",
+  "from": "midi.guide, KORG volca sample (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Sample", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Pan", "cc": 10},
+      {"name": "Start point", "cc": 40},
+      {"name": "Length", "cc": 41},
+      {"name": "Hi cutoff", "cc": 42},
+      {"name": "Speed", "cc": 43}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "Pitch EG intensity", "cc": 44},
+      {"name": "Pitch EG attack", "cc": 45},
+      {"name": "Pitch EG decay", "cc": 46},
+      {"name": "Amp EG attack", "cc": 47},
+      {"name": "Amp EG decay", "cc": 48}
+    ] }
+  ]
+}

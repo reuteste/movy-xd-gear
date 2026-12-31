@@ -1,0 +1,106 @@
+{
+  "name": "Fred's Lab Tooro",
+  "from": "midi.guide, Fred's Lab Tooro (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Bend Range", "cc": 86},
+      {"name": "Tune", "cc": 85}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 Wave", "cc": 70},
+      {"name": "1 Coarse", "cc": 21},
+      {"name": "1 FM Amount", "cc": 22},
+      {"name": "1 Level", "cc": 23},
+      {"name": "1 Table", "cc": 24},
+      {"name": "1 Fine", "cc": 25},
+      {"name": "1 FM Rate", "cc": 26},
+      {"name": "1 Sync", "cc": 27},
+      {"name": "2 Wave", "cc": 77},
+      {"name": "2 Coarse", "cc": 31},
+      {"name": "2 FM Amount", "cc": 32},
+      {"name": "2 Level", "cc": 33},
+      {"name": "2 Table", "cc": 34},
+      {"name": "2 Fine", "cc": 35},
+      {"name": "2 FM Rate", "cc": 36},
+      {"name": "2 Sync", "cc": 37},
+      {"name": "Noise", "cc": 78},
+      {"name": "Ring", "cc": 79}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "A Attack", "cc": 73},
+      {"name": "A Decay", "cc": 40},
+      {"name": "A Sustain", "cc": 41},
+      {"name": "A Release", "cc": 72},
+      {"name": "A Velo", "cc": 43},
+      {"name": "A Hold", "cc": 42},
+      {"name": "A After", "cc": 44},
+      {"name": "A Trigger", "cc": 45},
+      {"name": "F Attack", "cc": 46},
+      {"name": "F Decay", "cc": 47},
+      {"name": "F Sustain", "cc": 48},
+      {"name": "F Release", "cc": 49},
+      {"name": "F Velo", "cc": 51},
+      {"name": "F Hold", "cc": 50},
+      {"name": "F After", "cc": 52},
+      {"name": "F Trigger", "cc": 53}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Resonance", "cc": 71},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Env F Amount", "cc": 54},
+      {"name": "Track", "cc": 55},
+      {"name": "After", "cc": 56},
+      {"name": "LFO 1 Amount", "cc": 57}
+    ] },
+    { "name": "Shaper", "params": [
+      {"name": "Cutoff", "cc": 75},
+      {"name": "Resonance", "cc": 76},
+      {"name": "Env A Amount", "cc": 58},
+      {"name": "Track", "cc": 59},
+      {"name": "Mode", "cc": 60},
+      {"name": "LFO 2 Amount", "cc": 61}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Shape", "cc": 102},
+      {"name": "1 Speed", "cc": 103},
+      {"name": "1 Rise", "cc": 104},
+      {"name": "1 Phase", "cc": 105},
+      {"name": "2 Shape", "cc": 106},
+      {"name": "2 Speed", "cc": 107},
+      {"name": "2 Rise", "cc": 108},
+      {"name": "2 Phase", "cc": 109}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Mode", "cc": 110},
+      {"name": "Grid", "cc": 111},
+      {"name": "Tempo", "cc": 112},
+      {"name": "Hold", "cc": 113},
+      {"name": "Amp Level", "cc": 80},
+      {"name": "Amp Pan", "cc": 81}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Env F", "cc": 17},
+      {"name": "Env A", "cc": 18},
+      {"name": "LFO 1", "cc": 19},
+      {"name": "LFO 2", "cc": 20},
+      {"name": "Mod Wheel", "cc": 87},
+      {"name": "Pitch", "cc": 88},
+      {"name": "Velocity", "cc": 89},
+      {"name": "Aftertouch", "cc": 90}
+    ] },
+    { "name": "Level", "params": [
+      {"name": "Multi Level", "cc": 7},
+      {"name": "Balance", "cc": 10}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Mix", "cc": 91},
+      {"name": "Feedback", "cc": 12},
+      {"name": "Length", "cc": 14},
+      {"name": "Depth", "cc": 93},
+      {"name": "Mode", "cc": 13},
+      {"name": "Speed", "cc": 15}
+    ] }
+  ]
+}

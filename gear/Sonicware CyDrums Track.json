@@ -1,0 +1,120 @@
+{
+  "name": "Sonicware CyDrums Track",
+  "from": "midi.guide, Sonicware CyDrums (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Track mixer level", "cc": 117},
+      {"name": "Track mixer pan", "min": -64, "max": 63, "cc": 118, "add": 64},
+      {"name": "Track mixer mute", "cc": 119}
+    ] },
+    { "name": "Pad", "params": [
+      {"name": "Scale", "cc": 111},
+      {"name": "Key", "cc": 112},
+      {"name": "Legato", "cc": 113}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Sequence length", "cc": 30},
+      {"name": "Note value", "cc": 31},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 32, "add": 64},
+      {"name": "Track choke", "cc": 33},
+      {"name": "Sequence mode", "cc": 34},
+      {"name": "Random step", "cc": 35},
+      {"name": "Dice", "cc": 36},
+      {"name": "Quantize", "cc": 37},
+      {"name": "Track swing", "cc": 38}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Structure type", "cc": 39},
+      {"name": "Wavetable 1 type", "cc": 40},
+      {"name": "Wavetable 1 curve", "cc": 42},
+      {"name": "Wavetable 1 start", "cc": 44},
+      {"name": "Wavetable 1 speed", "cc": 46},
+      {"name": "Wavetable 1 end", "cc": 48},
+      {"name": "Wavetable 1 direction", "cc": 50},
+      {"name": "Wavetable 1 mute", "cc": 52},
+      {"name": "Wavetable 2 type", "cc": 41},
+      {"name": "Wavetable 2 curve", "cc": 43},
+      {"name": "Wavetable 2 start", "cc": 45},
+      {"name": "Wavetable 2 speed", "cc": 47},
+      {"name": "Wavetable 2 end", "cc": 49},
+      {"name": "Wavetable 2 direction", "cc": 51},
+      {"name": "Wavetable 2 mute", "cc": 53}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Type", "cc": 54},
+      {"name": "Level", "cc": 55},
+      {"name": "Time", "cc": 56},
+      {"name": "Resonance Freq", "cc": 57},
+      {"name": "Mute", "cc": 58}
+    ] },
+    { "name": "Tick", "params": [
+      {"name": "Pulse type", "cc": 59},
+      {"name": "Level", "cc": 60},
+      {"name": "Time", "cc": 61},
+      {"name": "Mute", "cc": 62}
+    ] },
+    { "name": "Sound", "params": [
+      {"name": "Property A1", "cc": 65},
+      {"name": "Property A2", "cc": 66},
+      {"name": "Property B1", "cc": 67},
+      {"name": "Property B2", "cc": 68},
+      {"name": "Property C1", "cc": 69},
+      {"name": "Property C2", "cc": 70},
+      {"name": "Property D1", "cc": 71},
+      {"name": "Property D2", "cc": 72},
+      {"name": "Velocity sense", "cc": 73},
+      {"name": "Glide", "cc": 74},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 75, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 76},
+      {"name": "Frequency", "cc": 77},
+      {"name": "Resonance", "cc": 78},
+      {"name": "Gain", "cc": 79},
+      {"name": "Envelope depth", "cc": 80},
+      {"name": "Envelope invert", "cc": 84},
+      {"name": "Envelope delay", "cc": 83},
+      {"name": "Envelope attack", "cc": 81},
+      {"name": "Envelope decay", "cc": 82},
+      {"name": "Envelope repeat", "cc": 85}
+    ] },
+    { "name": "Velocity modulation", "params": [
+      {"name": "1 assign", "cc": 86},
+      {"name": "1 sense", "cc": 88},
+      {"name": "1 threshold", "cc": 90},
+      {"name": "2 assign", "cc": 87},
+      {"name": "2 sense", "cc": 89},
+      {"name": "2 threshold", "cc": 91}
+    ] },
+    { "name": "Aftertouch Mod", "params": [
+      {"name": "1 assign", "cc": 92},
+      {"name": "1 sense", "cc": 94},
+      {"name": "1 speed", "cc": 96},
+      {"name": "2 assign", "cc": 93},
+      {"name": "2 sense", "cc": 95},
+      {"name": "2 speed", "cc": 97}
+    ] },
+    { "name": "Modulation envelope", "params": [
+      {"name": "Assign", "cc": 98},
+      {"name": "Depth", "cc": 101},
+      {"name": "Delay", "cc": 102},
+      {"name": "Attack", "cc": 99},
+      {"name": "Decay", "cc": 100},
+      {"name": "Repeat", "cc": 103}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Attack", "cc": 104},
+      {"name": "Decay", "cc": 105},
+      {"name": "Sustain", "cc": 106},
+      {"name": "Release", "cc": 107},
+      {"name": "Curve", "cc": 108},
+      {"name": "Level", "cc": 109},
+      {"name": "Distortion", "cc": 110},
+      {"name": "Effect connection", "cc": 114},
+      {"name": "Effect reverb send", "cc": 115},
+      {"name": "FX sidechain Comp send", "cc": 116}
+    ] }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Tasty Chips GR-1",
+  "from": "midi.guide, Tasty Chips GR-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Position", "cc": 2},
+      {"name": "Density", "cc": 3},
+      {"name": "Grain size", "cc": 4},
+      {"name": "Spray", "cc": 5},
+      {"name": "Tune", "cc": 7},
+      {"name": "Panspray", "cc": 10},
+      {"name": "Scan", "min": -64, "max": 63, "cc": 11, "add": 64},
+      {"name": "Scan key sync", "cc": 33},
+      {"name": "Patch volume", "cc": 36},
+      {"name": "Resample antialias on/off", "cc": 37},
+      {"name": "Master volume", "cc": 39},
+      {"name": "Pitch bend range", "min": -64, "max": 63, "cc": 60, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 8},
+      {"name": "Resonance", "min": -64, "max": 63, "cc": 9, "add": 64}
+    ] },
+    { "name": "Window", "params": [
+      {"name": "Sides", "cc": 12},
+      {"name": "Title", "options": ["Sine", "Random", "Saw", "Square"], "cc": 13},
+      {"name": "Curve", "options": ["Sine", "Random", "Saw", "Square"], "cc": 14}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "cc": 15},
+      {"name": "Frequency", "cc": 17},
+      {"name": "Amount", "cc": 18},
+      {"name": "Destination", "options": ["Tune", "Pos", "Spray", "Size", "Dens", "Cutoff"], "cc": 27},
+      {"name": "Key sync", "cc": 31}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Waveform", "cc": 16},
+      {"name": "Frequency", "cc": 19},
+      {"name": "Amount", "cc": 20},
+      {"name": "Destination", "options": ["Tune", "Pos", "Spray", "Size", "Dens", "Cutoff"], "cc": 28},
+      {"name": "Key sync", "cc": 32}
+    ] },
+    { "name": "CV", "params": [
+      {"name": "1 amount", "cc": 21},
+      {"name": "1 destination", "options": ["Tune", "Pos", "Spray", "Size", "Dens", "Cutoff"], "cc": 29},
+      {"name": "2 amount", "cc": 22},
+      {"name": "2 destination", "options": ["Tune", "Pos", "Spray", "Size", "Dens", "Cutoff"], "cc": 30}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack time", "cc": 23},
+      {"name": "Decay time", "cc": 24},
+      {"name": "Sustain amplitude", "cc": 25},
+      {"name": "Release time", "cc": 26}
+    ] }
+  ]
+}

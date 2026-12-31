@@ -1,0 +1,92 @@
+{
+  "name": "Squarp Rample",
+  "from": "midi.guide, Squarp instruments Rample (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "SP1 Voice Parameters", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "default": -1, "cc": 10, "add": 64},
+      {"name": "Bits", "min": -64, "max": 63, "default": -1, "cc": 11, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 12, "add": 64},
+      {"name": "Freeze", "min": -64, "max": 63, "default": -1, "cc": 13, "add": 64},
+      {"name": "Start point", "cc": 14},
+      {"name": "Length", "default": 127, "cc": 15},
+      {"name": "Envelope", "min": -64, "max": 63, "default": -1, "cc": 16, "add": 64},
+      {"name": "Run mode", "options": ["Toggle loop", "One shot", "Gate high only"], "default": 1, "cc": 17, "send": [0, 63, 127]},
+      {"name": "Level", "min": -64, "max": 63, "default": -1, "cc": 18, "add": 64},
+      {"name": "Layer", "cc": 19}
+    ] },
+    { "name": "SP2 Voice Parameters", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "default": -1, "cc": 20, "add": 64},
+      {"name": "Bits", "min": -64, "max": 63, "default": -1, "cc": 21, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 22, "add": 64},
+      {"name": "Freeze", "min": -64, "max": 63, "default": -1, "cc": 23, "add": 64},
+      {"name": "Start point", "cc": 24},
+      {"name": "Length", "default": 127, "cc": 25},
+      {"name": "Envelope", "min": -64, "max": 63, "default": -1, "cc": 26, "add": 64},
+      {"name": "Run mode", "options": ["Toggle loop", "One shot", "Gate high only"], "default": 1, "cc": 27, "send": [0, 63, 127]},
+      {"name": "Level", "min": -64, "max": 63, "default": -1, "cc": 28, "add": 64},
+      {"name": "Layer", "cc": 29}
+    ] },
+    { "name": "SP3 Voice Parameters", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "default": -1, "cc": 30, "add": 64},
+      {"name": "Bits", "min": -64, "max": 63, "default": -1, "cc": 31, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 32, "add": 64},
+      {"name": "Freeze", "min": -64, "max": 63, "default": -1, "cc": 33, "add": 64},
+      {"name": "Start point", "cc": 34},
+      {"name": "Length", "default": 127, "cc": 35},
+      {"name": "Envelope", "min": -64, "max": 63, "default": -1, "cc": 36, "add": 64},
+      {"name": "Run mode", "options": ["Toggle loop", "One shot", "Gate high only"], "default": 1, "cc": 37, "send": [0, 63, 127]},
+      {"name": "Level", "min": -64, "max": 63, "default": -1, "cc": 38, "add": 64},
+      {"name": "Layer", "cc": 39}
+    ] },
+    { "name": "SP4 Voice Parameters", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "default": -1, "cc": 40, "add": 64},
+      {"name": "Bits", "min": -64, "max": 63, "default": -1, "cc": 41, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 42, "add": 64},
+      {"name": "Freeze", "min": -64, "max": 63, "default": -1, "cc": 43, "add": 64},
+      {"name": "Start point", "cc": 44},
+      {"name": "Length", "default": 127, "cc": 45},
+      {"name": "Envelope", "min": -64, "max": 63, "default": -1, "cc": 46, "add": 64},
+      {"name": "Run mode", "options": ["Toggle loop", "One shot", "Gate high only"], "default": 1, "cc": 47, "send": [0, 63, 127]},
+      {"name": "Level", "min": -64, "max": 63, "default": -1, "cc": 48, "add": 64},
+      {"name": "Layer", "cc": 49}
+    ] },
+    { "name": "All Channel Voice Parameters", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "default": -1, "cc": 50, "add": 64},
+      {"name": "Bits", "min": -64, "max": 63, "default": -1, "cc": 51, "add": 64},
+      {"name": "Filter", "min": -64, "max": 63, "default": -1, "cc": 52, "add": 64},
+      {"name": "Freeze", "min": -64, "max": 63, "default": -1, "cc": 53, "add": 64},
+      {"name": "Start point", "cc": 54},
+      {"name": "Length", "default": 127, "cc": 55},
+      {"name": "Envelope", "min": -64, "max": 63, "default": -1, "cc": 56, "add": 64},
+      {"name": "Run mode", "options": ["Toggle loop", "One shot", "Gate high only"], "default": 1, "cc": 57, "send": [0, 63, 127]},
+      {"name": "Level", "min": -64, "max": 63, "default": -1, "cc": 58, "add": 64},
+      {"name": "Layer", "cc": 59}
+    ] },
+    { "name": "Layer Mode Controls", "params": [
+      {"name": "All Chan Layer Mode", "options": ["Manual", "Random", "Cyclic", "Reverse Cyclic", "Velocity"], "default": 2, "cc": 60},
+      {"name": "SP1 Layer Mode", "options": ["Manual", "Random", "Cyclic", "Reverse Cyclic", "Velocity"], "default": 2, "cc": 61},
+      {"name": "SP2 Layer Mode", "options": ["Manual", "Random", "Cyclic", "Reverse Cyclic", "Velocity"], "default": 2, "cc": 62},
+      {"name": "SP3 Layer Mode", "options": ["Manual", "Random", "Cyclic", "Reverse Cyclic", "Velocity"], "default": 2, "cc": 63},
+      {"name": "SP4 Layer Mode", "options": ["Manual", "Random", "Cyclic", "Reverse Cyclic", "Velocity"], "default": 2, "cc": 64}
+    ] },
+    { "name": "Punch FX", "params": [
+      {"name": "SP1 Punch FX", "options": ["Disabled", "Enabled"], "cc": 91, "send": [0, 127]},
+      {"name": "SP2 Punch FX", "options": ["Disabled", "Enabled"], "cc": 92, "send": [0, 127]},
+      {"name": "SP3 Punch FX", "options": ["Disabled", "Enabled"], "cc": 93, "send": [0, 127]},
+      {"name": "SP4 Punch FX", "options": ["Disabled", "Enabled"], "cc": 94, "send": [0, 127]}
+    ] },
+    { "name": "Master FX", "params": [
+      {"name": "Tape Amount", "cc": 110},
+      {"name": "Compressor Preset", "options": ["Disabled", "Glue", "Peak Limiter", "Slow Opto", "Drum Transient", "Punchy VCA", "Leveling amp", "Parallel", "Agressive Limiter FET", "Mastering"], "cc": 111},
+      {"name": "Compressor Amount", "cc": 112}
+    ] },
+    { "name": "Kit Select", "params": [
+      {"name": "(Instant)", "max": 99, "cc": 98},
+      {"name": "Select Bank", "max": 25, "cc": 99},
+      {"name": "(Other Bank)", "max": 99, "cc": 0},
+      {"name": "Prev Kit", "cc": 100},
+      {"name": "Next Kit", "cc": 101}
+    ] }
+  ]
+}

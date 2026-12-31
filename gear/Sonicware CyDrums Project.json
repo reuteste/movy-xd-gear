@@ -1,0 +1,51 @@
+{
+  "name": "Sonicware CyDrums Project",
+  "from": "midi.guide, Sonicware CyDrums (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Master", "params": [
+      {"name": "Pattern playback", "cc": 0},
+      {"name": "Song playback", "cc": 1},
+      {"name": "Level", "cc": 2},
+      {"name": "Pattern level", "cc": 3}
+    ] },
+    { "name": "External", "params": [
+      {"name": "Level", "cc": 124},
+      {"name": "Reverb send", "cc": 125},
+      {"name": "USB level", "cc": 126},
+      {"name": "USB reverb send", "cc": 127}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Routing type", "cc": 5},
+      {"name": "1 type", "cc": 6},
+      {"name": "1 on/off", "cc": 8},
+      {"name": "1 parameter 1", "cc": 10},
+      {"name": "1 parameter 2", "cc": 12},
+      {"name": "1 parameter 3", "cc": 14},
+      {"name": "1 parameter 4", "cc": 16},
+      {"name": "2 type", "cc": 7},
+      {"name": "2 on/off", "cc": 9},
+      {"name": "2 parameter 1", "cc": 11},
+      {"name": "2 parameter 2", "cc": 13},
+      {"name": "2 parameter 3", "cc": 15},
+      {"name": "2 parameter 4", "cc": 17}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Enable", "cc": 18},
+      {"name": "Mix", "cc": 19},
+      {"name": "High damp", "cc": 20},
+      {"name": "Decay", "cc": 21},
+      {"name": "Low cut", "cc": 22},
+      {"name": "Mute position", "cc": 23}
+    ] },
+    { "name": "Master effects", "params": [
+      {"name": "Type", "cc": 24},
+      {"name": "On/off", "cc": 25},
+      {"name": "Parameter 1", "cc": 26},
+      {"name": "Parameter 2", "cc": 27},
+      {"name": "Parameter 3", "cc": 28},
+      {"name": "Parameter 4", "cc": 29}
+    ] }
+  ]
+}

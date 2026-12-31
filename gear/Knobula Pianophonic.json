@@ -1,0 +1,33 @@
+{
+  "name": "Knobula Pianophonic",
+  "from": "midi.guide, Knobula Pianophonic (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Voice", "params": [
+      {"name": "Chord select", "cc": 1}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack offset", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "Decay offset", "min": -64, "max": 63, "cc": 75, "add": 64},
+      {"name": "Release offset", "min": -64, "max": 63, "cc": 72, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Offset", "min": -64, "max": 63, "cc": 74, "add": 64}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Detune offset", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "Start Pos offset", "min": -64, "max": 63, "cc": 78, "add": 64},
+      {"name": "Morph speed offset", "min": -64, "max": 63, "cc": 77, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Reverb send scaling", "cc": 92}
+    ] },
+    { "name": "Calibration", "params": [
+      {"name": "V/Oct slope", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "V/Oct offset", "min": -64, "max": 63, "cc": 24, "add": 64}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Main volume", "cc": 7}
+    ] }
+  ]
+}

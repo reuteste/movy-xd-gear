@@ -1,0 +1,62 @@
+{
+  "name": "Arturia MiniFreak",
+  "from": "midi.guide, Arturia MiniFreak (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Tune1", "cc": 70},
+      {"name": "Wave1", "cc": 14},
+      {"name": "Timbre1", "cc": 15},
+      {"name": "Shape1", "cc": 16},
+      {"name": "Volume1", "cc": 17}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Tune2", "cc": 73},
+      {"name": "Wave2", "cc": 18},
+      {"name": "Timbre2", "cc": 19},
+      {"name": "Shape2", "cc": 20},
+      {"name": "Volume2", "cc": 21}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "VCF ENV Amount", "cc": 24},
+      {"name": "Velocity Env MOD", "cc": 94}
+    ] },
+    { "name": "Cycling Envelope", "params": [
+      {"name": "Rise Shape", "cc": 68},
+      {"name": "Rise", "cc": 76},
+      {"name": "Fall", "cc": 77},
+      {"name": "Hold", "cc": 78},
+      {"name": "Fall Shape", "cc": 69}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Sustain", "cc": 82},
+      {"name": "Release", "cc": 83}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "1 Time", "cc": 22},
+      {"name": "1 Intensity", "cc": 23},
+      {"name": "1 Amount", "cc": 25},
+      {"name": "2 Time", "cc": 26},
+      {"name": "2 Intensity", "cc": 27},
+      {"name": "2 Amount", "cc": 28},
+      {"name": "3 Time", "cc": 29},
+      {"name": "3 Intensity", "cc": 30},
+      {"name": "3 Amount", "cc": 31}
+    ] },
+    { "name": "More", "params": [
+      {"name": "MIDI MOD Wheel", "cc": 1},
+      {"name": "Pedals Sus Pedal", "cc": 64},
+      {"name": "Pedals Glide", "cc": 5},
+      {"name": "LFO1 Rate", "cc": 85},
+      {"name": "LFO2 Rate", "cc": 87},
+      {"name": "SEQ Gate", "cc": 115},
+      {"name": "SEQ Spice", "cc": 116},
+      {"name": "Macro1", "cc": 117},
+      {"name": "Macro2", "cc": 118}
+    ] }
+  ]
+}

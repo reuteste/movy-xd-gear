@@ -1,0 +1,29 @@
+{
+  "name": "Behringer LM DRUM",
+  "from": "midi.guide, Behringer LM DRUM (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "Tuning", "params": [
+      {"name": "Bass drum tuning", "cc": 75},
+      {"name": "Snare drum tuning", "cc": 76},
+      {"name": "Sidestick tuning", "cc": 77},
+      {"name": "Closed hi-hat tuning", "cc": 78},
+      {"name": "Open hi-hat tuning", "cc": 79},
+      {"name": "High tom tuning", "cc": 80},
+      {"name": "Mid tom tuning", "cc": 81},
+      {"name": "Low tom tuning", "cc": 82},
+      {"name": "Ride cymbal tuning", "cc": 83},
+      {"name": "Crash cymbal tuning", "cc": 84},
+      {"name": "Cabasa tuning", "cc": 85},
+      {"name": "Tambourine tuning", "cc": 86},
+      {"name": "High conga tuning", "cc": 87},
+      {"name": "Low conga tuning", "cc": 88},
+      {"name": "Cowbell tuning", "cc": 89},
+      {"name": "Claps tuning", "cc": 90}
+    ] }
+  ]
+}

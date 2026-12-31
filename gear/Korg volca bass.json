@@ -1,0 +1,22 @@
+{
+  "name": "Korg volca bass",
+  "from": "midi.guide, KORG volca bass (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Slide time", "cc": 5},
+      {"name": "Expression", "cc": 11},
+      {"name": "Octave", "cc": 40},
+      {"name": "LFO rate", "cc": 41},
+      {"name": "LFO intensity", "cc": 42},
+      {"name": "VCO pitch 1", "cc": 43},
+      {"name": "VCO pitch 2", "cc": 44},
+      {"name": "VCO pitch 3", "cc": 45},
+      {"name": "EG attack", "cc": 46},
+      {"name": "EG decay/release", "cc": 47},
+      {"name": "Cutoff EG intensity", "cc": 48},
+      {"name": "Gate time", "cc": 49}
+    ] }
+  ]
+}

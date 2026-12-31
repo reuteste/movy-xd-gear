@@ -1,0 +1,130 @@
+{
+  "name": "Kurzweil K2000 V3",
+  "from": "midi.guide, Kurzweil K2000 V3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "FX: Ultimate reverb", "params": [
+      {"name": "Decay time", "cc": 77},
+      {"name": "Room volume", "cc": 78},
+      {"name": "HF damping", "cc": 14},
+      {"name": "Envelopment", "cc": 32},
+      {"name": "Early delay", "cc": 29},
+      {"name": "Early diffusion", "cc": 30},
+      {"name": "Later diffusion", "cc": 93},
+      {"name": "Dry level", "cc": 28},
+      {"name": "Early level", "cc": 31},
+      {"name": "Later level", "cc": 92}
+    ] },
+    { "name": "FX: Room simulation", "params": [
+      {"name": "Gross size", "cc": 90},
+      {"name": "Decay time", "cc": 15},
+      {"name": "Listening position", "cc": 79},
+      {"name": "HF damping", "cc": 14},
+      {"name": "Dry level", "cc": 28},
+      {"name": "Reverb level", "cc": 88}
+    ] },
+    { "name": "FX: Reverb in multi FX", "params": [
+      {"name": "RevPre-delay", "cc": 80},
+      {"name": "Hi-freq damp", "cc": 83},
+      {"name": "Reverb decay", "cc": 82},
+      {"name": "Rev in dry", "cc": 86},
+      {"name": "Rev in flange", "cc": 87},
+      {"name": "Rev in delay", "cc": 85}
+    ] },
+    { "name": "FX: Gated reverb", "params": [
+      {"name": "Pre-delay", "cc": 80},
+      {"name": "Decay time", "cc": 38},
+      {"name": "Envelope", "cc": 39},
+      {"name": "Accent delay", "cc": 1},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Accent level", "cc": 2},
+      {"name": "Right level", "cc": 62},
+      {"name": "Left level", "cc": 94}
+    ] },
+    { "name": "FX: Reverse reverb", "params": [
+      {"name": "Pre-delay", "cc": 80},
+      {"name": "Reverse time", "cc": 89},
+      {"name": "Accent delay", "cc": 1},
+      {"name": "Accent level", "cc": 2},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Right level", "cc": 66},
+      {"name": "Left level", "cc": 65},
+      {"name": "Accent lvl L", "cc": 50},
+      {"name": "Accent lvl R", "cc": 51}
+    ] },
+    { "name": "FX: Parametric EQ", "params": [
+      {"name": "Band 1 freq", "cc": 3},
+      {"name": "Band 1 level", "cc": 4},
+      {"name": "Band 2 freq", "cc": 5},
+      {"name": "Band 2 level", "cc": 6},
+      {"name": "Band 3 freq", "cc": 7},
+      {"name": "Band 3 level", "cc": 8},
+      {"name": "EQ level", "cc": 58}
+    ] },
+    { "name": "Effects: Graphic EQ", "params": [
+      {"name": "63 Hz", "cc": 41},
+      {"name": "125 Hz", "cc": 43},
+      {"name": "250 Hz", "cc": 45},
+      {"name": "500 Hz", "cc": 47},
+      {"name": "1.0 KHz", "cc": 42},
+      {"name": "2.0 KHz", "cc": 44},
+      {"name": "4.0 KHz", "cc": 46},
+      {"name": "8.0 KHz", "cc": 48}
+    ] },
+    { "name": "FX: Stereo chorus", "params": [
+      {"name": "Chorus delay", "cc": 10},
+      {"name": "LFO speed", "cc": 13},
+      {"name": "LFO depth", "cc": 12},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Right level", "cc": 54},
+      {"name": "Left level", "cc": 52},
+      {"name": "Chorus level", "cc": 53}
+    ] },
+    { "name": "FX: Stereo flange", "params": [
+      {"name": "Flange delay", "cc": 33},
+      {"name": "LFO speed", "cc": 37},
+      {"name": "LFO depth", "cc": 36},
+      {"name": "Feedback", "cc": 35},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Right level", "cc": 61},
+      {"name": "Left level", "cc": 59},
+      {"name": "Flange level", "cc": 60}
+    ] },
+    { "name": "FX: Stereo delay", "params": [
+      {"name": "Delay time", "cc": 22},
+      {"name": "Feedback", "cc": 17},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Right level", "cc": 56},
+      {"name": "Left level", "cc": 55},
+      {"name": "Delay dry in", "cc": 19},
+      {"name": "Delay chr in", "cc": 18},
+      {"name": "Delay flg in", "cc": 21},
+      {"name": "Delay EQ in", "cc": 20},
+      {"name": "Delay EQ src", "cc": 16}
+    ] },
+    { "name": "Effects: Tap delay", "params": [
+      {"name": "Tap 1 delay", "cc": 24},
+      {"name": "Tap 2 delay", "cc": 25},
+      {"name": "Tap 3 delay", "cc": 26},
+      {"name": "Tap 4 delay", "cc": 27},
+      {"name": "Feed delay", "cc": 23},
+      {"name": "Feedback", "cc": 17},
+      {"name": "Dry level", "cc": 57},
+      {"name": "Tap 1 level L", "cc": 67},
+      {"name": "Tap 1 level R", "cc": 68},
+      {"name": "Tap 2 level L", "cc": 69},
+      {"name": "Tap 2 level R", "cc": 71},
+      {"name": "Tap 3 level L", "cc": 72},
+      {"name": "Tap 3 level R", "cc": 74},
+      {"name": "Tap 4 level L", "cc": 75},
+      {"name": "Tap 4 level R", "cc": 76},
+      {"name": "Tap 2 level", "cc": 70},
+      {"name": "Tap 4 level", "cc": 73}
+    ] },
+    { "name": "Effects: Other", "params": [
+      {"name": "Wet / dry mix", "cc": 91},
+      {"name": "Bypass", "cc": 9},
+      {"name": "Low-pass filter", "cc": 49}
+    ] }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Nonlinear C15",
+  "from": "midi.guide, Nonlinear Labs C15 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Pedals", "params": [
+      {"name": "Pedal 1", "max": 16383, "cc": [20, 52]},
+      {"name": "Pedal 2", "max": 16383, "cc": [21, 53]},
+      {"name": "Pedal 3", "max": 16383, "cc": [22, 54]},
+      {"name": "Pedal 4", "max": 16383, "cc": [23, 55]}
+    ] },
+    { "name": "Ribbons", "params": [
+      {"name": "Ribbon 1", "max": 16383, "cc": [24, 56]},
+      {"name": "Ribbon 2", "max": 16383, "cc": [25, 57]}
+    ] },
+    { "name": "Expression", "params": [
+      {"name": "Aftertouch", "max": 16383, "cc": [26, 58]}
+    ] },
+    { "name": "Velocity", "params": [
+      {"name": "High-resolution Vel LSB", "cc": 88}
+    ] }
+  ]
+}

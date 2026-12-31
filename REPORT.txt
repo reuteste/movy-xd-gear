@@ -753,14 +753,795 @@ Roland FA-06: 178 controls, 17 pages, written by hand
 Korg minilogue xd: 64 controls, 11 pages, by hand from Korg's MIDI implementation 1.01
   note: the file of Movy XD 0.45.0; every control was read back from the synth on 2026-12-31
 
+Made from the tables of midi.guide
+==================================
+
+1010music bento: 315 of 315 controls, 8 pages
+
+1010music nanobox tangerine: 72 of 72 controls, 9 pages
+
+Abildgard Droid-3: 31 of 32 controls, 5 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): MIDI Channel
+
+Access Virus A: 91 of 93 controls, 7 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank select, All notes off
+
+Antonus 2600 Original Size: 17 of 17 controls, 3 pages
+
+Arturia MatrixBrute: 78 of 78 controls, 10 pages
+
+Arturia MicroFreak: 21 of 21 controls, 8 pages
+
+Arturia MiniFreak 49: 43 of 43 controls, 7 pages
+
+Arturia MiniFreak: 41 of 41 controls, 7 pages
+
+Arturia PolyBrute 12: 74 of 74 controls, 15 pages
+
+Arturia PolyBrute: 68 of 68 controls, 14 pages
+
+ASM Hydrasynth: 114 of 115 controls, 13 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Note OFF
+
+ASM Leviasynth: 107 of 110 controls, 29 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, All notes off
+
+Audiothingies Micromonsta 2: 62 of 66 controls, 9 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank select LSB, Bank select, All sound off, All notes off
+
+Audiothingies Micromonsta: 76 of 79 controls, 10 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Bank SEL, ALL S OF, ALL N OF
+
+Bastl Kastle 2 Alchemist: 20 of 21 controls, 2 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Reset all controllers
+
+Bastl Kastle 2 Wave Bard: 18 of 20 controls, 7 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank, Reset all controllers
+
+Beetlecrab Tempera: 104 of 104 controls, 13 pages
+
+Beetlecrab Vector: 54 of 60 controls, 11 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, Registered parameter number LSB and 1 more
+
+Behringer DeepMind 12: 101 of 111 controls, 12 pages
+  left out 10, no control of the sound (bank, data entry, all notes off, channel): Bank MSB, Data MSB, Bank LSB, Data LSB, Data INC and 5 more
+
+Behringer JT-4000M MICRO: 31 of 31 controls, 6 pages
+
+Behringer LM DRUM: 17 of 17 controls, 2 pages
+
+Behringer Neutron: 2 of 2 controls, 1 pages
+
+Behringer Pro 800: 65 of 74 controls, 11 pages
+  left out 9, no control of the sound (bank, data entry, all notes off, channel): Banksel, Nrpn Data MSB, Nrpn Data LSB, Nrpn Dataincrement, Nrpn Datadecrement and 4 more
+
+Behringer Pro VS Mini: 35 of 35 controls, 7 pages
+
+Behringer TD-3-MO: 2 of 2 controls, 2 pages
+
+Black Deckard's Dream MK2: 78 of 79 controls, 13 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank selection
+
+Black Deckard's Dream: 78 of 79 controls, 12 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank Selection
+
+Body Synths Metal Fetishist: 2 of 2 controls, 1 pages
+
+Bradshaw Drumkid: 16 of 16 controls, 4 pages
+
+Critter Guitari Organelle M: 7 of 7 controls, 1 pages
+
+Critter Guitari Organelle S2: 7 of 7 controls, 1 pages
+
+Cwejman S1 MK2: 18 of 133 controls, 3 pages
+  left out 110, no meaning of its own, the synth learns it: Assignable parameter 000, Assignable parameter 001, Assignable parameter 002, Assignable parameter 003, Assignable parameter 004 and 105 more
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): All sound off, Reset all controllers, All notes off, Omni off, Omni on
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Dreadbox Abyss: 3 of 4 controls, 1 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All notes off
+
+Dreadbox Artemis: 83 of 86 controls, 11 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Bank select, All sounds off, All notes off
+
+Dreadbox Erebus: 1 of 1 controls, 1 pages
+
+Dreadbox Hades: 1 of 1 controls, 1 pages
+
+Dreadbox Murmux V2: 1 of 1 controls, 1 pages
+
+Dreadbox Murmux V3 Adept Edition: 51 of 53 controls, 10 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sound off, All noise off
+
+Dreadbox Nymphes: 82 of 82 controls, 8 pages
+
+Dreadbox Nyx: 1 of 1 controls, 1 pages
+
+Dreadbox Telepathy: 49 of 51 controls, 7 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sound off, All notes off
+
+Dreadbox Typhon: 97 of 100 controls, 8 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sounds off, All notes off
+  left out 1, no meaning of its own, the synth learns it: CC2
+
+DSI Evolver: 50 of 50 controls, 8 pages
+
+DSI Mopho x4: 43 of 43 controls, 5 pages
+
+DSI Pro 3: 105 of 124 controls, 10 pages
+  left out 18, no control of the sound (bank, data entry, all notes off, channel): Bank Select Course, Data Entry MSB, Bank Select Fine, Date Entry LSB, Date Inc and 13 more
+  left out 1, without a function: Unassigned
+
+DSI Prophet '08: 40 of 40 controls, 7 pages
+
+DSI Prophet 12: 105 of 114 controls, 15 pages
+  left out 9, no control of the sound (bank, data entry, all notes off, channel): Data Entry MSB, Bank SEL, Data Entry LSB, Data INC, Data DEC and 4 more
+
+DSI Prophet X: 86 of 87 controls, 14 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank Select
+
+DSI Tetra: 44 of 44 controls, 6 pages
+
+E-mu MP-7 Command Station: 22 of 30 controls, 5 pages
+  left out 8, no control of the sound (bank, data entry, all notes off, channel): Bank select, All sound off, Reset all contlrs, All notes off, Omni mode off and 3 more
+
+Elektron Analog Four MKII: 230 of 230 controls, 28 pages
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Elektron Analog Four: 32 of 32 controls, 8 pages
+
+Elektron Analog Rytm MKII: 327 of 327 controls, 46 pages
+
+Elektron Digitakt II: 276 of 283 controls, 28 pages
+  left out 7, no control of the sound (bank, data entry, all notes off, channel): Source: Sample Bank Select, Oneshot: Sample Bank Select, Werp: Sample Bank Select, Stretch: Sample Bank Select, Repitch: Sample Bank Select and 2 more
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Elektron Digitakt: 56 of 56 controls, 8 pages
+
+Elektron Digitone II: 340 of 341 controls, 37 pages
+  left out 1, in the table twice: Master Overdrive
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Elektron Digitone: 124 of 124 controls, 13 pages
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Elektron MachineDrum: 416 of 416 controls, 16 pages
+
+Elektron Model Cycles: 30 of 30 controls, 4 pages
+
+Elektron Model Samples: 29 of 29 controls, 8 pages
+
+Elektron MonoMachine: 60 of 61 controls, 9 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): ALL Notes OFF
+
+Elektron Octatrack: 212 of 223 controls, 24 pages
+  left out 10, no meaning of its own, the synth learns it: CC #1, CC #2, CC #3, CC #4, CC #5 and 5 more
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Note Off
+
+Elektron Syntakt: 409 of 417 controls, 56 pages
+  left out 8, no control of the sound (bank, data entry, all notes off, channel): General: Data entry knob A, General: Data entry knob B, General: Data entry knob C, General: Data entry knob D, General: Data entry knob E and 3 more
+
+Elektron Tonverk: 896 of 896 controls, 114 pages, 3 files
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Enjoy The GodFather: 66 of 66 controls, 14 pages
+
+Ensoniq ASR-X Pro: 16 of 16 controls, 1 pages
+
+Eowave Quadrantid Swarm: 7 of 7 controls, 1 pages
+
+Erica Synths LXR-02: 121 of 121 controls, 8 pages
+
+Erica Synths PERKONS HD-01: 44 of 44 controls, 4 pages
+
+Expressive E Osmose: 20 of 20 controls, 3 pages
+
+Fred's Lab Manatee: 87 of 99 controls, 20 pages
+  left out 12, no control of the sound (bank, data entry, all notes off, channel): NRPN MSB data, NRPN LSB data, NRPN LSB param, NRPN MSB param, Bank select and 7 more
+
+Fred's Lab Tooro: 79 of 86 controls, 10 pages
+  left out 7, no control of the sound (bank, data entry, all notes off, channel): All Sounds Off, Reset All Controllers, All Notes Off, Omni Off, Omni On and 2 more
+
+GEM rp-x: 20 of 20 controls, 4 pages
+
+Gotharman Spazedrum Black: 67 of 67 controls, 17 pages
+
+Groove Synthesis 3rd Wave 24K: 101 of 102 controls, 17 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): MIDI bank select
+
+Groove Synthesis 3rd Wave 24M: 94 of 95 controls, 18 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): MIDI bank select
+
+Groove Synthesis 3rd Wave 8M: 47 of 48 controls, 10 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): MIDI bank select
+
+GRP Vintage Genesi: 7 of 7 controls, 1 pages
+
+GS Music Bree6: 46 of 51 controls, 9 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, All sound off, Reset all controllers, Local control, All notes off
+
+GS Music e7: 88 of 88 controls, 14 pages
+
+Haken Slim Continuum: 30 of 30 controls, 7 pages
+
+IK UNO Drum: 69 of 70 controls, 4 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All notes off
+
+IK UNO Synth PRO X: 104 of 104 controls, 17 pages
+
+IK UNO Synth: 67 of 67 controls, 8 pages
+
+Jomox Alpha Base: 159 of 160 controls, 8 pages
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Store Instruments
+  note: the kick, MBrane, FM, effects, mute and pan always go to their factory channels 1, 2, 11 and 16. The sample page follows the track (3 to 10)
+
+Kawai K5000: 33 of 33 controls, 3 pages
+
+Knobula Pianophonic: 12 of 13 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All sounds off
+
+Kodamo EssenceFM: 25 of 30 controls, 7 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): MSB Bank, LSB Bank, Note OFF, Mono MOD, Poly MOD
+
+Kodamo MASK1EX: 75 of 82 controls, 11 pages
+  left out 7, no control of the sound (bank, data entry, all notes off, channel): Mono mode, Poly mode, Bank select MSB, Bank select LSB, All sound off and 2 more
+
+Korg ARP 2600 M: 3 of 5 controls, 1 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sound off, Reset all controllers
+
+Korg drumlogue Multi: 179 of 259 controls, 18 pages
+  left out 14, no control of the sound (bank, data entry, all notes off, channel): All sound off, Reset all controllers, All notes off, Omni mode off, Omni mode on and 9 more
+  note: "Multi" is for its multi-channel mode, where every part has its own channel: use one track for each part
+
+Korg drumlogue: 66 of 259 controls, 17 pages
+  left out 14, no control of the sound (bank, data entry, all notes off, channel): All sound off, Reset all controllers, All notes off, Omni mode off, Omni mode on and 9 more
+  note: "Multi" is for its multi-channel mode, where every part has its own channel: use one track for each part
+
+Korg electribe 2: 18 of 23 controls, 7 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB, All sound off, Reset all controllers, All note off
+
+Korg Electribe ER-1: 17 of 17 controls, 6 pages
+
+Korg Electribe ES-1: 98 of 100 controls, 15 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Reset all controllers, All note off
+
+Korg EMX-1 Drums: 135 of 184 controls, 9 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Reset all controllers, All note off
+  note: two files, because the drum parts have a MIDI channel of their own (10 when it leaves the factory)
+
+Korg EMX-1 Synth: 45 of 184 controls, 10 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Reset all controllers, All note off
+  note: two files, because the drum parts have a MIDI channel of their own (10 when it leaves the factory)
+
+Korg M3: 71 of 88 controls, 6 pages
+  left out 16, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, Data increment and 11 more
+  left out 1, no meaning of its own, the synth learns it: CC#83
+
+Korg microKORG2: 73 of 79 controls, 16 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, NRPN MSB and 1 more
+
+Korg microKORG: 47 of 47 controls, 9 pages
+
+Korg monologue: 22 of 22 controls, 6 pages
+
+Korg multi-poly: 9 of 117 controls, 2 pages
+  left out 106, no meaning of its own, the synth learns it: Assignable parameter 002, Assignable parameter 003, Assignable parameter 004, Assignable parameter 005, Assignable parameter 006 and 101 more
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All Sound Off, Reset All Controllers
+
+Korg NTS-1: 29 of 29 controls, 9 pages
+
+Korg opsix: 39 of 39 controls, 6 pages
+
+Korg phase8: 22 of 23 controls, 3 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Local switch
+
+Korg prologue: 52 of 56 controls, 14 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB, All Sound Off, Reset All Controllers
+
+Korg R3: 126 of 129 controls, 15 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): All note off, All sound off, Reset all controllers
+
+Korg RADIAS: 172 of 179 controls, 23 pages
+  left out 7, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, All sound off, Reset all controllers, All note off and 2 more
+
+Korg TRITON: 49 of 78 controls, 7 pages
+  left out 18, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, Data increment and 13 more
+  left out 10, its NRPN number depends on the note: Drum filter cutoff, Drum filter resonance, Drum EG attack time, Drum EG decay time, Drum coarse tune and 5 more
+  left out 1, no meaning of its own, the synth learns it: CC#83
+
+Korg volca bass: 12 of 12 controls, 1 pages
+
+Korg volca beats: 20 of 20 controls, 5 pages
+
+Korg volca drum: 31 of 31 controls, 6 pages
+
+Korg volca fm: 11 of 11 controls, 1 pages
+
+Korg volca keys: 16 of 16 controls, 6 pages
+
+Korg volca kick: 10 of 10 controls, 1 pages
+
+Korg volca nubass: 11 of 11 controls, 4 pages
+
+Korg volca sample: 11 of 11 controls, 2 pages
+
+Korg Wavestate SE: 50 of 52 controls, 8 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sounds off, Reset all controllers
+
+Korg Wavestate: 9 of 118 controls, 3 pages
+  left out 107, no meaning of its own, the synth learns it: Assignable CC 2, Assignable CC 3, Assignable CC 4, Assignable CC 5, Assignable CC 6 and 102 more
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sounds off, Reset all controllers
+
+Kurzweil K2000 V3: 99 of 99 controls, 12 pages
+
+Kurzweil K2661: 25 of 28 controls, 5 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Data, Data INC, Data DEC
+
+L.L. RozzBox One V2: 78 of 83 controls, 15 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): NRPN Input Coarse, NRPN Input Fine, NRPN parameter (fine), NRPN parameter (coarse), Precision Register
+  note: the synth has 256 steps, with the lowest bit in a CC of its own (117). The file sends the CC of the control alone, in 128 steps
+
+M-VAVE FM1 Community: 25 of 28 controls, 7 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): All sound off, Reset all controllers, All notes off
+
+Make Noise 0-Coast: 11 of 17 controls, 3 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): MIDI A channel, MIDI B channel, MIDI channel A CV, MIDI channel B CV, MIDI channel A gate and 1 more
+
+Manikin Memotron m2d: 6 of 10 controls, 1 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): All sound off, All notes off, Omni off, Omni on
+
+Manikin Memotron m2k: 6 of 10 controls, 1 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): All sound off, All notes off, Omni mode off, Omni mode on
+
+Melbourne Delia: 61 of 62 controls, 9 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB
+
+Melbourne Nina: 35 of 35 controls, 8 pages
+
+MFB Synth II: 34 of 34 controls, 6 pages
+
+MFB Tanzbaer 1: 63 of 64 controls, 10 pages
+  left out 1, the table has no CC or NRPN for it: SET Select
+
+MFB Tanzbaer Lite: 25 of 25 controls, 7 pages
+
+MFB Tanzmaus: 33 of 33 controls, 6 pages
+
+Modal ARGON8M: 104 of 110 controls, 16 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank Change, ALL Sound OFF, Reset ALL Controllers, ALL Notes OFF, Omni OFF and 1 more
+
+Modal CARBON8: 107 of 113 controls, 10 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank Change, All Sound Off, Reset All Controllers, All Notes Off, Omni Off and 1 more
+
+Modal COBALT5S: 95 of 101 controls, 16 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank Change, ALL Sound OFF, Reset ALL Controllers, ALL Notes OFF, Omni OFF and 1 more
+
+Modal COBALT8: 104 of 110 controls, 9 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank change, All Sound Off, Reset All Controllers, All Notes Off, Omni Off and 1 more
+
+Modal Craft: 49 of 49 controls, 7 pages
+
+Modal CRAFTsynth 2.0: 69 of 69 controls, 13 pages
+
+Modal Skulpt: 97 of 99 controls, 11 pages
+  left out 2, a knob or an LFO could delete or overwrite something in the synth: Seq load, Randomise patch
+
+Modbap Trinity: 16 of 16 controls, 1 pages
+
+Modor NF-1: 104 of 106 controls, 20 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank Select, ALL Notes OFF
+
+Moog Grandmother: 22 of 22 controls, 5 pages
+
+Moog Matriarch: 34 of 34 controls, 8 pages
+
+Moog Messenger: 56 of 57 controls, 8 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Data entry
+
+Moog Minimoog Model D: 1 of 1 controls, 1 pages
+
+Moog Mother-32: 7 of 7 controls, 1 pages
+
+Moog Muse: 102 of 102 controls, 15 pages
+
+Moog One: 353 of 356 controls, 46 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Mono, Mono, Mono
+
+Moog Sirin: 37 of 40 controls, 6 pages
+  left out 2, a knob or an LFO could delete or overwrite something in the synth: MIDI panic message, MIDI panic message
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Local control off
+
+Moog Sub Phatty: 70 of 70 controls, 7 pages
+
+Moog Subharmonicon: 11 of 11 controls, 5 pages
+
+Moog Subsequent 25: 73 of 73 controls, 11 pages
+
+Moog Subsequent 37: 120 of 157 controls, 16 pages
+  left out 26, there as a CC already: Oscillator 1 octave (NRPN), Oscillator 2 octave (NRPN), Oscillator 2 hard sync (NRPN), Oscillator 2 keyboard control (NRPN), Oscillator keyboard reset (NRPN) and 21 more
+  left out 11, no control of the sound (bank, data entry, all notes off, channel): Bank select, Bank select LSB, Local control, All notes off, Data entry and 6 more
+  note: guess: NRPN values go in CC 6 (upper 7 bits) and CC 38 (lower 7 bits), also small ones
+
+Morphor ECHON 6: 91 of 99 controls, 13 pages
+  left out 8, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, All sounds off, Reset all controllers, Local control and 3 more
+
+Mutable Ambika: 60 of 61 controls, 14 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Poly mode
+
+Mutable Shruthi: 39 of 50 controls, 7 pages
+  left out 11, the table has no CC or NRPN for it: Modulation n source, Modulation n destination, Modulation n amount, Operator n source 1, Operator n source 2 and 6 more
+
+Nonlinear C15: 8 of 8 controls, 4 pages
+
+Norand Mono: 29 of 29 controls, 7 pages
+
+Nord Drum 2: 35 of 36 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank Select
+
+Nord Drum 3P: 34 of 36 controls, 6 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB
+
+Nord Lead 2X: 42 of 42 controls, 10 pages
+
+Nord Lead 4: 90 of 92 controls, 14 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB
+
+Nord Lead A1: 57 of 59 controls, 13 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB
+
+Nord Lead: 41 of 41 controls, 5 pages
+
+Nord Piano 5: 65 of 67 controls, 9 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB
+
+Nord Stage 3: 108 of 111 controls, 19 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Bank
+
+Nord Stage 4: 144 of 146 controls, 18 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Nord Wave 2: 83 of 85 controls, 11 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): MSB Bank, LSB Bank
+
+Novation Bass Station Rack: 16 of 16 controls, 1 pages
+
+Novation Circuit Mono Station: 75 of 75 controls, 8 pages
+
+Novation Circuit Rhythm: 58 of 58 controls, 10 pages
+
+Novation MiniNova: 416 of 423 controls, 46 pages, 2 files
+  left out 7, no control of the sound (bank, data entry, all notes off, channel): Data entry MSB, Bank LSB, Data entry LSB, Data increment, Data decrement and 2 more
+
+Novation Nova: 110 of 110 controls, 14 pages
+
+Novation Summit and Peak: 219 of 219 controls, 28 pages
+  note: guess: all NRPN controls go from 0 to 127, the table has no ranges for them
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Oberheim OB-X8: 103 of 121 controls, 13 pages
+  left out 18, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Data Entry MSB, Bank Select LSB, Data Entry LSB, Data Increment and 13 more
+
+Oberheim TEO-5: 109 of 129 controls, 12 pages
+  left out 18, no control of the sound (bank, data entry, all notes off, channel): Bank Select MSB, Bank Select LSB, Data Entry MSB, Data Entry LSB, NRPN Parameter LSB and 13 more
+  left out 2, without a function: Unassigned, Unassigned
+
+OXI Coral: 27 of 27 controls, 5 pages
+
+Pioneer DJ Toraiz AS-1: 252 of 267 controls, 18 pages
+  left out 15, no control of the sound (bank, data entry, all notes off, channel): MIDI channel, Local control, Quick program 1 bank select, Quick program 2 bank select, Quick program 3 bank select and 10 more
+
+Pioneer DJ Toraiz SP-16: 35 of 35 controls, 8 pages
+
+Plinky 12: 85 of 86 controls, 11 pages
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: State dump request
+
+Plinky: 65 of 65 controls, 12 pages
+
+Polyend Synth: 101 of 101 controls, 21 pages
+
+Polyend Tracker Mini: 90 of 90 controls, 10 pages
+
+Polyend Tracker: 32 of 32 controls, 3 pages
+
+PreenFM2: 217 of 223 controls, 22 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank select, Bank select LSB, All sounds off, All notes off, Omni on and 1 more
+
+PWM Mantis: 88 of 92 controls, 14 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank select, All sound off, Local control, All notes off
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Red Sound eleVAta: 51 of 51 controls, 7 pages
+
+Roland D-05: 4 of 9 controls, 1 pages
+  left out 4, no control of the sound (bank, data entry, all notes off, channel): Bank select A, Bank select B, Data entry, RPC
+  left out 1, the table has no CC or NRPN for it: Portament SW
+
+Roland GAIA SH-01: 6 of 7 controls, 1 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank select
+
+Roland JD-08: 81 of 81 controls, 11 pages
+
+Roland JD-XA: 79 of 91 controls, 15 pages
+  left out 12, no control of the sound (bank, data entry, all notes off, channel): Nrpn MSB, Nrpn LSB, RPN MSB, RPN LSB, ALL Sound OFF and 7 more
+  note: the ranges of the NRPN controls are from the JD-Xi's MIDI implementation, which has the same numbers
+
+Roland JD-Xi: 266 of 268 controls, 22 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): Bank select, Data entry
+
+Roland JU-06: 34 of 34 controls, 7 pages
+
+Roland JU-06A: 39 of 39 controls, 8 pages
+
+Roland Jupiter-6 Tauntek Upgrade: 63 of 63 controls, 8 pages
+
+Roland JV-1010: 24 of 24 controls, 6 pages
+
+Roland JX-03: 42 of 42 controls, 9 pages
+
+Roland JX-08: 49 of 49 controls, 7 pages
+
+Roland MC-101: 24 of 25 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank SEL MSB
+
+Roland MC-2oh2: 43 of 43 controls, 5 pages
+
+Roland MC-707: 25 of 25 controls, 6 pages
+
+Roland MC-808: 43 of 57 controls, 8 pages
+  left out 14, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, RPN LSB and 9 more
+
+Roland MC-909: 53 of 67 controls, 10 pages
+  left out 14, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, RPN LSB and 9 more
+
+Roland P-6: 40 of 40 controls, 6 pages
+
+Roland S-1: 54 of 54 controls, 8 pages
+
+Roland SH-01A: 42 of 42 controls, 7 pages
+
+Roland SH-4d: 31 of 31 controls, 7 pages
+
+Roland Sound Canvas SD-50: 28 of 34 controls, 6 pages
+  left out 6, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Data Entry MSB, Bank Select LSB, Data Entry LSB, RPN MSB and 1 more
+
+Roland SP-404MKII: 49 of 51 controls, 7 pages
+  left out 2, a knob or an LFO could delete or overwrite something in the synth: Delete, Undo / redo
+  note: each bus has a fixed MIDI channel, 1 to 5, whatever the track is set to
+
+Roland SPD-20 PRO: 8 of 17 controls, 1 pages
+  left out 9, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, All sounds off, Reset all controllers, All notes off and 4 more
+
+Roland SPD-SX PRO: 103 of 112 controls, 3 pages
+  left out 9, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, All sounds off, Reset all controllers, All notes off and 4 more
+
+Roland System-1: 55 of 56 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Mono
+
+Roland System-8: 77 of 78 controls, 11 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Mono
+
+Roland TB-03: 10 of 10 controls, 1 pages
+
+Roland TB-3: 13 of 13 controls, 2 pages
+
+Roland TR-06: 43 of 43 controls, 9 pages
+
+Roland TR-08: 38 of 38 controls, 12 pages
+
+Roland TR-09: 39 of 39 controls, 12 pages
+
+Roland TR-1000: 66 of 66 controls, 12 pages
+
+Roland TR-6S: 34 of 34 controls, 9 pages
+
+Roland TR-8: 50 of 50 controls, 7 pages
+
+Roland TR-8S: 55 of 55 controls, 13 pages
+
+Roland VERSELAB MV-1: 25 of 25 controls, 6 pages
+
+Roland VP-03: 31 of 31 controls, 5 pages
+
+Roland XV-5050: 33 of 33 controls, 6 pages
+
+Schmidt Synthesizer: 320 of 329 controls, 19 pages
+  left out 9, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, NRPN number LSB and 4 more
+
+Sequential Fourm: 89 of 101 controls, 12 pages
+  left out 12, no control of the sound (bank, data entry, all notes off, channel): Mono Mode On, Poly Mode On, All Sound Off, Reset Controllers, Local Control On/Off and 7 more
+
+Sequential Prophet Rev2: 115 controls, 15 pages
+  note: from the manual, because the table of midi.guide has no ranges and some wrong numbers
+  note: the controls of layer A only
+
+Sequential Prophet VS: 102 of 102 controls, 10 pages
+
+Sequential Prophet-5 and 10: 59 of 59 controls, 11 pages
+
+Sequential Take 5: 86 of 89 controls, 15 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Data Entry MSB, Bank Select LSB, Data Entry LSB
+
+SIEL DK 80: 47 of 47 controls, 8 pages
+
+Sonicware CyDrums Project: 33 of 122 controls, 5 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All sound off
+  note: two files: "Project" is for a track on the project channel
+
+Sonicware CyDrums Track: 88 of 122 controls, 12 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All sound off
+  note: two files: "Project" is for a track on the project channel
+
+Sonicware deconstruct MINIMAL: 49 of 49 controls, 6 pages
+
+Sonicware ELZ_1 play: 144 of 144 controls, 8 pages
+
+Sonicware LIVEN 8bit warps: 37 of 37 controls, 7 pages
+
+Sonicware LIVEN Ambient 0: 44 of 45 controls, 10 pages
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Random sequence
+
+Sonicware LIVEN BASS&BEAT Bass: 21 of 47 controls, 2 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+  note: three files, because bass, drums and pattern have a MIDI channel each
+
+Sonicware LIVEN BASS&BEAT Drums: 22 of 47 controls, 2 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+  note: three files, because bass, drums and pattern have a MIDI channel each
+
+Sonicware LIVEN BASS&BEAT Pattern: 8 of 47 controls, 1 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+  note: three files, because bass, drums and pattern have a MIDI channel each
+
+Sonicware LIVEN Evoke: 60 of 61 controls, 8 pages
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Random sequence
+
+Sonicware LIVEN Lofi-12: 42 of 43 controls, 10 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+
+Sonicware LIVEN Lofi-6: 42 of 43 controls, 9 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+
+Sonicware LIVEN MEGA SYNTHESIS: 25 of 26 controls, 6 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank
+
+Sonicware LIVEN XFM: 43 of 43 controls, 5 pages
+
+Sonicware Lofi-12 XT Project: 31 of 101 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All sound off
+  note: two files: "Project" is for a track on the project channel
+
+Sonicware Lofi-12 XT Track: 73 of 101 controls, 8 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All sound off
+  note: two files: "Project" is for a track on the project channel
+
+Sonicware SmplTrek: 33 of 33 controls, 4 pages
+
+Squarp Rample: 67 of 77 controls, 9 pages
+  left out 10, a knob or an LFO could delete or overwrite something in the synth: All Chan Randomise Params, SP1 Randomise Params, SP2 Randomise Params, SP3 Randomise Params, SP4 Randomise Params and 5 more
+
+Studio Electronics ATC-1: 34 of 34 controls, 9 pages
+
+Studio Electronics SE-1X: 50 of 50 controls, 10 pages
+
+Studiologic Sledge: 66 of 67 controls, 11 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Mono mode
+
+Suonobuono Polyvera: 115 of 115 controls, 16 pages
+  note: guess: NRPN values up to 127 go in CC 6 alone
+
+Supercritical Redshift 6: 116 of 116 controls, 14 pages
+  note: guess: NRPN values go in CC 6 (upper 7 bits) and CC 38 (lower 7 bits), also small ones
+
+Superlative SB01 Space Bee: 2 of 2 controls, 1 pages
+
+Syntecno TeeBee Mark 1: 6 of 6 controls, 3 pages
+
+Synthstrom Deluge: 91 of 128 controls, 18 pages
+  left out 37, no meaning of its own, the synth learns it: Mappable CC 000, Mappable CC 006, Mappable CC 008, Mappable CC 009, Mappable CC 011 and 32 more
+
+Tasty Chips GR-1: 36 of 37 controls, 7 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): NRPN value MSB
+
+Tasty Chips GR-Mega: 180 of 199 controls, 20 pages
+  left out 17, no control of the sound (bank, data entry, all notes off, channel): Bank change, NRPN value MSB, NRPN value LSB, NRPN parameter LSB, NRPN parameter MSB and 12 more
+  left out 2, without a function: Unnamed, Reserved
+  note: guess: NRPN values go in CC 6 (upper 7 bits) and CC 38 (lower 7 bits), also small ones
+
+TE EP-133 K.O. II: 4 of 5 controls, 2 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank select
+
+TE EP-40 Riddim: 4 of 5 controls, 2 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Bank select
+
+TE OP-1 field: 58 of 61 controls, 8 pages
+  left out 2, a knob or an LFO could delete or overwrite something in the synth: Randomize patch, Reset patch
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): All notes off
+
+TE OP-1: 4 of 4 controls, 1 pages
+
+TE OP-XY: 61 of 62 controls, 11 pages
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Poly mode
+  note: the Aux pages always go to their channels, 12 to 16
+
+TE OP-Z: 47 of 48 controls, 4 pages
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Reset track gains
+
+Telepathic Orchid: 1 of 3 controls, 1 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sounds off, All notes off
+
+Torso S4: 128 of 128 controls, 14 pages
+  note: Mix always goes to channel 16, Perform to 15. The other pages follow the track
+
+Tubbutec Juno-66: 25 of 27 controls, 3 pages
+  left out 2, no control of the sound (bank, data entry, all notes off, channel): All sound off, All notes off
+
+Twisted Electrons MEGAfm: 41 of 41 controls, 8 pages
+
+Twisted Electrons TherapSID: 58 of 58 controls, 8 pages
+
+Twisted Electrons TWISTfm: 80 of 80 controls, 16 pages
+
+UDO Audio Super 6: 74 of 91 controls, 10 pages
+  left out 17, no control of the sound (bank, data entry, all notes off, channel): Bank select, Data entry MSB, LSB for Control 6 (data entry), Data increment, Data decrement and 12 more
+
+UDO Audio Super Gemini: 91 of 106 controls, 17 pages
+  left out 14, no control of the sound (bank, data entry, all notes off, channel): Bank select, Data entry, Data increment, Data decrement, NRPN and 9 more
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Sequence load
+
+VONGON replay: 32 of 35 controls, 8 pages
+  left out 2, a knob or an LFO could delete or overwrite something in the synth: Save button, Load button
+  left out 1, no control of the sound (bank, data entry, all notes off, channel): Poly mode
+
+Waldorf Blofeld: 111 of 116 controls, 8 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, All sound off, Reset all controllers, Local control on/off, All notes off
+
+Waldorf Iridium: 115 of 116 controls, 14 pages
+  left out 1, the table has no CC or NRPN for it: Filter1 Cutoff
+
+Waldorf M: 46 of 46 controls, 7 pages
+
+Waldorf Micro Q: 110 of 115 controls, 8 pages
+  left out 5, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, All sound off, Reset all controllers, Local control on/off, All notes off
+
+Waldorf Protein: 4 of 132 controls, 1 pages
+  left out 128, no meaning of its own, the synth learns it: Mapped parameter 0, Mapped parameter 1, Mapped parameter 2, Mapped parameter 3, Mapped parameter 4 and 123 more
+
+Waldorf Pulse 1: 62 of 62 controls, 10 pages
+
+Waldorf Pulse 2: 90 of 90 controls, 13 pages
+
+Waldorf Rocket: 23 of 23 controls, 6 pages
+
+Waldorf Streichfett: 19 of 23 controls, 4 pages
+  left out 3, no control of the sound (bank, data entry, all notes off, channel): Sound OFF, Reset, Local Control
+  left out 1, a knob or an LFO could delete or overwrite something in the synth: Panic
+
+Yamaha AN1x: 74 of 74 controls, 10 pages
+
+Yamaha NSX-1: 23 of 40 controls, 3 pages
+  left out 17, no control of the sound (bank, data entry, all notes off, channel): Bank Select, Data Entry MSB, Bank Select LSB, Bank Select LSB, RPN Increment and 12 more
+
+Yamaha reface CP: 12 of 12 controls, 4 pages
+
+Yamaha reface DX: 25 of 25 controls, 5 pages
+
+Yamaha reface YC: 18 of 18 controls, 4 pages
+
+Yamaha RM1x: 28 of 43 controls, 6 pages
+  left out 15, no control of the sound (bank, data entry, all notes off, channel): Bank select MSB, Bank select LSB, Data entry MSB, Data entry LSB, Data increment and 10 more
+
+Yamaha SEQTRAK: 40 of 40 controls, 4 pages
+  note: the effects of the whole mix always go to channel 1
+
 Devices without a file
-  DSI Prophet 08: the author of the panel reserves all rights
+  1010music nanobox razzmatazz, Dirtywave M8, Instruo Seashell, Kiviak WoFi, LPZW Tram8, Lambda PolyPulse: their controls have no fixed meaning, the device learns them
+  Effect pedals, amps, software, sequencers and MIDI tools of midi.guide: not converted, only synths, drum machines and samplers were
   Crumar Bit One, Bit 99 and Bit 01: the panels send the whole patch at once, more than the 48 bytes a control may have
   Yamaha SY35: the panel only sends a whole voice of 592 bytes
   MIDIbox SID V2: many controls share one byte of the synth, one control alone would overwrite the others
   Eventide Orville: the panel only presses the keys of the front plate
   Emagic AMT: a MIDI interface, the panel sets its routing
-  DSI Evolver: the panel is empty
   Roland M-VS1: the panel has one usable control
   Other versions of a panel that is here already (SY77, X-Station, AN200, D-50, JX-8P): not converted again
   Tutorials, demos and tools (radio button generator, GSDR and others): no device

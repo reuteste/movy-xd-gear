@@ -1,0 +1,109 @@
+{
+  "name": "Black Deckard's Dream",
+  "from": "midi.guide, Black Corporation Deckard's Dream (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Noise Level A", "cc": 45},
+      {"name": "Sine Level A", "cc": 56},
+      {"name": "Level A", "cc": 61},
+      {"name": "Noise Level B", "cc": 72},
+      {"name": "Sine Level B", "cc": 83},
+      {"name": "Level B", "cc": 88},
+      {"name": "MIX", "cc": 8}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "EG Initial Level A", "cc": 50},
+      {"name": "EG After Level A", "cc": 51},
+      {"name": "Attack A", "cc": 52},
+      {"name": "Decay A", "cc": 53},
+      {"name": "Release A", "cc": 54},
+      {"name": "VCF Level A", "cc": 55},
+      {"name": "EG Initial Level B", "cc": 77},
+      {"name": "EG After Level B", "cc": 78},
+      {"name": "Attack B", "cc": 79},
+      {"name": "Decay B", "cc": 80},
+      {"name": "Release B", "cc": 81},
+      {"name": "VCF Level B", "cc": 82},
+      {"name": "Master Resonance", "cc": 110}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Attack A", "cc": 57},
+      {"name": "Decay A", "cc": 58},
+      {"name": "Sustain A", "cc": 59},
+      {"name": "Release A", "cc": 60},
+      {"name": "Attack B", "cc": 84},
+      {"name": "Decay B", "cc": 85},
+      {"name": "Sustain B", "cc": 86},
+      {"name": "Release B", "cc": 87}
+    ] },
+    { "name": "Pulse", "params": [
+      {"name": "Width MOD Speed A", "cc": 40},
+      {"name": "Width MOD Amount A", "cc": 41},
+      {"name": "Width A", "cc": 42},
+      {"name": "Width MOD Speed B", "cc": 67},
+      {"name": "Width MOD Amount B", "cc": 68},
+      {"name": "Width B", "cc": 69}
+    ] },
+    { "name": "High", "params": [
+      {"name": "Pass Filter Bril A", "cc": 46},
+      {"name": "Pass Filter Reso A", "cc": 47},
+      {"name": "Pass Filter Bril B", "cc": 73},
+      {"name": "Pass Filter Reso B", "cc": 119}
+    ] },
+    { "name": "LOW", "params": [
+      {"name": "Pass Filter Bril A", "cc": 48},
+      {"name": "Pass Filter Reso A", "cc": 49},
+      {"name": "Pass Filter Bril B", "cc": 75},
+      {"name": "Pass Filter Reso B", "cc": 76}
+    ] },
+    { "name": "Initial", "params": [
+      {"name": "Brilliance A", "cc": 62},
+      {"name": "Level A", "cc": 63},
+      {"name": "Level B", "cc": 90}
+    ] },
+    { "name": "After", "params": [
+      {"name": "Brilliance A", "cc": 65},
+      {"name": "Level A", "cc": 66},
+      {"name": "Brilliance B", "cc": 91},
+      {"name": "Level B", "cc": 92},
+      {"name": "TO SUB Osc Speed", "cc": 112},
+      {"name": "TO VCO Amount", "cc": 113},
+      {"name": "TO VCF Amount", "cc": 114}
+    ] },
+    { "name": "SUB", "params": [
+      {"name": "Waveform", "cc": 104},
+      {"name": "Speed", "cc": 105},
+      {"name": "VCO Amount", "cc": 106},
+      {"name": "VCF Amount", "cc": 107},
+      {"name": "VCA Amount", "cc": 108}
+    ] },
+    { "name": "Keyboard", "params": [
+      {"name": "Ctrl Bril LOW", "cc": 115},
+      {"name": "Ctrl Bril High", "cc": 116},
+      {"name": "Control Level LOW", "cc": 117},
+      {"name": "Control Level High", "cc": 118}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Initial Pitchbend", "cc": 111},
+      {"name": "Sustain Pedal", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Detune OSC B", "cc": 95},
+      {"name": "Glide Mode", "cc": 120},
+      {"name": "Glide Time", "cc": 5},
+      {"name": "Square A", "cc": 43},
+      {"name": "SAW A", "cc": 44},
+      {"name": "Square B", "cc": 70},
+      {"name": "SAW B", "cc": 71},
+      {"name": "Iniital Bril B", "cc": 89},
+      {"name": "Coarse Pitch", "cc": 93},
+      {"name": "Fine Pitch", "cc": 94},
+      {"name": "Feet A", "cc": 102},
+      {"name": "Feet B", "cc": 103},
+      {"name": "Master Brilliance", "cc": 109},
+      {"name": "Global Volume", "cc": 7}
+    ] }
+  ]
+}

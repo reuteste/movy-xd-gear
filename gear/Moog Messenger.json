@@ -1,0 +1,80 @@
+{
+  "name": "Moog Messenger",
+  "from": "midi.guide, Moog Messenger (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Global", "params": [
+      {"name": "Master volume", "max": 16383, "cc": [7, 39]},
+      {"name": "Tempo", "max": 16383, "cc": [2, 34]},
+      {"name": "Multitrig", "options": ["Single trig", "Multitrig"], "cc": 114, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 waveshape", "max": 16383, "cc": [9, 41]},
+      {"name": "1 octave", "options": ["4'", "8'", "16'", "32'"], "cc": 75, "send": [0, 47, 79, 127]},
+      {"name": "2 waveshape", "max": 16383, "cc": [14, 46]},
+      {"name": "2 frequency", "min": -8192, "max": 8191, "cc": [12, 44], "add": 8192},
+      {"name": "2 octave", "options": ["4'", "8'", "16'", "32'"], "cc": 76, "send": [0, 47, 79, 127]},
+      {"name": "Sub Osc waveshape", "cc": 71},
+      {"name": "Tune", "min": -8192, "max": 8191, "cc": [10, 42], "add": 8192},
+      {"name": "Sync 2 to 1", "options": ["Off", "On"], "cc": 77, "send": [0, 127]},
+      {"name": "Mod amount", "min": -8192, "max": 8191, "cc": [13, 45], "add": 8192},
+      {"name": "Mod destination", "options": ["1-2 frequency modulation", "Filter envelope to oscillator 2", "Filter envelope to oscillator 2", "Filter envelope to sub wave"], "cc": 72, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1 level", "max": 16383, "cc": [15, 47]},
+      {"name": "Oscillator 2 level", "max": 16383, "cc": [16, 48]},
+      {"name": "Sub Osc level", "max": 16383, "cc": [17, 49]},
+      {"name": "Noise level", "max": 16383, "cc": [8, 40]},
+      {"name": "Fdbk/external input level", "max": 16383, "cc": [18, 50]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 16383, "cc": [19, 51]},
+      {"name": "Resonance", "max": 16383, "cc": [21, 53]},
+      {"name": "Mode", "options": ["4-pole low-pass", "2-pole low-pass", "Band-pass", "High-pass"], "cc": 109, "send": [0, 47, 79, 127]},
+      {"name": "Keyboard tracking", "options": ["0", "2/3", "1/1"], "cc": 78, "send": [0, 63, 127]},
+      {"name": "Resonance bass", "options": ["Off", "On"], "cc": 79, "send": [0, 127]},
+      {"name": "Osc 2 cutoff Amt", "max": 16383, "cc": [20, 52]}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Amount", "min": -8192, "max": 8191, "cc": [22, 54], "add": 8192},
+      {"name": "Attack", "max": 16383, "cc": [23, 55]},
+      {"name": "Decay", "max": 16383, "cc": [24, 56]},
+      {"name": "Sustain", "max": 16383, "cc": [25, 57]},
+      {"name": "Release", "max": 16383, "cc": [26, 58]},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 80, "send": [0, 127]},
+      {"name": "Loop", "options": ["Off", "On"], "cc": 112, "send": [0, 127]}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "max": 16383, "cc": [28, 60]},
+      {"name": "Decay", "max": 16383, "cc": [29, 61]},
+      {"name": "Sustain", "max": 16383, "cc": [30, 62]},
+      {"name": "Release", "max": 16383, "cc": [31, 63]},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "Loop", "options": ["Off", "On"], "cc": 113, "send": [0, 127]}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 rate", "max": 16383, "cc": [3, 35]},
+      {"name": "1 depth", "min": -8192, "max": 8191, "cc": [4, 36], "add": 8192},
+      {"name": "1 waveshape", "options": ["Triangle", "Sawtooth", "Ramp", "Square"], "cc": 83, "send": [0, 47, 79, 127]},
+      {"name": "1 destination", "options": ["Cutoff", "Oscillator 2 frequency", "Oscillator wave", "Sub wave"], "cc": 85, "send": [0, 32, 64, 96]},
+      {"name": "2 rate", "max": 16383, "cc": [27, 59]},
+      {"name": "2 pitch", "options": ["Off", "On"], "cc": 116, "send": [0, 127]},
+      {"name": "2 cutoff", "options": ["Off", "On"], "cc": 117, "send": [0, 127]},
+      {"name": "2 amplifier", "options": ["Off", "On"], "cc": 118, "send": [0, 127]},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 93, "send": [0, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 102, "send": [0, 127]}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Mod wheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Expression pedal", "max": 16383, "cc": [11, 43]},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 73, "send": [0, 127]},
+      {"name": "Glide rate", "max": 16383, "cc": [5, 37]},
+      {"name": "Pitch bend up Amt", "max": 24, "cc": 107},
+      {"name": "Pitch bend down Amt", "max": 24, "cc": 108},
+      {"name": "Keyboard octave", "options": ["-2 octaves", "-1 octave", "0", "+1 octave", "+2 octaves"], "cc": 89, "send": [0, 38, 63, 88, 127]},
+      {"name": "MPE 3rd dimension of Ctrl", "cc": 74}
+    ] }
+  ]
+}

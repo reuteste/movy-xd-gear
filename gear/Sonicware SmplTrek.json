@@ -1,0 +1,48 @@
+{
+  "name": "Sonicware SmplTrek",
+  "from": "midi.guide, Sonicware SmplTrek (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Master Level", "cc": 33},
+      {"name": "Project Level", "cc": 34}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Insert Onoff", "cc": 36},
+      {"name": "Insert Type", "cc": 37},
+      {"name": "Insert P1", "cc": 38},
+      {"name": "Insert P2", "cc": 39},
+      {"name": "Insert P3", "cc": 40},
+      {"name": "Insert P4", "cc": 41},
+      {"name": "Send Onoff", "cc": 42},
+      {"name": "Send Type", "cc": 43},
+      {"name": "Send P1", "cc": 44},
+      {"name": "Send P2", "cc": 45},
+      {"name": "Send P3", "cc": 46},
+      {"name": "Send P4", "cc": 47},
+      {"name": "Master Onoff", "cc": 48},
+      {"name": "Master Type", "cc": 49},
+      {"name": "Master P1", "cc": 50},
+      {"name": "Master P2", "cc": 51},
+      {"name": "Master P3", "cc": 52},
+      {"name": "Master P4", "cc": 53}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Shift", "cc": 32},
+      {"name": "Play", "cc": 60},
+      {"name": "Level", "cc": 61},
+      {"name": "PAN", "cc": 62},
+      {"name": "Send FX", "cc": 63},
+      {"name": "Mute", "cc": 64},
+      {"name": "EQ Type", "cc": 65},
+      {"name": "EQ Freq", "cc": 66},
+      {"name": "EQ RES", "cc": 67}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Project Play", "cc": 30},
+      {"name": "Scene Play", "cc": 31},
+      {"name": "PRJ EXT BAL", "cc": 35},
+      {"name": "Pitch Loop Shots", "cc": 68}
+    ] }
+  ]
+}

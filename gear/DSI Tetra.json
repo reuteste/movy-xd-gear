@@ -1,0 +1,63 @@
+{
+  "name": "DSI Tetra",
+  "from": "midi.guide, Dave Smith Instruments TETRA (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "1 frequency", "cc": 20},
+      {"name": "1 freq fine", "cc": 21},
+      {"name": "1 shape", "cc": 22},
+      {"name": "Glide 1", "cc": 23},
+      {"name": "2 frequency", "cc": 24},
+      {"name": "2 freq fine", "cc": 25},
+      {"name": "2 shape", "cc": 26},
+      {"name": "Glide 2", "cc": 27},
+      {"name": "Mix", "cc": 28},
+      {"name": "Noise Level", "cc": 29},
+      {"name": "Sub osc 1 level", "cc": 30},
+      {"name": "Sub osc 2 level", "cc": 31}
+    ] },
+    { "name": "Feedback", "params": [
+      {"name": "Vol", "cc": 52},
+      {"name": "Gain", "cc": 53}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 102},
+      {"name": "Resonance", "cc": 103},
+      {"name": "Key amount", "cc": 104},
+      {"name": "Audio mod", "cc": 105},
+      {"name": "Env amount", "cc": 106},
+      {"name": "Env velocity Amt", "cc": 107},
+      {"name": "Delay", "cc": 108},
+      {"name": "Attack", "cc": 109},
+      {"name": "Decay", "cc": 110},
+      {"name": "Sustain", "cc": 111},
+      {"name": "Release", "cc": 112}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Level", "cc": 113},
+      {"name": "Env amount", "cc": 115},
+      {"name": "Amp env Vel Amt", "cc": 116},
+      {"name": "Delay", "cc": 117},
+      {"name": "Attack", "cc": 118},
+      {"name": "Decay", "cc": 119},
+      {"name": "Sustain", "cc": 75},
+      {"name": "Release", "cc": 76}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Pan spread", "min": -64, "max": 63, "cc": 114, "add": 64},
+      {"name": "BPM", "cc": 14},
+      {"name": "Clock divide", "cc": 15}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Destination", "cc": 85},
+      {"name": "Amount", "cc": 86},
+      {"name": "Velocity amount", "cc": 87},
+      {"name": "Delay", "cc": 88},
+      {"name": "Attack", "cc": 89},
+      {"name": "Decay", "cc": 90},
+      {"name": "Sustain", "cc": 77},
+      {"name": "Release", "cc": 78}
+    ] }
+  ]
+}

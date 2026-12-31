@@ -1,0 +1,27 @@
+{
+  "name": "Yamaha reface CP",
+  "from": "midi.guide, Yamaha reface CP (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Type", "options": ["Rd I", "Rd II", "Wr", "Clv", "Toy", "CP"], "cc": 80, "send": [0, 32, 53, 75, 96, 127]},
+      {"name": "Drive", "cc": 81}
+    ] },
+    { "name": "Tremolo/wah", "params": [
+      {"name": "Switch", "options": ["Off", "Tremolo", "Wah"], "cc": 17, "send": [0, 64, 127]},
+      {"name": "Depth", "cc": 18},
+      {"name": "Rate", "cc": 19}
+    ] },
+    { "name": "Chorus/phaser", "params": [
+      {"name": "Switch", "options": ["Off", "Chorus", "Phaser"], "cc": 85, "send": [0, 64, 127]},
+      {"name": "Depth", "cc": 86},
+      {"name": "Speed", "cc": 87}
+    ] },
+    { "name": "Digital delay/analog delay", "params": [
+      {"name": "Switch", "options": ["Off", "Digital delay", "Analog delay"], "cc": 88, "send": [0, 64, 127]},
+      {"name": "Depth", "cc": 89},
+      {"name": "Time", "cc": 90},
+      {"name": "Reverb depth", "cc": 91}
+    ] }
+  ]
+}

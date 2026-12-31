@@ -1,0 +1,51 @@
+{
+  "name": "Korg volca drum",
+  "from": "midi.guide, KORG volca drum (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Pan", "cc": 10},
+      {"name": "Bit reduction", "cc": 49},
+      {"name": "Fold", "cc": 50},
+      {"name": "Drive", "cc": 51},
+      {"name": "Dry gain", "cc": 52},
+      {"name": "Send", "cc": 103},
+      {"name": "Waveguide model", "cc": 116},
+      {"name": "Decay", "cc": 117},
+      {"name": "Body", "cc": 118},
+      {"name": "Tune", "cc": 119}
+    ] },
+    { "name": "Select", "params": [
+      {"name": "Select 1", "cc": 14},
+      {"name": "Select 2", "cc": 15},
+      {"name": "Select 1-2", "cc": 16}
+    ] },
+    { "name": "Level", "params": [
+      {"name": "Level 1", "cc": 17},
+      {"name": "Level 2", "cc": 18},
+      {"name": "Level 1-2", "cc": 19}
+    ] },
+    { "name": "Envelope generator", "params": [
+      {"name": "EG attack 1", "cc": 20},
+      {"name": "EG attack 2", "cc": 21},
+      {"name": "EG attack 1-2", "cc": 22},
+      {"name": "EG release 1", "cc": 23},
+      {"name": "EG release 2", "cc": 24},
+      {"name": "EG release 1-2", "cc": 25}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "Pitch 1", "cc": 26},
+      {"name": "Pitch 2", "cc": 27},
+      {"name": "Pitch 1-2", "cc": 28}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Amount 1", "cc": 29},
+      {"name": "Amount 2", "cc": 30},
+      {"name": "Amount 1-2", "cc": 31},
+      {"name": "Rate 1", "cc": 46},
+      {"name": "Rate 2", "cc": 47},
+      {"name": "Rate 1-2", "cc": 48}
+    ] }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Elektron Digitakt",
+  "from": "midi.guide, Elektron Digitakt (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track parameters", "params": [
+      {"name": "Solo", "cc": 93},
+      {"name": "Global mute", "cc": 94},
+      {"name": "Pattern Mute", "cc": 110},
+      {"name": "Track level", "cc": 95}
+    ] },
+    { "name": "Trig parameters", "params": [
+      {"name": "Trig note", "cc": 3},
+      {"name": "Trig velocity", "cc": 4},
+      {"name": "Trig length", "cc": 5},
+      {"name": "Filter trig", "cc": 13},
+      {"name": "LFO trig", "cc": 14}
+    ] },
+    { "name": "Source parameters", "params": [
+      {"name": "Source tune", "cc": 16},
+      {"name": "Source play mode", "cc": 17},
+      {"name": "Source bit reduction", "cc": 18},
+      {"name": "Source sample slot", "cc": 19},
+      {"name": "Source start", "cc": 20},
+      {"name": "Source length", "cc": 21},
+      {"name": "Source loop Pos", "cc": 22},
+      {"name": "Source sample level", "cc": 23}
+    ] },
+    { "name": "Filter parameters", "params": [
+      {"name": "Filter frequency", "cc": 74},
+      {"name": "Resonance", "cc": 75},
+      {"name": "Filter type", "cc": 76},
+      {"name": "Filter attack time", "cc": 70},
+      {"name": "Filter decay time", "cc": 71},
+      {"name": "Filter Sus level", "cc": 72},
+      {"name": "Filter release time", "cc": 73},
+      {"name": "Filter env depth", "cc": 77}
+    ] },
+    { "name": "Amp parameters", "params": [
+      {"name": "Amp attack time", "cc": 78},
+      {"name": "Amp hold time", "cc": 79},
+      {"name": "Amp decay time", "cc": 80},
+      {"name": "Amp overdrive", "cc": 81},
+      {"name": "Amp delay send", "cc": 82},
+      {"name": "Amp reverb send", "cc": 83},
+      {"name": "Amp pan", "cc": 10},
+      {"name": "Amp volume", "cc": 7}
+    ] },
+    { "name": "LFO parameters", "params": [
+      {"name": "LFO speed", "cc": 102},
+      {"name": "LFO multiplier", "cc": 103},
+      {"name": "LFO fade in/out", "cc": 104},
+      {"name": "LFO destination", "cc": 105},
+      {"name": "LFO waveform", "cc": 106},
+      {"name": "LFO start phase", "cc": 107},
+      {"name": "LFO trig mode", "cc": 108},
+      {"name": "LFO depth", "cc": 109}
+    ] },
+    { "name": "FX parameters - delay", "params": [
+      {"name": "FX delay time", "cc": 85},
+      {"name": "FX pingpong", "cc": 86},
+      {"name": "FX stereo width", "cc": 87},
+      {"name": "FX feedback", "cc": 88},
+      {"name": "FX highpass filter", "cc": 89},
+      {"name": "FX lowpass filter", "cc": 90},
+      {"name": "FX reverb send", "cc": 91},
+      {"name": "FX mix volume", "cc": 92}
+    ] },
+    { "name": "FX parameters - reverb", "params": [
+      {"name": "FX reverb predelay", "cc": 24},
+      {"name": "FX reverb decay time", "cc": 25},
+      {"name": "FX reverb shelving freq", "cc": 2},
+      {"name": "FX reverb shelving gain", "cc": 27},
+      {"name": "FX reverb HPF", "cc": 28},
+      {"name": "FX reverb LPF", "cc": 29},
+      {"name": "FX reverb mix Vol", "cc": 31}
+    ] }
+  ]
+}

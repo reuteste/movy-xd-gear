@@ -1,0 +1,98 @@
+{
+  "name": "Roland TR-1000",
+  "from": "midi.guide, Roland TR-1000 (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Ext in", "cc": 9},
+      {"name": "Morph", "cc": 89},
+      {"name": "Filter", "cc": 20},
+      {"name": "Drive", "cc": 21}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Delay level", "cc": 12},
+      {"name": "Delay time", "cc": 13},
+      {"name": "Delay feedback", "cc": 14},
+      {"name": "Master FX on", "cc": 15},
+      {"name": "Master FX Ctrl 1", "cc": 16},
+      {"name": "Master FX Ctrl 2", "cc": 17},
+      {"name": "Master FX Ctrl 3", "cc": 18},
+      {"name": "Analog FX on", "cc": 19},
+      {"name": "Reverb time", "cc": 90},
+      {"name": "Reverb level", "cc": 91}
+    ] },
+    { "name": "Bass drum", "params": [
+      {"name": "BD tune", "cc": 22},
+      {"name": "BD decay", "cc": 23},
+      {"name": "BD mix", "cc": 24},
+      {"name": "BD control 1", "cc": 25},
+      {"name": "BD control 2", "cc": 26},
+      {"name": "BD control 3", "cc": 27},
+      {"name": "BD level", "cc": 28}
+    ] },
+    { "name": "Snare drum", "params": [
+      {"name": "SD tune", "cc": 29},
+      {"name": "SD decay", "cc": 30},
+      {"name": "SD mix", "cc": 31},
+      {"name": "SD control 1", "cc": 46},
+      {"name": "SD control 2", "cc": 47},
+      {"name": "SD control 3", "cc": 48},
+      {"name": "SD level", "cc": 49}
+    ] },
+    { "name": "Low tom", "params": [
+      {"name": "LT tune", "cc": 50},
+      {"name": "LT decay", "cc": 51},
+      {"name": "LT mix", "cc": 52},
+      {"name": "LT control 1", "cc": 53},
+      {"name": "LT control 2", "cc": 54},
+      {"name": "LT control 3", "cc": 55},
+      {"name": "LT level", "cc": 56}
+    ] },
+    { "name": "High tom", "params": [
+      {"name": "HT tune", "cc": 57},
+      {"name": "HT decay", "cc": 58},
+      {"name": "HT mix", "cc": 59},
+      {"name": "HT control 1", "cc": 60},
+      {"name": "HT control 2", "cc": 61},
+      {"name": "HT control 3", "cc": 62},
+      {"name": "HT level", "cc": 63}
+    ] },
+    { "name": "Rimshot", "params": [
+      {"name": "RS tune", "cc": 80},
+      {"name": "RS decay", "cc": 81},
+      {"name": "RS control", "cc": 82},
+      {"name": "RS level", "cc": 83}
+    ] },
+    { "name": "Hi conga", "params": [
+      {"name": "HC tune", "cc": 84},
+      {"name": "HC decay", "cc": 85},
+      {"name": "HC control", "cc": 86},
+      {"name": "HC level", "cc": 87}
+    ] },
+    { "name": "Closed hi-hat", "params": [
+      {"name": "CH tune", "cc": 102},
+      {"name": "CH decay", "cc": 103},
+      {"name": "CH control", "cc": 104},
+      {"name": "CH level", "cc": 105}
+    ] },
+    { "name": "Open hi-hat", "params": [
+      {"name": "OH tune", "cc": 106},
+      {"name": "OH decay", "cc": 107},
+      {"name": "OH control", "cc": 108},
+      {"name": "OH level", "cc": 109}
+    ] },
+    { "name": "Crash cymbal", "params": [
+      {"name": "CC tune", "cc": 110},
+      {"name": "CC decay", "cc": 111},
+      {"name": "CC control", "cc": 112},
+      {"name": "CC level", "cc": 113}
+    ] },
+    { "name": "Ride cymbal", "params": [
+      {"name": "RC tune", "cc": 114},
+      {"name": "RC decay", "cc": 115},
+      {"name": "RC control", "cc": 116},
+      {"name": "RC level", "cc": 117}
+    ] }
+  ]
+}

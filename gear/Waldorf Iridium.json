@@ -1,0 +1,150 @@
+{
+  "name": "Waldorf Iridium",
+  "from": "midi.guide, Waldorf Iridium (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Fine Pitch", "cc": 32},
+      {"name": "VOL", "cc": 33},
+      {"name": "PAN", "cc": 34},
+      {"name": "WT Position", "cc": 35},
+      {"name": "WT Spectrum", "cc": 36},
+      {"name": "WT Table", "cc": 37},
+      {"name": "WT Stepped", "cc": 38},
+      {"name": "WF Shape", "cc": 39},
+      {"name": "WF Desity", "cc": 40},
+      {"name": "WF Spread", "cc": 41},
+      {"name": "WF PW", "cc": 42},
+      {"name": "WF Sync", "cc": 43},
+      {"name": "PT Position", "cc": 44},
+      {"name": "PT Travel", "cc": 45},
+      {"name": "Ringmod OSC1 TO OSC2", "cc": 74},
+      {"name": "Ringmod OSC1 TO OSC3", "cc": 75}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Fine Pitch", "cc": 46},
+      {"name": "VOL", "cc": 47},
+      {"name": "PAN", "cc": 48},
+      {"name": "WT Position", "cc": 49},
+      {"name": "WT Spectrum", "cc": 50},
+      {"name": "WT Table", "cc": 51},
+      {"name": "WT Stepped", "cc": 52},
+      {"name": "WF Shape", "cc": 53},
+      {"name": "WF Desity", "cc": 54},
+      {"name": "WF Spread", "cc": 55},
+      {"name": "WF PW", "cc": 56},
+      {"name": "WF Sync", "cc": 57},
+      {"name": "PT Position", "cc": 58},
+      {"name": "PT Travel", "cc": 59}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Fine Pitch", "cc": 60},
+      {"name": "VOL", "cc": 61},
+      {"name": "PAN", "cc": 62},
+      {"name": "WT Position", "cc": 63},
+      {"name": "WT Spectrum", "cc": 64},
+      {"name": "WT Table", "cc": 65},
+      {"name": "WT Stepped", "cc": 66},
+      {"name": "WF Shape", "cc": 67},
+      {"name": "WF Desity", "cc": 68},
+      {"name": "WF Spread", "cc": 69},
+      {"name": "WF PW", "cc": 70},
+      {"name": "WF Sync", "cc": 71},
+      {"name": "PT Position", "cc": 72},
+      {"name": "PT Travel", "cc": 73}
+    ] },
+    { "name": "Filter 1", "params": [
+      {"name": "Reso", "cc": 2},
+      {"name": "Attack", "cc": 3},
+      {"name": "Decay", "cc": 4},
+      {"name": "Sustain", "cc": 5},
+      {"name": "Release", "cc": 6},
+      {"name": "Amount", "cc": 7},
+      {"name": "Velo Amount", "cc": 8}
+    ] },
+    { "name": "Filter 2", "params": [
+      {"name": "Cutoff", "cc": 9},
+      {"name": "Reso", "cc": 10},
+      {"name": "Attack", "cc": 11},
+      {"name": "Decay", "cc": 12},
+      {"name": "Sustain", "cc": 13},
+      {"name": "Release", "cc": 14},
+      {"name": "Amount", "cc": 15},
+      {"name": "Velo Amount", "cc": 16}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Speed", "cc": 80},
+      {"name": "1 Amount", "cc": 81},
+      {"name": "2 Speed", "cc": 82},
+      {"name": "2 Amount", "cc": 83},
+      {"name": "3 Speed", "cc": 84},
+      {"name": "3 Amount", "cc": 85}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide Rate", "cc": 89},
+      {"name": "Glide ON OFF", "cc": 90},
+      {"name": "Unisono Count", "cc": 91},
+      {"name": "Unisono Detune", "cc": 92}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Chorus DRY WET", "cc": 93},
+      {"name": "Chorus Speed", "cc": 94},
+      {"name": "Chorus Feedback", "cc": 95},
+      {"name": "Phaser DRY WET", "cc": 96},
+      {"name": "Phaser Depth", "cc": 97},
+      {"name": "Phaser Feedback", "cc": 98},
+      {"name": "Flanger DRY WET", "cc": 99},
+      {"name": "Flanger Speed", "cc": 100},
+      {"name": "Flanger Feedback", "cc": 101},
+      {"name": "Drive Amount", "cc": 102},
+      {"name": "Drive DRY WET", "cc": 103},
+      {"name": "Drive Gain", "cc": 104}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "Velo Amount", "cc": 17},
+      {"name": "Attack", "cc": 18},
+      {"name": "Decay", "cc": 19},
+      {"name": "Sustain", "cc": 20},
+      {"name": "Release", "cc": 21}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "DRY WET", "cc": 22},
+      {"name": "Feedback", "cc": 23},
+      {"name": "Time L", "cc": 24},
+      {"name": "Time R", "cc": 25},
+      {"name": "Sync L", "cc": 26},
+      {"name": "Sync R", "cc": 27}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Gain", "cc": 28},
+      {"name": "Color", "cc": 29},
+      {"name": "Time", "cc": 30},
+      {"name": "MOD Depth", "cc": 31}
+    ] },
+    { "name": "Digi", "params": [
+      {"name": "Former Amount", "cc": 76},
+      {"name": "Former Color", "cc": 77},
+      {"name": "Former PAN", "cc": 78},
+      {"name": "Former Level", "cc": 79}
+    ] },
+    { "name": "Free", "params": [
+      {"name": "ENV1 Attack", "cc": 105},
+      {"name": "ENV1 Decay", "cc": 106},
+      {"name": "ENV1 Sustain", "cc": 107},
+      {"name": "ENV1 Release", "cc": 108},
+      {"name": "ENV1 Amount", "cc": 109},
+      {"name": "ENV1 Velo Amount", "cc": 110},
+      {"name": "ENV2 Attack", "cc": 111},
+      {"name": "ENV2 Decay", "cc": 112},
+      {"name": "ENV2 Sustain", "cc": 113},
+      {"name": "ENV2 Release", "cc": 114},
+      {"name": "ENV2 Amount", "cc": 115},
+      {"name": "ENV2 Velo Amount", "cc": 116}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Komplex Speed", "cc": 86},
+      {"name": "Komplex Amount", "cc": 87},
+      {"name": "Komplex Entropy", "cc": 88}
+    ] }
+  ]
+}

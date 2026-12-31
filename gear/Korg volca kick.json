@@ -1,0 +1,20 @@
+{
+  "name": "Korg volca kick",
+  "from": "midi.guide, KORG volca kick (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Pulse color", "cc": 40},
+      {"name": "Pulse level", "cc": 41},
+      {"name": "Amp attack", "cc": 42},
+      {"name": "Amp decay", "cc": 43},
+      {"name": "Drive", "cc": 44},
+      {"name": "Tone", "cc": 45},
+      {"name": "Resonator pitch", "cc": 46},
+      {"name": "Resonator bend", "cc": 47},
+      {"name": "Resonator time", "cc": 48},
+      {"name": "Accent", "cc": 49}
+    ] }
+  ]
+}

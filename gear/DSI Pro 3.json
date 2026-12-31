@@ -1,0 +1,132 @@
+{
+  "name": "DSI Pro 3",
+  "from": "midi.guide, Dave Smith Instruments Pro 3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Breath Controller", "cc": 2},
+      {"name": "BPM", "cc": 3},
+      {"name": "Foot Controller", "cc": 4},
+      {"name": "Glide / Portamento", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Audio In Level", "cc": 8},
+      {"name": "Audio In GAIN", "cc": 9},
+      {"name": "Expression", "cc": 11},
+      {"name": "Voice Volume", "cc": 12},
+      {"name": "Paraphonic On/Off", "cc": 13},
+      {"name": "Slider 1 Position", "cc": 14},
+      {"name": "Swing", "cc": 57},
+      {"name": "Sustain Pedal", "cc": 64},
+      {"name": "Osc Glide On/Off", "cc": 65}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "1 On/Off", "cc": 16},
+      {"name": "1 Type", "cc": 17},
+      {"name": "1 Mix", "cc": 18},
+      {"name": "1 Param 1", "cc": 19},
+      {"name": "1 Param 2", "cc": 20},
+      {"name": "1 Param 3", "cc": 21},
+      {"name": "1 Sync On/Off", "cc": 22},
+      {"name": "1 Sync Rate", "cc": 23},
+      {"name": "2 On/Off", "cc": 24},
+      {"name": "2 Select", "cc": 25},
+      {"name": "2 Mix", "cc": 26},
+      {"name": "2 Param 1", "cc": 27},
+      {"name": "2 Param 2", "cc": 28},
+      {"name": "2 Param 3", "cc": 29},
+      {"name": "2 Sync On/Off", "cc": 30},
+      {"name": "2 Sync Rate", "cc": 31}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 33},
+      {"name": "Resonance", "cc": 34},
+      {"name": "Keyboard Tracking", "cc": 35},
+      {"name": "Drive", "cc": 36},
+      {"name": "Type", "cc": 37},
+      {"name": "Fltr Env. Amount", "cc": 47},
+      {"name": "Fltr Env. Vel On/Off", "cc": 48},
+      {"name": "Fltr Env. Delay", "cc": 49},
+      {"name": "Fltr Env. Attack", "cc": 50},
+      {"name": "Fltr Env. Decay", "cc": 51},
+      {"name": "Fltr Env. Sustain", "cc": 52},
+      {"name": "Fltr Env. Release", "cc": 53},
+      {"name": "Fltr Env. Decay", "cc": 117}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Env Amount", "cc": 40},
+      {"name": "Env Vel On/Off", "cc": 41},
+      {"name": "Env Delay", "cc": 42},
+      {"name": "Env Attack", "cc": 43},
+      {"name": "ENV Decay", "cc": 44},
+      {"name": "Env Sustain", "cc": 45},
+      {"name": "Env Release", "cc": 46}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Glide Rate", "cc": 54},
+      {"name": "Octave", "cc": 66},
+      {"name": "Fine Frequency", "cc": 67},
+      {"name": "Level", "cc": 68},
+      {"name": "Shape", "cc": 69},
+      {"name": "Shape Mod", "cc": 70},
+      {"name": "Sync On/Off", "cc": 71},
+      {"name": "Slop", "cc": 72},
+      {"name": "Noise Level", "cc": 73},
+      {"name": "Brightness", "cc": 74}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Glide Rate", "cc": 55},
+      {"name": "Octave", "cc": 75},
+      {"name": "Fine Frequency", "cc": 76},
+      {"name": "Level", "cc": 77},
+      {"name": "Shape", "cc": 78},
+      {"name": "Shape Mod", "cc": 79},
+      {"name": "Sync On/Off", "cc": 80},
+      {"name": "Slop", "cc": 81}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Glide Rate", "cc": 56},
+      {"name": "Octave", "cc": 82},
+      {"name": "Fine Frequency", "cc": 83},
+      {"name": "Level", "cc": 84},
+      {"name": "Shape", "cc": 85},
+      {"name": "Shape Mod", "cc": 86},
+      {"name": "LFO Mod On/Off", "cc": 87},
+      {"name": "Slop", "cc": 88}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "On/Off", "cc": 58},
+      {"name": "Mode", "cc": 59},
+      {"name": "Range", "cc": 60},
+      {"name": "Relatch On/Off", "cc": 61},
+      {"name": "Clock Divide", "cc": 62},
+      {"name": "Repeats", "cc": 63}
+    ] },
+    { "name": "Miscellaneous", "params": [
+      {"name": "Feedback Amount", "cc": 89},
+      {"name": "Feedback Tuning", "cc": 90},
+      {"name": "Distortion Amount", "cc": 91},
+      {"name": "Grunge On/Off", "cc": 92},
+      {"name": "Ext In Follower Attack", "cc": 93},
+      {"name": "Ext In Follower Release", "cc": 94},
+      {"name": "Ext In Gain Thresh", "cc": 95},
+      {"name": "Ladder Res Comp", "cc": 102},
+      {"name": "State Variable Filter Mode", "cc": 103},
+      {"name": "State Variable Filter Normal/Bandpass", "cc": 104}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Freq", "cc": 105},
+      {"name": "1 Amount", "cc": 106},
+      {"name": "1 Shape", "cc": 107},
+      {"name": "1 Sync On/Off", "cc": 108},
+      {"name": "2 Frequency", "cc": 109},
+      {"name": "2 Amount", "cc": 110},
+      {"name": "2 Shape", "cc": 111},
+      {"name": "2 Sync On/Off", "cc": 112},
+      {"name": "3 Frequency", "cc": 113},
+      {"name": "3 Amount", "cc": 114},
+      {"name": "3 Shape", "cc": 115},
+      {"name": "3 Sync On/Off", "cc": 116}
+    ] }
+  ]
+}

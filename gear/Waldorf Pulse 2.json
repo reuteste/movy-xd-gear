@@ -1,0 +1,124 @@
+{
+  "name": "Waldorf Pulse 2",
+  "from": "midi.guide, Waldorf Pulse 2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Shape", "cc": 34},
+      {"name": "PWM", "cc": 35},
+      {"name": "Semitone", "cc": 70},
+      {"name": "Detune", "cc": 71},
+      {"name": "Keytrack", "cc": 73},
+      {"name": "Level", "cc": 45},
+      {"name": "Fade", "cc": 103}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Semitone", "cc": 36},
+      {"name": "Detune", "cc": 37},
+      {"name": "Shape", "cc": 38},
+      {"name": "PWM", "cc": 39},
+      {"name": "Keytrack", "cc": 40},
+      {"name": "Level", "cc": 46},
+      {"name": "Fade", "cc": 104}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Sync", "cc": 41},
+      {"name": "Semitone", "cc": 42},
+      {"name": "Detune", "cc": 43},
+      {"name": "Shape", "cc": 44},
+      {"name": "Route", "cc": 72},
+      {"name": "Level", "cc": 47}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Noise", "cc": 48},
+      {"name": "VCA Volume", "cc": 57},
+      {"name": "VCA Velocity", "cc": 58},
+      {"name": "VCA PAN", "cc": 59}
+    ] },
+    { "name": "ENV", "params": [
+      {"name": "VCF Attack", "cc": 14},
+      {"name": "VCF Decay", "cc": 15},
+      {"name": "VCF Sustain", "cc": 16},
+      {"name": "VCF Release", "cc": 17},
+      {"name": "AMP Attack", "cc": 18},
+      {"name": "AMP Decay", "cc": 19},
+      {"name": "AMP Sustain", "cc": 20},
+      {"name": "AMP Release", "cc": 21},
+      {"name": "Amount", "cc": 52},
+      {"name": "VCF Trig", "cc": 29},
+      {"name": "VCF Loop", "cc": 74},
+      {"name": "AMP Loop", "cc": 75},
+      {"name": "AMP Trig", "cc": 31}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Speed", "cc": 24},
+      {"name": "1 SHP", "cc": 25},
+      {"name": "2 Speed", "cc": 26},
+      {"name": "2 Delay", "cc": 27}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "1 Source", "cc": 108},
+      {"name": "1 Amount", "cc": 109},
+      {"name": "1 Target", "cc": 110},
+      {"name": "2 Source", "cc": 111},
+      {"name": "2 Amount", "cc": 112},
+      {"name": "2 Target", "cc": 113},
+      {"name": "3 Source", "cc": 114},
+      {"name": "3 Amount", "cc": 115},
+      {"name": "3 Target", "cc": 116},
+      {"name": "4 Source", "cc": 117},
+      {"name": "4 Amount", "cc": 118},
+      {"name": "4 Target", "cc": 119},
+      {"name": "5 Source", "cc": 90},
+      {"name": "5 Amount", "cc": 91},
+      {"name": "5 Target", "cc": 92},
+      {"name": "6 Source", "cc": 93},
+      {"name": "6 Amount", "cc": 94},
+      {"name": "6 Target", "cc": 95},
+      {"name": "7 Source", "cc": 96},
+      {"name": "7 Amount", "cc": 97},
+      {"name": "7 Target", "cc": 98},
+      {"name": "8 Source", "cc": 99},
+      {"name": "8 Amount", "cc": 100},
+      {"name": "8 Target", "cc": 101}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide Rate", "cc": 5},
+      {"name": "Glidemod", "cc": 62},
+      {"name": "Unison Detune", "cc": 102},
+      {"name": "Bend UP", "cc": 105},
+      {"name": "Bend Down", "cc": 106}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Drive", "cc": 76},
+      {"name": "Drive Type", "cc": 77}
+    ] },
+    { "name": "ARP", "params": [
+      {"name": "Switch", "cc": 79},
+      {"name": "Range", "cc": 80},
+      {"name": "Tempo", "cc": 81},
+      {"name": "Clock", "cc": 82},
+      {"name": "Mode", "cc": 83},
+      {"name": "Swing", "cc": 85},
+      {"name": "Delay", "cc": 86}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Type", "cc": 49},
+      {"name": "Cutoff", "cc": 50},
+      {"name": "RES", "cc": 56},
+      {"name": "Keytrack", "cc": 51},
+      {"name": "Velocity", "cc": 53}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Step Duration", "cc": 84},
+      {"name": "Pattern Length", "cc": 87},
+      {"name": "Accent", "cc": 88}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "PAN", "cc": 10}
+    ] }
+  ]
+}

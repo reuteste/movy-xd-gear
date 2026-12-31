@@ -1,0 +1,143 @@
+{
+  "name": "Modal ARGON8M",
+  "from": "midi.guide, Modal Electronics ARGON8M (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "MIX", "cc": 18},
+      {"name": "MOD", "cc": 19},
+      {"name": "MOD Mode", "cc": 21}
+    ] },
+    { "name": "OSC 1", "params": [
+      {"name": "Tune", "cc": 14},
+      {"name": "Fine", "cc": 15},
+      {"name": "Shape", "cc": 16},
+      {"name": "Bank", "cc": 62}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Shape", "cc": 17},
+      {"name": "Tune", "cc": 30},
+      {"name": "Fine", "cc": 31},
+      {"name": "Bank", "cc": 63}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 34},
+      {"name": "Resonance", "cc": 35},
+      {"name": "Type", "cc": 42}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 36},
+      {"name": "Depth", "cc": 37},
+      {"name": "Shape", "cc": 39},
+      {"name": "Midi Sync", "cc": 52},
+      {"name": "Mode", "cc": 56}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 47},
+      {"name": "Depth", "cc": 48},
+      {"name": "Shape", "cc": 50},
+      {"name": "Midi Sync", "cc": 54},
+      {"name": "Mode", "cc": 57}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "WAV MOD1", "cc": 3},
+      {"name": "Voice Mode", "cc": 9},
+      {"name": "WAV MOD2", "cc": 13},
+      {"name": "Slot1 Depth", "cc": 88},
+      {"name": "Slot2 Depth", "cc": 89},
+      {"name": "Slot3 Depth", "cc": 90},
+      {"name": "Slot4 Depth", "cc": 91},
+      {"name": "Slot5 Depth", "cc": 92},
+      {"name": "Slot6 Depth", "cc": 93},
+      {"name": "Slot7 Depth", "cc": 94},
+      {"name": "Slot8 Depth", "cc": 95},
+      {"name": "Chord Mode", "cc": 96},
+      {"name": "Slot1 Source", "cc": 100},
+      {"name": "Slot2 Source", "cc": 101},
+      {"name": "Slot3 Source", "cc": 102},
+      {"name": "Slot4 Source", "cc": 103},
+      {"name": "Slot5 Source", "cc": 104},
+      {"name": "Slot6 Source", "cc": 105},
+      {"name": "Slot7 Source", "cc": 106},
+      {"name": "Slot8 Source", "cc": 107},
+      {"name": "Slot1 Dest", "cc": 108},
+      {"name": "Slot2 Dest", "cc": 109},
+      {"name": "Slot3 Dest", "cc": 110},
+      {"name": "Slot4 Dest", "cc": 111},
+      {"name": "Slot5 Dest", "cc": 112},
+      {"name": "Slot6 Dest", "cc": 113},
+      {"name": "Slot7 Dest", "cc": 114},
+      {"name": "Slot8 Dest", "cc": 115}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Distortion", "cc": 12},
+      {"name": "Delay Mode", "cc": 41},
+      {"name": "Delay Midi Sync", "cc": 55},
+      {"name": "Amount", "cc": 73}
+    ] },
+    { "name": "ARP", "params": [
+      {"name": "Gate", "cc": 53},
+      {"name": "Status", "cc": 58},
+      {"name": "Octave", "cc": 59},
+      {"name": "Direction", "cc": 60},
+      {"name": "Division", "cc": 61}
+    ] },
+    { "name": "FEG", "params": [
+      {"name": "Attack", "cc": 22},
+      {"name": "Decay", "cc": 23},
+      {"name": "Sustain", "cc": 24},
+      {"name": "Release", "cc": 25},
+      {"name": "Amount", "cc": 32},
+      {"name": "Type", "cc": 81}
+    ] },
+    { "name": "AEG", "params": [
+      {"name": "Attack", "cc": 26},
+      {"name": "Decay", "cc": 27},
+      {"name": "Sustain", "cc": 28},
+      {"name": "Release", "cc": 29},
+      {"name": "Depth", "cc": 51},
+      {"name": "Type", "cc": 80}
+    ] },
+    { "name": "MEG", "params": [
+      {"name": "Attack", "cc": 43},
+      {"name": "Decay", "cc": 44},
+      {"name": "Sustain", "cc": 45},
+      {"name": "Release", "cc": 46},
+      {"name": "Depth", "cc": 49},
+      {"name": "Type", "cc": 82}
+    ] },
+    { "name": "SEQ", "params": [
+      {"name": "Length", "cc": 67},
+      {"name": "Mute", "cc": 68},
+      {"name": "Clear", "cc": 69},
+      {"name": "Hold", "cc": 70},
+      {"name": "Loop", "cc": 71},
+      {"name": "Record", "cc": 72},
+      {"name": "Quantise", "cc": 79}
+    ] },
+    { "name": "ALL", "params": [
+      {"name": "EG Attack", "cc": 84},
+      {"name": "EG Decay", "cc": 85},
+      {"name": "EG Sustain", "cc": 86},
+      {"name": "EG Release", "cc": 87}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Main Volume", "cc": 7},
+      {"name": "Expression Pedal", "cc": 11},
+      {"name": "Sustain Pedal", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Patch Gain", "cc": 119},
+      {"name": "Glide", "cc": 5},
+      {"name": "Swing", "cc": 78},
+      {"name": "Spread", "cc": 20},
+      {"name": "Morph", "cc": 33},
+      {"name": "Octave", "cc": 40},
+      {"name": "Transpose", "cc": 75},
+      {"name": "Audio IN", "cc": 83},
+      {"name": "Joystick X", "cc": 117},
+      {"name": "Joystick Y", "cc": 118}
+    ] }
+  ]
+}

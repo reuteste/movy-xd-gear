@@ -1,0 +1,103 @@
+{
+  "name": "Modal CRAFTsynth 2.0",
+  "from": "midi.guide, Modal Electronics CRAFTsynth 2.0 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "MIX", "cc": 18},
+      {"name": "MOD AMT", "cc": 19},
+      {"name": "MOD Mode", "cc": 41}
+    ] },
+    { "name": "Osc 1", "params": [
+      {"name": "Wave", "cc": 16}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Wave", "cc": 17},
+      {"name": "Coarse", "cc": 30},
+      {"name": "Fine", "cc": 31}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "ENV ATK", "cc": 22},
+      {"name": "ENV DCY", "cc": 23},
+      {"name": "ENV SUS", "cc": 24},
+      {"name": "ENV REL", "cc": 25},
+      {"name": "ENV AMT", "cc": 32},
+      {"name": "Cutoff", "cc": 34},
+      {"name": "Resonance", "cc": 35}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "MOD ENV ATK", "cc": 43},
+      {"name": "MOD ENV DCY", "cc": 44},
+      {"name": "MOD ENV SUS", "cc": 45},
+      {"name": "MOD ENV REL", "cc": 46}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 36},
+      {"name": "Depth", "cc": 37},
+      {"name": "Shape", "cc": 39},
+      {"name": "Midi Sync", "cc": 52},
+      {"name": "Mode", "cc": 56},
+      {"name": "MOD AMT", "cc": 88},
+      {"name": "MOD Route", "cc": 101}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 47},
+      {"name": "Depth", "cc": 48},
+      {"name": "Shape", "cc": 50},
+      {"name": "Midi Sync", "cc": 54},
+      {"name": "Mode", "cc": 57},
+      {"name": "MOD AMT", "cc": 89},
+      {"name": "MOD Route", "cc": 102}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Modenv MOD AMT", "cc": 90},
+      {"name": "Note MOD AMT", "cc": 91},
+      {"name": "Velo MOD AMT", "cc": 92},
+      {"name": "EXP MOD AMT", "cc": 94},
+      {"name": "AT MOD AMT", "cc": 95},
+      {"name": "Modenv MOD Route", "cc": 103},
+      {"name": "Note MOD Route", "cc": 104},
+      {"name": "Velo MOD Route", "cc": 105},
+      {"name": "EXP MOD Route", "cc": 107},
+      {"name": "AT MOD Route", "cc": 108}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "MIX", "cc": 13},
+      {"name": "Time", "cc": 14},
+      {"name": "FBK", "cc": 15},
+      {"name": "Midi Sync", "cc": 55}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "ENV ATK", "cc": 26},
+      {"name": "ENV DCY", "cc": 27},
+      {"name": "ENV SUS", "cc": 28},
+      {"name": "ENV REL", "cc": 29},
+      {"name": "ENV AMT", "cc": 51}
+    ] },
+    { "name": "ALL", "params": [
+      {"name": "ENV ATK", "cc": 84},
+      {"name": "ENV DCY", "cc": 85},
+      {"name": "ENV SUS", "cc": 86},
+      {"name": "ENV REL", "cc": 87}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "EXP Pedal", "cc": 11},
+      {"name": "Sustain Pedal", "cc": 64},
+      {"name": "Modwhl MOD AMT", "cc": 93},
+      {"name": "Modwhl MOD Route", "cc": 106}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Glide", "cc": 5},
+      {"name": "Dist MIX", "cc": 12},
+      {"name": "ARP ON OFF", "cc": 58},
+      {"name": "Phones VOL", "cc": 7},
+      {"name": "Spread", "cc": 20},
+      {"name": "Morph", "cc": 33},
+      {"name": "Octave", "cc": 40},
+      {"name": "Scale", "cc": 73},
+      {"name": "Root Note", "cc": 79}
+    ] }
+  ]
+}

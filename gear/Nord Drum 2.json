@@ -1,0 +1,57 @@
+{
+  "name": "Nord Drum 2",
+  "from": "midi.guide, Nord Drum 2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Click Level", "cc": 56},
+      {"name": "MIX Balance", "cc": 58}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Dist Amount", "cc": 23},
+      {"name": "Dist Type", "cc": 24},
+      {"name": "EQ Frequency", "cc": 25},
+      {"name": "EQ Gain", "cc": 26}
+    ] },
+    { "name": "Arp Seq", "params": [
+      {"name": "Echo BPM", "max": 16383, "cc": [29, 61]}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Filter Freq", "cc": 14},
+      {"name": "Filter Type", "cc": 15},
+      {"name": "Filter ENV", "cc": 16},
+      {"name": "Filter RES", "cc": 17},
+      {"name": "Attack Rate", "cc": 18},
+      {"name": "ATK Mode", "cc": 19},
+      {"name": "Decay Type", "cc": 20},
+      {"name": "Decay", "cc": 21},
+      {"name": "Decay LO", "cc": 22}
+    ] },
+    { "name": "Tone", "params": [
+      {"name": "Spectra", "cc": 30},
+      {"name": "Wave", "cc": 46},
+      {"name": "Timbre Decay", "cc": 47},
+      {"name": "Punch", "cc": 48},
+      {"name": "Decay Type", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "DEC LO", "cc": 51},
+      {"name": "Timbre", "cc": 52},
+      {"name": "Timb ENV", "cc": 53},
+      {"name": "Bend Amount", "cc": 54},
+      {"name": "Bend Time", "cc": 55},
+      {"name": "Pitch", "max": 16383, "cc": [31, 63]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Echo Feedback", "cc": 27},
+      {"name": "Echo Amount", "cc": 28},
+      {"name": "Click Type", "cc": 57},
+      {"name": "Mute Group", "cc": 59},
+      {"name": "Channel Focus", "cc": 70}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "PAN", "cc": 10}
+    ] }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "SIEL DK 80",
+  "from": "midi.guide, SIEL DK 80 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "max": 15, "cc": 21},
+      {"name": "Decay", "max": 15, "cc": 22},
+      {"name": "Breakpoint", "max": 15, "cc": 23},
+      {"name": "Slope", "max": 15, "cc": 24},
+      {"name": "Sustain", "max": 15, "cc": 25},
+      {"name": "Release", "max": 15, "cc": 26},
+      {"name": "Dynamics", "options": ["Off", "On"], "cc": 27},
+      {"name": "Damper pedal", "options": ["Off", "On"], "cc": 28}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Attack", "max": 15, "cc": 32},
+      {"name": "Decay", "max": 15, "cc": 33},
+      {"name": "Breakpoint", "max": 15, "cc": 34},
+      {"name": "Slope", "max": 15, "cc": 35},
+      {"name": "Sustain", "max": 15, "cc": 36},
+      {"name": "Release", "max": 15, "cc": 37},
+      {"name": "Dynamics", "options": ["Off", "On"], "cc": 38}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Frequency", "max": 15, "cc": 45},
+      {"name": "Final level", "max": 15, "cc": 46},
+      {"name": "Initial level", "max": 15, "cc": 47},
+      {"name": "Delay time", "max": 15, "cc": 48},
+      {"name": "Delay mode", "options": ["Manual", "Auto"], "cc": 49, "send": [1, 2]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Frequency", "max": 15, "cc": 39},
+      {"name": "Final level", "max": 15, "cc": 40},
+      {"name": "Initial level", "max": 15, "cc": 41},
+      {"name": "Delay time", "max": 15, "cc": 42},
+      {"name": "Delay mode", "options": ["Manual", "Auto"], "cc": 43, "send": [1, 2]},
+      {"name": "Waveform", "options": ["Triangle", "Square"], "cc": 44, "send": [1, 2]}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Split point", "max": 61, "cc": 50},
+      {"name": "Waveform", "options": ["Off", "Square", "Sawtooth"], "cc": 51},
+      {"name": "Sawtooth footage", "options": ["16'", "8'", "4'"], "cc": 52, "send": [1, 2, 3]},
+      {"name": "Square 16' level", "max": 15, "cc": 53},
+      {"name": "Square 8' level", "max": 15, "cc": 54},
+      {"name": "Square 4' level", "max": 15, "cc": 55},
+      {"name": "Square 2' level", "max": 15, "cc": 56}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 99, "cc": 57},
+      {"name": "Resonance", "max": 15, "cc": 58},
+      {"name": "Keyboard tracking", "options": ["Off", "Half", "Full"], "cc": 59},
+      {"name": "Trigger mode", "options": ["Single", "Multi"], "cc": 60, "send": [1, 2]},
+      {"name": "Envelope level", "max": 15, "cc": 61}
+    ] },
+    { "name": "Controls", "params": [
+      {"name": "Voice select", "cc": 68},
+      {"name": "Modulation depth", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Chord memory", "options": ["Off", "On"], "cc": 67, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Detune Interval", "max": 11, "cc": 29},
+      {"name": "Detune Fine", "max": 15, "cc": 30},
+      {"name": "Noise Level", "max": 15, "cc": 31},
+      {"name": "Chorus", "options": ["Off", "On"], "cc": 62},
+      {"name": "Volume", "max": 15, "cc": 63}
+    ] }
+  ]
+}

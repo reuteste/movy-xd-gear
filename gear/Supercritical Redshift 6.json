@@ -1,0 +1,151 @@
+{
+  "name": "Supercritical Redshift 6",
+  "from": "midi.guide, Supercritical Redshift 6 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "DCO", "params": [
+      {"name": "Osc 1 Wave", "options": ["Saw", "Pulse", "Saw R", "Pulse R", "None"], "nrpn": 128},
+      {"name": "Osc 2 Wave", "options": ["Saw", "Pulse", "Saw R", "Pulse R", "None"], "nrpn": 129},
+      {"name": "Osc 1 PW", "max": 16383, "nrpn": 130},
+      {"name": "Osc 2 PW", "max": 16383, "nrpn": 131},
+      {"name": "Osc 2 Tune", "max": 16383, "nrpn": 132},
+      {"name": "Stack", "min": 1, "max": 8, "default": 1, "cc": 75},
+      {"name": "Detune", "cc": 76},
+      {"name": "Balance", "cc": 77},
+      {"name": "Noise Level", "max": 16383, "nrpn": 136},
+      {"name": "Attack", "max": 16383, "nrpn": 2688},
+      {"name": "Decay", "max": 16383, "nrpn": 2689},
+      {"name": "Sustain", "max": 16383, "nrpn": 2690},
+      {"name": "Release", "max": 16383, "nrpn": 2691},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 2692}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 79},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Env Amount", "cc": 73},
+      {"name": "Filter Mode", "cc": 72},
+      {"name": "Key Follow", "max": 16383, "nrpn": 260},
+      {"name": "Vel > VCF Env", "max": 16383, "nrpn": 261},
+      {"name": "Filter Engine", "options": ["CLASSIC", "MIRROR TWINS"], "nrpn": 262},
+      {"name": "Attack", "cc": 18},
+      {"name": "Decay", "cc": 19},
+      {"name": "Sustain", "cc": 20},
+      {"name": "Release", "cc": 21},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 2564},
+      {"name": "Mirror Twins: Separation", "max": 16383, "nrpn": 3840},
+      {"name": "Mirror Twins: Depth", "max": 16383, "nrpn": 3841},
+      {"name": "Mirror Twins: Twin", "options": ["False", "True"], "nrpn": 3842}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Gain", "max": 16383, "nrpn": 384},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Vel > Amp", "max": 16383, "nrpn": 386},
+      {"name": "Attack", "cc": 14},
+      {"name": "Decay", "cc": 15},
+      {"name": "Sustain", "cc": 16},
+      {"name": "Release", "cc": 17},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 2436}
+    ] },
+    { "name": "Perform", "params": [
+      {"name": "Pitch", "max": 16383, "nrpn": 512},
+      {"name": "Glide", "max": 16383, "nrpn": 513},
+      {"name": "Glide Mode", "options": ["Normal", "Legato"], "nrpn": 514}
+    ] },
+    { "name": "Parts", "params": [
+      {"name": "Volume", "cc": 7},
+      {"name": "Polyphony", "min": 1, "max": 6, "default": 1, "nrpn": 769},
+      {"name": "Unison", "min": 1, "max": 6, "default": 1, "nrpn": 770},
+      {"name": "Unison Pan Spread", "max": 16383, "nrpn": 771},
+      {"name": "Paraphony", "min": 1, "max": 16, "default": 1, "nrpn": 772},
+      {"name": "Trigger Mode", "options": ["Legato", "Retrig"], "nrpn": 773},
+      {"name": "Part Enabled", "options": ["False", "True"], "nrpn": 774},
+      {"name": "Output", "options": ["Main", "Aux1", "Aux2"], "nrpn": 775},
+      {"name": "Voices Mode", "options": ["Dynamic", "Reserve"], "nrpn": 776}
+    ] },
+    { "name": "Key", "params": [
+      {"name": "DCO Key Follow", "max": 16383, "nrpn": 1408},
+      {"name": "Lowest Key", "nrpn": 1409},
+      {"name": "Highest Key", "nrpn": 1410}
+    ] },
+    { "name": "Aux", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 2816},
+      {"name": "Decay", "max": 16383, "nrpn": 2817},
+      {"name": "Sustain", "max": 16383, "nrpn": 2818},
+      {"name": "Release", "max": 16383, "nrpn": 2819},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 2820}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "max": 16383, "nrpn": 2944},
+      {"name": "Clock Multiplier", "options": ["8/1", "4/1", "2/1", "1/1", "1/2", "1/4.", "1/2t", "1/4", "1/8.", "1/4t", "1/8", "1/16.", "1/8t", "1/16", "1/32.", "1/16t", "1/32", "1/64.", "1/32t", "1/64"], "nrpn": 2945},
+      {"name": "Wave", "options": ["Tri", "Sqr", "Sin", "Saw", "RevSaw", "Exp", "RevExp", "Log", "RevLog", "S&H"], "nrpn": 2946},
+      {"name": "Sync", "options": ["None", "NoteOn", "NoteOff", "Lfo1", "Lfo2", "Lfo3", "Lfo4", "Clock"], "nrpn": 2947},
+      {"name": "Reset Phase", "max": 16383, "nrpn": 2948}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "max": 16383, "nrpn": 3072},
+      {"name": "Clock Multiplier", "options": ["8/1", "4/1", "2/1", "1/1", "1/2", "1/4.", "1/2t", "1/4", "1/8.", "1/4t", "1/8", "1/16.", "1/8t", "1/16", "1/32.", "1/16t", "1/32", "1/64.", "1/32t", "1/64"], "nrpn": 3073},
+      {"name": "Wave", "options": ["Tri", "Sqr", "Sin", "Saw", "RevSaw", "Exp", "RevExp", "Log", "RevLog", "S&H"], "nrpn": 3074},
+      {"name": "Sync", "options": ["None", "NoteOn", "NoteOff", "Lfo1", "Lfo2", "Lfo3", "Lfo4", "Clock"], "nrpn": 3075},
+      {"name": "Reset Phase", "max": 16383, "nrpn": 3076}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Rate", "max": 16383, "nrpn": 3200},
+      {"name": "Clock Multiplier", "options": ["8/1", "4/1", "2/1", "1/1", "1/2", "1/4.", "1/2t", "1/4", "1/8.", "1/4t", "1/8", "1/16.", "1/8t", "1/16", "1/32.", "1/16t", "1/32", "1/64.", "1/32t", "1/64"], "nrpn": 3201},
+      {"name": "Wave", "options": ["Tri", "Sqr", "Sin", "Saw", "RevSaw", "Exp", "RevExp", "Log", "RevLog", "S&H"], "nrpn": 3202},
+      {"name": "Sync", "options": ["None", "NoteOn", "NoteOff", "Lfo1", "Lfo2", "Lfo3", "Lfo4", "Clock"], "nrpn": 3203},
+      {"name": "Reset Phase", "max": 16383, "nrpn": 3204}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Rate", "max": 16383, "nrpn": 3328},
+      {"name": "Clock Multiplier", "options": ["8/1", "4/1", "2/1", "1/1", "1/2", "1/4.", "1/2t", "1/4", "1/8.", "1/4t", "1/8", "1/16.", "1/8t", "1/16", "1/32.", "1/16t", "1/32", "1/64.", "1/32t", "1/64"], "nrpn": 3329},
+      {"name": "Wave", "options": ["Tri", "Sqr", "Sin", "Saw", "RevSaw", "Exp", "RevExp", "Log", "RevLog", "S&H"], "nrpn": 3330},
+      {"name": "Sync", "options": ["None", "NoteOn", "NoteOff", "Lfo1", "Lfo2", "Lfo3", "Lfo4", "Clock"], "nrpn": 3331},
+      {"name": "Reset Phase", "max": 16383, "nrpn": 3332}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "Clock Multiplier", "options": ["8/1", "4/1", "2/1", "1/1", "1/2", "1/4.", "1/2t", "1/4", "1/8.", "1/4t", "1/8", "1/16.", "1/8t", "1/16", "1/32.", "1/16t", "1/32", "1/64.", "1/32t", "1/64"], "nrpn": 3584},
+      {"name": "Gate", "max": 16383, "nrpn": 3585},
+      {"name": "Mode", "options": ["Up", "Down", "UpDown", "UpDown2", "Played", "Random"], "nrpn": 3586},
+      {"name": "Octaves", "min": 1, "max": 4, "default": 1, "nrpn": 3587},
+      {"name": "Sync", "options": ["False", "True"], "nrpn": 3588}
+    ] },
+    { "name": "Global: Fx", "params": [
+      {"name": "Enabled", "options": ["False", "True"], "nrpn": 1024},
+      {"name": "Engine", "options": ["STAGE REVERB", "X-DELAY", "VINTAGE CHORUS", "CHORUS+"], "nrpn": 1025},
+      {"name": "Stage Reverb: Decay", "max": 16383, "nrpn": 3968},
+      {"name": "Stage Reverb: Level", "max": 16383, "nrpn": 3969},
+      {"name": "Stage Reverb: Damping", "max": 16383, "nrpn": 3970},
+      {"name": "Stage Reverb: Hi Cut", "max": 16383, "nrpn": 3971},
+      {"name": "Stage Reverb: Lo Cut", "max": 16383, "nrpn": 3972},
+      {"name": "Stage Reverb: Predelay", "max": 16383, "nrpn": 3973},
+      {"name": "Stage Reverb: Stage", "options": ["Shower", "Club", "Arena", "Canyon", "Cosmos"], "nrpn": 3974},
+      {"name": "Stage Reverb: Chorus", "options": ["Off", "I", "II", "I + II"], "nrpn": 3975},
+      {"name": "Vintage Chorus: Mode", "options": ["Off", "I", "II", "I + II"], "nrpn": 4096},
+      {"name": "Chorus+: Mix", "max": 16383, "nrpn": 4224},
+      {"name": "Chorus+: Delay", "max": 16383, "nrpn": 4225},
+      {"name": "Chorus+: Depth", "max": 16383, "nrpn": 4226},
+      {"name": "Chorus+: Rate", "max": 16383, "nrpn": 4227},
+      {"name": "Chorus+: Feedback", "max": 16383, "nrpn": 4228},
+      {"name": "Chorus+: Tone", "max": 16383, "nrpn": 4229},
+      {"name": "Chorus+: Mode", "options": ["SqrWide", "SinWide", "Sqr", "Sin"], "nrpn": 4230},
+      {"name": "X-Delay: Time", "max": 16383, "nrpn": 4352},
+      {"name": "X-Delay: BPM Div", "options": ["1/32", "1/16t", "1/32.", "1/16", "1/8t", "1/16.", "1/8", "1/4t", "1/8.", "1/4", "1/2t", "1/4.", "1/2"], "nrpn": 4353},
+      {"name": "X-Delay: Level", "max": 16383, "nrpn": 4354},
+      {"name": "X-Delay: Feedback", "max": 16383, "nrpn": 4355},
+      {"name": "X-Delay: Sync", "options": ["False", "True"], "nrpn": 4356},
+      {"name": "X-Delay: X-Pan", "max": 16383, "nrpn": 4357},
+      {"name": "X-Delay: Time Offset", "max": 16383, "nrpn": 4358},
+      {"name": "X-Delay: Damping", "max": 16383, "nrpn": 4359},
+      {"name": "X-Delay: Chorus", "options": ["Off", "I", "II", "I + II"], "nrpn": 4360}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Part Drive", "cc": 78},
+      {"name": "Part Character", "cc": 70},
+      {"name": "Wheel Pitch Bend Up", "max": 24, "nrpn": 1792},
+      {"name": "Wheel Pitch Bend Down", "max": 24, "nrpn": 1793},
+      {"name": "Seq Enabled", "options": ["False", "True"], "nrpn": 3456},
+      {"name": "Seq Engine", "max": 0, "nrpn": 3457},
+      {"name": "Clock BPM", "min": 100, "max": 2500, "default": 100, "nrpn": 1280}
+    ] }
+  ]
+}

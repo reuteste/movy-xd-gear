@@ -1,0 +1,126 @@
+{
+  "name": "Modal Skulpt",
+  "from": "midi.guide, Modal Electronics Skulpt (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mod wheel", "params": [
+      {"name": "Modulation wheel", "max": 63, "cc": 1},
+      {"name": "Depth", "min": -64, "max": 63, "cc": 96, "add": 64}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Glide", "cc": 5},
+      {"name": "Headphone volume", "cc": 7},
+      {"name": "Voice mode", "options": ["Mono", "Duo", "Poly"], "cc": 9, "send": [0, 64, 127]},
+      {"name": "Expression pedal", "max": 63, "cc": 11},
+      {"name": "Ring mod", "options": ["Off", "On"], "cc": 53, "send": [0, 127]},
+      {"name": "Velo depth", "min": -64, "max": 63, "cc": 62, "add": 64},
+      {"name": "Note depth", "min": -64, "max": 63, "cc": 63, "add": 64},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Aftertouch depth", "min": -64, "max": 63, "cc": 65, "add": 64},
+      {"name": "Ext depth", "min": -64, "max": 63, "cc": 66, "add": 64},
+      {"name": "Transpose", "cc": 75}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Distortion", "cc": 12},
+      {"name": "Delay", "cc": 13},
+      {"name": "Delay time", "cc": 14},
+      {"name": "Delay feedback", "cc": 15},
+      {"name": "Delay MIDI sync", "options": ["Off", "On"], "cc": 55, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 wave", "options": ["Sine", "Tri", "Saw", "PWM"], "cc": 16, "send": [0, 32, 53, 127]},
+      {"name": "2 wave", "options": ["Sine", "Tri", "Saw", "Square", "White noise"], "cc": 17, "send": [0, 32, 53, 74, 127]},
+      {"name": "Mix", "cc": 18},
+      {"name": "FM amount", "min": -64, "max": 63, "cc": 19, "add": 64},
+      {"name": "Spread", "cc": 20},
+      {"name": "Chord mode", "options": ["Off", "On"], "cc": 21, "send": [0, 127]},
+      {"name": "2 course detune", "cc": 30},
+      {"name": "2 fine detune", "cc": 31},
+      {"name": "Morph", "cc": 33},
+      {"name": "Octave", "cc": 40}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "FEG attack", "cc": 22},
+      {"name": "FEG decay", "cc": 23},
+      {"name": "FEG sustain", "cc": 24},
+      {"name": "FEG release", "cc": 25},
+      {"name": "AEG attack", "cc": 26},
+      {"name": "AEG decay", "cc": 27},
+      {"name": "AEG sustain", "cc": 28},
+      {"name": "AEG release", "cc": 29},
+      {"name": "FEG amount", "min": -64, "max": 63, "cc": 32, "add": 64},
+      {"name": "MEG attack", "cc": 43},
+      {"name": "MEG decay", "cc": 44},
+      {"name": "MEG sustain", "cc": 45},
+      {"name": "MEG release", "cc": 46},
+      {"name": "MEG amount", "min": -64, "max": 63, "cc": 49, "add": 64},
+      {"name": "AEG amount", "cc": 51},
+      {"name": "All Env attack", "cc": 84},
+      {"name": "All envelope decay", "cc": 85},
+      {"name": "All Env sustain", "cc": 86},
+      {"name": "All Env release", "cc": 87}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 34},
+      {"name": "Reso", "cc": 35}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 rate, no sync", "cc": 36},
+      {"name": "1 rate, sync", "options": ["1/16", "1/8", "3/16", "1/4", "3/8", "1/2", "3/4", "1", "3/2", "2", "3", "4", "6 /104-111: 8", "12", "16"], "cc": 36, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 115, 127]},
+      {"name": "1 depth", "cc": 37},
+      {"name": "1 shape", "options": ["Sine", "iSine", "Tri", "iTri", "Ramp up", "Ramp down", "Square", "iSquare"], "cc": 39, "send": [0, 23, 39, 55, 71, 87, 108, 127]},
+      {"name": "2 rate, no sync", "options": ["0-32Hz Free", "Root/8", "Root/4", "Root/2", "Root", "Root*1.5", "Root*2", "Root*2.5", "Root*3"], "cc": 47, "send": [0, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "2 rate, sync", "options": ["1/16", "1/8", "1/4", "1/2", "1", "5/4", "2", "4"], "cc": 47, "send": [0, 11, 19, 27, 35, 43, 51, 59]},
+      {"name": "2 depth", "cc": 48},
+      {"name": "2 shape", "options": ["Sine", "iSine", "Tri", "iTri", "Ramp up", "Ramp down", "Square", "iSquare"], "cc": 50, "send": [0, 23, 39, 55, 71, 87, 108, 127]},
+      {"name": "1 MIDI sync", "options": ["Off", "On"], "cc": 52, "send": [0, 127]},
+      {"name": "2 MIDI sync", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "1 mode", "options": ["Retrig", "Free", "Single"], "cc": 56, "send": [0, 62, 127]},
+      {"name": "2 mode", "options": ["Retrig", "Free", "Single"], "cc": 57, "send": [0, 62, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Status", "options": ["Off", "On"], "cc": 58, "send": [0, 127]},
+      {"name": "Octave", "options": ["1 octave", "2 octaves", "3 octaves", "4 octaves"], "cc": 59, "send": [0, 47, 79, 127]},
+      {"name": "Direction", "options": ["Forwards", "Backwards", "Pendulum", "Note forwards", "Note backwards", "Note pendulum"], "cc": 60, "send": [0, 31, 52, 73, 94, 127]},
+      {"name": "Division", "cc": 61}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Sequence length", "options": ["1 bar", "2 bars", "4 bars", "8 bars"], "cc": 67, "send": [0, 47, 79, 127]},
+      {"name": "Sequence hold", "options": ["Off", "On"], "cc": 70, "send": [0, 127]},
+      {"name": "Sequence loop", "cc": 71},
+      {"name": "Swing", "cc": 78}
+    ] },
+    { "name": "Animate", "params": [
+      {"name": "Anim 1 cc", "cc": 80},
+      {"name": "Anim 2 cc", "cc": 81},
+      {"name": "Anim 3 cc", "cc": 82},
+      {"name": "Anim 4 cc", "cc": 83}
+    ] },
+    { "name": "Mod slots", "params": [
+      {"name": "Mod slot 1 depth", "min": -64, "max": 63, "cc": 88, "add": 64},
+      {"name": "Mod slot 2 depth", "min": -64, "max": 63, "cc": 89, "add": 64},
+      {"name": "Mod slot 3 depth", "min": -64, "max": 63, "cc": 90, "add": 64},
+      {"name": "Mod slot 4 depth", "min": -64, "max": 63, "cc": 91, "add": 64},
+      {"name": "Mod slot 5 depth", "min": -64, "max": 63, "cc": 92, "add": 64},
+      {"name": "Mod slot 6 depth", "min": -64, "max": 63, "cc": 93, "add": 64},
+      {"name": "Mod slot 7 depth", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "Mod slot 8 depth", "min": -64, "max": 63, "cc": 95, "add": 64},
+      {"name": "Mod slot 1 source", "max": 7, "cc": 101},
+      {"name": "Mod slot 2 source", "max": 7, "cc": 102},
+      {"name": "Mod slot 3 source", "max": 7, "cc": 103},
+      {"name": "Mod slot 4 source", "max": 7, "cc": 104},
+      {"name": "Mod slot 5 source", "max": 7, "cc": 105},
+      {"name": "Mod slot 6 source", "max": 7, "cc": 106},
+      {"name": "Mod slot 7 source", "max": 7, "cc": 107},
+      {"name": "Mod slot 8 source", "max": 7, "cc": 108},
+      {"name": "Mod slot 1 dest", "max": 36, "cc": 111},
+      {"name": "Mod slot 2 dest", "max": 36, "cc": 112},
+      {"name": "Mod slot 3 dest", "max": 36, "cc": 113},
+      {"name": "Mod slot 4 dest", "max": 36, "cc": 114},
+      {"name": "Mod slot 5 dest", "max": 36, "cc": 115},
+      {"name": "Mod slot 6 dest", "max": 36, "cc": 116},
+      {"name": "Mod slot 7 dest", "max": 36, "cc": 117},
+      {"name": "Mod slot 8 dest", "max": 36, "cc": 118}
+    ] }
+  ]
+}

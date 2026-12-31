@@ -1,0 +1,11 @@
+{
+  "name": "Dreadbox Hades",
+  "from": "midi.guide, Dreadbox Hades (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1}
+    ] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "TE EP-133 K.O. II",
+  "from": "midi.guide, Teenage Engineering EP-133 K.O. II (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Effects", "params": [
+      {"name": "Knob X", "cc": 12},
+      {"name": "Knob Y", "cc": 13}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Vibrato", "cc": 1},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

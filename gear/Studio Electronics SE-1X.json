@@ -1,0 +1,78 @@
+{
+  "name": "Studio Electronics SE-1X",
+  "from": "midi.guide, Studio Electronics SE-1X (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Freq", "cc": 54},
+      {"name": "TRI ON OFF", "cc": 55},
+      {"name": "SAW ON OFF", "cc": 56},
+      {"name": "SQU ON OFF", "cc": 57},
+      {"name": "Pulse Width", "cc": 58},
+      {"name": "MIX Level", "cc": 87}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Freq", "cc": 59},
+      {"name": "TRI ON OFF", "cc": 60},
+      {"name": "SAW ON OFF", "cc": 61},
+      {"name": "SQU ON OFF", "cc": 62},
+      {"name": "Pulse Width", "cc": 63},
+      {"name": "MIX Level", "cc": 88}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "Freq", "cc": 70},
+      {"name": "TRI ON OFF", "cc": 71},
+      {"name": "SAW ON OFF", "cc": 72},
+      {"name": "SQU ON OFF", "cc": 73},
+      {"name": "Pulse Width", "cc": 74},
+      {"name": "MIX Level", "cc": 89}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF Frequency", "cc": 92},
+      {"name": "VCF Resonance", "cc": 93},
+      {"name": "VCF Tracking", "cc": 94}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "Amount", "cc": 95},
+      {"name": "Attack", "cc": 102},
+      {"name": "Decay", "cc": 103},
+      {"name": "Sustain", "cc": 104},
+      {"name": "Release", "cc": 105}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "Attack", "cc": 106},
+      {"name": "Decay", "cc": 107},
+      {"name": "Sustain", "cc": 108},
+      {"name": "Release", "cc": 109}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Attack", "cc": 110},
+      {"name": "Decay", "cc": 111},
+      {"name": "Sustain", "cc": 112},
+      {"name": "Release", "cc": 113},
+      {"name": "Amount", "cc": 114}
+    ] },
+    { "name": "ENV 4", "params": [
+      {"name": "Attack", "cc": 115},
+      {"name": "Decay", "cc": 116},
+      {"name": "Sustain", "cc": 117},
+      {"name": "Release", "cc": 118},
+      {"name": "Amount", "cc": 119}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Rate", "cc": 80},
+      {"name": "1 Depth", "cc": 81},
+      {"name": "2 Rate", "cc": 82},
+      {"name": "2 Depth", "cc": 83},
+      {"name": "3 Rate", "cc": 85},
+      {"name": "3 Depth", "cc": 86}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise MIX Level", "cc": 90},
+      {"name": "Ring MOD MIX Level", "cc": 91},
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Volume", "cc": 7}
+    ] }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Roland System-8",
+  "from": "midi.guide, Roland System-8 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Mod", "cc": 1},
+      {"name": "Portamento", "cc": 5},
+      {"name": "Legato", "options": ["OFF", "ON"], "cc": 116, "send": [0, 127]},
+      {"name": "Tempo Sync", "options": ["OFF", "ON"], "cc": 118, "send": [0, 127]},
+      {"name": "Pedal: Control", "cc": 11},
+      {"name": "Pedal: Hold", "options": ["OFF", "ON"], "cc": 64, "send": [0, 127]},
+      {"name": "Patch Bend: Range", "cc": 41},
+      {"name": "Patch Bend: Gain", "options": ["x1", "x2", "x3", "x4"], "cc": 49, "send": [0, 42, 84, 127]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Variation", "cc": 14},
+      {"name": "Wave", "options": ["SIN", "TRI", "SAW", "SQR", "S&H", "RND"], "cc": 35, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Fade Time", "cc": 27},
+      {"name": "Filter", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Key Trig", "options": ["OFF", "ON"], "cc": 117, "send": [0, 127]},
+      {"name": "Trig Env", "cc": 15},
+      {"name": "Rate", "cc": 29},
+      {"name": "Amp", "min": -64, "max": 63, "cc": 30, "add": 64}
+    ] },
+    { "name": "OSC1", "params": [
+      {"name": "Variation", "options": ["VAR 1", "VAR 2", "VAR 3", "VAR 4"], "cc": 103, "send": [0, 15, 31, 127]},
+      {"name": "Wave", "options": ["SAW", "SQR", "TRI", "SAW2", "SQR2", "TRI2"], "cc": 46, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Octave", "options": ["64 FEET", "32 FEET", "16 FEET", "8 FEET", "4 FEET", "2 FEET"], "cc": 47, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "Color", "cc": 50},
+      {"name": "Coarse Tune", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Cross Mod", "cc": 52},
+      {"name": "Mod", "options": ["MAN", "LFO", "P.ENV", "F.ENV", "A.ENV", "OSC3"], "cc": 60, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 21, "add": 64}
+    ] },
+    { "name": "OSC2", "params": [
+      {"name": "Variation", "options": ["VAR 1", "VAR 2", "VAR 3", "VAR 4"], "cc": 104, "send": [0, 15, 31, 127]},
+      {"name": "Wave", "options": ["SAW", "SQR", "TRI", "SAW2", "SQR2", "TRI2"], "cc": 61, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Octave", "options": ["64 FEET", "32 FEET", "16 FEET", "8 FEET", "4 FEET", "2 FEET"], "cc": 62, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Color", "cc": 55},
+      {"name": "Coarse Tune", "min": -64, "max": 63, "cc": 87, "add": 64},
+      {"name": "Ring", "options": ["OFF", "ON"], "cc": 111, "send": [0, 127]},
+      {"name": "Sync", "options": ["OFF", "ON"], "cc": 112, "send": [0, 127]},
+      {"name": "Mod", "options": ["MAN", "LFO", "P.ENV", "F.ENV", "A.ENV", "OSC3"], "cc": 63, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Fine Tune", "min": -64, "max": 63, "cc": 56, "add": 64}
+    ] },
+    { "name": "OSC3/Sub OSC", "params": [
+      {"name": "Wave", "options": ["SIN -2 OCT", "SIN -1 OCT", "SIN", "TRI", "TRI -1 OCT", "TRI -2 OCT"], "cc": 107, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Color", "cc": 25},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 48, "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "OSC1: Level", "cc": 16},
+      {"name": "OSC2: Level", "cc": 17},
+      {"name": "OSC3/Sub OSC: Level", "cc": 18},
+      {"name": "Noise: Level", "cc": 19},
+      {"name": "Noise: Type", "options": ["PINK", "WHITE"], "cc": 114, "send": [0, 127]}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "Pitch: Env", "cc": 22},
+      {"name": "Pitch: Attack", "cc": 23},
+      {"name": "Pitch: Decay", "cc": 24},
+      {"name": "Filter: Attack", "cc": 83},
+      {"name": "Filter: Decay", "cc": 84},
+      {"name": "Filter: Sustain", "cc": 85},
+      {"name": "Filter: Release", "cc": 86},
+      {"name": "Amp: Attack", "cc": 89},
+      {"name": "Amp: Decay", "cc": 90},
+      {"name": "Amp: Sustain", "cc": 96},
+      {"name": "Amp: Release", "cc": 97}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Variation", "options": ["LPF/HPF", "SBF", "SYS-1", "JP-8", "JU-106", "FMT 2", "FMT 3", "HARM"], "cc": 51, "send": [0, 15, 31, 47, 63, 79, 95, 127]},
+      {"name": "Cutoff", "cc": 3},
+      {"name": "Reso", "cc": 9},
+      {"name": "Env", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "cc": 82, "add": 64},
+      {"name": "Type", "options": ["LPF -24dB", "LPF -18dB", "LPF -12dB", "HPF -12dB", "HPF -18dB", "HPF -24dB"], "cc": 108, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Velocity Sens", "cc": 53},
+      {"name": "HPF Cutoff", "cc": 79}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Velocity Sens", "cc": 54},
+      {"name": "Tone", "min": -64, "max": 63, "cc": 69, "add": 64},
+      {"name": "Level", "cc": 110}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Type", "options": ["OVERDRIVE", "DISTORTION", "METAL", "FUZZ", "CRUSHER", "PHASER"], "cc": 70, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Tone", "cc": 71},
+      {"name": "Depth", "cc": 12},
+      {"name": "Delay/Chorus: Type", "options": ["DLY", "PAN", "CH1", "CH2", "FL", "DLY+CH"], "cc": 72, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Delay/Chorus: Time", "cc": 13},
+      {"name": "Delay/Chorus: Level", "cc": 94},
+      {"name": "Reverb: Type", "options": ["AMBIENCE", "ROOM", "HALL 1", "HALL 2", "PLATE", "MODULATION"], "cc": 73, "send": [0, 25, 51, 76, 101, 127]},
+      {"name": "Reverb: Time", "cc": 74},
+      {"name": "Reverb: Level", "cc": 91}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Bend Sens: Pitch", "cc": 68},
+      {"name": "Bend Sens: Filter", "cc": 75},
+      {"name": "Sens: Pitch", "cc": 80},
+      {"name": "Sens: Filter", "cc": 109}
+    ] }
+  ]
+}

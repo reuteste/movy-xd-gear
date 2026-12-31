@@ -1,0 +1,46 @@
+{
+  "name": "Kodamo EssenceFM",
+  "from": "midi.guide, Kodamo EssenceFM (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "DRY LVL", "cc": 90}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Porta", "cc": 5}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Rout MOD", "cc": 92}
+    ] },
+    { "name": "FX 1", "params": [
+      {"name": "Type", "cc": 47},
+      {"name": "Ctrl1", "cc": 51},
+      {"name": "Ctrl2", "cc": 52},
+      {"name": "Ctrl3", "cc": 53},
+      {"name": "Ctrl4", "cc": 54},
+      {"name": "Ctrl5", "cc": 55},
+      {"name": "LVL", "cc": 61},
+      {"name": "Send", "cc": 91}
+    ] },
+    { "name": "FX 2", "params": [
+      {"name": "Type", "cc": 48},
+      {"name": "Ctrl1", "cc": 56},
+      {"name": "Ctrl2", "cc": 57},
+      {"name": "Ctrl3", "cc": 58},
+      {"name": "Ctrl4", "cc": 59},
+      {"name": "Ctrl5", "cc": 60},
+      {"name": "LVL", "cc": 62},
+      {"name": "Send", "cc": 93}
+    ] },
+    { "name": "More", "params": [
+      {"name": "VOL", "cc": 7},
+      {"name": "BAL", "cc": 8}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD", "cc": 1},
+      {"name": "PAN", "cc": 10},
+      {"name": "Expr", "cc": 11},
+      {"name": "Sustain", "cc": 64}
+    ] }
+  ]
+}

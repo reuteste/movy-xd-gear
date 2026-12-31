@@ -1,0 +1,67 @@
+{
+  "name": "Sonicware LIVEN Lofi-6",
+  "from": "midi.guide, Sonicware LIVEN Lofi-6 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Sound", "params": [
+      {"name": "Synth", "cc": 5},
+      {"name": "Sample", "cc": 27},
+      {"name": "Octave", "cc": 28},
+      {"name": "Start", "cc": 29},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 31, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 36},
+      {"name": "Cutoff", "cc": 37},
+      {"name": "Resonance", "cc": 38},
+      {"name": "Envelope depth", "cc": 39},
+      {"name": "Envelope time", "cc": 40}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Share", "cc": 41},
+      {"name": "Delay", "cc": 42},
+      {"name": "Rate", "cc": 43},
+      {"name": "Pitch", "cc": 44},
+      {"name": "Filter depth", "cc": 45}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Type", "cc": 20},
+      {"name": "Speed", "cc": 21},
+      {"name": "Amount", "cc": 22},
+      {"name": "Tube", "cc": 23}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Send", "cc": 32},
+      {"name": "Type", "cc": 33},
+      {"name": "Mix", "cc": 34},
+      {"name": "Line in reverb send", "cc": 35}
+    ] },
+    { "name": "Sweep", "params": [
+      {"name": "Sweep", "cc": 50},
+      {"name": "Speed", "cc": 51},
+      {"name": "Range", "cc": 52},
+      {"name": "Curve", "cc": 53}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Pattern level", "cc": 24},
+      {"name": "Mode", "cc": 25},
+      {"name": "Laid-back", "cc": 30},
+      {"name": "Swing", "cc": 48},
+      {"name": "Dice", "cc": 47},
+      {"name": "Random step", "cc": 57}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Level", "cc": 59},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 60, "add": 64},
+      {"name": "Mute", "cc": 61}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Amplifier Attack", "cc": 49},
+      {"name": "Amplifier Release and gate", "cc": 46},
+      {"name": "Voice mode", "cc": 54},
+      {"name": "Voice adjust", "cc": 55},
+      {"name": "Performance Transp", "min": -64, "max": 63, "cc": 56, "add": 64},
+      {"name": "Performance Param lock", "cc": 58}
+    ] }
+  ]
+}

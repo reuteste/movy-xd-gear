@@ -1,0 +1,163 @@
+{
+  "name": "Torso S4",
+  "from": "midi.guide, Torso Electronics S4 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "DISC", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "cc": 46, "add": 64},
+      {"name": "Tempo", "cc": 47},
+      {"name": "Start", "cc": 48},
+      {"name": "Length", "cc": 49},
+      {"name": "Offset", "cc": 52},
+      {"name": "Xfade", "cc": 53},
+      {"name": "Glide", "cc": 54},
+      {"name": "Level", "min": -64, "max": 63, "cc": 56, "add": 64},
+      {"name": "SOS", "cc": 57},
+      {"name": "Density", "cc": 58}
+    ] },
+    { "name": "TAPE", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "cc": 46, "add": 64},
+      {"name": "Rotate", "min": -64, "max": 63, "cc": 48, "add": 64},
+      {"name": "Length", "cc": 49},
+      {"name": "Level", "min": -64, "max": 63, "cc": 52, "add": 64},
+      {"name": "SOS", "min": -64, "max": 63, "cc": 53, "add": 64}
+    ] },
+    { "name": "POLY", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 46, "add": 64},
+      {"name": "Start", "cc": 48},
+      {"name": "Length", "cc": 49},
+      {"name": "Level", "min": -64, "max": 63, "cc": 50, "add": 64},
+      {"name": "Loop", "cc": 52},
+      {"name": "Xfade", "cc": 53},
+      {"name": "Attack", "cc": 54},
+      {"name": "Decay", "cc": 55},
+      {"name": "Sustain", "cc": 56},
+      {"name": "Curve", "min": -64, "max": 63, "cc": 57, "add": 64},
+      {"name": "Velocity", "cc": 58},
+      {"name": "Fltr Amount", "min": -64, "max": 63, "cc": 60, "add": 64},
+      {"name": "Fltr Shape", "min": -64, "max": 63, "cc": 61, "add": 64}
+    ] },
+    { "name": "MOSAIC", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 62, "add": 64},
+      {"name": "Rate", "cc": 63},
+      {"name": "Size", "cc": 64},
+      {"name": "Contour", "min": -64, "max": 63, "cc": 65, "add": 64},
+      {"name": "Warp", "cc": 66},
+      {"name": "Spray", "cc": 67},
+      {"name": "Pattern", "cc": 68},
+      {"name": "Wet", "cc": 69},
+      {"name": "Detune", "cc": 70},
+      {"name": "Rand Rate", "cc": 71},
+      {"name": "Rand Size", "cc": 72},
+      {"name": "SOS", "cc": 73}
+    ] },
+    { "name": "RING", "params": [
+      {"name": "Cutoff", "cc": 78},
+      {"name": "Resonance", "cc": 79},
+      {"name": "Decay", "cc": 80},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Slope", "cc": 82},
+      {"name": "Tone", "min": -64, "max": 63, "cc": 83, "add": 64},
+      {"name": "Scale", "cc": 84},
+      {"name": "Wet", "cc": 85},
+      {"name": "Waves", "cc": 86},
+      {"name": "Noise", "cc": 87},
+      {"name": "Tilt", "min": -64, "max": 63, "cc": 88, "add": 64},
+      {"name": "Detune", "cc": 89},
+      {"name": "Waves R.", "cc": 90},
+      {"name": "Noise R.", "cc": 91}
+    ] },
+    { "name": "DEFORM", "params": [
+      {"name": "Drive", "cc": 94},
+      {"name": "Compress", "cc": 95},
+      {"name": "Crush", "cc": 96},
+      {"name": "Tilt", "min": -64, "max": 63, "cc": 97, "add": 64},
+      {"name": "Noise", "cc": 98},
+      {"name": "Noise Decay", "cc": 99},
+      {"name": "Noise Tone", "cc": 100},
+      {"name": "Wet", "cc": 101}
+    ] },
+    { "name": "VAST", "params": [
+      {"name": "Delay", "cc": 110},
+      {"name": "Time", "cc": 111},
+      {"name": "Reverb", "cc": 112},
+      {"name": "Size", "cc": 113},
+      {"name": "Feedback", "cc": 114},
+      {"name": "Spread", "cc": 115},
+      {"name": "Tone", "min": -64, "max": 63, "cc": 116, "add": 64},
+      {"name": "Decay", "cc": 117}
+    ] },
+    { "name": "WAVE", "params": [
+      {"name": "Rate", "cc": 14},
+      {"name": "Amount", "cc": 15},
+      {"name": "Phase", "cc": 16},
+      {"name": "Offset", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Skew", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Fold", "cc": 19},
+      {"name": "Curve", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Spread", "min": -64, "max": 63, "cc": 21, "add": 64}
+    ] },
+    { "name": "RANDOM", "params": [
+      {"name": "Rate", "cc": 22},
+      {"name": "Amount", "cc": 23},
+      {"name": "Phase", "cc": 24},
+      {"name": "Offset", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Length", "cc": 26},
+      {"name": "Variation", "cc": 27},
+      {"name": "Smooth", "cc": 28},
+      {"name": "Spread", "min": -64, "max": 63, "cc": 29, "add": 64}
+    ] },
+    { "name": "ADSR", "params": [
+      {"name": "Attack", "cc": 30},
+      {"name": "Decay", "cc": 31},
+      {"name": "Sustain", "cc": 32},
+      {"name": "Release", "cc": 33},
+      {"name": "Att Curve", "min": -64, "max": 63, "cc": 34, "add": 64},
+      {"name": "Dec Curve", "min": -64, "max": 63, "cc": 35, "add": 64},
+      {"name": "Rel Curve", "min": -64, "max": 63, "cc": 36, "add": 64},
+      {"name": "Spread", "min": -64, "max": 63, "cc": 37, "add": 64}
+    ] },
+    { "name": "FOLLOW", "params": [
+      {"name": "Rate", "cc": 38},
+      {"name": "Amount", "cc": 39},
+      {"name": "Phase", "cc": 40},
+      {"name": "Offset", "min": -64, "max": 63, "cc": 41, "add": 64},
+      {"name": "Skew", "cc": 42},
+      {"name": "Fold", "cc": 43},
+      {"name": "Curve", "cc": 44},
+      {"name": "Spread", "min": -64, "max": 63, "cc": 45, "add": 64}
+    ] },
+    { "name": "TRACK", "params": [
+      {"name": "Send 1", "cc": 10},
+      {"name": "Send 2", "cc": 11},
+      {"name": "Send 3", "cc": 12},
+      {"name": "Send 4", "cc": 13}
+    ] },
+    { "name": "MIX", "params": [
+      {"name": "Track 1 Level", "midi": "BF 2E xx"},
+      {"name": "Track 2 Level", "midi": "BF 2F xx"},
+      {"name": "Track 3 Level", "midi": "BF 30 xx"},
+      {"name": "Track 4 Level", "midi": "BF 31 xx"},
+      {"name": "Track 1 Filter", "min": -64, "max": 63, "midi": "BF 32 xx", "add": 64},
+      {"name": "Track 2 Filter", "min": -64, "max": 63, "midi": "BF 33 xx", "add": 64},
+      {"name": "Track 3 Filter", "min": -64, "max": 63, "midi": "BF 34 xx", "add": 64},
+      {"name": "Track 4 Filter", "min": -64, "max": 63, "midi": "BF 35 xx", "add": 64},
+      {"name": "Track 1 Pan", "min": -64, "max": 63, "midi": "BF 36 xx", "add": 64},
+      {"name": "Track 2 Pan", "min": -64, "max": 63, "midi": "BF 37 xx", "add": 64},
+      {"name": "Track 3 Pan", "min": -64, "max": 63, "midi": "BF 38 xx", "add": 64},
+      {"name": "Track 4 Pan", "min": -64, "max": 63, "midi": "BF 39 xx", "add": 64},
+      {"name": "Compress", "midi": "BF 3A xx"},
+      {"name": "Main Level", "midi": "BF 3D xx"}
+    ] },
+    { "name": "PERFORM", "params": [
+      {"name": "Macro 1", "midi": "BE 2E xx"},
+      {"name": "Macro 2", "midi": "BE 2F xx"},
+      {"name": "Macro 3", "midi": "BE 30 xx"},
+      {"name": "Macro 4", "midi": "BE 31 xx"},
+      {"name": "Macro 5", "midi": "BE 32 xx"},
+      {"name": "Macro 6", "midi": "BE 33 xx"},
+      {"name": "Macro 7", "midi": "BE 34 xx"},
+      {"name": "Macro 8", "midi": "BE 35 xx"}
+    ] }
+  ]
+}

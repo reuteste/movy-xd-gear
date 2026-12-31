@@ -1,0 +1,83 @@
+{
+  "name": "Sonicware LIVEN Evoke",
+  "from": "midi.guide, Sonicware LIVEN Evoke (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Grain FX", "params": [
+      {"name": "Size", "cc": 20},
+      {"name": "Timing", "cc": 21},
+      {"name": "Level", "cc": 22},
+      {"name": "Feedback", "cc": 23},
+      {"name": "Direction", "cc": 24},
+      {"name": "Shape", "cc": 25},
+      {"name": "Buffer size", "cc": 26},
+      {"name": "Pitch range", "cc": 27},
+      {"name": "Pitch align", "cc": 28},
+      {"name": "Spray", "cc": 29},
+      {"name": "Diffusion", "cc": 30},
+      {"name": "Jitter", "cc": 31},
+      {"name": "Filter type", "cc": 32},
+      {"name": "Filter frequency", "cc": 33},
+      {"name": "Filter rate", "cc": 34},
+      {"name": "Filter depth", "cc": 35},
+      {"name": "Reverb send", "cc": 36}
+    ] },
+    { "name": "Sound", "params": [
+      {"name": "Instrument", "cc": 42},
+      {"name": "Wave", "cc": 47},
+      {"name": "Harmonic", "cc": 48},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 49, "add": 64},
+      {"name": "Speed", "cc": 45},
+      {"name": "Attack", "cc": 46},
+      {"name": "Backtide", "cc": 44},
+      {"name": "Balance", "min": -64, "max": 63, "cc": 43, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 50},
+      {"name": "Cutoff", "cc": 51},
+      {"name": "Resonance", "cc": 52}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Shape", "cc": 55},
+      {"name": "Assign", "cc": 56},
+      {"name": "Trigger", "cc": 57},
+      {"name": "Delay", "cc": 58},
+      {"name": "Rate", "cc": 59},
+      {"name": "Depth", "cc": 60}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Shape", "cc": 61},
+      {"name": "Assign", "cc": 62},
+      {"name": "Trigger", "cc": 63},
+      {"name": "Rate", "cc": 64},
+      {"name": "Depth", "cc": 65}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 66},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 67, "add": 64},
+      {"name": "Grain FX send", "cc": 68},
+      {"name": "Reverb send", "cc": 69},
+      {"name": "Mute", "cc": 80}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Octave change", "min": -64, "max": 63, "cc": 71, "add": 64},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "Gate", "cc": 76},
+      {"name": "Swing", "cc": 79},
+      {"name": "Random step", "cc": 78},
+      {"name": "Dice", "cc": 70}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Global Velocity", "cc": 5},
+      {"name": "Global Pattern level", "cc": 39},
+      {"name": "Reverb Type", "cc": 37},
+      {"name": "Reverb Mix", "cc": 38},
+      {"name": "Amplifier Attack", "cc": 53},
+      {"name": "Amplifier Release", "cc": 54},
+      {"name": "Voice Mode", "cc": 72},
+      {"name": "Voice Adjust", "cc": 73},
+      {"name": "Chord Style", "cc": 74},
+      {"name": "Chord Transpose", "min": -64, "max": 63, "cc": 75, "add": 64}
+    ] }
+  ]
+}

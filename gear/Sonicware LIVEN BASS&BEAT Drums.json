@@ -1,0 +1,34 @@
+{
+  "name": "Sonicware LIVEN BASS&BEAT Drums",
+  "from": "midi.guide, Sonicware LIVEN BASS&BEAT (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Drums", "params": [
+      {"name": "Level kick", "cc": 30},
+      {"name": "Level snare", "cc": 31},
+      {"name": "Level hat", "cc": 32},
+      {"name": "Level others", "cc": 33},
+      {"name": "Time kick 1", "cc": 34},
+      {"name": "Time snare 1", "cc": 35},
+      {"name": "Time hat 1", "cc": 36},
+      {"name": "Time EX 1", "cc": 37},
+      {"name": "Tune kick 1", "cc": 38},
+      {"name": "Tune snare 1", "cc": 39},
+      {"name": "Tune hat 1", "cc": 40},
+      {"name": "Tune hat 2", "cc": 41},
+      {"name": "Tune EX 1", "cc": 42},
+      {"name": "Tune EX 2", "cc": 43},
+      {"name": "Tune EX 3", "cc": 44},
+      {"name": "Tune EX 4", "cc": 45},
+      {"name": "Kit", "cc": 51}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Swing", "cc": 52},
+      {"name": "Random step", "cc": 53},
+      {"name": "Parameter lock", "cc": 54},
+      {"name": "Level", "cc": 55},
+      {"name": "Effect send", "cc": 56}
+    ] }
+  ]
+}

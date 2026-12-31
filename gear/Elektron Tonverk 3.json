@@ -1,0 +1,46 @@
+{
+  "name": "Elektron Tonverk 3",
+  "from": "midi.guide, Elektron Tonverk (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Supervoid Reverb: FX 2", "params": [
+      {"name": "Pre Delay", "cc": 56},
+      {"name": "Decay", "default": 64, "cc": 57},
+      {"name": "Shelving Frequency", "default": 63, "cc": 58},
+      {"name": "Shelving Gain", "default": 63, "cc": 59},
+      {"name": "Highpass", "cc": 60},
+      {"name": "Lowpass", "default": 127, "cc": 61},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "Warble: FX 1", "params": [
+      {"name": "Speed", "default": 25, "cc": 48},
+      {"name": "Depth", "default": 50, "cc": 49},
+      {"name": "Base", "cc": 50},
+      {"name": "Width", "default": 127, "cc": 51},
+      {"name": "Noise Level", "cc": 52},
+      {"name": "Noise High-Pass", "cc": 53},
+      {"name": "Stereo Width", "cc": 54},
+      {"name": "Mix", "cc": 55}
+    ] },
+    { "name": "Warble: FX 2", "params": [
+      {"name": "Speed", "default": 25, "cc": 56},
+      {"name": "Depth", "default": 50, "cc": 57},
+      {"name": "Base", "cc": 58},
+      {"name": "Width", "default": 127, "cc": 59},
+      {"name": "Noise Level", "cc": 60},
+      {"name": "Noise High-Pass", "cc": 61},
+      {"name": "Stereo Width", "cc": 62},
+      {"name": "Mix", "cc": 63}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Track: Global Mute", "options": ["Unmuted", "Muted"], "cc": 94, "send": [0, 127]},
+      {"name": "Track: Level", "default": 100, "cc": 95},
+      {"name": "Bus Track Track: Global Mute", "options": ["Unmuted", "Muted"], "cc": 94, "send": [0, 127]},
+      {"name": "Bus Track Track: Level", "default": 100, "cc": 95},
+      {"name": "Send Track Track: Global Mute", "options": ["Unmuted", "Muted"], "cc": 94, "send": [0, 127]},
+      {"name": "Send Track Track: Level", "default": 100, "cc": 95},
+      {"name": "Mix Track Track: Global Mute", "options": ["Unmuted", "Muted"], "cc": 94, "send": [0, 127]},
+      {"name": "Mix Track Track: Level", "default": 100, "cc": 95}
+    ] }
+  ]
+}

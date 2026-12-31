@@ -1,0 +1,35 @@
+{
+  "name": "Korg phase8",
+  "from": "midi.guide, KORG phase8 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Velocity", "params": [
+      {"name": "Velocity 1", "cc": 12},
+      {"name": "Velocity 2", "cc": 13},
+      {"name": "Velocity 3", "cc": 14},
+      {"name": "Velocity 4", "cc": 15},
+      {"name": "Velocity 5", "cc": 16},
+      {"name": "Velocity 6", "cc": 17},
+      {"name": "Velocity 7", "cc": 18},
+      {"name": "Velocity 8", "cc": 19}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Envelope 1", "cc": 20},
+      {"name": "Envelope 2", "cc": 21},
+      {"name": "Envelope 3", "cc": 22},
+      {"name": "Envelope 4", "cc": 23},
+      {"name": "Envelope 5", "cc": 24},
+      {"name": "Envelope 6", "cc": 25},
+      {"name": "Envelope 7", "cc": 26},
+      {"name": "Envelope 8", "cc": 27}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Depth", "cc": 28},
+      {"name": "Rate", "cc": 29},
+      {"name": "Air", "cc": 30},
+      {"name": "Tempo", "cc": 31},
+      {"name": "Shift", "cc": 90},
+      {"name": "Type", "cc": 92}
+    ] }
+  ]
+}

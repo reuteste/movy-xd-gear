@@ -1,0 +1,105 @@
+{
+  "name": "Dreadbox Nymphes",
+  "from": "midi.guide, Dreadbox Nymphes (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator", "params": [
+      {"name": "Level", "cc": 9},
+      {"name": "Sub level", "cc": 10},
+      {"name": "Noise level", "cc": 11},
+      {"name": "Pulse width", "cc": 12},
+      {"name": "LFO pitch depth", "cc": 13},
+      {"name": "EG pitch depth", "cc": 14},
+      {"name": "Detune", "cc": 15},
+      {"name": "Chord selector", "cc": 16},
+      {"name": "Wave", "cc": 70}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "EG attack", "cc": 73},
+      {"name": "EG decay", "cc": 84},
+      {"name": "EG sustain", "cc": 85},
+      {"name": "EG release", "cc": 72}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "LPF cutoff", "cc": 74},
+      {"name": "LPF tracking", "cc": 4},
+      {"name": "HPF cutoff", "cc": 81},
+      {"name": "Resonance", "cc": 71},
+      {"name": "EG attack", "cc": 79},
+      {"name": "EG decay", "cc": 80},
+      {"name": "EG sustain", "cc": 82},
+      {"name": "EG release", "cc": 83},
+      {"name": "LPF EG depth", "cc": 3},
+      {"name": "LFO cutoff depth", "cc": 8}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Size", "cc": 75},
+      {"name": "Decay", "cc": 76},
+      {"name": "Filter", "cc": 77},
+      {"name": "Mix", "cc": 78}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 18},
+      {"name": "Wave", "cc": 19},
+      {"name": "Delay", "cc": 20},
+      {"name": "Fade", "cc": 21},
+      {"name": "Type", "options": ["BPM", "Low", "High", "Track"], "cc": 22},
+      {"name": "Key sync", "options": ["Off", "On"], "cc": 23}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 24},
+      {"name": "Wave", "cc": 25},
+      {"name": "Delay", "cc": 26},
+      {"name": "Fade", "cc": 27},
+      {"name": "Type", "options": ["BPM", "Low", "High", "Track"], "cc": 28},
+      {"name": "Key sync", "options": ["Off", "On"], "cc": 29}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Source (MS) selector", "options": ["LFO 2", "Mod wheel", "Velocity", "Aftertouch"], "cc": 30},
+      {"name": "MS OSC wave depth", "cc": 31},
+      {"name": "MS OSC level depth", "cc": 32},
+      {"name": "MS SUB level depth", "cc": 33},
+      {"name": "MS Noise level depth", "cc": 34},
+      {"name": "MS LFO pitch depth depth", "cc": 35},
+      {"name": "MS PW depth", "cc": 36},
+      {"name": "MS Glide depth", "cc": 37},
+      {"name": "MS Detune depth", "cc": 39},
+      {"name": "MS Chord selector depth", "cc": 40},
+      {"name": "MS EG pitch depth depth", "cc": 41},
+      {"name": "MS LPF cutoff depth", "cc": 42},
+      {"name": "MS Resonance depth", "cc": 43},
+      {"name": "MS LPF EG depth depth", "cc": 44},
+      {"name": "MS HPF Cutoff depth", "cc": 45},
+      {"name": "MS LPF Track depth", "cc": 46},
+      {"name": "MS LPF Cutoff LFO depth depth", "cc": 47},
+      {"name": "MS Filter EG attack depth", "cc": 48},
+      {"name": "MS Filter EG decay depth", "cc": 49},
+      {"name": "MS Filter EG Sus depth", "cc": 50},
+      {"name": "MS Filter EG release depth", "cc": 51},
+      {"name": "MS Filter amp attack depth", "cc": 52},
+      {"name": "MS Filter amp decay depth", "cc": 53},
+      {"name": "MS Filter amp Sus depth", "cc": 54},
+      {"name": "MS Filter amp release depth", "cc": 55},
+      {"name": "MS LFO 1 rate depth", "cc": 56},
+      {"name": "MS LFO 1 wave depth", "cc": 57},
+      {"name": "MS LFO 1 delay depth", "cc": 58},
+      {"name": "MS LFO 1 fade depth", "cc": 59},
+      {"name": "MS LFO 2 rate depth", "cc": 60},
+      {"name": "MS LFO 2 wave depth", "cc": 61},
+      {"name": "MS LFO 2 delay depth", "cc": 62},
+      {"name": "MS LFO 2 fade depth", "cc": 63},
+      {"name": "MS Reverb size depth", "cc": 86},
+      {"name": "MS Reverb decay depth", "cc": 87},
+      {"name": "MS Reverb filter depth", "cc": 88},
+      {"name": "MS Reverb mix depth", "cc": 89}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Glide", "cc": 5},
+      {"name": "Play mode", "options": ["Poly", "Uni-A", "Uni-B", "TRI", "DUO", "MONO"], "cc": 17},
+      {"name": "Sustain pedal", "max": 1, "cc": 64},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 68}
+    ] }
+  ]
+}

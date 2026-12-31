@@ -1,0 +1,56 @@
+{
+  "name": "Behringer Pro VS Mini",
+  "from": "midi.guide, Behringer Pro VS Mini (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "FX", "params": [
+      {"name": "Engine", "cc": 9},
+      {"name": "Depth", "max": 99, "cc": 91},
+      {"name": "Rate", "max": 99, "cc": 92}
+    ] },
+    { "name": "Voice wave", "params": [
+      {"name": "Voice A wave", "options": ["Twang", "Clav", "Xylophone", "Slippery Slope", "Enharmonic Square", "Xylophone 2", "Mellow Square", "Chaos 1", "Chaos 2", "Chaos 3", "Chaos 4", "Bright Square", "Hollow", "BP Square", "Ski Slope 1", "Rasp", "Peal", "Fuzz", "Floss", "Excite", "Awaken", "Energize", "BP Twang", "Complex Pulse", "Mellow Square 2", "Harmonic Square", "Thin Ramp", "Xylophone 3", "Thin Square", "Harmonic Ramp", "Rouse", "Waken", "Sine", "Sawtooth", "Square", "Dome 1", "Dome 2", "Mellow Dome", "Dome 3", "Dome 4", "Rasp 1", "Rasp 2", "Rasp 3", "Rasp 4", "Dome 5", "HP Saw", "High BP Saw", "High BP Square", "Vocal", "Squeeze box", "Pulse", "Limp Saw", "Spark Wave 1", "Spark Wave 2", "Spark Wave 3", "Mid Wave 1", "Cacophonous Buzz 1", "Mid Buzz 1", "Dome 6", "Soft Dome 3", "Dome 7", "Spark Wave 4", "Spark Wave 5", "Soft Dome 4", "Dome 8", "Organ", "Spark Wave 5", "Soft Wave 1", "Soft Wave 2", "Spark Wave 7", "Reed", "Soft Wave 3", "Soft Wave 4", "Saxophone", "Soft Wave 5", "Trashy Wave 1", "Trashy Wave 2", "Trashy Wave 3", "Trashy Wave 4", "Trashy Wave 5", "Trashy Wave 6", "Jaw Harp 1", "Jaw Harp 2", "Soft Wave 6", "Thin 1", "Thin 2", "Spark Wave 8", "Spark Wave 9", "Spark Wave 10", "Soft Dome 5", "Soft Dome 6", "Cacophonous Buzz 2", "Thin 3", "Spark Wave 11", "Soft Dome 7", "Soft Wave 7", "Sine 2", "Sync'd Sine", "Trashy Wave 7", "Twingle Pad", "Dome 9", "Thin 4", "Thin 5", "Trashy Wave 8", "Trashy Wave 9", "Trashy Wave 10", "Trashy Wave 11", "Trashy Wave 12", "Trashy Wave 13", "Spark Wave 12", "Spark Wave 13", "Trashy Wave 14", "Trashy Wave 15", "Rainbow", "Soft Dome 8", "Trashy Wave 15", "Soothing 1", "Soothing 2", "Space Wave", "5th Rasp", "Octave Wave", "Triangle + Overtones", "Pulse + Overtones", "Rising Square", "Soft Wave 8", "Cacophonous Buzz 3", "Silence", "White Noise"], "cc": 24},
+      {"name": "Voice B wave", "options": ["Twang", "Clav", "Xylophone", "Slippery Slope", "Enharmonic Square", "Xylophone 2", "Mellow Square", "Chaos 1", "Chaos 2", "Chaos 3", "Chaos 4", "Bright Square", "Hollow", "BP Square", "Ski Slope 1", "Rasp", "Peal", "Fuzz", "Floss", "Excite", "Awaken", "Energize", "BP Twang", "Complex Pulse", "Mellow Square 2", "Harmonic Square", "Thin Ramp", "Xylophone 3", "Thin Square", "Harmonic Ramp", "Rouse", "Waken", "Sine", "Sawtooth", "Square", "Dome 1", "Dome 2", "Mellow Dome", "Dome 3", "Dome 4", "Rasp 1", "Rasp 2", "Rasp 3", "Rasp 4", "Dome 5", "HP Saw", "High BP Saw", "High BP Square", "Vocal", "Squeeze box", "Pulse", "Limp Saw", "Spark Wave 1", "Spark Wave 2", "Spark Wave 3", "Mid Wave 1", "Cacophonous Buzz 1", "Mid Buzz 1", "Dome 6", "Soft Dome 3", "Dome 7", "Spark Wave 4", "Spark Wave 5", "Soft Dome 4", "Dome 8", "Organ", "Spark Wave 5", "Soft Wave 1", "Soft Wave 2", "Spark Wave 7", "Reed", "Soft Wave 3", "Soft Wave 4", "Saxophone", "Soft Wave 5", "Trashy Wave 1", "Trashy Wave 2", "Trashy Wave 3", "Trashy Wave 4", "Trashy Wave 5", "Trashy Wave 6", "Jaw Harp 1", "Jaw Harp 2", "Soft Wave 6", "Thin 1", "Thin 2", "Spark Wave 8", "Spark Wave 9", "Spark Wave 10", "Soft Dome 5", "Soft Dome 6", "Cacophonous Buzz 2", "Thin 3", "Spark Wave 11", "Soft Dome 7", "Soft Wave 7", "Sine 2", "Sync'd Sine", "Trashy Wave 7", "Twingle Pad", "Dome 9", "Thin 4", "Thin 5", "Trashy Wave 8", "Trashy Wave 9", "Trashy Wave 10", "Trashy Wave 11", "Trashy Wave 12", "Trashy Wave 13", "Spark Wave 12", "Spark Wave 13", "Trashy Wave 14", "Trashy Wave 15", "Rainbow", "Soft Dome 8", "Trashy Wave 15", "Soothing 1", "Soothing 2", "Space Wave", "5th Rasp", "Octave Wave", "Triangle + Overtones", "Pulse + Overtones", "Rising Square", "Soft Wave 8", "Cacophonous Buzz 3", "Silence", "White Noise"], "cc": 25},
+      {"name": "Voice C wave", "options": ["Twang", "Clav", "Xylophone", "Slippery Slope", "Enharmonic Square", "Xylophone 2", "Mellow Square", "Chaos 1", "Chaos 2", "Chaos 3", "Chaos 4", "Bright Square", "Hollow", "BP Square", "Ski Slope 1", "Rasp", "Peal", "Fuzz", "Floss", "Excite", "Awaken", "Energize", "BP Twang", "Complex Pulse", "Mellow Square 2", "Harmonic Square", "Thin Ramp", "Xylophone 3", "Thin Square", "Harmonic Ramp", "Rouse", "Waken", "Sine", "Sawtooth", "Square", "Dome 1", "Dome 2", "Mellow Dome", "Dome 3", "Dome 4", "Rasp 1", "Rasp 2", "Rasp 3", "Rasp 4", "Dome 5", "HP Saw", "High BP Saw", "High BP Square", "Vocal", "Squeeze box", "Pulse", "Limp Saw", "Spark Wave 1", "Spark Wave 2", "Spark Wave 3", "Mid Wave 1", "Cacophonous Buzz 1", "Mid Buzz 1", "Dome 6", "Soft Dome 3", "Dome 7", "Spark Wave 4", "Spark Wave 5", "Soft Dome 4", "Dome 8", "Organ", "Spark Wave 5", "Soft Wave 1", "Soft Wave 2", "Spark Wave 7", "Reed", "Soft Wave 3", "Soft Wave 4", "Saxophone", "Soft Wave 5", "Trashy Wave 1", "Trashy Wave 2", "Trashy Wave 3", "Trashy Wave 4", "Trashy Wave 5", "Trashy Wave 6", "Jaw Harp 1", "Jaw Harp 2", "Soft Wave 6", "Thin 1", "Thin 2", "Spark Wave 8", "Spark Wave 9", "Spark Wave 10", "Soft Dome 5", "Soft Dome 6", "Cacophonous Buzz 2", "Thin 3", "Spark Wave 11", "Soft Dome 7", "Soft Wave 7", "Sine 2", "Sync'd Sine", "Trashy Wave 7", "Twingle Pad", "Dome 9", "Thin 4", "Thin 5", "Trashy Wave 8", "Trashy Wave 9", "Trashy Wave 10", "Trashy Wave 11", "Trashy Wave 12", "Trashy Wave 13", "Spark Wave 12", "Spark Wave 13", "Trashy Wave 14", "Trashy Wave 15", "Rainbow", "Soft Dome 8", "Trashy Wave 15", "Soothing 1", "Soothing 2", "Space Wave", "5th Rasp", "Octave Wave", "Triangle + Overtones", "Pulse + Overtones", "Rising Square", "Soft Wave 8", "Cacophonous Buzz 3", "Silence", "White Noise"], "cc": 26},
+      {"name": "Voice D wave", "options": ["Twang", "Clav", "Xylophone", "Slippery Slope", "Enharmonic Square", "Xylophone 2", "Mellow Square", "Chaos 1", "Chaos 2", "Chaos 3", "Chaos 4", "Bright Square", "Hollow", "BP Square", "Ski Slope 1", "Rasp", "Peal", "Fuzz", "Floss", "Excite", "Awaken", "Energize", "BP Twang", "Complex Pulse", "Mellow Square 2", "Harmonic Square", "Thin Ramp", "Xylophone 3", "Thin Square", "Harmonic Ramp", "Rouse", "Waken", "Sine", "Sawtooth", "Square", "Dome 1", "Dome 2", "Mellow Dome", "Dome 3", "Dome 4", "Rasp 1", "Rasp 2", "Rasp 3", "Rasp 4", "Dome 5", "HP Saw", "High BP Saw", "High BP Square", "Vocal", "Squeeze box", "Pulse", "Limp Saw", "Spark Wave 1", "Spark Wave 2", "Spark Wave 3", "Mid Wave 1", "Cacophonous Buzz 1", "Mid Buzz 1", "Dome 6", "Soft Dome 3", "Dome 7", "Spark Wave 4", "Spark Wave 5", "Soft Dome 4", "Dome 8", "Organ", "Spark Wave 5", "Soft Wave 1", "Soft Wave 2", "Spark Wave 7", "Reed", "Soft Wave 3", "Soft Wave 4", "Saxophone", "Soft Wave 5", "Trashy Wave 1", "Trashy Wave 2", "Trashy Wave 3", "Trashy Wave 4", "Trashy Wave 5", "Trashy Wave 6", "Jaw Harp 1", "Jaw Harp 2", "Soft Wave 6", "Thin 1", "Thin 2", "Spark Wave 8", "Spark Wave 9", "Spark Wave 10", "Soft Dome 5", "Soft Dome 6", "Cacophonous Buzz 2", "Thin 3", "Spark Wave 11", "Soft Dome 7", "Soft Wave 7", "Sine 2", "Sync'd Sine", "Trashy Wave 7", "Twingle Pad", "Dome 9", "Thin 4", "Thin 5", "Trashy Wave 8", "Trashy Wave 9", "Trashy Wave 10", "Trashy Wave 11", "Trashy Wave 12", "Trashy Wave 13", "Spark Wave 12", "Spark Wave 13", "Trashy Wave 14", "Trashy Wave 15", "Rainbow", "Soft Dome 8", "Trashy Wave 15", "Soothing 1", "Soothing 2", "Space Wave", "5th Rasp", "Octave Wave", "Triangle + Overtones", "Pulse + Overtones", "Rising Square", "Soft Wave 8", "Cacophonous Buzz 3", "Silence", "White Noise"], "cc": 27}
+    ] },
+    { "name": "Voice Tuning", "params": [
+      {"name": "Voice A Fine Tuning", "max": 99, "cc": 111},
+      {"name": "Voice B Fine Tuning", "max": 99, "cc": 112},
+      {"name": "Voice C Fine Tuning", "max": 99, "cc": 113},
+      {"name": "Voice D Fine Tuning", "max": 99, "cc": 114},
+      {"name": "Voice A Coarse Tuning", "max": 99, "cc": 115},
+      {"name": "Voice B Coarse Tuning", "max": 99, "cc": 116},
+      {"name": "Voice C Coarse Tuning", "max": 99, "cc": 117},
+      {"name": "Voice D Coarse Tuning", "max": 99, "cc": 118}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Amp Env attack", "max": 99, "cc": 81},
+      {"name": "Amp envelope decay", "max": 99, "cc": 82},
+      {"name": "Amp Env sustain", "max": 99, "cc": 83},
+      {"name": "Amp Env release", "max": 99, "cc": 84},
+      {"name": "Filter Env attack", "max": 99, "cc": 85},
+      {"name": "Filter Env decay", "max": 99, "cc": 86},
+      {"name": "Filter Env sustain", "max": 99, "cc": 87},
+      {"name": "Filter Env release", "max": 99, "cc": 88}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Env amount", "cc": 47},
+      {"name": "Resonance", "max": 99, "cc": 71},
+      {"name": "Cutoff", "max": 99, "cc": 74}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 waveform", "cc": 54},
+      {"name": "1 amount", "max": 99, "cc": 70},
+      {"name": "1 rate", "max": 99, "cc": 72},
+      {"name": "1 Dest (VCF OSC)", "cc": 56},
+      {"name": "2 waveform", "cc": 55},
+      {"name": "2 amount", "max": 99, "cc": 28},
+      {"name": "2 rate", "max": 99, "cc": 73}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5}
+    ] }
+  ]
+}

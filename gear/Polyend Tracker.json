@@ -1,0 +1,45 @@
+{
+  "name": "Polyend Tracker",
+  "from": "midi.guide, Polyend Tracker (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance effect", "params": [
+      {"name": "Track 1 pattern Sel", "cc": 41},
+      {"name": "Track 2 pattern Sel", "cc": 42},
+      {"name": "Track 3 pattern Sel", "cc": 43},
+      {"name": "Track 4 pattern Sel", "cc": 44},
+      {"name": "Track 5 pattern Sel", "cc": 45},
+      {"name": "Track 6 pattern Sel", "cc": 46},
+      {"name": "Track 7 pattern Sel", "cc": 47},
+      {"name": "Track 8 pattern Sel", "cc": 48},
+      {"name": "Slot 1 value (top row)", "cc": 51},
+      {"name": "Slot 2 value (top row)", "cc": 52},
+      {"name": "Slot 3 value (top row)", "cc": 53},
+      {"name": "Slot 4 value (top row)", "cc": 54},
+      {"name": "Slot 5 value (top row)", "cc": 55},
+      {"name": "Slot 6 value (top row)", "cc": 56},
+      {"name": "Slot 7 value (top row)", "cc": 57},
+      {"name": "Slot 8 value (top row)", "cc": 58},
+      {"name": "Slot 9 value (top row)", "cc": 59},
+      {"name": "Slot 10 value (top row)", "cc": 60},
+      {"name": "Slot 11 value (top row)", "cc": 61},
+      {"name": "Slot 12 value (top row)", "cc": 62}
+    ] },
+    { "name": "Track mixer", "params": [
+      {"name": "Track 1 Vol level", "cc": 71},
+      {"name": "Track 2 Vol level", "cc": 72},
+      {"name": "Track 3 Vol level", "cc": 73},
+      {"name": "Track 4 Vol level", "cc": 74},
+      {"name": "Track 5 Vol level", "cc": 75},
+      {"name": "Track 6 Vol level", "cc": 76},
+      {"name": "Track 7 Vol level", "cc": 77},
+      {"name": "Track 8 Vol level", "cc": 78}
+    ] },
+    { "name": "Global mixer", "params": [
+      {"name": "Delay mix", "cc": 79},
+      {"name": "Reverb mix", "cc": 80},
+      {"name": "Dry mix", "cc": 81},
+      {"name": "Line input", "cc": 82}
+    ] }
+  ]
+}

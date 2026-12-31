@@ -1,0 +1,51 @@
+{
+  "name": "Haken Slim Continuum",
+  "from": "midi.guide, Haken Audio Slim Continuum (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Macros", "params": [
+      {"name": "Macro I", "cc": 12},
+      {"name": "Macro II", "cc": 13},
+      {"name": "Macro III", "cc": 14},
+      {"name": "Macro IV", "cc": 15},
+      {"name": "Macro V", "cc": 16},
+      {"name": "Macro VI", "cc": 17}
+    ] },
+    { "name": "Gain", "params": [
+      {"name": "Post-Level", "cc": 18},
+      {"name": "Digital In Level", "cc": 19},
+      {"name": "Pre-Level", "cc": 26},
+      {"name": "Attenuation", "cc": 27}
+    ] },
+    { "name": "Recirculator", "params": [
+      {"name": "Recirculator R1", "cc": 20},
+      {"name": "Recirculator R2", "cc": 21},
+      {"name": "Recirculator R3", "cc": 22},
+      {"name": "Recirculator R4", "cc": 23},
+      {"name": "Mix", "cc": 24}
+    ] },
+    { "name": "EQ", "params": [
+      {"name": "Tilt", "min": -64, "max": 63, "cc": 83, "add": 64},
+      {"name": "Crossover", "cc": 84},
+      {"name": "Mix", "cc": 85}
+    ] },
+    { "name": "Compressor / TANH", "params": [
+      {"name": "Threshold/Drive", "cc": 90},
+      {"name": "Attack/NA", "cc": 91},
+      {"name": "Ratio/Makeup", "cc": 92},
+      {"name": "Mix", "cc": 93}
+    ] },
+    { "name": "Pedal functions", "params": [
+      {"name": "Sustain", "cc": 64},
+      {"name": "Sostenuto 1", "cc": 66},
+      {"name": "Sostenuto 2", "cc": 69}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Pitch Octave Shift", "min": -64, "max": 63, "default": -64, "cc": 8, "add": 64},
+      {"name": "Pitch Fine Tune", "cc": 10},
+      {"name": "Polyphony Mono Switch", "cc": 9},
+      {"name": "Rounding Round Init", "cc": 28},
+      {"name": "Surface Stretch", "cc": 65}
+    ] }
+  ]
+}

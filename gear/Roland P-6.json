@@ -1,0 +1,59 @@
+{
+  "name": "Roland P-6",
+  "from": "midi.guide, Roland P-6 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Voice", "params": [
+      {"name": "Grain reverse probability", "cc": 3},
+      {"name": "Detune", "cc": 13},
+      {"name": "Grain shape", "cc": 15},
+      {"name": "Grain time key follow", "cc": 16},
+      {"name": "Fine tune", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Head position", "cc": 19},
+      {"name": "Head speed", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Grains", "cc": 21},
+      {"name": "Grain size", "cc": 23},
+      {"name": "Spread", "cc": 25},
+      {"name": "Grain timing jitter", "cc": 68},
+      {"name": "Coarse tune", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Start mode", "options": ["Cold", "Hot"], "cc": 79, "send": [0, 127]},
+      {"name": "Sample", "options": ["A1", "A2", "A3", "A4", "A5", "A6", "B1", "B2", "B3", "B4", "B5", "B6", "C1", "C2", "C3", "C4", "C5", "C6", "D1", "D2", "D3", "D4", "D5", "D6", "E1", "E2", "E3", "E4", "E5", "E6", "F1", "F2", "F3", "F4", "F5", "F6", "G1", "G2", "G3", "G4", "G5", "G6", "H1", "H2", "H3", "H4", "H5", "H6"], "cc": 88, "send": [0, 4, 6, 9, 12, 14, 17, 19, 22, 25, 27, 30, 32, 35, 38, 40, 43, 46, 48, 51, 53, 56, 59, 61, 64, 66, 69, 72, 74, 77, 79, 82, 85, 87, 90, 93, 95, 98, 100, 103, 106, 108, 111, 113, 116, 119, 121, 127]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Auto pan", "options": ["Off", "Alternate", "Swing", "Random"], "cc": 9, "send": [0, 1, 2, 127]},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Level jitter", "cc": 14},
+      {"name": "Output bus select", "options": ["Bus A", "Bus B", "Effect"], "cc": 84, "send": [0, 1, 127]},
+      {"name": "Send delay", "cc": 85},
+      {"name": "Send reverb", "cc": 86}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Amp switch", "options": ["Off", "On"], "cc": 28, "send": [0, 127]},
+      {"name": "Mode", "options": ["ADSR", "ADR", "Cyclic"], "cc": 29, "send": [0, 1, 127]},
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 30},
+      {"name": "Release", "cc": 72},
+      {"name": "Time key follow", "cc": 77}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "options": ["Off", "LPF", "BPF", "HPF", "PKG"], "cc": 12, "send": [0, 1, 2, 3, 127]},
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Envelope depth", "cc": 24},
+      {"name": "Cutoff key follow", "cc": 26},
+      {"name": "Vel sensitivity", "cc": 78}
+    ] },
+    { "name": "Delay and reverb", "params": [
+      {"name": "Delay time", "cc": 90},
+      {"name": "Delay level", "cc": 92},
+      {"name": "Reverb time", "cc": 89},
+      {"name": "Reverb level", "cc": 91}
+    ] },
+    { "name": "Lo-Fi", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 87, "send": [0, 127]},
+      {"name": "Intensity", "cc": 17}
+    ] }
+  ]
+}

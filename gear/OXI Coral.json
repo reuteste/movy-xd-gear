@@ -1,0 +1,44 @@
+{
+  "name": "OXI Coral",
+  "from": "midi.guide, OXI Coral (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 1},
+      {"name": "Reso", "cc": 2},
+      {"name": "F.Env", "cc": 3}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Level", "cc": 4},
+      {"name": "Pan", "cc": 5},
+      {"name": "Attack", "cc": 14},
+      {"name": "Decay", "cc": 15},
+      {"name": "Sustain", "cc": 18}
+    ] },
+    { "name": "Osc", "params": [
+      {"name": "Octave", "cc": 6},
+      {"name": "Glide", "cc": 7},
+      {"name": "Glide Mode", "cc": 8},
+      {"name": "Harmo", "cc": 11},
+      {"name": "Tmbre", "cc": 12},
+      {"name": "Morph", "cc": 13},
+      {"name": "Noise", "cc": 19},
+      {"name": "Sound Engine", "cc": 30}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Attack", "cc": 16},
+      {"name": "Decay", "cc": 17}
+    ] },
+    { "name": "Efx", "params": [
+      {"name": "Chrous", "cc": 25},
+      {"name": "Space", "cc": 26},
+      {"name": "Delay", "cc": 27},
+      {"name": "Space Length", "cc": 40},
+      {"name": "Space Low Pass", "cc": 41},
+      {"name": "Delay Time", "cc": 44},
+      {"name": "Delay Feedback", "cc": 45},
+      {"name": "Delay Spread", "cc": 46},
+      {"name": "Delay Low Pass", "cc": 47}
+    ] }
+  ]
+}

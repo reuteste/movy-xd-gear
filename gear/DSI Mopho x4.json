@@ -1,0 +1,60 @@
+{
+  "name": "DSI Mopho x4",
+  "from": "midi.guide, Dave Smith Instruments Mopho x4 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "1 frequency", "cc": 20},
+      {"name": "1 frequency fine", "cc": 21},
+      {"name": "1 shape", "cc": 22},
+      {"name": "Glide 1", "cc": 23},
+      {"name": "2 frequency", "cc": 24},
+      {"name": "2 frequency fine", "cc": 25},
+      {"name": "2 shape", "cc": 26},
+      {"name": "Glide 2", "cc": 27},
+      {"name": "Sub oscillator 1", "cc": 30},
+      {"name": "Sub oscillator 2", "cc": 31},
+      {"name": "Mix", "cc": 28},
+      {"name": "Noise level", "cc": 29},
+      {"name": "Feedback amount", "cc": 52},
+      {"name": "Feedback gain", "cc": 53}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 102},
+      {"name": "Resonance", "cc": 103},
+      {"name": "Key amount", "cc": 104},
+      {"name": "Audio mod", "cc": 105},
+      {"name": "Envelope amount", "cc": 106},
+      {"name": "Env velocity Amt", "cc": 107},
+      {"name": "Delay", "cc": 108},
+      {"name": "Attack", "cc": 109},
+      {"name": "Decay", "cc": 110},
+      {"name": "Sustain", "cc": 111},
+      {"name": "Release", "cc": 112}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Pan spread", "min": -64, "max": 63, "cc": 114, "add": 64},
+      {"name": "Envelope amount", "cc": 115},
+      {"name": "Velocity amount", "cc": 116},
+      {"name": "Delay", "cc": 117},
+      {"name": "Attack", "cc": 118},
+      {"name": "Decay", "cc": 119},
+      {"name": "Sustain", "cc": 75},
+      {"name": "Release", "cc": 76}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Destination", "cc": 85},
+      {"name": "Amount", "cc": 86},
+      {"name": "Velocity amount", "cc": 87},
+      {"name": "Delay", "cc": 88},
+      {"name": "Attack", "cc": 89},
+      {"name": "Decay", "cc": 90},
+      {"name": "Sustain", "cc": 77},
+      {"name": "Release", "cc": 78}
+    ] },
+    { "name": "Clock", "params": [
+      {"name": "BPM", "cc": 14},
+      {"name": "Divide", "cc": 15}
+    ] }
+  ]
+}

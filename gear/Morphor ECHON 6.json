@@ -1,0 +1,124 @@
+{
+  "name": "Morphor ECHON 6",
+  "from": "midi.guide, Morphor ECHON 6 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Exciter", "params": [
+      {"name": "External input", "options": ["Off", "On"], "cc": 14, "send": [0, 127]},
+      {"name": "Wave", "cc": 15},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 16, "send": [0, 127]},
+      {"name": "Coarse frequency", "cc": 17},
+      {"name": "Fine frequency", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Noise sample and hold rate", "cc": 19},
+      {"name": "Wave noise mix", "cc": 20},
+      {"name": "Level", "cc": 21}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Onset delay", "cc": 22},
+      {"name": "Attack", "cc": 23},
+      {"name": "Decay", "cc": 24},
+      {"name": "Sustain", "cc": 25},
+      {"name": "Release", "cc": 26},
+      {"name": "Range", "options": ["Short", "Medium", "Long"], "cc": 27, "send": [0, 62, 127]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 28, "send": [0, 127]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 29, "send": [0, 127]},
+      {"name": "Loop", "options": ["Off", "On"], "cc": 30, "send": [0, 127]}
+    ] },
+    { "name": "Resonator", "params": [
+      {"name": "Input filter", "cc": 31},
+      {"name": "Feedback filter", "cc": 40},
+      {"name": "Invert", "cc": 41},
+      {"name": "Feedback", "cc": 43},
+      {"name": "Glide", "cc": 5},
+      {"name": "Fine tune", "cc": 46},
+      {"name": "Note offset", "cc": 47}
+    ] },
+    { "name": "Output", "params": [
+      {"name": "Dry/wet", "cc": 48},
+      {"name": "Panning", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Level", "cc": 7}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Ramp", "Square"], "cc": 49, "send": [0, 47, 79, 127]},
+      {"name": "Random rate", "cc": 50},
+      {"name": "Amplitude", "cc": 51},
+      {"name": "Smooth", "options": ["Off", "On"], "cc": 52, "send": [0, 127]},
+      {"name": "Mix", "cc": 53},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "Single shot", "options": ["Off", "On"], "cc": 55, "send": [0, 127]},
+      {"name": "Rate", "cc": 56},
+      {"name": "Polarity", "options": ["Bipolar", "Unipolar"], "cc": 57, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 58, "send": [0, 127]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Ramp", "Square"], "cc": 59, "send": [0, 47, 79, 127]},
+      {"name": "Random rate", "cc": 60},
+      {"name": "Amplitude", "cc": 61},
+      {"name": "Smooth", "options": ["Off", "On"], "cc": 62, "send": [0, 127]},
+      {"name": "Mix", "cc": 63},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 70, "send": [0, 127]},
+      {"name": "Single shot", "options": ["Off", "On"], "cc": 71, "send": [0, 127]},
+      {"name": "Rate", "cc": 72},
+      {"name": "Polarity", "options": ["Bipolar", "Unipolar"], "cc": 73, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 74, "send": [0, 127]}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Ramp", "Square"], "cc": 75, "send": [0, 47, 79, 127]},
+      {"name": "Random rate", "cc": 76},
+      {"name": "Amplitude", "cc": 77},
+      {"name": "Smooth", "options": ["Off", "On"], "cc": 78, "send": [0, 127]},
+      {"name": "Mix", "cc": 79},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 80, "send": [0, 127]},
+      {"name": "Single shot", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "Rate", "cc": 82},
+      {"name": "Polarity", "options": ["Bipolar", "Unipolar"], "cc": 83, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 85, "send": [0, 127]}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Wave", "options": ["Sine", "Triangle", "Ramp", "Square"], "cc": 86, "send": [0, 47, 79, 127]},
+      {"name": "Random rate", "cc": 87},
+      {"name": "Amplitude", "cc": 88},
+      {"name": "Smooth", "options": ["Off", "On"], "cc": 89, "send": [0, 127]},
+      {"name": "Mix", "cc": 90},
+      {"name": "Keyboard reset", "options": ["Off", "On"], "cc": 91, "send": [0, 127]},
+      {"name": "Single shot", "options": ["Off", "On"], "cc": 92, "send": [0, 127]},
+      {"name": "Rate", "cc": 93},
+      {"name": "Polarity", "options": ["Bipolar", "Unipolar"], "cc": 94, "send": [0, 127]},
+      {"name": "Clock sync", "options": ["Off", "On"], "cc": 95, "send": [0, 127]}
+    ] },
+    { "name": "Source attenuverter", "params": [
+      {"name": "Detach / attach source", "options": ["Envelope detached", "Envelope attached", "Quad LFO detached", "Quad LFO attached", "Modwheel detached", "Modwheel attached", "Velocity detached", "Velocity attached", "Aftertouch detached", "Aftertouch attached", "Key follow detached", "Key follow attached"], "cc": 9, "send": [0, 15, 26, 36, 47, 58, 68, 79, 90, 100, 111, 127]},
+      {"name": "Envelope depth", "min": -64, "max": 63, "cc": 102, "add": 64},
+      {"name": "Quad LFO depth", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Modwheel depth", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Velocity depth", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Aftertouch depth", "min": -64, "max": 63, "cc": 106, "add": 64},
+      {"name": "Key follow depth", "min": -64, "max": 63, "cc": 107, "add": 64},
+      {"name": "Pitchbend depth", "options": ["+/-1 semitones", "+/-2 semitones", "+/-3 semitones", "+/-5 semitones", "+/-7 semitones", "+/-12 semitones"], "cc": 108, "send": [0, 32, 53, 74, 95, 127]}
+    ] },
+    { "name": "Modulation path", "params": [
+      {"name": "Source select", "options": ["Envelope", "Random/LFO 1", "Random/LFO 2", "Random/LFO 3", "Random/LFO 4", "Modwheel", "Velocity", "Aftertouch", "Key follow"], "cc": 109},
+      {"name": "Destination select", "options": ["Exciter wave external input", "Exciter noise sample and hold r", "Exciter wave external input noi", "Exciter frequency", "Exciter level", "Envelope onset delay", "Envelope attack", "Envelope decay", "Resonator input filter", "Resonator feedback filter", "Resonator feedback", "Resonator glide", "Resonator fine tune", "Resonator dry/wet", "Resonator panning", "Resonator level", "LFO 1 rate", "LFO 1 mix", "LFO 1 amplitude", "LFO 1 random rate", "LFO 2 rate", "LFO 2 mix", "LFO 2 amplitude", "LFO 2 random rate", "LFO 3 rate", "LFO 3 mix", "LFO 3 amplitude", "LFO 3 random rate", "LFO 4 rate", "LFO 4 mix", "LFO 4 amplitude", "LFO 4 random rate"], "cc": 110},
+      {"name": "Destination depth", "cc": 111},
+      {"name": "Dest depth Pol", "options": ["Negative", "Positive"], "cc": 112, "send": [0, 127]},
+      {"name": "Enable", "options": ["Disable", "Enable"], "cc": 113, "send": [0, 127]},
+      {"name": "LFO select", "options": ["LFO 1", "LFO 2", "LFO 3", "LFO 4"], "cc": 115, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Number key", "params": [
+      {"name": "Key select", "options": ["Key 1", "Key 2", "Key 3", "Key 4", "Key 5", "Key 6"], "cc": 11, "send": [0, 31, 52, 73, 94, 127]},
+      {"name": "MIDI note number", "min": 12, "max": 108, "default": 12, "cc": 12},
+      {"name": "Velocity", "cc": 13},
+      {"name": "Modwheel", "cc": 2},
+      {"name": "Aftertouch", "cc": 3}
+    ] },
+    { "name": "Voice groups", "params": [
+      {"name": "Select voice group", "options": ["Voice group 1", "Voice group 2", "Voice group 3", "Voice group 4", "Voice group 5", "Voice group 6"], "cc": 114},
+      {"name": "Note priority mode", "options": ["Mode 1", "Mode 2", "Mode 3", "Mode 4", "Mode 5"], "cc": 116, "send": [0, 38, 64, 90, 127]},
+      {"name": "Remove voice", "options": ["Voice 1", "Voice 2", "Voice 3", "Voice 4", "Voice 5", "Voice 6"], "cc": 117},
+      {"name": "Add voice", "options": ["Voice 1", "Voice 2", "Voice 3", "Voice 4", "Voice 5", "Voice 6"], "cc": 118}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Modwheel", "cc": 1}
+    ] }
+  ]
+}

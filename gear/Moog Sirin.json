@@ -1,0 +1,57 @@
+{
+  "name": "Moog Sirin",
+  "from": "midi.guide, Moog Sirin (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Modulation", "params": [
+      {"name": "LFO rate", "max": 16383, "cc": [3, 35]},
+      {"name": "LFO VCO amount", "max": 16383, "cc": [13, 45]},
+      {"name": "LFO VCF amount", "max": 16383, "cc": [12, 44]},
+      {"name": "LFO MIDI sync", "cc": 87},
+      {"name": "LFO sync clock div", "cc": 86},
+      {"name": "LFO key trigger", "options": ["Internal", "MIDI clock"], "cc": 82, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "VCO 1 wave", "options": ["Saw", "Square"], "cc": 70, "send": [0, 127]},
+      {"name": "VCO 2 wave", "options": ["Saw", "Square"], "cc": 71, "send": [0, 127]},
+      {"name": "VCO 2 frequency", "max": 16383, "cc": [17, 49]},
+      {"name": "VCO 2 beat", "max": 16383, "cc": [18, 50]},
+      {"name": "Note sync", "options": ["Off", "On"], "cc": 81, "send": [0, 127]},
+      {"name": "Glide rate", "cc": 5},
+      {"name": "Glide switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Glide type", "options": ["LCR", "LCT", "EXP"], "cc": 92, "send": [0, 63, 127]},
+      {"name": "Legato glide", "options": ["Always glide", "Glide on legato notes only"], "cc": 83, "send": [0, 127]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "VCO 1 level", "max": 16383, "cc": [15, 47]},
+      {"name": "VCO 2 level", "max": 16383, "cc": [16, 48]},
+      {"name": "External In level", "max": 16383, "cc": [27, 59]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 16383, "cc": [19, 51]},
+      {"name": "Resonance", "max": 16383, "cc": [21, 53]},
+      {"name": "EG amount", "cc": 22},
+      {"name": "KB track", "cc": 20},
+      {"name": "Vel sensitivity", "cc": 89}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "VCF attack", "max": 16383, "cc": [23, 55]},
+      {"name": "VCF delay / release", "max": 16383, "cc": [24, 56]},
+      {"name": "VCF sustain", "max": 16383, "cc": [25, 57]},
+      {"name": "VCA attack", "max": 16383, "cc": [28, 60]},
+      {"name": "VCA decay / release", "max": 16383, "cc": [29, 61]},
+      {"name": "CVA sustain", "max": 16383, "cc": [30, 62]},
+      {"name": "Release switch", "options": ["Legato on", "Legato off", "EG reset"], "cc": 72, "send": [0, 63, 127]},
+      {"name": "Trigger mode", "cc": 73}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Vol VCA (output) level", "max": 16383, "cc": [7, 39]},
+      {"name": "Volume Vel Sens", "cc": 90},
+      {"name": "Kbd response Key priority", "options": ["Low", "High", "Last"], "cc": 91, "send": [0, 63, 127]},
+      {"name": "Mod wheel response Mod wheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Pitch wheel response Bend up Amt", "options": ["Off", "2 semitones", "3 semitones, 48-63: 4 semitones", "5 semitones", "7 semitones", "12 semitones", "24 semitones"], "cc": 107, "send": [0, 23, 39, 71, 87, 103, 127]},
+      {"name": "Pitch wheel response Bend down Amt", "options": ["Off", "2 semitones", "3 semitones, 48-63: 4 semitones", "5 semitones", "7 semitones", "12 semitones", "24 semitones"], "cc": 108, "send": [0, 23, 39, 71, 87, 103, 127]}
+    ] }
+  ]
+}

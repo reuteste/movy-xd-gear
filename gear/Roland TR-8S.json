@@ -1,0 +1,89 @@
+{
+  "name": "Roland TR-8S",
+  "from": "midi.guide, Roland TR-8S (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "FX", "params": [
+      {"name": "Reverb Level", "cc": 91},
+      {"name": "Delay Level", "cc": 16},
+      {"name": "Delay Time", "cc": 17},
+      {"name": "Delay Feedback", "cc": 18},
+      {"name": "Master FX Ctrl", "cc": 19},
+      {"name": "Master FX ON", "cc": 15}
+    ] },
+    { "name": "BD", "params": [
+      {"name": "Tune", "cc": 20},
+      {"name": "Decay", "cc": 23},
+      {"name": "Ctrl", "cc": 96},
+      {"name": "Level", "cc": 24}
+    ] },
+    { "name": "SD", "params": [
+      {"name": "Tune", "cc": 25},
+      {"name": "Decay", "cc": 28},
+      {"name": "Ctrl", "cc": 97},
+      {"name": "Level", "cc": 29}
+    ] },
+    { "name": "LT", "params": [
+      {"name": "Tune", "cc": 46},
+      {"name": "Decay", "cc": 47},
+      {"name": "Ctrl", "cc": 102},
+      {"name": "Level", "cc": 48}
+    ] },
+    { "name": "MT", "params": [
+      {"name": "Tune", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "Ctrl", "cc": 103},
+      {"name": "Level", "cc": 51}
+    ] },
+    { "name": "HT", "params": [
+      {"name": "Tune", "cc": 52},
+      {"name": "Decay", "cc": 53},
+      {"name": "Ctrl", "cc": 104},
+      {"name": "Level", "cc": 54}
+    ] },
+    { "name": "RS", "params": [
+      {"name": "Tune", "cc": 55},
+      {"name": "Decay", "cc": 56},
+      {"name": "Ctrl", "cc": 105},
+      {"name": "Level", "cc": 57}
+    ] },
+    { "name": "HC", "params": [
+      {"name": "Tune", "cc": 58},
+      {"name": "Decay", "cc": 59},
+      {"name": "Ctrl", "cc": 106},
+      {"name": "Level", "cc": 60}
+    ] },
+    { "name": "CH", "params": [
+      {"name": "Tune", "cc": 61},
+      {"name": "Decay", "cc": 62},
+      {"name": "Ctrl", "cc": 107},
+      {"name": "Level", "cc": 63}
+    ] },
+    { "name": "OH", "params": [
+      {"name": "Tune", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Ctrl", "cc": 108},
+      {"name": "Level", "cc": 82}
+    ] },
+    { "name": "CC", "params": [
+      {"name": "Tune", "cc": 83},
+      {"name": "Decay", "cc": 84},
+      {"name": "Ctrl", "cc": 109},
+      {"name": "Level", "cc": 85}
+    ] },
+    { "name": "RC", "params": [
+      {"name": "Tune", "cc": 86},
+      {"name": "Decay", "cc": 87},
+      {"name": "Ctrl", "cc": 110},
+      {"name": "Level", "cc": 88}
+    ] },
+    { "name": "More", "params": [
+      {"name": "External IN Level", "cc": 12},
+      {"name": "Shuffle", "cc": 9},
+      {"name": "Accent", "cc": 71},
+      {"name": "Auto Fill IN Manual Trig", "cc": 70},
+      {"name": "Auto Fill IN ON", "cc": 14}
+    ] }
+  ]
+}

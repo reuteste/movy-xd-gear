@@ -1,0 +1,163 @@
+{
+  "name": "Korg R3",
+  "from": "midi.guide, KORG R3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Waveform", "options": ["Saw", "Square", "Triangle", "Sine", "Formant", "Noise", "DWGS", "Audio in"], "cc": 8, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Mod type", "options": ["Waveform", "Cross", "Unison", "VPM"], "cc": 9, "send": [0, 47, 79, 127]},
+      {"name": "Control 1", "cc": 15},
+      {"name": "Control 2", "cc": 17}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Waveform", "options": ["Saw", "Square", "Triangle", "Sine"], "cc": 18, "send": [0, 47, 79, 127]},
+      {"name": "Mod type", "options": ["Off", "Ring", "Sync", "Ring sync"], "cc": 19, "send": [0, 47, 79, 127]},
+      {"name": "Semitone", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Tune", "cc": 21}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1 level", "cc": 23},
+      {"name": "Oscillator 2 level", "cc": 24},
+      {"name": "Noise level", "cc": 25}
+    ] },
+    { "name": "Filter 1", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Balance", "cc": 27},
+      {"name": "Routing", "options": ["Single", "Serial", "Parallel", "Individual"], "cc": 26, "send": [0, 47, 79, 127]},
+      {"name": "Env 1 intensity", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Key track", "min": -64, "max": 63, "cc": 28, "add": 64}
+    ] },
+    { "name": "Filter 2", "params": [
+      {"name": "Cutoff", "cc": 30},
+      {"name": "Resonance", "cc": 68},
+      {"name": "Type", "options": ["Low-pass filter", "High-pass filter", "Band-pass filter", "Comb"], "cc": 29, "send": [0, 47, 79, 127]},
+      {"name": "Env 1 intensity", "min": -64, "max": 63, "cc": 69, "add": 64},
+      {"name": "Key track", "min": -64, "max": 63, "cc": 82, "add": 64}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 65},
+      {"name": "Decay", "cc": 86},
+      {"name": "Sustain", "cc": 87},
+      {"name": "Release", "cc": 88}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Waveform", "options": ["Saw", "Square", "Triangle", "S&H", "Random"], "cc": 89, "send": [0, 38, 63, 89, 127]},
+      {"name": "1 Frequency", "cc": 90},
+      {"name": "2 Waveform", "options": ["Saw", "Square", "Triangle", "S&H", "Random"], "cc": 102, "send": [0, 38, 63, 89, 127]},
+      {"name": "2 Frequency", "cc": 76}
+    ] },
+    { "name": "Virtual patch", "params": [
+      {"name": "Patch 1 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 512, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 1 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 520, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 1 intensity", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Patch 2 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 513, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 2 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 521, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 2 intensity", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Patch 3 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 514, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 3 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 522, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 3 intensity", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Patch 4 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 515, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 4 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 523, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 4 intensity", "min": -64, "max": 63, "cc": 106, "add": 64},
+      {"name": "Patch 5 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 516, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 5 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 524, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 5 intensity", "min": -64, "max": 63, "cc": 107, "add": 64},
+      {"name": "Patch 6 source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 517, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 111, 127]},
+      {"name": "Patch 6 Dest", "options": ["Pitch", "Oscillator 2 pitch", "Oscillator 1 control", "Oscillator 1 level", "Oscillator 2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive/waveshaper depth", "Amplifier level", "Pan", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 525, "bytes": 1, "send": [0, 12, 21, 29, 38, 46, 55, 63, 72, 80, 89, 98, 106, 114, 127]},
+      {"name": "Patch 6 intensity", "min": -64, "max": 63, "cc": 108, "add": 64}
+    ] },
+    { "name": "Mod sequence", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 111, "send": [0, 127]},
+      {"name": "Step 1", "nrpn": 528, "bytes": 1},
+      {"name": "Step 2", "nrpn": 529, "bytes": 1},
+      {"name": "Step 3", "nrpn": 530, "bytes": 1},
+      {"name": "Step 4", "nrpn": 531, "bytes": 1},
+      {"name": "Step 5", "nrpn": 532, "bytes": 1},
+      {"name": "Step 6", "nrpn": 533, "bytes": 1},
+      {"name": "Step 7", "min": -64, "max": 63, "nrpn": 534, "bytes": 1, "add": 64},
+      {"name": "Step 8", "min": -64, "max": 63, "nrpn": 535, "bytes": 1, "add": 64},
+      {"name": "Step 9", "min": -64, "max": 63, "nrpn": 536, "bytes": 1, "add": 64},
+      {"name": "Step 10", "min": -64, "max": 63, "nrpn": 537, "bytes": 1, "add": 64},
+      {"name": "Step 11", "min": -64, "max": 63, "nrpn": 538, "bytes": 1, "add": 64},
+      {"name": "Step 12", "min": -64, "max": 63, "nrpn": 539, "bytes": 1, "add": 64},
+      {"name": "Step 13", "min": -64, "max": 63, "nrpn": 540, "bytes": 1, "add": 64},
+      {"name": "Step 14", "min": -64, "max": 63, "nrpn": 541, "bytes": 1, "add": 64},
+      {"name": "Step 15", "min": -64, "max": 63, "nrpn": 542, "bytes": 1, "add": 64},
+      {"name": "Step 16", "min": -64, "max": 63, "nrpn": 543, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Insert FX 1 dry/wet", "cc": 115},
+      {"name": "Insert FX 1 knob", "cc": 12},
+      {"name": "Insert FX 2 dry/wet", "cc": 116},
+      {"name": "Insert FX 2 knob", "cc": 13},
+      {"name": "Master FX dry/wet", "cc": 94},
+      {"name": "Master effect knob", "cc": 114}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "On/off", "options": ["Off", "On"], "nrpn": 2, "bytes": 1, "send": [0, 127]},
+      {"name": "Latch", "options": ["Off", "On"], "nrpn": 4, "bytes": 1, "send": [0, 127]},
+      {"name": "Type", "options": ["Up", "Down", "Alt 1", "Alt 2", "Random", "Trigger"], "nrpn": 7, "bytes": 1, "send": [0, 32, 53, 74, 96, 127]},
+      {"name": "Gate", "nrpn": 10, "bytes": 1},
+      {"name": "Select", "options": ["Timbre 1", "Timbre 2", "Timbre 1+2"], "nrpn": 11, "bytes": 1, "send": [1, 2, 127]}
+    ] },
+    { "name": "Vocoder channels", "params": [
+      {"name": "Channel 1 level", "nrpn": 576, "bytes": 1},
+      {"name": "Channel 2 level", "nrpn": 577, "bytes": 1},
+      {"name": "Channel 3 level", "nrpn": 578, "bytes": 1},
+      {"name": "Channel 4 level", "nrpn": 579, "bytes": 1},
+      {"name": "Channel 5 level", "nrpn": 580, "bytes": 1},
+      {"name": "Channel 6 level", "nrpn": 581, "bytes": 1},
+      {"name": "Channel 7 level", "nrpn": 582, "bytes": 1},
+      {"name": "Channel 8 level", "nrpn": 583, "bytes": 1},
+      {"name": "Channel 9 level", "nrpn": 584, "bytes": 1},
+      {"name": "Channel 10 level", "nrpn": 585, "bytes": 1},
+      {"name": "Channel 11 level", "nrpn": 586, "bytes": 1},
+      {"name": "Channel 12 level", "nrpn": 587, "bytes": 1},
+      {"name": "Channel 13 level", "nrpn": 588, "bytes": 1},
+      {"name": "Channel 14 level", "nrpn": 589, "bytes": 1},
+      {"name": "Channel 15 level", "nrpn": 590, "bytes": 1},
+      {"name": "Channel 16 level", "nrpn": 591, "bytes": 1},
+      {"name": "Channel 1 pan", "min": -64, "max": 63, "nrpn": 592, "bytes": 1, "add": 64},
+      {"name": "Channel 2 pan", "min": -64, "max": 63, "nrpn": 593, "bytes": 1, "add": 64},
+      {"name": "Channel 3 pan", "min": -64, "max": 63, "nrpn": 594, "bytes": 1, "add": 64},
+      {"name": "Channel 4 pan", "min": -64, "max": 63, "nrpn": 595, "bytes": 1, "add": 64},
+      {"name": "Channel 5 pan", "min": -64, "max": 63, "nrpn": 596, "bytes": 1, "add": 64},
+      {"name": "Channel 6 pan", "min": -64, "max": 63, "nrpn": 597, "bytes": 1, "add": 64},
+      {"name": "Channel 7 pan", "min": -64, "max": 63, "nrpn": 598, "bytes": 1, "add": 64},
+      {"name": "Channel 8 pan", "min": -64, "max": 63, "nrpn": 599, "bytes": 1, "add": 64},
+      {"name": "Channel 9 pan", "min": -64, "max": 63, "nrpn": 600, "bytes": 1, "add": 64},
+      {"name": "Channel 10 pan", "min": -64, "max": 63, "nrpn": 601, "bytes": 1, "add": 64},
+      {"name": "Channel 11 pan", "min": -64, "max": 63, "nrpn": 602, "bytes": 1, "add": 64},
+      {"name": "Channel 12 pan", "min": -64, "max": 63, "nrpn": 603, "bytes": 1, "add": 64},
+      {"name": "Channel 13 pan", "min": -64, "max": 63, "nrpn": 604, "bytes": 1, "add": 64},
+      {"name": "Channel 14 pan", "min": -64, "max": 63, "nrpn": 605, "bytes": 1, "add": 64},
+      {"name": "Channel 15 pan", "min": -64, "max": 63, "nrpn": 606, "bytes": 1, "add": 64},
+      {"name": "Channel 16 pan", "min": -64, "max": 63, "nrpn": 607, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Modulation depth", "cc": 1},
+      {"name": "Expression", "cc": 11},
+      {"name": "Damper pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Unison Switch", "options": ["Off", "2 voice", "3 voice", "4 voice"], "cc": 3, "send": [0, 47, 79, 127]},
+      {"name": "Pitch Porta time", "cc": 5},
+      {"name": "Amplifier Level", "cc": 7},
+      {"name": "Amplifier Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Drive Waveshaper depth", "cc": 83},
+      {"name": "Equalizer Low gain", "min": -64, "max": 63, "cc": 110, "add": 64},
+      {"name": "Equalizer High gain", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "Vocoder FC mod source", "options": ["Envelope 1", "Envelope 2", "Envelope 3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "MIDI 1", "MIDI 2", "MIDI 3"], "nrpn": 512, "bytes": 1, "send": [0, 16, 26, 37, 48, 58, 69, 80, 90, 101, 112, 127]},
+      {"name": "Vocoder Switch", "options": ["Off", "On"], "nrpn": 644, "bytes": 1, "send": [0, 127]},
+      {"name": "Voice mode", "options": ["Single", "Layer", "Split", "Multi"], "nrpn": 640, "bytes": 1, "send": [0, 47, 79, 127]}
+    ] }
+  ]
+}

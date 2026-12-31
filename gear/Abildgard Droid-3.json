@@ -1,0 +1,49 @@
+{
+  "name": "Abildgard Droid-3",
+  "from": "midi.guide, Abildgard Droid-3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Value Interpreter Mode", "max": 3, "cc": 16},
+      {"name": "Mixing Structure", "cc": 20},
+      {"name": "DCO2 and Env2 step Amt", "max": 7, "cc": 24},
+      {"name": "Various modes", "cc": 25}
+    ] },
+    { "name": "Filters", "params": [
+      {"name": "Cutoff 1", "cc": 21},
+      {"name": "Cutoff 2/Filter width", "cc": 22}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Arpeggio speed", "cc": 23}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "DCO1 Waveform", "options": ["clip overload", "mirror overload", "zero snap overload", "wrap overload"], "cc": 26, "send": [0, 11, 19, 31]},
+      {"name": "DCO1 PW", "cc": 27},
+      {"name": "DCO1 offset", "cc": 28},
+      {"name": "DCO1 amplitude", "cc": 29},
+      {"name": "DCO1 octave", "options": ["fine tuning", "linear tuning", "standard tuning", "wide tuning"], "cc": 30, "send": [0, 23, 39, 63]},
+      {"name": "DCO1 frequency", "cc": 31},
+      {"name": "DCO2 Waveform", "options": ["clip overload", "mirror overload", "zero snap overload", "wrap overload"], "cc": 102, "send": [0, 11, 19, 31]},
+      {"name": "DCO2 PW", "cc": 103},
+      {"name": "DCO2 offset", "cc": 104},
+      {"name": "DCO2 amplitude", "cc": 105},
+      {"name": "DCO2 octave", "options": ["fine tuning", "linear tuning", "standard tuning", "wide tuning"], "cc": 106, "send": [0, 23, 39, 63]},
+      {"name": "DCO2 frequency", "cc": 107}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "1 Attack", "cc": 108},
+      {"name": "1 Attack Level", "cc": 109},
+      {"name": "1 Decay", "cc": 110},
+      {"name": "1 Sustain Level", "cc": 111},
+      {"name": "1 Release", "cc": 112},
+      {"name": "1 Offset", "cc": 113},
+      {"name": "2 Attack", "cc": 114},
+      {"name": "2 Attack Level", "cc": 115},
+      {"name": "2 Decay", "cc": 116},
+      {"name": "2 Sustain Level", "cc": 117},
+      {"name": "2 Release", "cc": 118},
+      {"name": "2 Offset", "cc": 119}
+    ] }
+  ]
+}

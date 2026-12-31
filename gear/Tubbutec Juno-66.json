@@ -1,0 +1,38 @@
+{
+  "name": "Tubbutec Juno-66",
+  "from": "midi.guide, Tubbutec Juno-66 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "LFO", "params": [
+      {"name": "S/H LFO amount", "cc": 18},
+      {"name": "S/H LFO divider", "options": ["2.5 bars", "2 bars", "1.5 bars", "1 bar", "3/4", "1T", "1/2", "3/8", "1/2T", "1/4", "3/16", "1/4T", "1/8", "1/8T", "1/16", "1/32"], "cc": 19, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Tri LFO Freq coarse", "cc": 23},
+      {"name": "Tri LFO Freq fine", "cc": 24},
+      {"name": "Tri LFO amount", "cc": 25},
+      {"name": "S/H Clock source", "cc": 36}
+    ] },
+    { "name": "Filter ADSR", "params": [
+      {"name": "Attack", "cc": 30},
+      {"name": "Decay", "cc": 31},
+      {"name": "Sustain", "cc": 32},
+      {"name": "Release", "cc": 33},
+      {"name": "Amount", "cc": 34},
+      {"name": "Delay", "cc": 37},
+      {"name": "Looping", "options": ["Off", "On"], "cc": 38, "send": [0, 127]},
+      {"name": "Polarity inversion", "options": ["Normal", "Inverted"], "cc": 39, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Arp MIDI clock divider", "options": ["2.5 bars", "2 bars", "1.5 bars", "1 bar", "3/4", "1T", "1/2", "3/8", "1/2T", "1/4", "3/16", "1/4T", "1/8", "1/8T", "1/16", "1/32"], "cc": 16, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Arp Clock divider", "options": ["2.5 bars", "2 bars", "1.5 bars", "1 bar", "3/4", "1T", "1/2", "3/8", "1/2T", "1/4", "3/16", "1/4T", "1/8", "1/8T", "1/16", "1/32"], "cc": 20, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "Filter cutoff", "cc": 17},
+      {"name": "CV2 (if installed)", "cc": 21},
+      {"name": "CV3 (if installed)", "cc": 22},
+      {"name": "Osc Detune amount", "cc": 26},
+      {"name": "Osc Fatness amount", "cc": 27},
+      {"name": "Porta speed fast", "cc": 28},
+      {"name": "Porta speed slow", "cc": 29},
+      {"name": "Seq/Clock source", "cc": 35},
+      {"name": "Global Sus pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

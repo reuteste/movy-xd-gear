@@ -1,0 +1,67 @@
+{
+  "name": "Waldorf M",
+  "from": "midi.guide, Waldorf M (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Octave", "cc": 33},
+      {"name": "Semitune", "cc": 34},
+      {"name": "Detune", "cc": 35},
+      {"name": "Level", "cc": 45}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Octave", "cc": 38},
+      {"name": "Semitune", "cc": 39},
+      {"name": "Detune", "cc": 40},
+      {"name": "Level", "cc": 46}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Attack EG1", "cc": 14},
+      {"name": "Decay EG1", "cc": 15},
+      {"name": "Sustain EG1", "cc": 16},
+      {"name": "Release EG1", "cc": 17},
+      {"name": "Attack EG2", "cc": 18},
+      {"name": "Decay EG2", "cc": 19},
+      {"name": "Sustain EG2", "cc": 20},
+      {"name": "Release EG2", "cc": 21},
+      {"name": "VCA ENV Amnt", "cc": 58},
+      {"name": "VCA ENV VEL", "cc": 59},
+      {"name": "Wave ENV TO Wave1", "cc": 73},
+      {"name": "Wave ENV TO Wave2", "cc": 79}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Rate", "cc": 24},
+      {"name": "1 Shape", "cc": 25},
+      {"name": "2 Rate", "cc": 26},
+      {"name": "2 Shape", "cc": 28}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 50},
+      {"name": "Resonance", "cc": 56},
+      {"name": "Keytrack", "cc": 51},
+      {"name": "ENV Amnt", "cc": 52},
+      {"name": "ENV VEL", "cc": 53}
+    ] },
+    { "name": "Free", "params": [
+      {"name": "ENV T1", "cc": 85},
+      {"name": "ENV L1", "cc": 86},
+      {"name": "ENV T2", "cc": 87},
+      {"name": "ENV L2", "cc": 89},
+      {"name": "ENV SUS", "cc": 90},
+      {"name": "ENV Release Time", "cc": 91},
+      {"name": "ENV Release Level", "cc": 92}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise", "cc": 48},
+      {"name": "Glide Rate", "cc": 5},
+      {"name": "Glide Enable", "cc": 65},
+      {"name": "Sync", "cc": 41},
+      {"name": "Ringmod", "cc": 47},
+      {"name": "Master Volume", "cc": 57},
+      {"name": "Wavetable1", "cc": 70},
+      {"name": "Wave1", "cc": 71},
+      {"name": "Wavetable2", "cc": 63},
+      {"name": "Wave2", "cc": 78}
+    ] }
+  ]
+}

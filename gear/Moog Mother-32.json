@@ -1,0 +1,17 @@
+{
+  "name": "Moog Mother-32",
+  "from": "midi.guide, Moog Mother-32 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Main", "params": [
+      {"name": "Assign1", "cc": 1},
+      {"name": "Assign2", "cc": 2},
+      {"name": "Assign3", "cc": 4},
+      {"name": "Assign4", "cc": 7},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Sustain", "cc": 64}
+    ] }
+  ]
+}

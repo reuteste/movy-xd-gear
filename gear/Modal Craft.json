@@ -1,0 +1,71 @@
+{
+  "name": "Modal Craft",
+  "from": "midi.guide, Modal Electronics Craft (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Glide", "cc": 5},
+      {"name": "Headphone volume", "cc": 7},
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Morph", "cc": 33},
+      {"name": "Octave", "cc": 40},
+      {"name": "Osc-Mod mode", "cc": 41},
+      {"name": "Delay MIDI sync", "options": ["Off", "On"], "cc": 55, "send": [0, 127]},
+      {"name": "Arp status", "options": ["Off", "On"], "cc": 58, "send": [0, 127]},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] },
+    { "name": "VCO", "params": [
+      {"name": "Osc1 wave", "cc": 16},
+      {"name": "Osc2 wave", "cc": 17},
+      {"name": "Osc mix", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Osc-Mod amount", "cc": 19},
+      {"name": "Spread", "cc": 20},
+      {"name": "Osc2 coarse detune", "cc": 30},
+      {"name": "Osc2 fine detune", "cc": 31}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "AEG attack", "cc": 26},
+      {"name": "AEG decay", "cc": 27},
+      {"name": "AEG sustain", "cc": 28},
+      {"name": "AEG release", "cc": 29},
+      {"name": "AEG amount", "min": -64, "max": 63, "cc": 51, "add": 64}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 34},
+      {"name": "Resonance", "cc": 35},
+      {"name": "FEG attack", "cc": 22},
+      {"name": "FEG decay", "cc": 23},
+      {"name": "FEG sustain", "cc": 24},
+      {"name": "FEG release", "cc": 25},
+      {"name": "FEG amount", "min": -64, "max": 63, "cc": 32, "add": 64}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Distortion", "cc": 12},
+      {"name": "Delay", "cc": 13},
+      {"name": "Delay time", "cc": 14},
+      {"name": "Delay feedback", "cc": 15}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 unsynced rate", "cc": 36},
+      {"name": "1 synced rate", "options": ["1/16", "1/8", "3/16", "1/4", "3/8", "1/2", "3/4", "1", "3/2", "2", "3", "4", "6 /104-111: 8", "12", "16"], "cc": 36, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 115, 127]},
+      {"name": "1 depth", "min": -64, "max": 63, "cc": 37, "add": 64},
+      {"name": "1 shape", "cc": 39},
+      {"name": "2 unsynced rate", "options": ["0-32Hz Free", "Root/8", "Root/4", "Root/2", "Root", "Root*1.5", "Root*2", "Root*2.5", "Root*3"], "cc": 47, "send": [0, 67, 75, 83, 91, 99, 107, 115, 127]},
+      {"name": "2 synced rate", "options": ["1/16", "1/8", "1/4", "1/2", "1", "5/4", "2", "4"], "cc": 47, "send": [0, 11, 19, 27, 35, 43, 51, 59]},
+      {"name": "2 depth", "min": -64, "max": 63, "cc": 48, "add": 64},
+      {"name": "2 shape", "cc": 50},
+      {"name": "1 MIDI sync", "options": ["Off", "On"], "cc": 52, "send": [0, 127]},
+      {"name": "2 MIDI sync", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "1 mode", "options": ["Retrig", "Free", "Single"], "cc": 56, "send": [0, 62, 127]},
+      {"name": "2 mode", "options": ["Retrig", "Free", "Single"], "cc": 57, "send": [0, 62, 127]}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "MEG attack", "cc": 43},
+      {"name": "MEG decay", "cc": 44},
+      {"name": "MEG sustain", "cc": 45},
+      {"name": "MEG release", "cc": 46}
+    ] }
+  ]
+}

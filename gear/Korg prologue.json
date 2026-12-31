@@ -1,0 +1,87 @@
+{
+  "name": "Korg prologue",
+  "from": "midi.guide, KORG prologue (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Timbre", "params": [
+      {"name": "Edit Timbre", "options": ["Main", "Main+Sub", "Sub"], "cc": 85, "send": [0, 64, 127]},
+      {"name": "Type", "options": ["Layer", "Xfade", "Split"], "cc": 86, "send": [0, 64, 127]},
+      {"name": "Main/Sub Balance", "min": -64, "max": 63, "cc": 8, "add": 64}
+    ] },
+    { "name": "Master", "params": [
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Voice Spread", "cc": 14},
+      {"name": "Voice Mode Depth", "cc": 27}
+    ] },
+    { "name": "VCO 1", "params": [
+      {"name": "Wave", "options": ["Square", "Triangle", "Saw"], "cc": 50, "send": [0, 64, 127]},
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 48, "send": [0, 47, 79, 127]},
+      {"name": "Pitch", "cc": 34},
+      {"name": "Shape", "cc": 36}
+    ] },
+    { "name": "VCO 2", "params": [
+      {"name": "Wave", "options": ["Square", "Triangle", "Saw"], "cc": 51, "send": [0, 64, 127]},
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 49, "send": [0, 47, 79, 127]},
+      {"name": "Pitch", "cc": 35},
+      {"name": "Shape", "cc": 37}
+    ] },
+    { "name": "Multi Engine", "params": [
+      {"name": "Type", "cc": 53},
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 52, "send": [0, 47, 79, 127]},
+      {"name": "Shape", "cc": 54}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "VCO 1 Level", "cc": 39},
+      {"name": "VCO 2 Level", "cc": 40},
+      {"name": "Multi Engine Level", "cc": 33}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 43},
+      {"name": "Resonance", "cc": 44},
+      {"name": "EG Int", "min": -64, "max": 63, "cc": 45, "add": 64},
+      {"name": "Drive", "options": ["0%", "50%", "100%"], "cc": 84, "send": [0, 64, 127]},
+      {"name": "Low Cut", "options": ["Off", "On"], "cc": 82, "send": [0, 127]},
+      {"name": "Keytrack", "options": ["0%", "50%", "100%"], "cc": 83, "send": [0, 64, 127]}
+    ] },
+    { "name": "Amp EG", "params": [
+      {"name": "Attack", "cc": 16},
+      {"name": "Decay", "cc": 17},
+      {"name": "Sustain", "cc": 18},
+      {"name": "Release", "cc": 19}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "Attack", "cc": 20},
+      {"name": "Decay", "cc": 21},
+      {"name": "Sustain", "cc": 22},
+      {"name": "Release", "cc": 23}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Wave", "options": ["Triangle", "Saw", "Square"], "cc": 57, "send": [0, 64, 127]},
+      {"name": "Mode", "options": ["BPM", "SLOW", "FAST"], "cc": 58, "send": [0, 64, 127]},
+      {"name": "Rate", "cc": 24},
+      {"name": "Intensity", "cc": 26},
+      {"name": "Target", "options": ["Cutoff", "Shape", "Pitch"], "cc": 56, "send": [0, 64, 127]}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Pitch EG Target", "options": ["VCO2", "VCO1+2", "ALL"], "cc": 81, "send": [0, 64, 127]},
+      {"name": "Pitch EG Int", "min": -64, "max": 63, "cc": 42, "add": 64},
+      {"name": "Ring/Sync", "options": ["Ring", "Off", "Sync"], "cc": 80, "send": [0, 64, 127]},
+      {"name": "Cross Mod Depth", "cc": 41}
+    ] },
+    { "name": "Effects - Mod", "params": [
+      {"name": "Type", "options": ["Chorus", "Ensemble", "Phaser", "Flanger", "User"], "cc": 88, "send": [0, 38, 64, 90, 127]},
+      {"name": "Speed", "cc": 28},
+      {"name": "Depth", "cc": 29},
+      {"name": "On/Off", "options": ["Off", "On"], "cc": 92, "send": [0, 127]}
+    ] },
+    { "name": "FX - Delay/Reverb", "params": [
+      {"name": "Type", "cc": 89},
+      {"name": "Time", "cc": 30},
+      {"name": "Depth", "cc": 31},
+      {"name": "On/Off", "options": ["Off", "On"], "cc": 94, "send": [0, 127]}
+    ] },
+    { "name": "Pedal", "params": [
+      {"name": "Damper", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

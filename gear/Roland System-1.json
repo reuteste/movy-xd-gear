@@ -1,0 +1,76 @@
+{
+  "name": "Roland System-1",
+  "from": "midi.guide, Roland System-1 (System-1M) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Mod", "options": ["Off", "On"], "cc": 1, "send": [0, 127]},
+      {"name": "Portamento", "cc": 5},
+      {"name": "Pedal control", "cc": 11},
+      {"name": "Pitch env", "cc": 22},
+      {"name": "Pedal hold", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Amp tone", "min": -64, "max": 63, "cc": 69, "add": 64},
+      {"name": "Mixer osc type", "cc": 113},
+      {"name": "Mixer noise type", "cc": 114},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 116, "send": [0, 127]},
+      {"name": "Tempo sync", "options": ["Off", "On"], "cc": 118, "send": [0, 127]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Lpf cutoff", "cc": 3},
+      {"name": "Reso", "cc": 9},
+      {"name": "Hpf cutoff", "cc": 79},
+      {"name": "Env", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Key", "min": -64, "max": 63, "cc": 82, "add": 64},
+      {"name": "Type", "cc": 115}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Amp crusher", "cc": 12},
+      {"name": "Delay time", "cc": 13},
+      {"name": "Reverb", "cc": 91},
+      {"name": "Delay", "cc": 94}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Mixer osc1", "cc": 16},
+      {"name": "Mixer osc2", "cc": 17},
+      {"name": "Mixer sub osc", "cc": 18},
+      {"name": "Mixer noise", "cc": 19}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "Pitch attack", "cc": 23},
+      {"name": "Pitch decay", "cc": 24},
+      {"name": "Filter attack", "cc": 83},
+      {"name": "Filter decay", "cc": 84},
+      {"name": "Filter sustain", "cc": 85},
+      {"name": "Filter release", "cc": 86},
+      {"name": "Amp attack", "cc": 89},
+      {"name": "Amp decay", "cc": 90},
+      {"name": "Amp sustain", "cc": 96},
+      {"name": "Amp release", "cc": 97}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 26, "add": 64},
+      {"name": "Fade time", "cc": 27},
+      {"name": "Filter", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Rate", "cc": 29},
+      {"name": "Amp", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Type", "options": ["Sin", "Tri", "Saw", "Squ", "S&H", "Digi"], "cc": 35, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "Key trigger", "options": ["Off", "On"], "cc": 117, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 type", "options": ["Saw", "Squ", "Tri", "Saw2", "Squ2", "Tri2"], "cc": 46, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "1 range", "options": ["64'", "32'", "16'", "8'", "4'", "2'"], "cc": 47, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "1 color", "cc": 50},
+      {"name": "1 cross mod", "cc": 52},
+      {"name": "2 color", "cc": 55},
+      {"name": "2 tune", "min": -64, "max": 63, "cc": 56, "add": 64},
+      {"name": "1 mod", "options": ["Man", "LFO", "P. Env", "F. Env", "A. Env", "S. Osc"], "cc": 60, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "2 type", "options": ["Saw", "Squ", "Tri", "Saw2", "Squ2", "Tri2"], "cc": 61, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "2 range", "options": ["64'", "32'", "16'", "8'", "4'", "2'"], "cc": 62, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "2 mod", "options": ["Man", "LFO", "P. Env", "F. Env", "A. Env", "S. Osc"], "cc": 63, "send": [0, 25, 51, 76, 102, 127]},
+      {"name": "1 variant toggle", "options": ["Std", "Akt"], "cc": 105},
+      {"name": "2 variant toggle", "options": ["Std", "Alt"], "cc": 106},
+      {"name": "2 ring", "options": ["Off", "On"], "cc": 111, "send": [0, 127]},
+      {"name": "2 sync", "options": ["Off", "On"], "cc": 112, "send": [0, 127]}
+    ] }
+  ]
+}

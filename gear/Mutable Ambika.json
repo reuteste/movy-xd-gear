@@ -1,0 +1,95 @@
+{
+  "name": "Mutable Ambika",
+  "from": "midi.guide, Mutable Instruments Ambika (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Range", "cc": 14},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 15, "add": 64},
+      {"name": "Waveform", "cc": 16},
+      {"name": "Parameter", "cc": 17}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Waveform", "cc": 18},
+      {"name": "Parameter", "cc": 19},
+      {"name": "Range", "cc": 20},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 21, "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator mix", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Sub osc waveform", "cc": 25},
+      {"name": "Sub osc level", "cc": 26},
+      {"name": "Noise level", "cc": 27},
+      {"name": "Spread", "cc": 95}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Mode", "cc": 28},
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Velocity to VCF", "min": -64, "max": 63, "cc": 108, "add": 64},
+      {"name": "Keyboard to VCF", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "Env 2 to VCF", "min": -64, "max": 63, "cc": 3, "add": 64},
+      {"name": "LFO to VCF", "cc": 9}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Sync", "options": ["Free", "Synced"], "cc": 44, "send": [0, 127]},
+      {"name": "Rate", "cc": 45},
+      {"name": "Shape", "cc": 46}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Sync", "options": ["Free", "Synced"], "cc": 52, "send": [0, 127]},
+      {"name": "Rate", "cc": 53},
+      {"name": "Shape", "cc": 54}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Sync", "options": ["Free", "Synced"], "cc": 60, "send": [0, 127]},
+      {"name": "Rate", "cc": 61},
+      {"name": "Shape", "cc": 62}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Rate", "cc": 47},
+      {"name": "Shape", "cc": 48}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 81},
+      {"name": "Decay", "cc": 83},
+      {"name": "Sustain", "cc": 78},
+      {"name": "Release", "cc": 80}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Attack", "cc": 89},
+      {"name": "Decay", "cc": 91},
+      {"name": "Sustain", "cc": 86},
+      {"name": "Release", "cc": 88}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Mode", "cc": 102},
+      {"name": "Direction", "cc": 103},
+      {"name": "Range", "cc": 104},
+      {"name": "Pattern", "cc": 105},
+      {"name": "Grid", "cc": 106}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "Foot controller", "cc": 4},
+      {"name": "Portamento", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 68, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Cross mod type", "cc": 23},
+      {"name": "Cross mod amount", "cc": 24},
+      {"name": "Effects Fuzz", "cc": 12},
+      {"name": "Effects Crush", "cc": 13},
+      {"name": "Voice Master tune", "min": -64, "max": 63, "cc": 94, "add": 64}
+    ] }
+  ]
+}

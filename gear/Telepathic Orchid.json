@@ -1,0 +1,10 @@
+{
+  "name": "Telepathic Orchid",
+  "from": "midi.guide, Telepathic Instruments Orchid (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

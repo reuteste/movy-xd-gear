@@ -1,0 +1,69 @@
+{
+  "name": "Nord Lead 2X",
+  "from": "midi.guide, Nord Lead (Rack) 2X (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC", "params": [
+      {"name": "Sync", "cc": 35},
+      {"name": "FM AMT", "cc": 70},
+      {"name": "PW", "cc": 79},
+      {"name": "MIX", "cc": 8}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Gain", "cc": 7}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 19},
+      {"name": "Wave", "cc": 20},
+      {"name": "Dest", "cc": 21},
+      {"name": "AMT", "cc": 22}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 23},
+      {"name": "Mode", "cc": 24},
+      {"name": "AMT", "cc": 25}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "ATK", "cc": 26},
+      {"name": "DEC", "cc": 27},
+      {"name": "Dest", "cc": 28},
+      {"name": "Depth", "cc": 29}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Porta Time", "cc": 5},
+      {"name": "Porta Auto", "cc": 65},
+      {"name": "Polymode", "cc": 15},
+      {"name": "Unison", "cc": 16}
+    ] },
+    { "name": "O 2", "params": [
+      {"name": "Wave", "cc": 31},
+      {"name": "Fine", "cc": 33},
+      {"name": "Keytrack", "cc": 34},
+      {"name": "Semi", "cc": 78}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "ATK", "cc": 38},
+      {"name": "DEC", "cc": 39},
+      {"name": "Sust", "cc": 40},
+      {"name": "REL", "cc": 41},
+      {"name": "RES", "cc": 42},
+      {"name": "AMT", "cc": 43},
+      {"name": "Mode", "cc": 44},
+      {"name": "Velo", "cc": 45},
+      {"name": "Keytrack", "cc": 46},
+      {"name": "CUT", "cc": 74},
+      {"name": "Distortion", "cc": 80}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "ATK", "cc": 73},
+      {"name": "DEC", "cc": 36},
+      {"name": "Sust", "cc": 37},
+      {"name": "REL", "cc": 72}
+    ] },
+    { "name": "More", "params": [
+      {"name": "OCT Shift", "cc": 17},
+      {"name": "MW Destination", "cc": 18},
+      {"name": "O1 Wave", "cc": 30}
+    ] }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "name": "TE OP-1 field",
+  "from": "midi.guide, Teenage Engineering OP-1 field (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "MIDI LFO", "params": [
+      {"name": "Parameter 1", "cc": 1},
+      {"name": "Parameter 2", "cc": 2},
+      {"name": "Parameter 3", "cc": 3},
+      {"name": "Parameter 4", "cc": 4}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Volume", "cc": 7},
+      {"name": "Mute", "options": ["Mute off", "Mute on"], "cc": 9, "send": [0, 127]},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "Synth", "params": [
+      {"name": "Parameter 1", "cc": 46},
+      {"name": "Parameter 2", "cc": 47},
+      {"name": "Parameter 3", "cc": 48},
+      {"name": "Parameter 4", "cc": 49},
+      {"name": "Envelope attack", "cc": 50},
+      {"name": "Envelope decay", "cc": 51},
+      {"name": "Envelope sustain", "cc": 52},
+      {"name": "Envelope release", "cc": 53}
+    ] },
+    { "name": "Drum", "params": [
+      {"name": "Active key pitch", "cc": 46},
+      {"name": "Active key loop in", "cc": 47},
+      {"name": "Active key loop out", "cc": 48},
+      {"name": "Active key play mode", "cc": 49},
+      {"name": "Envelope attack", "cc": 50},
+      {"name": "Envelope gain", "cc": 51},
+      {"name": "Envelope release", "cc": 52},
+      {"name": "Envelope smooth", "cc": 53}
+    ] },
+    { "name": "Patch", "params": [
+      {"name": "FX parameter 1", "cc": 54},
+      {"name": "FX parameter 2", "cc": 55},
+      {"name": "FX parameter 3", "cc": 56},
+      {"name": "FX parameter 4", "cc": 57},
+      {"name": "LFO parameter 1", "cc": 58},
+      {"name": "LFO parameter 2", "cc": 59},
+      {"name": "LFO parameter 3", "cc": 60},
+      {"name": "LFO parameter 4", "cc": 61}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Sustain pedal", "options": ["Sustain up", "Sustain down"], "cc": 64, "send": [0, 127]},
+      {"name": "Tape record level", "cc": 78},
+      {"name": "Octave", "options": ["Down 1 octave", "Up 1 octave"], "cc": 79, "send": [0, 127]},
+      {"name": "Tempo", "cc": 80},
+      {"name": "Metronome level", "cc": 81},
+      {"name": "Mode select", "options": ["Activate synth mode", "Activate drum mode"], "cc": 93, "send": [0, 127]},
+      {"name": "Sound slot select", "options": ["Off", "Select sound slot"], "cc": 102, "send": [0, 127]}
+    ] },
+    { "name": "Master", "params": [
+      {"name": "FX parameter 1", "cc": 70},
+      {"name": "FX parameter 2", "cc": 71},
+      {"name": "FX parameter 3", "cc": 72},
+      {"name": "FX parameter 4", "cc": 73},
+      {"name": "Volume L", "cc": 74},
+      {"name": "Volume R", "cc": 75},
+      {"name": "Drive", "cc": 76},
+      {"name": "Compressor", "cc": 77},
+      {"name": "EQ low", "cc": 90},
+      {"name": "EQ mid", "cc": 91},
+      {"name": "EQ high", "cc": 92}
+    ] },
+    { "name": "Tape", "params": [
+      {"name": "Previous bar", "options": ["Off", "Jump to previous bar"], "cc": 82, "send": [0, 127]},
+      {"name": "Next bar", "options": ["Off", "Jump to next bar"], "cc": 83, "send": [0, 127]},
+      {"name": "Jump to start", "options": ["Off", "Jump to tape start"], "cc": 84, "send": [0, 127]},
+      {"name": "Jump to end", "options": ["Off", "Jump to tape end"], "cc": 85, "send": [0, 127]},
+      {"name": "Set loop in", "options": ["Off", "Set loop in"], "cc": 86, "send": [0, 127]},
+      {"name": "Set loop out", "options": ["Off", "Set loop out"], "cc": 87, "send": [0, 127]},
+      {"name": "Toggle loop", "options": ["Off", "Toggle loop state"], "cc": 88, "send": [0, 127]},
+      {"name": "Stop", "options": ["Off", "Stop tape"], "cc": 104, "send": [0, 127]},
+      {"name": "Play", "options": ["Off", "Play tape"], "cc": 105, "send": [0, 127]}
+    ] }
+  ]
+}

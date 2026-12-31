@@ -1,0 +1,13 @@
+{
+  "name": "TE OP-1",
+  "from": "midi.guide, Teenage Engineering OP-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "MIDI LFO", "params": [
+      {"name": "Synth", "cc": 0},
+      {"name": "Envelope", "cc": 1},
+      {"name": "FX", "cc": 2},
+      {"name": "Volume", "cc": 3}
+    ] }
+  ]
+}

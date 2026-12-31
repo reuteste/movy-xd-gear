@@ -1,0 +1,55 @@
+{
+  "name": "Roland JU-06",
+  "from": "midi.guide, Roland JU-06 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Hold", "cc": 64},
+      {"name": "Portamento time", "cc": 65},
+      {"name": "Assign mode", "cc": 86},
+      {"name": "Bend range", "cc": 87},
+      {"name": "Chorus SW", "cc": 93}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 3},
+      {"name": "Delay time", "cc": 9}
+    ] },
+    { "name": "Digitally controlled Osc", "params": [
+      {"name": "DCO range", "cc": 12},
+      {"name": "DCO LFO depth", "cc": 13},
+      {"name": "DCO PWM level", "cc": 14},
+      {"name": "DCO PWM source", "cc": 15},
+      {"name": "DCO PWM SW", "cc": 16},
+      {"name": "DCO SAW SW", "cc": 17},
+      {"name": "DCO sub level", "cc": 18},
+      {"name": "DCO noise level", "cc": 19}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Release", "cc": 72},
+      {"name": "Sustain", "cc": 27}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "HPF cutoff", "cc": 20},
+      {"name": "VCF Env polarity", "cc": 21},
+      {"name": "VCF envelope depth", "cc": 22},
+      {"name": "VCF LFO depth", "cc": 23},
+      {"name": "VCF key follow", "cc": 24},
+      {"name": "VCF resonance", "cc": 71},
+      {"name": "VCF cutoff", "cc": 74}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "VCA envelope SW", "cc": 25},
+      {"name": "VCA level", "cc": 26}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 82},
+      {"name": "Feedback", "cc": 83},
+      {"name": "Level", "cc": 91}
+    ] }
+  ]
+}

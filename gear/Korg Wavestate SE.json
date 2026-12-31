@@ -1,0 +1,73 @@
+{
+  "name": "Korg Wavestate SE",
+  "from": "midi.guide, KORG Wavestate SE (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Vector", "params": [
+      {"name": "Joystick X", "cc": 16},
+      {"name": "Joystick Y", "cc": 17}
+    ] },
+    { "name": "Performance mod knobs", "params": [
+      {"name": "Performance mod knob 1", "cc": 24},
+      {"name": "Performance mod knob 2", "cc": 25},
+      {"name": "Performance mod knob 3", "cc": 26},
+      {"name": "Performance mod knob 4", "cc": 27},
+      {"name": "Performance mod knob 5", "cc": 28},
+      {"name": "Performance mod knob 6", "cc": 29},
+      {"name": "Performance mod knob 7", "cc": 30},
+      {"name": "Performance mod knob 8", "cc": 31}
+    ] },
+    { "name": "Layer A mod knobs", "params": [
+      {"name": "Layer A mod knob 1", "cc": 80},
+      {"name": "Layer A mod knob 2", "cc": 81},
+      {"name": "Layer A mod knob 3", "cc": 82},
+      {"name": "Layer A mod knob 4", "cc": 83},
+      {"name": "Layer A mod knob 5", "cc": 84},
+      {"name": "Layer A mod knob 6", "cc": 85},
+      {"name": "Layer A mod knob 7", "cc": 86},
+      {"name": "Layer A mod knob 8", "cc": 87}
+    ] },
+    { "name": "Layer B mod knobs", "params": [
+      {"name": "Layer B mod knob 1", "cc": 88},
+      {"name": "Layer B mod knob 2", "cc": 89},
+      {"name": "Layer B mod knob 3", "cc": 90},
+      {"name": "Layer B mod knob 4", "cc": 91},
+      {"name": "Layer B mod knob 5", "cc": 92},
+      {"name": "Layer B mod knob 6", "cc": 93},
+      {"name": "Layer B mod knob 7", "cc": 94},
+      {"name": "Layer B mod knob 8", "cc": 95}
+    ] },
+    { "name": "Layer C mod knobs", "params": [
+      {"name": "Layer C mod knob 1", "cc": 102},
+      {"name": "Layer C mod knob 2", "cc": 103},
+      {"name": "Layer C mod knob 3", "cc": 104},
+      {"name": "Layer C mod knob 4", "cc": 105},
+      {"name": "Layer C mod knob 5", "cc": 106},
+      {"name": "Layer C mod knob 6", "cc": 107},
+      {"name": "Layer C mod knob 7", "cc": 108},
+      {"name": "Layer C mod knob 8", "cc": 109}
+    ] },
+    { "name": "Layer D mod knobs", "params": [
+      {"name": "Layer D mod knob 1", "cc": 110},
+      {"name": "Layer D mod knob 2", "cc": 111},
+      {"name": "Layer D mod knob 3", "cc": 112},
+      {"name": "Layer D mod knob 4", "cc": 113},
+      {"name": "Layer D mod knob 5", "cc": 114},
+      {"name": "Layer D mod knob 6", "cc": 115},
+      {"name": "Layer D mod knob 7", "cc": 116},
+      {"name": "Layer D mod knob 8", "cc": 117}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Scale select", "cc": 9}
+    ] },
+    { "name": "Pedals", "params": [
+      {"name": "Damper", "cc": 64},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft", "cc": 67}
+    ] }
+  ]
+}

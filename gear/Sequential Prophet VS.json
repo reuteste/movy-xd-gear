@@ -1,0 +1,129 @@
+{
+  "name": "Sequential Prophet VS",
+  "from": "midi.guide, Sequential Prophet VS (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "Wave A", "cc": 0},
+      {"name": "Wave B", "cc": 0},
+      {"name": "Wave C", "cc": 0},
+      {"name": "Wave D", "cc": 0},
+      {"name": "Coarse frequency A", "max": 24, "cc": 0},
+      {"name": "Coarse frequency B", "max": 24, "cc": 0},
+      {"name": "Coarse frequency C", "max": 24, "cc": 0},
+      {"name": "Coarse frequency D", "max": 24, "cc": 0},
+      {"name": "Fine frequency A", "max": 99, "cc": 0},
+      {"name": "Fine frequency B", "max": 99, "cc": 0},
+      {"name": "Fine frequency C", "max": 99, "cc": 0},
+      {"name": "Fine frequency D", "max": 99, "cc": 0}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 99, "cc": 0},
+      {"name": "Resonance", "max": 99, "cc": 0},
+      {"name": "Envelope amount", "max": 99, "cc": 0}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 shape", "max": 4, "cc": 0},
+      {"name": "2 shape", "max": 4, "cc": 0},
+      {"name": "1 rate", "max": 99, "cc": 0},
+      {"name": "2 rate", "max": 99, "cc": 0}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Rate 1", "max": 99, "cc": 0},
+      {"name": "Rate 2", "max": 99, "cc": 0},
+      {"name": "Rate 3", "max": 99, "cc": 0},
+      {"name": "Rate 4", "max": 99, "cc": 0},
+      {"name": "Rate 4A", "max": 99, "cc": 0},
+      {"name": "Level 0", "max": 99, "cc": 0},
+      {"name": "Level 1", "max": 99, "cc": 0},
+      {"name": "Level 2", "max": 99, "cc": 0},
+      {"name": "Level 3", "max": 99, "cc": 0},
+      {"name": "Loop", "max": 6, "cc": 0},
+      {"name": "Repeat", "max": 7, "cc": 0}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Rate 1", "max": 99, "cc": 0},
+      {"name": "Rate 2", "max": 99, "cc": 0},
+      {"name": "Rate 3", "max": 16383, "cc": [0, 32]},
+      {"name": "Rate 4", "max": 99, "cc": 0},
+      {"name": "Rate 4A", "max": 99, "cc": 0},
+      {"name": "Level 0", "max": 99, "cc": 0},
+      {"name": "Level 1", "max": 99, "cc": 0},
+      {"name": "Level 2", "max": 99, "cc": 0},
+      {"name": "Level 3", "max": 99, "cc": 0},
+      {"name": "Level 4", "max": 99, "cc": 0},
+      {"name": "Loop", "max": 6, "cc": 0},
+      {"name": "Repeat", "max": 7, "cc": 0}
+    ] },
+    { "name": "Mix envelope", "params": [
+      {"name": "Rate 1", "max": 99, "cc": 0},
+      {"name": "Rate 2", "max": 99, "cc": 0},
+      {"name": "Rate 3", "max": 99, "cc": 0},
+      {"name": "Rate 4", "max": 99, "cc": 0},
+      {"name": "Rate 4A", "max": 99, "cc": 0},
+      {"name": "X level 0", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "X level 1", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "X level 2", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "X level 3", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "X level 4", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Y level 0", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Y level 1", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Y level 2", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Y level 3", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Y level 4", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Loop", "cc": 0},
+      {"name": "Repeat", "cc": 0}
+    ] },
+    { "name": "Modes", "params": [
+      {"name": "Keyboard mode", "max": 2, "cc": 0},
+      {"name": "Split point", "cc": 0},
+      {"name": "Link program", "max": 99, "cc": 0},
+      {"name": "Double-mode detune", "max": 31, "cc": 0},
+      {"name": "Double-mode delay", "cc": 0},
+      {"name": "Unison detune", "max": 7, "cc": 0},
+      {"name": "Glide", "max": 99, "cc": 0},
+      {"name": "Chorus right/left", "max": 3, "cc": 0},
+      {"name": "Chorus rate", "max": 99, "cc": 0},
+      {"name": "Chorus depth", "max": 99, "cc": 0},
+      {"name": "Program volume", "max": 99, "cc": 0}
+    ] },
+    { "name": "8 voice pan", "params": [
+      {"name": "Location 1", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 2", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 3", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 4", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 5", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 6", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 7", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Location 8", "min": -64, "max": 63, "cc": 0, "add": 64},
+      {"name": "Name 1", "max": 31, "cc": 0},
+      {"name": "Name 2", "max": 31, "cc": 0},
+      {"name": "Name 3", "max": 31, "cc": 0},
+      {"name": "Name 4", "max": 31, "cc": 0},
+      {"name": "Name 5", "max": 31, "cc": 0},
+      {"name": "Name 6", "max": 31, "cc": 0},
+      {"name": "Name 7", "max": 31, "cc": 0},
+      {"name": "Name 8", "max": 31, "cc": 0}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Rate", "max": 99, "cc": 0},
+      {"name": "Mode", "max": 2, "cc": 0},
+      {"name": "Scan", "max": 5, "cc": 0},
+      {"name": "Octaves", "max": 3, "cc": 0},
+      {"name": "Repeats", "max": 3, "cc": 0},
+      {"name": "Split", "max": 3, "cc": 0},
+      {"name": "Voicing", "max": 1, "cc": 0},
+      {"name": "Velocity", "max": 1, "cc": 0},
+      {"name": "Layer", "max": 1, "cc": 0},
+      {"name": "Rest", "max": 1, "cc": 0}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "LFO 1 amount", "max": 99, "cc": 0},
+      {"name": "LFO 2 amount", "max": 99, "cc": 0},
+      {"name": "Pressure amount", "max": 199, "cc": [0, 98]},
+      {"name": "Velocity amount", "max": 199, "cc": [0, 99]},
+      {"name": "Keyboard amount", "max": 199, "cc": [0, 100]},
+      {"name": "Filter Env mod Amt", "max": 199, "cc": [0, 101]}
+    ] }
+  ]
+}

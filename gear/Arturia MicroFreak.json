@@ -1,0 +1,44 @@
+{
+  "name": "Arturia MicroFreak",
+  "from": "midi.guide, Arturia MicroFreak (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Glide", "cc": 5}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Type", "options": ["Basic Waves", "SuperWave", "Wavetable", "Harmo", "Karplus St", "V. Analog", "Waveshaper", "Two Op FM", "Formant", "Chords", "Speech", "Modal", "Noise", "Bass", "SawX", "Harm", "WaveUser", "Sample", "ScanGrains", "CloudGrains", "HitGrains", "Vocoder"], "cc": 9, "send": [0, 14, 19, 25, 30, 36, 41, 47, 52, 58, 63, 69, 74, 80, 85, 91, 96, 102, 107, 113, 118, 127]},
+      {"name": "Wave", "cc": 10},
+      {"name": "Timbre", "cc": 12},
+      {"name": "Shape", "cc": 13}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 23},
+      {"name": "Resonance", "cc": 83}
+    ] },
+    { "name": "Cycling envelope", "params": [
+      {"name": "Rise", "cc": 102},
+      {"name": "Fall", "cc": 103},
+      {"name": "Hold", "cc": 28},
+      {"name": "Amount", "cc": 24}
+    ] },
+    { "name": "Arpeggiator/Seq", "params": [
+      {"name": "Rate (free)", "cc": 91},
+      {"name": "Rate (sync)", "cc": 92}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate (free)", "cc": 93},
+      {"name": "Rate (sync)", "cc": 94}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 105},
+      {"name": "Decay", "cc": 106},
+      {"name": "Sustain", "cc": 29},
+      {"name": "Filter amount", "cc": 26}
+    ] },
+    { "name": "Keyboard", "params": [
+      {"name": "Hold button (toggle)", "cc": 64},
+      {"name": "Spice", "cc": 2}
+    ] }
+  ]
+}

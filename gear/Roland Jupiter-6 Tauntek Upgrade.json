@@ -1,0 +1,86 @@
+{
+  "name": "Roland Jupiter-6 Tauntek Upgrade",
+  "from": "midi.guide, Roland Jupiter-6 Tauntek Upgrade (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Mod Wheel", "cc": 1},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 30, "send": [0, 127]},
+      {"name": "Glissando", "options": ["Off", "On"], "cc": 29, "send": [0, 127]},
+      {"name": "Bender", "options": ["Off", "On"], "cc": 28, "send": [0, 127]},
+      {"name": "Portamento Switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Sustain Pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Volume", "cc": 7},
+      {"name": "Split Balance (CC08)", "cc": 8},
+      {"name": "Split Balance (CC80)", "min": -64, "max": 63, "cc": 80, "add": 64},
+      {"name": "Master Tune", "cc": 79},
+      {"name": "Key Assign Mode", "options": ["Poly 1", "Poly 2", "Unison", "Solo", "Solo Unison"], "cc": 77, "send": [0, 23, 39, 55, 127]},
+      {"name": "Unison Detune", "cc": 63},
+      {"name": "Glide Time (CC05)", "cc": 5},
+      {"name": "Glide Time (CC62)", "cc": 62}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "VCO1 Triangle", "options": ["Off", "On"], "cc": 20, "send": [0, 127]},
+      {"name": "VCO1 Saw", "options": ["Off", "On"], "cc": 21, "send": [0, 127]},
+      {"name": "VCO1 Pulse", "options": ["Off", "On"], "cc": 22, "send": [0, 127]},
+      {"name": "VCO1 Square", "options": ["Off", "On"], "cc": 23, "send": [0, 127]},
+      {"name": "VCO2 Triangle", "options": ["Off", "On"], "cc": 24, "send": [0, 127]},
+      {"name": "VCO2 Saw", "options": ["Off", "On"], "cc": 25, "send": [0, 127]},
+      {"name": "VCO2 Pulse", "options": ["Off", "On"], "cc": 26, "send": [0, 127]},
+      {"name": "VCO2 Noise", "options": ["Off", "On"], "cc": 27, "send": [0, 127]},
+      {"name": "VCO 1 Range", "cc": 40},
+      {"name": "VCO 2 Range", "cc": 41},
+      {"name": "VCO 2 Fine", "cc": 42},
+      {"name": "VCO Mixer", "cc": 43},
+      {"name": "Pulse Width", "cc": 36},
+      {"name": "PWM Amount", "cc": 37},
+      {"name": "PWM Mod Source", "options": ["ENV1", "LFO1"], "cc": 67, "send": [0, 127]},
+      {"name": "VCO Mod Amount", "cc": 34},
+      {"name": "VCO Mod Source", "options": ["None", "VCO1", "VCO2", "VCO1+2"], "cc": 68, "send": [0, 47, 79, 127]},
+      {"name": "VCO Mod By ENV1", "cc": 35},
+      {"name": "XMOD Manual", "cc": 38},
+      {"name": "XMOD By ENV1", "cc": 39},
+      {"name": "Sync Mode", "options": ["None", "VCO2 syncs to VCO1", "VCO1 syncs to VCO2", "Both sync"], "cc": 72, "send": [0, 47, 79, 127]},
+      {"name": "VCO 1 Wave Bitmask", "cc": 69},
+      {"name": "VCO 2 Wave Bitmask", "cc": 70}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Rate", "cc": 32},
+      {"name": "1 Delay", "cc": 33},
+      {"name": "1 Shape", "options": ["Triangle", "Saw", "Square", "Random"], "cc": 66, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF Frequency", "cc": 44},
+      {"name": "VCF Resonance", "cc": 45},
+      {"name": "VCF Mod By ENV", "cc": 46},
+      {"name": "VCF Mod By LFO1", "cc": 47},
+      {"name": "VCF Kbd Tracking", "cc": 48},
+      {"name": "Mode", "options": ["LPF", "HPF", "BPF"], "cc": 71, "send": [0, 47, 127]},
+      {"name": "VCF Env Select", "options": ["ENV1", "ENV2"], "cc": 73, "send": [0, 127]},
+      {"name": "VCF ENV1 Polarity", "options": ["Positive", "Negative"], "cc": 74, "send": [0, 127]}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "VCA By ENV2 Amount", "cc": 49},
+      {"name": "VCA Mod By LFO1", "cc": 50}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 51},
+      {"name": "Decay", "cc": 52},
+      {"name": "Sustain", "cc": 53},
+      {"name": "Release", "cc": 54},
+      {"name": "Key Follow", "cc": 55}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 56},
+      {"name": "Decay", "cc": 57},
+      {"name": "Sustain", "cc": 58},
+      {"name": "Release", "cc": 59},
+      {"name": "Key Follow", "cc": 60}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Rate", "cc": 61},
+      {"name": "Mode", "options": ["Off", "Up", "Down", "Up/Down", "Random"], "cc": 84, "send": [0, 71, 87, 103, 127]},
+      {"name": "Range", "options": ["1 Oct", "2 Oct", "3 Oct", "4 Oct"], "cc": 85, "send": [0, 47, 79, 127]}
+    ] }
+  ]
+}

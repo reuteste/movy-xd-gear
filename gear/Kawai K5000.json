@@ -1,0 +1,46 @@
+{
+  "name": "Kawai K5000",
+  "from": "midi.guide, Kawai K5000S & K5000R (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Common", "params": [
+      {"name": "Modulation Depth", "cc": 1},
+      {"name": "Portamento Time", "cc": 5},
+      {"name": "Volume", "default": 127, "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "default": 127, "cc": 11},
+      {"name": "Hold 1", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Hold 2", "options": ["Off", "On"], "cc": 69, "send": [0, 127]},
+      {"name": "Portamento Ctrl", "cc": 84}
+    ] },
+    { "name": "Macro", "params": [
+      {"name": "Harm Lo", "default": 64, "cc": 16},
+      {"name": "Harm Hi", "default": 64, "cc": 17},
+      {"name": "FF Bias", "default": 64, "cc": 18},
+      {"name": "FF Speed", "default": 64, "cc": 19},
+      {"name": "Even/Odd", "default": 64, "cc": 71},
+      {"name": "Release", "default": 64, "cc": 72},
+      {"name": "Attack", "default": 64, "cc": 73},
+      {"name": "Cutoff", "default": 64, "cc": 74},
+      {"name": "FF Depth", "default": 64, "cc": 75},
+      {"name": "Velocity", "min": -64, "max": 63, "cc": 76, "add": 64},
+      {"name": "Resonance", "default": 64, "cc": 77},
+      {"name": "Decay", "default": 64, "cc": 78},
+      {"name": "User 1", "default": 64, "cc": 80},
+      {"name": "User 2", "default": 64, "cc": 81},
+      {"name": "User 3", "default": 64, "cc": 82},
+      {"name": "User 4", "default": 64, "cc": 83}
+    ] },
+    { "name": "Main", "params": [
+      {"name": "Cutoff Offset", "min": -50, "max": 50, "nrpn": 160, "bytes": 1, "add": 64},
+      {"name": "Attack Offset", "min": -50, "max": 50, "nrpn": 227, "bytes": 1, "add": 64},
+      {"name": "Decay Offset", "min": -50, "max": 50, "nrpn": 228, "bytes": 1, "add": 64},
+      {"name": "Release Offset", "min": -50, "max": 50, "nrpn": 229, "bytes": 1, "add": 64},
+      {"name": "Switch 1", "options": ["Off", "On"], "nrpn": 4160, "bytes": 1, "send": [0, 127]},
+      {"name": "Switch 2", "options": ["Off", "On"], "nrpn": 4161, "bytes": 1, "send": [0, 127]},
+      {"name": "Foot Switch 1", "options": ["Off", "On"], "nrpn": 4162, "bytes": 1, "send": [0, 127]},
+      {"name": "Foot Switch 2", "options": ["Off", "On"], "nrpn": 4163, "bytes": 1, "send": [0, 127]}
+    ] }
+  ]
+}

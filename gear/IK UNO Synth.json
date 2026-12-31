@@ -1,0 +1,91 @@
+{
+  "name": "IK UNO Synth",
+  "from": "midi.guide, IK Multimedia UNO Synth (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Mod wheel", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "To LFO rate", "cc": 93},
+      {"name": "To vibrato", "cc": 94},
+      {"name": "To wah", "cc": 95},
+      {"name": "To tremelo", "cc": 96},
+      {"name": "To filter cutoff", "cc": 97}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Glide time", "cc": 5},
+      {"name": "VCA level", "cc": 7},
+      {"name": "Swing", "cc": 9},
+      {"name": "Sustain (hold)", "cc": 64},
+      {"name": "Glide on/off", "cc": 65},
+      {"name": "Vibrato on/off", "cc": 77},
+      {"name": "Wah on/off", "cc": 78},
+      {"name": "Tremolo on/off", "cc": 79},
+      {"name": "Dive on/off", "cc": 89},
+      {"name": "Dive range", "cc": 90},
+      {"name": "Scoop on/off", "cc": 91},
+      {"name": "Scoop range", "cc": 92},
+      {"name": "Pitch bend range", "cc": 101},
+      {"name": "Filter cutoff keytrack", "cc": 106}
+    ] },
+    { "name": "Velocity destination", "params": [
+      {"name": "Vel to VCA Amt", "cc": 102},
+      {"name": "Vel to filter cutoff", "cc": 103},
+      {"name": "Vel to filter env Amt", "cc": 104},
+      {"name": "Vel to LFO rate", "cc": 105}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Mix", "cc": 80},
+      {"name": "Time", "cc": 81}
+    ] },
+    { "name": "Oscillators and amp", "params": [
+      {"name": "OSC 1 level", "cc": 12},
+      {"name": "OSC 2 level", "cc": 13},
+      {"name": "Noise level", "cc": 14},
+      {"name": "OSC 1 wave", "cc": 15},
+      {"name": "OSC 2 wave", "cc": 16},
+      {"name": "OSC 1 tune", "cc": 17},
+      {"name": "OSC 2 tune", "cc": 18},
+      {"name": "Amp attack", "cc": 24},
+      {"name": "Amp decay", "cc": 25},
+      {"name": "Amp sustain", "cc": 26},
+      {"name": "Amp release", "cc": 27}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Mode", "cc": 19},
+      {"name": "Cutoff", "cc": 20},
+      {"name": "Resonance", "cc": 21},
+      {"name": "Drive", "cc": 22},
+      {"name": "Env amount", "cc": 23},
+      {"name": "Attack", "cc": 44},
+      {"name": "Decay", "cc": 45},
+      {"name": "Sustain", "cc": 46},
+      {"name": "Release", "cc": 47},
+      {"name": "Env to OSC 1 PWM", "cc": 48},
+      {"name": "Env to OSC 2 PWM", "cc": 49},
+      {"name": "Env to OSC 1 wave", "cc": 50},
+      {"name": "Env to OSC 2 wave", "cc": 51}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Wave", "cc": 66},
+      {"name": "Rate", "cc": 67},
+      {"name": "To pitch", "cc": 68},
+      {"name": "To filter cutoff", "cc": 69},
+      {"name": "To tremelo", "cc": 70},
+      {"name": "To wah", "cc": 71},
+      {"name": "To vibr", "cc": 72},
+      {"name": "To OSC 1 PWM", "cc": 73},
+      {"name": "To OSC 2 PWM", "cc": 74},
+      {"name": "To OSC 1 waveform", "cc": 75},
+      {"name": "To OSC 2 waveform", "cc": 76}
+    ] },
+    { "name": "Arpeggiator and Seq", "params": [
+      {"name": "Arpeggiator on/off", "cc": 82},
+      {"name": "Arp direction", "cc": 83},
+      {"name": "Arpeggiator range", "cc": 84},
+      {"name": "Gate time", "cc": 85},
+      {"name": "Seq direction", "cc": 86},
+      {"name": "Seq range", "cc": 87}
+    ] }
+  ]
+}

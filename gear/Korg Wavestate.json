@@ -1,0 +1,22 @@
+{
+  "name": "Korg Wavestate",
+  "from": "midi.guide, KORG Wavestate (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Vector", "params": [
+      {"name": "Joystick X", "cc": 16},
+      {"name": "Joystick Y", "cc": 17}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11}
+    ] },
+    { "name": "Pedals", "params": [
+      {"name": "Damper", "cc": 64},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft", "cc": 67}
+    ] }
+  ]
+}

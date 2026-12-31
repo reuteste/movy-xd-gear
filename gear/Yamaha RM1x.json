@@ -1,0 +1,47 @@
+{
+  "name": "Yamaha RM1x",
+  "from": "midi.guide, Yamaha RM1x (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Tone generator", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Main volume", "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "AC1 controller", "cc": 16},
+      {"name": "Sustain switch", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Sostenuto", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Soft pedal", "options": ["Off", "On"], "cc": 67, "send": [0, 127]},
+      {"name": "Portamento control", "cc": 84}
+    ] },
+    { "name": "Sound controllers", "params": [
+      {"name": "Harmonic content", "min": -64, "max": 63, "cc": 71, "add": 64},
+      {"name": "Release time", "min": -64, "max": 63, "cc": 72, "add": 64},
+      {"name": "Attack time", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "Brightness", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Sound controller 6", "min": -64, "max": 63, "cc": 75, "add": 64},
+      {"name": "Sound controller 7", "min": -64, "max": 63, "cc": 76, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Send level 1", "cc": 91},
+      {"name": "Send level 3", "cc": 93},
+      {"name": "Send level 4", "cc": 94}
+    ] },
+    { "name": "Vibrato", "params": [
+      {"name": "Rate", "min": -64, "max": 63, "nrpn": 136, "bytes": 1, "add": 64},
+      {"name": "Depth", "min": -64, "max": 63, "nrpn": 137, "bytes": 1, "add": 64},
+      {"name": "Delay", "min": -64, "max": 63, "nrpn": 138, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff frequency", "min": -64, "max": 63, "nrpn": 160, "bytes": 1, "add": 64},
+      {"name": "Resonance", "min": -64, "max": 63, "nrpn": 161, "bytes": 1, "add": 64}
+    ] },
+    { "name": "EG", "params": [
+      {"name": "Attack time", "min": -64, "max": 63, "nrpn": 227, "bytes": 1, "add": 64},
+      {"name": "Decay time", "min": -64, "max": 63, "nrpn": 228, "bytes": 1, "add": 64},
+      {"name": "Release time", "min": -64, "max": 63, "nrpn": 230, "bytes": 1, "add": 64}
+    ] }
+  ]
+}

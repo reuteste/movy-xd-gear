@@ -1,0 +1,282 @@
+{
+  "name": "Novation Summit and Peak",
+  "from": "midi.guide, Novation Summit and Peak (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Amp", "params": [
+      {"name": "Filter", "cc": 77},
+      {"name": "Attack", "cc": 86},
+      {"name": "Decay", "cc": 87},
+      {"name": "Sustain", "cc": 88},
+      {"name": "Release", "cc": 89},
+      {"name": "Velocity", "nrpn": 55, "bytes": 1},
+      {"name": "Trigger", "nrpn": 56, "bytes": 1}
+    ] },
+    { "name": "Animate", "params": [
+      {"name": "1 hold", "cc": 114},
+      {"name": "2 hold", "cc": 115},
+      {"name": "1 attack", "nrpn": 3234, "bytes": 1},
+      {"name": "1 release", "nrpn": 3235, "bytes": 1},
+      {"name": "2 attack", "nrpn": 3236, "bytes": 1},
+      {"name": "2 release", "nrpn": 3237, "bytes": 1}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "Clock gate", "cc": 116},
+      {"name": "Chance", "nrpn": 3233, "bytes": 1}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Level", "cc": 105},
+      {"name": "Rate", "cc": 118},
+      {"name": "Feedback", "cc": 107},
+      {"name": "Type", "nrpn": 111, "bytes": 1},
+      {"name": "Mod depth", "nrpn": 112, "bytes": 1},
+      {"name": "LPF", "nrpn": 113, "bytes": 1},
+      {"name": "HPF", "nrpn": 114, "bytes": 1},
+      {"name": "FL PH", "nrpn": 115, "bytes": 1}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Level", "cc": 108},
+      {"name": "Time", "cc": 109},
+      {"name": "Feedback", "cc": 110},
+      {"name": "Ratio", "nrpn": 91, "bytes": 1},
+      {"name": "Width", "nrpn": 92, "bytes": 1},
+      {"name": "Sync", "nrpn": 93, "bytes": 1},
+      {"name": "Sync time", "nrpn": 94, "bytes": 1},
+      {"name": "LP damp", "nrpn": 95, "bytes": 1},
+      {"name": "HP damp", "nrpn": 96, "bytes": 1},
+      {"name": "Slew", "nrpn": 97, "bytes": 1},
+      {"name": "Type", "nrpn": 3244, "bytes": 1},
+      {"name": "Output", "nrpn": 3245, "bytes": 1}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Loop", "nrpn": 3227, "bytes": 1},
+      {"name": "Reps", "nrpn": 58, "bytes": 1},
+      {"name": "Delay", "nrpn": 3230, "bytes": 1}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Loop", "nrpn": 3228, "bytes": 1},
+      {"name": "Reps", "nrpn": 63, "bytes": 1},
+      {"name": "Delay", "nrpn": 3231, "bytes": 1}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Loop", "nrpn": 3229, "bytes": 1},
+      {"name": "Envelope 2 Reps", "nrpn": 67, "bytes": 1},
+      {"name": "Delay", "nrpn": 3232, "bytes": 1}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Overdrive", "cc": 80},
+      {"name": "Post drive", "cc": 36},
+      {"name": "Track", "cc": 75},
+      {"name": "Resonance", "cc": 79},
+      {"name": "Cutoff", "cc": 29},
+      {"name": "Slope", "nrpn": 45, "bytes": 1},
+      {"name": "Type", "nrpn": 46, "bytes": 1},
+      {"name": "Envelope select", "nrpn": 47, "bytes": 1},
+      {"name": "Diverge", "nrpn": 48, "bytes": 1}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Distortion level", "cc": 104},
+      {"name": "Bypass", "nrpn": 88, "bytes": 1},
+      {"name": "Routing", "nrpn": 89, "bytes": 1}
+    ] },
+    { "name": "FX matrix", "params": [
+      {"name": "FX MX1 depth", "nrpn": 2178, "bytes": 1},
+      {"name": "FX MX2 depth", "nrpn": 2306, "bytes": 1},
+      {"name": "FX MX3 depth", "nrpn": 2434, "bytes": 1},
+      {"name": "FX MX4 depth", "nrpn": 2562, "bytes": 1},
+      {"name": "FX MX5 depth", "nrpn": 2690, "bytes": 1},
+      {"name": "FX MX6 depth", "nrpn": 2818, "bytes": 1},
+      {"name": "FX MX7 depth", "nrpn": 2946, "bytes": 1},
+      {"name": "FX MX8 depth", "nrpn": 3074, "bytes": 1}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "Time", "cc": 5},
+      {"name": "On", "cc": 35},
+      {"name": "Pre-glide", "nrpn": 7, "bytes": 1}
+    ] },
+    { "name": "Levels", "params": [
+      {"name": "Patch level", "nrpn": 41, "bytes": 1},
+      {"name": "VCA level", "nrpn": 42, "bytes": 1},
+      {"name": "Dry level", "nrpn": 43, "bytes": 1},
+      {"name": "Wet level", "nrpn": 44, "bytes": 1}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Filter", "cc": 28},
+      {"name": "Rate", "cc": 30},
+      {"name": "Sync rate", "cc": 81},
+      {"name": "Fade", "cc": 82},
+      {"name": "Range", "nrpn": 68, "bytes": 1},
+      {"name": "Wave", "nrpn": 69, "bytes": 1},
+      {"name": "Phase", "nrpn": 70, "bytes": 1},
+      {"name": "Slew", "nrpn": 71, "bytes": 1},
+      {"name": "Fade in/out", "nrpn": 72, "bytes": 1},
+      {"name": "Oneshot", "nrpn": 75, "bytes": 1},
+      {"name": "Common", "nrpn": 76, "bytes": 1}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Range", "cc": 83},
+      {"name": "Rate", "cc": 31},
+      {"name": "Sync rate", "cc": 84},
+      {"name": "Fade", "cc": 85},
+      {"name": "Wave", "nrpn": 78, "bytes": 1},
+      {"name": "Phase", "nrpn": 79, "bytes": 1},
+      {"name": "Slew", "nrpn": 80, "bytes": 1},
+      {"name": "Fade in/out", "nrpn": 81, "bytes": 1},
+      {"name": "Oneshot", "nrpn": 84, "bytes": 1},
+      {"name": "Common", "nrpn": 85, "bytes": 1}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Wave", "nrpn": 3200, "bytes": 1},
+      {"name": "Rate", "nrpn": 3201, "bytes": 1},
+      {"name": "Sync", "nrpn": 3202, "bytes": 1},
+      {"name": "Phase", "nrpn": 3238, "bytes": 1},
+      {"name": "Slew", "nrpn": 3239, "bytes": 1},
+      {"name": "Fade", "nrpn": 3240, "bytes": 1}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Wave", "nrpn": 3203, "bytes": 1},
+      {"name": "Rate", "nrpn": 3204, "bytes": 1},
+      {"name": "Sync", "nrpn": 3226, "bytes": 1},
+      {"name": "Phase", "nrpn": 3241, "bytes": 1},
+      {"name": "Slew", "nrpn": 3242, "bytes": 1},
+      {"name": "Fade", "nrpn": 3243, "bytes": 1}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Osc 1 mix", "cc": 23},
+      {"name": "Osc 2 mix", "cc": 24},
+      {"name": "Osc 3 mix", "cc": 25},
+      {"name": "Ring mod mix", "cc": 26},
+      {"name": "Noise mix", "cc": 27},
+      {"name": "External audio in", "nrpn": 3211, "bytes": 1}
+    ] },
+    { "name": "Mod 1", "params": [
+      {"name": "Filter", "cc": 78},
+      {"name": "Attack", "cc": 90},
+      {"name": "Decay", "cc": 91},
+      {"name": "Sustain", "cc": 92},
+      {"name": "Release", "cc": 93},
+      {"name": "Velocity", "nrpn": 60, "bytes": 1},
+      {"name": "Trigger", "nrpn": 61, "bytes": 1}
+    ] },
+    { "name": "Mod 2", "params": [
+      {"name": "Attack", "cc": 94},
+      {"name": "Decay", "cc": 95},
+      {"name": "Sustain", "cc": 117},
+      {"name": "Release", "cc": 103},
+      {"name": "Velocity", "nrpn": 64, "bytes": 1},
+      {"name": "Trigger", "nrpn": 65, "bytes": 1}
+    ] },
+    { "name": "Mod matrix", "params": [
+      {"name": "MOD MX1 depth", "nrpn": 130, "bytes": 1},
+      {"name": "MOD MX2 depth", "nrpn": 258, "bytes": 1},
+      {"name": "MOD MX3 depth", "nrpn": 386, "bytes": 1},
+      {"name": "MOD MX4 depth", "nrpn": 514, "bytes": 1},
+      {"name": "MOD MX5 depth", "nrpn": 642, "bytes": 1},
+      {"name": "MOD MX6 depth", "nrpn": 770, "bytes": 1},
+      {"name": "MOD MX7 depth", "nrpn": 898, "bytes": 1},
+      {"name": "MOD MX8 depth", "nrpn": 1026, "bytes": 1},
+      {"name": "MOD MX9 depth", "nrpn": 1154, "bytes": 1},
+      {"name": "MOD MX10 depth", "nrpn": 1282, "bytes": 1},
+      {"name": "MOD MX11 depth", "nrpn": 1410, "bytes": 1},
+      {"name": "MOD MX12 depth", "nrpn": 1538, "bytes": 1},
+      {"name": "MOD MX13 depth", "nrpn": 1666, "bytes": 1},
+      {"name": "MOD MX14 depth", "nrpn": 1794, "bytes": 1},
+      {"name": "MOD MX15 depth", "nrpn": 1922, "bytes": 1},
+      {"name": "MOD MX16 depth", "nrpn": 2050, "bytes": 1}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "LPF", "nrpn": 11, "bytes": 1},
+      {"name": "HPF", "nrpn": 12, "bytes": 1}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Range", "cc": 3},
+      {"name": "Coarse", "cc": 14},
+      {"name": "Fine", "cc": 15},
+      {"name": "Mod 2 pitch", "cc": 9},
+      {"name": "LFO 2 pitch", "cc": 16},
+      {"name": "Shape", "cc": 12},
+      {"name": "Mod 1 shape", "cc": 119},
+      {"name": "LFO 1 shape", "cc": 33},
+      {"name": "Vsync", "cc": 34},
+      {"name": "Wave", "nrpn": 14, "bytes": 1},
+      {"name": "Wave more", "nrpn": 15, "bytes": 1},
+      {"name": "Saw dense", "nrpn": 17, "bytes": 1},
+      {"name": "Saw detune", "nrpn": 18, "bytes": 1},
+      {"name": "Fixed note", "nrpn": 19, "bytes": 1},
+      {"name": "Bend range", "nrpn": 20, "bytes": 1}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Range", "cc": 37},
+      {"name": "Coarse", "cc": 17},
+      {"name": "Fine", "cc": 18},
+      {"name": "Mod 2 pitch", "cc": 38},
+      {"name": "LFO 2 pitch", "cc": 19},
+      {"name": "Shape", "cc": 39},
+      {"name": "Mod 1 shape", "cc": 40},
+      {"name": "LFO 1 shape", "cc": 41},
+      {"name": "Vsync", "cc": 42},
+      {"name": "Wave", "nrpn": 23, "bytes": 1},
+      {"name": "Wave more", "nrpn": 24, "bytes": 1},
+      {"name": "Saw dense", "nrpn": 26, "bytes": 1},
+      {"name": "Saw detune", "nrpn": 27, "bytes": 1},
+      {"name": "Fixed note", "nrpn": 28, "bytes": 1},
+      {"name": "Bend range", "nrpn": 29, "bytes": 1}
+    ] },
+    { "name": "Oscillator 3", "params": [
+      {"name": "Range", "cc": 65},
+      {"name": "Coarse", "cc": 20},
+      {"name": "Fine", "cc": 21},
+      {"name": "Mod 2 pitch", "cc": 43},
+      {"name": "LFO 2 pitch", "cc": 22},
+      {"name": "Shape", "cc": 71},
+      {"name": "Mod 1 pitch", "cc": 72},
+      {"name": "LFO 1 shape", "cc": 73},
+      {"name": "Vsync", "cc": 44},
+      {"name": "Filter", "cc": 76},
+      {"name": "Wave", "nrpn": 32, "bytes": 1},
+      {"name": "Wave more", "nrpn": 33, "bytes": 1},
+      {"name": "Saw dense", "nrpn": 35, "bytes": 1},
+      {"name": "Saw detune", "nrpn": 36, "bytes": 1},
+      {"name": "Fixed note", "nrpn": 37, "bytes": 1},
+      {"name": "Bend range", "nrpn": 38, "bytes": 1}
+    ] },
+    { "name": "Other", "params": [
+      {"name": "Tuning table", "nrpn": 3206, "bytes": 1},
+      {"name": "Filter shape", "nrpn": 3209, "bytes": 1},
+      {"name": "Filter separate", "nrpn": 3210, "bytes": 1},
+      {"name": "FM Osc31", "nrpn": 3213, "bytes": 1},
+      {"name": "ENV2 Osc31", "nrpn": 3214, "bytes": 1},
+      {"name": "LFO2 Osc31", "nrpn": 3215, "bytes": 1},
+      {"name": "FM Osc12", "nrpn": 3217, "bytes": 1},
+      {"name": "ENV2 Osc12", "nrpn": 3218, "bytes": 1},
+      {"name": "LFO2 Osc21", "nrpn": 3219, "bytes": 1},
+      {"name": "FM Osc23", "nrpn": 3221, "bytes": 1},
+      {"name": "ENV2 Osc23", "nrpn": 3222, "bytes": 1},
+      {"name": "LFO2 Osc23", "nrpn": 3223, "bytes": 1},
+      {"name": "LFO3 Sync", "nrpn": 3225, "bytes": 1}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Level", "cc": 112},
+      {"name": "Time", "cc": 113},
+      {"name": "Type", "nrpn": 101, "bytes": 1},
+      {"name": "LP damp", "nrpn": 102, "bytes": 1},
+      {"name": "HP damp", "nrpn": 103, "bytes": 1},
+      {"name": "Size", "nrpn": 104, "bytes": 1},
+      {"name": "Mod", "nrpn": 105, "bytes": 1},
+      {"name": "Mod rate", "nrpn": 106, "bytes": 1},
+      {"name": "LPF", "nrpn": 107, "bytes": 1},
+      {"name": "HPF", "nrpn": 108, "bytes": 1},
+      {"name": "Predelay", "nrpn": 109, "bytes": 1}
+    ] },
+    { "name": "Voicing", "params": [
+      {"name": "Voice mode", "nrpn": 2, "bytes": 1},
+      {"name": "Unison", "nrpn": 3, "bytes": 1},
+      {"name": "Unison detune", "nrpn": 4, "bytes": 1},
+      {"name": "Spread", "nrpn": 5, "bytes": 1},
+      {"name": "Pan position", "min": -64, "max": 63, "nrpn": 51, "bytes": 1, "add": 64},
+      {"name": "Spread mode", "nrpn": 52, "bytes": 1},
+      {"name": "Diverge", "nrpn": 9, "bytes": 1},
+      {"name": "Drift", "nrpn": 10, "bytes": 1}
+    ] }
+  ]
+}

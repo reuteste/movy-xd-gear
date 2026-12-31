@@ -1,0 +1,60 @@
+{
+  "name": "Erica Synths PERKONS HD-01",
+  "from": "midi.guide, Erica Synths PERKONS HD-01 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Voice 1", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 70, "add": 64},
+      {"name": "Decay", "cc": 71},
+      {"name": "Param 1", "cc": 72},
+      {"name": "Param 2", "cc": 73},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Drive", "cc": 75},
+      {"name": "FX send", "cc": 76},
+      {"name": "Level", "cc": 77},
+      {"name": "Algo switch", "cc": 78},
+      {"name": "Mode switch", "cc": 79},
+      {"name": "Filter switch", "cc": 80}
+    ] },
+    { "name": "Voice 2", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 81, "add": 64},
+      {"name": "Decay", "cc": 82},
+      {"name": "Param 1", "cc": 83},
+      {"name": "Param 2", "cc": 84},
+      {"name": "Cutoff", "cc": 85},
+      {"name": "Drive", "cc": 86},
+      {"name": "FX send", "cc": 87},
+      {"name": "Level", "cc": 88},
+      {"name": "Algo switch", "cc": 89},
+      {"name": "Mode switch", "cc": 90},
+      {"name": "Filter switch", "cc": 91}
+    ] },
+    { "name": "Voice 3", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 92, "add": 64},
+      {"name": "Decay", "cc": 93},
+      {"name": "Param 1", "cc": 94},
+      {"name": "Param 2", "cc": 95},
+      {"name": "Cutoff", "cc": 96},
+      {"name": "Drive", "cc": 97},
+      {"name": "FX send", "cc": 98},
+      {"name": "Level", "cc": 99},
+      {"name": "Algo switch", "cc": 100},
+      {"name": "Mode switch", "cc": 101},
+      {"name": "Filter switch", "cc": 102}
+    ] },
+    { "name": "Voice 4", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Decay", "cc": 104},
+      {"name": "Param 1", "cc": 105},
+      {"name": "Param 2", "cc": 106},
+      {"name": "Cutoff", "cc": 107},
+      {"name": "Drive", "cc": 108},
+      {"name": "FX send", "cc": 109},
+      {"name": "Level", "cc": 110},
+      {"name": "Algo switch", "cc": 111},
+      {"name": "Mode switch", "cc": 112},
+      {"name": "Filter switch", "cc": 113}
+    ] }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Moog Subsequent 25",
+  "from": "midi.guide, Moog Subsequent 25 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "Subosclevel", "cc": 17},
+      {"name": "Vcogatereset", "cc": 81}
+    ] },
+    { "name": "Osc 1", "params": [
+      {"name": "VCO1 Wave", "cc": 9},
+      {"name": "VCO1 Level", "cc": 15},
+      {"name": "VCO1 Octave", "cc": 74}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Beat Freq", "cc": 13},
+      {"name": "Pmodosc2", "cc": 70}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Noiselev", "cc": 8},
+      {"name": "Ampreset", "cc": 83},
+      {"name": "Ampveltime", "cc": 87},
+      {"name": "Ampgate Source", "cc": 91},
+      {"name": "Ampvelo TO Amplitude", "cc": 92},
+      {"name": "Ampegrep", "cc": 113},
+      {"name": "Ampegtri", "cc": 115},
+      {"name": "Ampegspeed", "cc": 118}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "F Cutoff", "cc": 19},
+      {"name": "F Resonance", "cc": 21},
+      {"name": "Vcfpoles", "cc": 109}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "F EG AMT", "cc": 22},
+      {"name": "F Attack", "cc": 23},
+      {"name": "F Decay", "cc": 24},
+      {"name": "F Sustain", "cc": 25},
+      {"name": "F Release", "cc": 26}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Lforate", "cc": 3},
+      {"name": "Lforange", "cc": 76},
+      {"name": "KB AMT", "cc": 78},
+      {"name": "Gate Reset", "cc": 93},
+      {"name": "Lfomidsync", "cc": 102}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide Enable", "cc": 65},
+      {"name": "LEG Glide", "cc": 68},
+      {"name": "Glidetype", "cc": 85},
+      {"name": "Bend UP AMT", "cc": 107},
+      {"name": "Bend DWN AMT", "cc": 108}
+    ] },
+    { "name": "VCO 2", "params": [
+      {"name": "Freq", "cc": 12},
+      {"name": "Wave", "cc": 14},
+      {"name": "Level", "cc": 16},
+      {"name": "Octave", "cc": 75},
+      {"name": "Hardsync", "cc": 77}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "ATK", "cc": 28},
+      {"name": "Decay", "cc": 29},
+      {"name": "Sustain", "cc": 30},
+      {"name": "Release", "cc": 31},
+      {"name": "KB AMT", "cc": 80},
+      {"name": "Delay", "cc": 104},
+      {"name": "Hold", "cc": 106}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Modsource", "cc": 71},
+      {"name": "DUO Mode", "cc": 94},
+      {"name": "F Delay", "cc": 103},
+      {"name": "Filtmod AMT", "cc": 2},
+      {"name": "Glidrate", "cc": 5},
+      {"name": "Mstr VOL", "cc": 7},
+      {"name": "Multidrive AMT", "cc": 18},
+      {"name": "Wavemod AMT", "cc": 20},
+      {"name": "F KB AMT", "cc": 27},
+      {"name": "Wavmoddest", "cc": 72},
+      {"name": "Gatedglide", "cc": 73},
+      {"name": "FIL KB AMT", "cc": 79},
+      {"name": "Filreset", "cc": 82},
+      {"name": "Filveltime", "cc": 86},
+      {"name": "Relonoff", "cc": 88},
+      {"name": "KB Octave", "cc": 89},
+      {"name": "Filgate Source", "cc": 90},
+      {"name": "Duomodpriority", "cc": 95},
+      {"name": "F Hold", "cc": 105},
+      {"name": "F Velamp", "cc": 110},
+      {"name": "Noteprio", "cc": 111},
+      {"name": "Filegrep", "cc": 112},
+      {"name": "Filegtri", "cc": 114},
+      {"name": "Exaudlev", "cc": 116},
+      {"name": "Filegspeed", "cc": 117},
+      {"name": "Kptranspose", "cc": 119},
+      {"name": "MOD WHL", "cc": 1},
+      {"name": "Modpitch AMT", "cc": 4}
+    ] }
+  ]
+}

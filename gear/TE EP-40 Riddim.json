@@ -1,0 +1,15 @@
+{
+  "name": "TE EP-40 Riddim",
+  "from": "midi.guide, Teenage Engineering EP-40 Riddim (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Effects", "params": [
+      {"name": "Knob X", "cc": 12},
+      {"name": "Knob Y", "cc": 13}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Vibrato", "cc": 1},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "DSI Prophet X",
+  "from": "midi.guide, Dave Smith Instruments Prophet X (Prophet XL) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "SUB OSC", "cc": 8},
+      {"name": "Slop", "cc": 92}
+    ] },
+    { "name": "OSC 1", "params": [
+      {"name": "Glide Amount", "cc": 56},
+      {"name": "FRQ", "cc": 80},
+      {"name": "Fine Freq", "cc": 81},
+      {"name": "Level", "cc": 82},
+      {"name": "Shape", "cc": 83},
+      {"name": "Shape MOD", "cc": 84},
+      {"name": "PAN", "cc": 85}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Glide Amount", "cc": 57},
+      {"name": "Osc21 Sync", "cc": 79},
+      {"name": "FRQ", "cc": 86},
+      {"name": "Fine Freq", "cc": 87},
+      {"name": "Level", "cc": 88},
+      {"name": "Shape", "cc": 89},
+      {"name": "Shape MOD", "cc": 90},
+      {"name": "PAN", "cc": 91}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "ENV Amount", "cc": 47},
+      {"name": "ENV Delay", "cc": 49},
+      {"name": "ENV Attack", "cc": 50},
+      {"name": "ENV Decay", "cc": 51},
+      {"name": "ENV Sustain", "cc": 52},
+      {"name": "ENV Release", "cc": 53},
+      {"name": "Cutoff", "cc": 102},
+      {"name": "Reso", "cc": 103}
+    ] },
+    { "name": "Mod", "params": [
+      {"name": "Glide Mode", "cc": 5},
+      {"name": "AB Mode", "cc": 13},
+      {"name": "16 Voice Mode", "cc": 28},
+      {"name": "Unison Mode", "cc": 118}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Volume", "cc": 12},
+      {"name": "Glide ON OFF", "cc": 65},
+      {"name": "Unison ON OFF", "cc": 116},
+      {"name": "Unison Detune", "cc": 117}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Drive", "cc": 105}
+    ] },
+    { "name": "FX 1", "params": [
+      {"name": "ON OFF", "cc": 16},
+      {"name": "Select", "cc": 17},
+      {"name": "MIX", "cc": 18},
+      {"name": "Param1", "cc": 19},
+      {"name": "Param2", "cc": 20},
+      {"name": "Param3", "cc": 21}
+    ] },
+    { "name": "FX 2", "params": [
+      {"name": "ON OFF", "cc": 22},
+      {"name": "Select", "cc": 23},
+      {"name": "MIX", "cc": 24},
+      {"name": "Param1", "cc": 25},
+      {"name": "Param2", "cc": 26},
+      {"name": "Param3", "cc": 27}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "ON OFF", "cc": 58},
+      {"name": "Mode", "cc": 59},
+      {"name": "Range", "cc": 60},
+      {"name": "Relatch", "cc": 61},
+      {"name": "Repeats", "cc": 63}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "ENV Amount", "cc": 40},
+      {"name": "ENV Delay", "cc": 42},
+      {"name": "ENV Attack", "cc": 43},
+      {"name": "ENV Decay", "cc": 44},
+      {"name": "ENV Sustain", "cc": 45},
+      {"name": "ENV Release", "cc": 46}
+    ] },
+    { "name": "Inst 1", "params": [
+      {"name": "Glide Amount", "cc": 54},
+      {"name": "Freq", "cc": 66},
+      {"name": "Fine Tune", "cc": 67},
+      {"name": "Level", "cc": 68},
+      {"name": "PAN", "cc": 69},
+      {"name": "Loop ON OFF", "cc": 70},
+      {"name": "Reverse", "cc": 71}
+    ] },
+    { "name": "Inst 2", "params": [
+      {"name": "Glide Amount", "cc": 55},
+      {"name": "Freq", "cc": 72},
+      {"name": "Fine TUN", "cc": 73},
+      {"name": "Level", "cc": 75},
+      {"name": "PAN", "cc": 76},
+      {"name": "Loop ON", "cc": 77},
+      {"name": "Reverse", "cc": 78}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Vel TO AMP ENV", "cc": 41},
+      {"name": "Vel TO Filter ENV", "cc": 48},
+      {"name": "BPM", "cc": 3},
+      {"name": "Clock Divide", "cc": 62},
+      {"name": "Master Volume", "cc": 7},
+      {"name": "PAN Spread", "cc": 10},
+      {"name": "Slider1 POS", "cc": 14},
+      {"name": "Slider2 POS", "cc": 15},
+      {"name": "Split Point", "cc": 29},
+      {"name": "Hack", "cc": 93},
+      {"name": "Decimate", "cc": 94},
+      {"name": "Filt Keyb Amount", "cc": 104},
+      {"name": "LP Stereo Split", "cc": 106},
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Sustain Pedal", "cc": 64}
+    ] }
+  ]
+}

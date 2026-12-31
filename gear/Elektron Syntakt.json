@@ -1,0 +1,528 @@
+{
+  "name": "Elektron Syntakt",
+  "from": "midi.guide, Elektron Syntakt (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track", "params": [
+      {"name": "Mute", "options": ["Unmuted", "Muted"], "cc": 94},
+      {"name": "Level", "default": 100, "cc": 95},
+      {"name": "Solo", "options": ["Unsolo", "Solo"], "cc": 93},
+      {"name": "Machine Type", "options": ["BD Modern", "SD Basic", "CY Alloy", "PC Carbon", "SY Tone", "SY Chord", "SD Vintage", "CP Vintage", "BD Hard", "BD Classic", "BD FM", "BD Plastic", "BD Silky", "BD Sharp", "SD Hard", "SD Classic", "SD FM", "SD Natural", "RS Hard", "RS Classic", "SY Dual VCO", "CH Classic", "OH Classic", "CY Classic", "CB Classic", "CH Metallic", "OH Metallic", "CY Metallic", "CB Metallic", "CY Ride", "HH Basic", "UT Noise", "UT Impulse", "SY Toy", "SY Bits", "SY Swarm", "SY Raw", "SY Chip", "BD Acoustic", "SD Acoustic", "HH Lab", "SP Twinshot"], "cc": 15, "send": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 36, 37, 38, 39, 40, 41, 42, 43, 44]}
+    ] },
+    { "name": "Trig", "params": [
+      {"name": "Note", "cc": 3},
+      {"name": "Velocity", "min": 1, "default": 100, "cc": 4},
+      {"name": "Length", "default": 14, "cc": 5},
+      {"name": "Filter", "options": ["Off", "On"], "cc": 13},
+      {"name": "LFO", "options": ["Off", "On"], "cc": 14},
+      {"name": "Portamento Time", "default": 39, "cc": 9},
+      {"name": "Portamento On/Off", "options": ["Off", "On"], "cc": 65}
+    ] },
+    { "name": "Euclidean", "params": [
+      {"name": "Pulse Generator 1", "max": 64, "cc": 51},
+      {"name": "Pulse Generator 2", "max": 64, "cc": 52},
+      {"name": "Boolean Operator", "options": ["OR", "XOR", "AND", "SUB"], "cc": 57},
+      {"name": "Rotation Generator 1", "min": -63, "max": 63, "cc": 54, "add": 63},
+      {"name": "Rotation Generator 2", "min": -63, "max": 63, "cc": 55, "add": 63},
+      {"name": "Track Rotation", "min": -63, "max": 63, "cc": 56, "add": 63},
+      {"name": "On/Off", "options": ["Off", "On"], "cc": 53}
+    ] },
+    { "name": "LFO1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "default": 6144, "cc": [102, 60], "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "cc": 103},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Destination", "cc": 105},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "default": 1, "cc": 106},
+      {"name": "Start Phase", "cc": 107},
+      {"name": "Trig Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "cc": 108},
+      {"name": "Depth", "min": -8192, "max": 8191, "cc": [109, 61], "add": 8192}
+    ] },
+    { "name": "LFO2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "default": 6144, "cc": [112, 62], "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "cc": 113},
+      {"name": "Fade In/Out", "min": -64, "max": 63, "cc": 114, "add": 64},
+      {"name": "Destination", "cc": 115},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "cc": 116},
+      {"name": "Start Phase", "cc": 117},
+      {"name": "Trig Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "cc": 118},
+      {"name": "Depth", "min": -8192, "max": 8191, "cc": [119, 63], "add": 8192}
+    ] },
+    { "name": "FX: Reverb", "params": [
+      {"name": "Predelay", "default": 16, "cc": 29},
+      {"name": "Decay Time", "default": 31, "cc": 30},
+      {"name": "Shelving Frequency", "default": 64, "cc": 31},
+      {"name": "Shelving Gain", "default": 50, "cc": 89},
+      {"name": "Highpass Filter", "default": 32, "cc": 90},
+      {"name": "Lowpass Filter", "default": 96, "cc": 91},
+      {"name": "Mix Volume", "default": 110, "cc": 92}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Pattern: Mute", "options": ["Unmuted", "Muted"], "cc": 110},
+      {"name": "Misc Sustain", "cc": 64},
+      {"name": "Misc Sostenuto", "cc": 66},
+      {"name": "AFX Synth: Drive", "default": 64, "cc": 15}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "default": 127, "cc": 74},
+      {"name": "Resonance", "cc": 75},
+      {"name": "Type", "options": ["LP", "HP", "EQ 1", "EQ 2", "EQ 3", "EQ 4", "EQ 5", "Off"], "cc": 76},
+      {"name": "Attack Time", "cc": 70},
+      {"name": "Decay Time", "default": 64, "cc": 71},
+      {"name": "Sustain Level", "cc": 72},
+      {"name": "Release Time", "default": 64, "cc": 73},
+      {"name": "Envelope Depth", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "Envelope Delay", "cc": 78},
+      {"name": "Envelope Reset", "options": ["Off", "On"], "cc": 111},
+      {"name": "Base", "cc": 26},
+      {"name": "Width", "default": 127, "cc": 27}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Attack Time", "cc": 79},
+      {"name": "Hold Time", "default": 64, "cc": 80},
+      {"name": "Decay Time", "default": 127, "cc": 81},
+      {"name": "Sustain Level", "default": 100, "cc": 82},
+      {"name": "Release Time", "default": 32, "cc": 83},
+      {"name": "Delay Send", "cc": 84},
+      {"name": "Reverb Send", "cc": 85},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Volume", "default": 110, "cc": 7},
+      {"name": "Pre/Post FX", "options": ["Post", "Pre"], "default": 1, "cc": 86},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "default": 1, "cc": 87},
+      {"name": "Envelope Reset", "options": ["Off", "On"], "default": 1, "cc": 88}
+    ] },
+    { "name": "FX: Delay", "params": [
+      {"name": "Time", "default": 23, "cc": 21},
+      {"name": "Pingpong", "options": ["Off", "On"], "cc": 22},
+      {"name": "Stereo Width", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Feedback", "default": 32, "cc": 24},
+      {"name": "Highpass Filter", "default": 32, "cc": 25},
+      {"name": "Lowpass Filter", "default": 96, "cc": 26},
+      {"name": "Reverb Send", "cc": 27},
+      {"name": "Mix Volume", "default": 110, "cc": 28}
+    ] },
+    { "name": "FX: External Mixer", "params": [
+      {"name": "Input: LR", "cc": 16},
+      {"name": "Input: Balance", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Input: Delay Send", "cc": 18},
+      {"name": "Input: Reverb Send", "cc": 19},
+      {"name": "Input: FX Routing", "options": ["Pre", "Post"], "default": 1, "cc": 20}
+    ] },
+    { "name": "Analog FX: Filter", "params": [
+      {"name": "AFX Filter: Freq", "default": 127, "cc": 70},
+      {"name": "AFX Filter: Reso", "cc": 71},
+      {"name": "AFX Filter: Type", "options": ["LP4", "LP2", "BP2", "HP2", "NO1", "NO2", "LPN", "Off"], "cc": 72},
+      {"name": "AFX Filter: Attack Time", "cc": 75},
+      {"name": "AFX Filter: Decay Time", "cc": 76},
+      {"name": "AFX Filter: Sus Level", "cc": 77},
+      {"name": "AFX Filter: Release Time", "cc": 78},
+      {"name": "AFX Filter: Env Depth", "cc": 73},
+      {"name": "AFX Filter: Env Delay", "cc": 74},
+      {"name": "AFX Filter: Pan", "min": -64, "max": 63, "cc": 93, "add": 64},
+      {"name": "AFX Filter: Env Reset", "options": ["Off", "On"], "cc": 111}
+    ] },
+    { "name": "Analog FX: Amp", "params": [
+      {"name": "AFX Amp: Attack Time", "cc": 79},
+      {"name": "AFX Amp: Hold Time", "default": 127, "cc": 80},
+      {"name": "AFX Amp: Decay Time", "default": 64, "cc": 81},
+      {"name": "AFX Amp: Sus Level", "default": 100, "cc": 82},
+      {"name": "AFX Amp: Release Time", "default": 64, "cc": 83},
+      {"name": "AFX Amp: Delay Send", "cc": 84},
+      {"name": "AFX Amp: Reverb Send", "cc": 85},
+      {"name": "AFX Amp: Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "AFX Amp: Volume", "default": 110, "cc": 7},
+      {"name": "AFX Amp: Env Depth", "default": 64, "cc": 86},
+      {"name": "AFX Amp: Mode", "options": ["AHD Negative", "AHD", "ADSR"], "cc": 87},
+      {"name": "AFX Amp: Env Reset", "options": ["Off", "On"], "default": 1, "cc": 88}
+    ] },
+    { "name": "Synth: BD Modern", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Pitch Sweep", "default": 16, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Square Modulation", "default": 10, "cc": 21},
+      {"name": "Triangle Mod", "default": 16, "cc": 22},
+      {"name": "Modulation Env", "default": 24, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Hard", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -4, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 90, "cc": 18},
+      {"name": "Snap Amount", "default": 6, "cc": 19},
+      {"name": "Decay", "default": 48, "cc": 20},
+      {"name": "Waveform", "options": ["Sine", "Asymmetric Sine", "Triangle"], "cc": 21},
+      {"name": "Hold Time", "default": 33, "cc": 22},
+      {"name": "Tick Level", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 64, "cc": 18},
+      {"name": "Sweep Depth", "default": 42, "cc": 19},
+      {"name": "Decay", "default": 32, "cc": 20},
+      {"name": "Waveform", "options": ["Sine", "Asymmetric Sine", "Triangle"], "default": 1, "cc": 21},
+      {"name": "Hold Time", "default": 32, "cc": 22},
+      {"name": "Transient", "max": 55, "default": 17, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD FM", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 48, "cc": 18},
+      {"name": "FM Decay", "default": 48, "cc": 19},
+      {"name": "Decay", "default": 32, "cc": 20},
+      {"name": "FM Tune", "min": -64, "max": 63, "default": -32, "cc": 21, "add": 64},
+      {"name": "FM Sweep Time", "default": 32, "cc": 22},
+      {"name": "FM Amount", "default": 32, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Plastic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 64, "cc": 18},
+      {"name": "Sweep Depth", "default": 100, "cc": 19},
+      {"name": "Decay", "default": 80, "cc": 20},
+      {"name": "Modulation Type", "options": ["Osc Frequency Modulation", "FM & Ring Modulation"], "default": 1, "cc": 21},
+      {"name": "Modulation Level", "default": 32, "cc": 22},
+      {"name": "Tick Level", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Silky", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 64, "cc": 18},
+      {"name": "Sweep Depth", "default": 64, "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Dust Level", "default": 64, "cc": 21},
+      {"name": "Hold Time", "default": 32, "cc": 22},
+      {"name": "VCO Click", "default": 100, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Sharp", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 100, "cc": 18},
+      {"name": "Sweep Depth", "default": 100, "cc": 19},
+      {"name": "Decay", "default": 80, "cc": 20},
+      {"name": "Waveform", "options": ["Sine (reset)", "Sine (free)", "Asymmetric Sine (reset)", "Asymmetric Sine (free)", "Triangle (reset)", "Triangle (free)", "Sinetooth (reset)", "Sinetooth (free)", "Sawtooth (reset)", "Sawtooth (free)", "Square (reset)", "Square (free)"], "cc": 21},
+      {"name": "Hold Time", "default": 32, "cc": 22},
+      {"name": "Tick Level", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: BD Acoustic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -3, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 80, "cc": 18},
+      {"name": "Sweep Depth", "default": 92, "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Hold Time", "default": 64, "cc": 21},
+      {"name": "Impact", "default": 64, "cc": 22},
+      {"name": "Waveform", "options": ["Sine (reset)", "Sine (free)", "Asymmetric Sine (reset)", "Asymmetric Sine (free)", "Triangle (reset)", "Triangle (free)", "Sinetooth (reset)", "Sinetooth (free)", "Sawtooth (reset)", "Sawtooth (free)", "Square (reset)", "Square (free)"], "default": 2, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Basic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Pitch Sweep", "default": 8, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Inharmonicity", "cc": 21},
+      {"name": "Mod Feedback", "default": 127, "cc": 22},
+      {"name": "Modulation Env", "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Vintage", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Pitch Sweep", "default": 74, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 33, "cc": 20},
+      {"name": "Inharmonicity", "cc": 21},
+      {"name": "Freq Complexity", "default": 110, "cc": 22},
+      {"name": "Modulation Env", "default": 80, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Hard", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 43, "cc": 18},
+      {"name": "Sweep Depth", "default": 127, "cc": 19},
+      {"name": "Decay", "default": 76, "cc": 20},
+      {"name": "Tick Level", "default": 64, "cc": 21},
+      {"name": "Noise Decay", "default": 32, "cc": 22},
+      {"name": "Noise Level", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "Detune", "default": 64, "cc": 18},
+      {"name": "Osc Balance", "default": 9, "cc": 19},
+      {"name": "Decay", "default": 48, "cc": 20},
+      {"name": "Snap Amount", "default": 96, "cc": 21},
+      {"name": "Noise Decay", "default": 75, "cc": 22},
+      {"name": "Noise Level", "default": 110, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD FM", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -6, "cc": 17, "add": 64},
+      {"name": "FM Tune", "min": -64, "max": 63, "default": 24, "cc": 18, "add": 64},
+      {"name": "FM Decay Time", "default": 64, "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "FM Amount", "default": 127, "cc": 21},
+      {"name": "Noise Decay", "default": 32, "cc": 22},
+      {"name": "Noise Level", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Natural", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": 6, "cc": 17, "add": 64},
+      {"name": "Noise Decay", "default": 32, "cc": 18},
+      {"name": "Noise Balance", "default": 64, "cc": 19},
+      {"name": "Decay Time", "cc": 20},
+      {"name": "Noise HPF Freq", "default": 32, "cc": 21},
+      {"name": "Noise LPF Freq", "default": 90, "cc": 22},
+      {"name": "Noise LPF Reso", "default": 32, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SD Acoustic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": 6, "cc": 17, "add": 64},
+      {"name": "Noise Decay", "default": 64, "cc": 18},
+      {"name": "Noise Level", "default": 64, "cc": 19},
+      {"name": "Body Decay", "default": 64, "cc": 20},
+      {"name": "Hold Time", "default": 64, "cc": 21},
+      {"name": "Impact", "default": 64, "cc": 22},
+      {"name": "Sweep Depth", "default": 32, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: RS Hard", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "default": 34, "cc": 18},
+      {"name": "Sweep Depth", "default": 127, "cc": 19},
+      {"name": "Decay", "default": 52, "cc": 20},
+      {"name": "Tick Level", "default": 48, "cc": 22},
+      {"name": "Noise Level", "default": 8, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: RS Classic", "params": [
+      {"name": "Tune Osc1", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Tune Osc2", "min": -32, "max": 32, "cc": 18, "add": 64},
+      {"name": "Osc Balance", "default": 64, "cc": 19},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Tick Level", "default": 64, "cc": 22},
+      {"name": "Noise Level", "default": 16, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: PC Carbon", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -12, "cc": 17, "add": 64},
+      {"name": "Pitch Sweep", "default": 35, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 32, "cc": 20},
+      {"name": "Inharmonicity", "cc": 21},
+      {"name": "Modulation", "default": 26, "cc": 22},
+      {"name": "Modulation Env", "default": 80, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CP Vintage", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Spacing/Crunch", "default": 46, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 32, "cc": 20},
+      {"name": "Balance", "default": 25, "cc": 21},
+      {"name": "Body Character", "default": 24, "cc": 22},
+      {"name": "Body Envelope", "default": 37, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CY Alloy", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Shimmer", "default": 28, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 18, "cc": 20},
+      {"name": "Radio", "default": 127, "cc": 21},
+      {"name": "Modulation", "default": 46, "cc": 22},
+      {"name": "Modulation Env", "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CH Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Decay", "default": 127, "cc": 20},
+      {"name": "Noise Level", "min": -64, "max": 63, "default": -49, "cc": 23, "add": 64},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: OH Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Decay", "default": 127, "cc": 20},
+      {"name": "Noise Level", "min": -64, "max": 63, "default": -49, "cc": 23, "add": 64},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CH Metallic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Decay", "cc": 20},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: OH Metallic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Decay", "cc": 20},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: HH Basic", "params": [
+      {"name": "Tune", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Tone", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Transient Decay", "default": 68, "cc": 19},
+      {"name": "Decay", "default": 29, "cc": 20},
+      {"name": "Osc Reset", "options": ["Off", "On"], "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: HH Lab", "params": [
+      {"name": "Osc 1 Frequency", "default": 2, "cc": 17},
+      {"name": "Decay", "default": 29, "cc": 20},
+      {"name": "Osc 2 Frequency", "default": 3, "cc": 18},
+      {"name": "Osc 3 Frequency", "default": 4, "cc": 19},
+      {"name": "Osc 4 Frequency", "default": 5, "cc": 21},
+      {"name": "Osc 5 Frequency", "default": 6, "cc": 22},
+      {"name": "Osc 6 Frequency", "default": 7, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CY Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Tone", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Decay", "default": 64, "cc": 20},
+      {"name": "Noise Color", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CY Metallic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Tone", "min": -64, "max": 63, "default": 35, "cc": 18, "add": 64},
+      {"name": "Transient Decay", "default": 90, "cc": 19},
+      {"name": "Decay", "default": 35, "cc": 20},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CY Ride", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Cymbal Type", "options": ["A", "B", "C", "D"], "cc": 18},
+      {"name": "Hit Decay", "default": 32, "cc": 19},
+      {"name": "Decay", "default": 96, "cc": 20},
+      {"name": "Hit", "default": 64, "cc": 21},
+      {"name": "Timbral Level", "cc": 22},
+      {"name": "Wash Level", "default": 32, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CB Classic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": 1, "cc": 17, "add": 64},
+      {"name": "Decay", "default": 20, "cc": 20},
+      {"name": "Detune", "default": 54, "cc": 21},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: CB Metallic", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": 23, "cc": 17, "add": 64},
+      {"name": "Decay", "default": 50, "cc": 20},
+      {"name": "Detune", "default": 58, "cc": 21},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Bits", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Osc 2 Detune", "min": -24, "max": 24, "default": -12, "cc": 18, "add": 64},
+      {"name": "Balance", "default": 102, "cc": 19},
+      {"name": "Decay", "default": 60, "cc": 20},
+      {"name": "Wave", "default": 21, "cc": 21},
+      {"name": "Sample Rate Reduction", "cc": 22},
+      {"name": "Bit Reduction", "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Chord", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Wave Sweep", "default": 10, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 127, "cc": 20},
+      {"name": "Type", "options": ["Unison x 2", "Unison x 3", "Unison x 4", "minor", "Major", "sus2", "sus4", "m7", "M7", "mMaj7", "Maj7", "7sus4", "dim7", "madd9", "Madd9", "m6", "M6", "mb5", "Mb5", "m7b5", "M7b5", "M#5", "m7#5", "M7#5", "mb6", "m9no5", "M9no5", "Madd9b5", "Maj7b5", "M7b9no5", "sus4#5b9", "sus4add#5", "Maddb5", "M6add4no5", "Maj7/6no5", "Maj9no5", "Fourth", "Fifth"], "cc": 21},
+      {"name": "Chord/Osc Balance", "default": 96, "cc": 22},
+      {"name": "Filter Envelope", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Tone", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": -12, "cc": 17, "add": 64},
+      {"name": "Ratio", "default": 4, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 127, "cc": 20},
+      {"name": "Feedback", "default": 41, "cc": 21},
+      {"name": "Modulation", "default": 75, "cc": 22},
+      {"name": "Modulation Env", "default": 76, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Toy", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Form", "default": 24, "cc": 18},
+      {"name": "Punch", "options": ["Off", "On"], "cc": 19},
+      {"name": "Decay", "default": 60, "cc": 20},
+      {"name": "Impact", "default": 60, "cc": 21},
+      {"name": "Brightness", "default": 110, "cc": 22},
+      {"name": "Partial Decay", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SP Twinshot", "params": [
+      {"name": "Tune 1", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Sample 1", "max": 63, "cc": 18},
+      {"name": "Filter 1", "cc": 19},
+      {"name": "Decay 1", "cc": 20},
+      {"name": "Tune 2", "min": -24, "max": 24, "cc": 21, "add": 64},
+      {"name": "Sample 2", "max": 63, "cc": 22},
+      {"name": "Mix", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Swarm", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Detune", "default": 70, "cc": 18},
+      {"name": "Mix", "default": 127, "cc": 19},
+      {"name": "Decay", "default": 75, "cc": 20},
+      {"name": "Noise Modulation", "default": 20, "cc": 21},
+      {"name": "Detune Animation", "default": 15, "cc": 22},
+      {"name": "Fundamental Sub", "max": 2, "default": 2, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Dual VCO", "params": [
+      {"name": "Osc 1 Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Osc 2 Detune", "min": -16, "max": 16, "default": -12, "cc": 18, "add": 64},
+      {"name": "Osc 1 Decay", "default": 127, "cc": 19},
+      {"name": "Osc 2 Decay", "default": 127, "cc": 20},
+      {"name": "Osc Config", "options": ["Sine + Sine -", "Sine + Sine", "Sine + Skewed Sine -", "Sine + Skewed Sine", "Sine + Triangle -", "Sine + Triangle", "Sine + Sinesaw -", "Sine + Sinesaw", "Sine + Saw -", "Sine + Saw", "Sine R Sine -", "Sine R Sine", "Sine R Skewed Sine -", "Sine R Skewed Sine", "Sine R Triangle -", "Sine R Triangle", "Sine R Sinesaw -", "Sine R Sinesaw", "Sine R Saw -", "Sine R Saw", "Sine F Sine -", "Sine F Sine", "Sine F Skewed Sine -", "Sine F Skewed Sine", "Sine F Triangle -", "Sine F Triangle", "Sine F Sinesaw -", "Sine F Sinesaw", "Sine F Saw -", "Sine F Saw", "Sine FR Sine -", "Sine FR Sine", "Sine FR Skewed Sine -", "Sine FR Skewed Sine", "Sine FR Triangle -", "Sine FR Triangle", "Sine FR Sinesaw -", "Sine FR Sinesaw", "Sine FR Saw -", "Sine FR Saw", "Sinesaw + Sine -", "Sinesaw + Sine", "Sinesaw + Skewed Sine -", "Sinesaw + Skewed Sine", "Sinesaw + Triangle -", "Sinesaw + Triangle", "Sinesaw + Sinesaw -", "Sinesaw + Sinesaw", "Sinesaw + Saw -", "Sinesaw + Saw", "Sinesaw R Sine -", "Sinesaw R Sine", "Sinesaw R Skewed Sine -", "Sinesaw R Skewed Sine", "Sinesaw R Triangle -", "Sinesaw R Triangle", "Sinesaw R Sinesaw -", "Sinesaw R Sinesaw", "Sinesaw R Saw -", "Sinesaw R Saw", "Sinesaw F Sine -", "Sinesaw F Sine", "Sinesaw F Skewed Sine -", "Sinesaw F Skewed Sine", "Sinesaw F Triangle -", "Sinesaw F Triangle", "Sinesaw F Sinesaw -", "Sinesaw F Sinesaw", "Sinesaw F Saw -", "Sinesaw F Saw", "Sinesaw FR Sine -", "Sinesaw FR Sine", "Sinesaw FR Skewed Sine -", "Sinesaw FR Skewed Sine", "Sinesaw FR Triangle -", "Sinesaw FR Triangle", "Sinesaw FR Sinesaw -", "Sinesaw FR Sinesaw", "Sinesaw FR Saw -", "Sinesaw FR Saw"], "default": 16, "cc": 21},
+      {"name": "Bend", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Balance", "default": 64, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Raw", "params": [
+      {"name": "Osc 1 Tune", "min": -24, "max": 24, "cc": 17, "add": 64},
+      {"name": "Detune", "min": -16, "max": 16, "default": -12, "cc": 18, "add": 64},
+      {"name": "Osc 2 Level", "default": 100, "cc": 19},
+      {"name": "Osc 2 Decay", "default": 127, "cc": 20},
+      {"name": "Osc 1 Wave", "options": ["Sine", "Asymetric Sine", "Triangle", "Sinesaw", "Saw", "Square"], "default": 5, "cc": 21},
+      {"name": "Osc 2 Wave", "options": ["Sine", "Asymetric Sine", "Triangle", "Sinesaw", "Saw", "Square", "Ring Modulator"], "default": 5, "cc": 22},
+      {"name": "Noise Level", "default": 15, "cc": 23},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: SY Chip", "params": [
+      {"name": "Tune", "min": -24, "max": 24, "default": 12, "cc": 17, "add": 64},
+      {"name": "Waveform", "options": ["Analog Sine", "Asymmetric Sine", "Triangle", "Sinesaw", "Saw", "Square", "Noise", "Anim 1", "Anim 2", "Anim 3", "Anim 4", "Anim 5", "PWM+", "PWM-", ".TRI", "+TRI", "TRI+", "TRI*", ".SAW", "+SAW", "SAW+", "SAW*", ".SQR", "+SQR", "SQR+", "SQR*", "TBL1", "TBL2", "TBL3", "P1%", "P2%", "P3%", "P4%", "P5%", "P6%", "P7%", "P8%", "P9%", "P10%", "P11%", "P12%", "P13%", "P14%", "P15%", "P16%", "P17%", "P18%", "P19%", "P20%", "P21%", "P22%", "P23%", "P24%", "P25%", "P26%", "P27%", "P28%", "P29%", "P30%", "P31%", "P32%", "P33%", "P34%", "P35%", "P36%", "P37%", "P38%", "P39%", "P40%", "P41%", "P42%", "P43%", "P44%", "P45%", "P46%", "P47%", "P48%", "P49%", "P50%", "P51%", "P52%", "P53%", "P54%", "P55%", "P56%", "P57%", "P58%", "P59%", "P60%", "P61%", "P62%", "P63%", "P64%", "P65%", "P66%", "P67%", "P68%", "P69%", "P70%", "P71%", "P72%", "P73%", "P74%", "P75%", "P76%", "P77%", "P78%", "P79%", "P80%", "P81%", "P82%", "P83%", "P84%", "P85%", "P86%", "P87%", "P88%", "P89%", "P90%", "P91%", "P92%", "P93%", "P94%", "P95%", "P96%", "P97%", "P98%", "P99%"], "default": 2, "cc": 18},
+      {"name": "Speed", "max": 65, "default": 41, "cc": 19},
+      {"name": "Decay", "default": 42, "cc": 20},
+      {"name": "Offset 2", "min": -24, "max": 24, "default": 3, "cc": 21, "add": 64},
+      {"name": "Offset 3", "min": -24, "max": 24, "default": 7, "cc": 22, "add": 64},
+      {"name": "Offset 4", "min": -24, "max": 24, "default": 10, "cc": 23, "add": 64},
+      {"name": "Overdrive", "cc": 24}
+    ] },
+    { "name": "Synth: UT Noise", "params": [
+      {"name": "Sweep Depth", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Sweep Time", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Attack", "cc": 19},
+      {"name": "Decay", "default": 40, "cc": 20},
+      {"name": "Noise HPF Freq", "cc": 21},
+      {"name": "Noise LPF Freq", "cc": 22},
+      {"name": "Noise LPF Reso", "cc": 23},
+      {"name": "Level", "default": 100, "cc": 24}
+    ] },
+    { "name": "Synth: UT Impulse", "params": [
+      {"name": "Attack", "cc": 19},
+      {"name": "Decay", "default": 40, "cc": 20},
+      {"name": "Polarity", "options": ["Positive", "Negative"], "cc": 23},
+      {"name": "Level", "default": 100, "cc": 24}
+    ] },
+    { "name": "MIDI", "params": [
+      {"name": "CC1 Value", "cc": 70},
+      {"name": "CC2 Value", "cc": 71},
+      {"name": "CC3 Value", "cc": 72},
+      {"name": "CC4 Value", "cc": 73},
+      {"name": "CC5 Value", "cc": 74},
+      {"name": "CC6 Value", "cc": 75},
+      {"name": "CC7 Value", "cc": 76},
+      {"name": "CC8 Value", "cc": 77}
+    ] }
+  ]
+}

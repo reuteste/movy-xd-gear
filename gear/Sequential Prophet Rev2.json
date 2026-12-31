@@ -1,0 +1,152 @@
+{
+  "name": "Sequential Prophet Rev2",
+  "from": "Prophet Rev2 manual, program parameter data",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc 1", "params": [
+      {"name": "Freq", "max": 120, "nrpn": 0},
+      {"name": "Fine Tune", "min": -50, "max": 50, "nrpn": 1, "add": 50},
+      {"name": "Shape", "max": 4, "nrpn": 2},
+      {"name": "Shape Mod", "max": 99, "nrpn": 102},
+      {"name": "Glide", "nrpn": 3},
+      {"name": "Keyboard", "options": ["Off", "On"], "nrpn": 4},
+      {"name": "Note Reset", "options": ["Off", "On"], "nrpn": 99}
+    ] },
+    { "name": "Osc 2", "params": [
+      {"name": "Freq", "max": 120, "nrpn": 5},
+      {"name": "Fine Tune", "min": -50, "max": 50, "nrpn": 6, "add": 50},
+      {"name": "Shape", "max": 4, "nrpn": 7},
+      {"name": "Shape Mod", "max": 99, "nrpn": 103},
+      {"name": "Glide", "nrpn": 8},
+      {"name": "Note Reset", "options": ["Off", "On"], "nrpn": 104},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 10}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Osc Mix", "nrpn": 13},
+      {"name": "Noise", "nrpn": 14},
+      {"name": "Osc Slop", "nrpn": 12},
+      {"name": "Program Volume", "nrpn": 29},
+      {"name": "Pan Spread", "nrpn": 28},
+      {"name": "Pan Mod Mode", "max": 1, "nrpn": 114}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "max": 164, "nrpn": 15},
+      {"name": "Resonance", "nrpn": 16},
+      {"name": "2/4 Pole", "max": 1, "nrpn": 19},
+      {"name": "Key Amount", "nrpn": 17},
+      {"name": "Audio Mod", "nrpn": 18},
+      {"name": "Env Amount", "min": -127, "nrpn": 20, "add": 127},
+      {"name": "Env Velocity", "nrpn": 21},
+      {"name": "Env Delay", "nrpn": 22},
+      {"name": "Attack", "nrpn": 23},
+      {"name": "Decay", "nrpn": 24},
+      {"name": "Sustain", "nrpn": 25},
+      {"name": "Release", "nrpn": 26}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Env Amount", "nrpn": 30},
+      {"name": "Env Velocity", "nrpn": 31},
+      {"name": "Env Delay", "nrpn": 32},
+      {"name": "Attack", "nrpn": 33},
+      {"name": "Decay", "nrpn": 34},
+      {"name": "Sustain", "nrpn": 35},
+      {"name": "Release", "nrpn": 36}
+    ] },
+    { "name": "Env 3", "params": [
+      {"name": "Destination", "max": 52, "nrpn": 57},
+      {"name": "Amount", "min": -127, "nrpn": 58, "add": 127},
+      {"name": "Velocity", "nrpn": 59},
+      {"name": "Delay", "nrpn": 60},
+      {"name": "Attack", "nrpn": 61},
+      {"name": "Decay", "nrpn": 62},
+      {"name": "Sustain", "nrpn": 63},
+      {"name": "Release", "nrpn": 64},
+      {"name": "Repeat", "options": ["Off", "On"], "nrpn": 97}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Frequency", "max": 150, "nrpn": 37},
+      {"name": "Shape", "max": 4, "nrpn": 38},
+      {"name": "Amount", "nrpn": 39},
+      {"name": "Destination", "max": 52, "nrpn": 40},
+      {"name": "Clk Sync", "options": ["Off", "On"], "nrpn": 41},
+      {"name": "Key Sync", "options": ["Off", "On"], "nrpn": 105}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Frequency", "max": 150, "nrpn": 42},
+      {"name": "Shape", "max": 4, "nrpn": 43},
+      {"name": "Amount", "nrpn": 44},
+      {"name": "Destination", "max": 52, "nrpn": 45},
+      {"name": "Clk Sync", "options": ["Off", "On"], "nrpn": 46},
+      {"name": "Key Sync", "options": ["Off", "On"], "nrpn": 106}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Frequency", "max": 150, "nrpn": 47},
+      {"name": "Shape", "max": 4, "nrpn": 48},
+      {"name": "Amount", "nrpn": 49},
+      {"name": "Destination", "max": 52, "nrpn": 50},
+      {"name": "Clk Sync", "options": ["Off", "On"], "nrpn": 51},
+      {"name": "Key Sync", "options": ["Off", "On"], "nrpn": 107}
+    ] },
+    { "name": "LFO 4", "params": [
+      {"name": "Frequency", "max": 150, "nrpn": 52},
+      {"name": "Shape", "max": 4, "nrpn": 53},
+      {"name": "Amount", "nrpn": 54},
+      {"name": "Destination", "max": 52, "nrpn": 55},
+      {"name": "Clk Sync", "options": ["Off", "On"], "nrpn": 56},
+      {"name": "Key Sync", "options": ["Off", "On"], "nrpn": 108}
+    ] },
+    { "name": "Mod 1-4", "params": [
+      {"name": "Mod 1 Source", "max": 22, "nrpn": 65},
+      {"name": "Mod 1 Amount", "min": -127, "nrpn": 66, "add": 127},
+      {"name": "Mod 1 Dest", "max": 52, "nrpn": 67},
+      {"name": "Mod 2 Source", "max": 22, "nrpn": 68},
+      {"name": "Mod 2 Amount", "min": -127, "nrpn": 69, "add": 127},
+      {"name": "Mod 2 Dest", "max": 52, "nrpn": 70},
+      {"name": "Mod 3 Source", "max": 22, "nrpn": 71},
+      {"name": "Mod 3 Amount", "min": -127, "nrpn": 72, "add": 127},
+      {"name": "Mod 3 Dest", "max": 52, "nrpn": 73},
+      {"name": "Mod 4 Source", "max": 22, "nrpn": 74},
+      {"name": "Mod 4 Amount", "min": -127, "nrpn": 75, "add": 127},
+      {"name": "Mod 4 Dest", "max": 52, "nrpn": 76}
+    ] },
+    { "name": "Mod 5-8", "params": [
+      {"name": "Mod 5 Source", "max": 22, "nrpn": 77},
+      {"name": "Mod 5 Amount", "min": -127, "nrpn": 78, "add": 127},
+      {"name": "Mod 5 Dest", "max": 52, "nrpn": 79},
+      {"name": "Mod 6 Source", "max": 22, "nrpn": 80},
+      {"name": "Mod 6 Amount", "min": -127, "nrpn": 81, "add": 127},
+      {"name": "Mod 6 Dest", "max": 52, "nrpn": 82},
+      {"name": "Mod 7 Source", "max": 22, "nrpn": 83},
+      {"name": "Mod 7 Amount", "min": -127, "nrpn": 84, "add": 127},
+      {"name": "Mod 7 Dest", "max": 52, "nrpn": 85},
+      {"name": "Mod 8 Source", "max": 22, "nrpn": 86},
+      {"name": "Mod 8 Amount", "min": -127, "nrpn": 87, "add": 127},
+      {"name": "Mod 8 Dest", "max": 52, "nrpn": 88}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "On", "options": ["Off", "On"], "nrpn": 153},
+      {"name": "Select", "max": 13, "nrpn": 154},
+      {"name": "Param 1", "max": 255, "nrpn": 156},
+      {"name": "Param 2", "nrpn": 157},
+      {"name": "Clk Sync", "options": ["Off", "On"], "nrpn": 158}
+    ] },
+    { "name": "Controllers", "params": [
+      {"name": "Mod Wheel Amt", "min": -127, "nrpn": 116, "add": 127},
+      {"name": "Mod Wheel Dest", "max": 52, "nrpn": 117},
+      {"name": "Pressure Amt", "min": -127, "nrpn": 118, "add": 127},
+      {"name": "Pressure Dest", "max": 52, "nrpn": 119},
+      {"name": "Breath Amt", "min": -127, "nrpn": 120, "add": 127},
+      {"name": "Breath Dest", "max": 52, "nrpn": 121},
+      {"name": "Velocity Amt", "min": -127, "nrpn": 122, "add": 127},
+      {"name": "Velocity Dest", "max": 52, "nrpn": 123},
+      {"name": "Foot Amt", "min": -127, "nrpn": 124, "add": 127},
+      {"name": "Foot Dest", "max": 52, "nrpn": 125}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide", "options": ["Off", "On"], "nrpn": 111},
+      {"name": "Glide Mode", "max": 3, "nrpn": 11},
+      {"name": "Pitch Bend Range", "max": 12, "nrpn": 113},
+      {"name": "A/B Mode", "max": 2, "nrpn": 163}
+    ] }
+  ]
+}

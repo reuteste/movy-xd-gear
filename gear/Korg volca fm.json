@@ -1,0 +1,20 @@
+{
+  "name": "Korg volca fm",
+  "from": "midi.guide, KORG volca fm (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 40, "add": 64},
+      {"name": "Velocity", "cc": 41},
+      {"name": "Modulator attack", "cc": 42},
+      {"name": "Modulator decay", "cc": 43},
+      {"name": "Carrier attack", "cc": 44},
+      {"name": "Carrier decay", "cc": 45},
+      {"name": "LFO rate", "cc": 46},
+      {"name": "LFO pitch depth", "cc": 47},
+      {"name": "Algorithm", "cc": 48},
+      {"name": "Arpeggiator type", "cc": 49},
+      {"name": "Arpeggiator div", "cc": 50}
+    ] }
+  ]
+}

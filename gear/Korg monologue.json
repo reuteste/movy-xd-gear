@@ -1,0 +1,42 @@
+{
+  "name": "Korg monologue",
+  "from": "midi.guide, KORG monologue (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Envelope generator", "params": [
+      {"name": "Envelope attack", "cc": 16},
+      {"name": "Envelope decay", "cc": 17},
+      {"name": "Envelope intensity", "cc": 25},
+      {"name": "Type", "cc": 61},
+      {"name": "Target", "cc": 62}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 24},
+      {"name": "Depth", "cc": 26},
+      {"name": "Target", "cc": 56},
+      {"name": "Wave", "cc": 58},
+      {"name": "Mode", "cc": 59}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Drive", "cc": 28},
+      {"name": "Sync/ring", "cc": 60}
+    ] },
+    { "name": "VCO 2", "params": [
+      {"name": "Pitch", "cc": 35},
+      {"name": "Shape", "cc": 37},
+      {"name": "Level", "cc": 40},
+      {"name": "Octave", "cc": 49},
+      {"name": "Wave", "cc": 51}
+    ] },
+    { "name": "VCO 1", "params": [
+      {"name": "Shape", "cc": 36},
+      {"name": "Level", "cc": 39},
+      {"name": "Wave", "cc": 50}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 43},
+      {"name": "Resonance", "cc": 44}
+    ] }
+  ]
+}

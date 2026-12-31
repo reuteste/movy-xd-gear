@@ -1,0 +1,134 @@
+{
+  "name": "Synthstrom Deluge",
+  "from": "midi.guide, Synthstrom Deluge (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Arpeggiator", "params": [
+      {"name": "Reverse probability", "cc": 36},
+      {"name": "Velocity spread", "cc": 37},
+      {"name": "Octave spread", "cc": 39},
+      {"name": "Gate spread", "cc": 40},
+      {"name": "Rhythm", "cc": 42},
+      {"name": "Sequence length", "cc": 43},
+      {"name": "Chord polyphony", "cc": 44},
+      {"name": "Ratchet amount", "cc": 45},
+      {"name": "Note probability", "cc": 46},
+      {"name": "Bass probability", "cc": 47},
+      {"name": "Chord probability", "cc": 48},
+      {"name": "Ratchet probability", "cc": 49},
+      {"name": "Gate", "cc": 50},
+      {"name": "Rate", "cc": 51}
+    ] },
+    { "name": "Distortion", "params": [
+      {"name": "Wavefolder", "cc": 19},
+      {"name": "Bitcrush", "cc": 62},
+      {"name": "Decimation", "cc": 63}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 76},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 77},
+      {"name": "Decay", "cc": 78},
+      {"name": "Sustain", "cc": 79},
+      {"name": "Release", "cc": 80}
+    ] },
+    { "name": "Envelope 3", "params": [
+      {"name": "Attack", "cc": 102},
+      {"name": "Decay", "cc": 103},
+      {"name": "Sustain", "cc": 104},
+      {"name": "Release", "cc": 105}
+    ] },
+    { "name": "Envelope 4", "params": [
+      {"name": "Attack", "cc": 106},
+      {"name": "Decay", "cc": 107},
+      {"name": "Sustain", "cc": 108},
+      {"name": "Release", "cc": 109}
+    ] },
+    { "name": "EQ", "params": [
+      {"name": "Bass frequency", "cc": 84},
+      {"name": "Treble frequency", "cc": 85},
+      {"name": "Bass", "cc": 86},
+      {"name": "Treble", "cc": 87}
+    ] },
+    { "name": "FM 1", "params": [
+      {"name": "Pitch", "cc": 14},
+      {"name": "Level", "cc": 54},
+      {"name": "Feedback", "cc": 55}
+    ] },
+    { "name": "FM 2", "params": [
+      {"name": "Pitch", "cc": 15},
+      {"name": "Level", "cc": 56},
+      {"name": "Feedback", "cc": 57}
+    ] },
+    { "name": "High-pass filter", "params": [
+      {"name": "Frequency", "cc": 81},
+      {"name": "Resonance", "cc": 82},
+      {"name": "Morph", "cc": 83}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 rate", "cc": 58},
+      {"name": "2 rate", "cc": 59},
+      {"name": "3 rate", "cc": 110},
+      {"name": "4 rate", "cc": 111}
+    ] },
+    { "name": "Low-pass filter", "params": [
+      {"name": "LPF frequency", "cc": 74},
+      {"name": "LPF resonance", "cc": 71},
+      {"name": "LPF morph", "cc": 70}
+    ] },
+    { "name": "Master", "params": [
+      {"name": "Pitch", "cc": 3},
+      {"name": "Level", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "Modulation effect", "params": [
+      {"name": "Rate", "cc": 16},
+      {"name": "Feedback", "cc": 17},
+      {"name": "Offset", "cc": 18},
+      {"name": "Depth", "cc": 93}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Pitch", "cc": 12},
+      {"name": "Level", "cc": 21},
+      {"name": "Pulse width", "cc": 23},
+      {"name": "Feedback", "cc": 24},
+      {"name": "Wave position", "cc": 25}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Pitch", "cc": 13},
+      {"name": "Level", "cc": 26},
+      {"name": "Pulse width", "cc": 28},
+      {"name": "Feedback", "cc": 29},
+      {"name": "Wave position", "cc": 30}
+    ] },
+    { "name": "Expression", "params": [
+      {"name": "Mod wheel y", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "Expression", "cc": 3}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Comp Threshold", "cc": 27},
+      {"name": "Delay Amount", "cc": 52},
+      {"name": "Delay Rate", "cc": 53},
+      {"name": "Noise Volume", "cc": 41},
+      {"name": "Portamento", "cc": 5},
+      {"name": "Portamento pedal", "cc": 65},
+      {"name": "Reverb amount", "cc": 91},
+      {"name": "Sidechain shape", "cc": 60},
+      {"name": "Sidechain level / Vol duck", "cc": 61},
+      {"name": "Stutter rate", "cc": 20},
+      {"name": "Stutter trigger", "cc": 22},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Sostenuto pedal", "cc": 66},
+      {"name": "Legato Pedal", "cc": 68},
+      {"name": "Send request", "cc": 69},
+      {"name": "Unison detune Amt", "cc": 94},
+      {"name": "Track mute", "cc": 89},
+      {"name": "Track solo", "cc": 90}
+    ] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Behringer TD-3-MO",
+  "from": "midi.guide, Behringer TD-3-MO (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "VCF", "params": [
+      {"name": "Cutoff", "cc": 74}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Accent", "cc": 120}
+    ] }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Nord Lead 4",
+  "from": "midi.guide, Nord Lead 4 (Lead 4R) (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Voice", "params": [
+      {"name": "Mode unison", "cc": 16},
+      {"name": "Mono selector", "cc": 15},
+      {"name": "Octave shift", "cc": 17},
+      {"name": "Pitch bend range", "cc": 118},
+      {"name": "Glide rate", "cc": 5},
+      {"name": "Vibrato select", "cc": 56},
+      {"name": "Hold", "cc": 58},
+      {"name": "Hold enable", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "Chord enable", "options": ["Off", "On"], "cc": 112, "send": [0, 127]},
+      {"name": "Impulse morph buttons", "cc": 70}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 waveform", "cc": 30},
+      {"name": "1 wavetable selection", "cc": 49},
+      {"name": "2 waveform", "cc": 31},
+      {"name": "2 semitones", "cc": 78},
+      {"name": "2 fine tune", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "2 Kbd tracking", "options": ["Off", "On"], "cc": 34, "send": [0, 127]},
+      {"name": "2 noise resonance", "cc": 61},
+      {"name": "2 noise frequency", "cc": 62},
+      {"name": "2 noise Kbd Track", "options": ["Off", "On"], "cc": 63, "send": [0, 127]},
+      {"name": "Modulation amount", "cc": 69},
+      {"name": "Modulation select", "cc": 105},
+      {"name": "Mix", "min": -64, "max": 63, "cc": 8, "add": 64}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Output level", "cc": 71},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 35, "send": [0, 127]},
+      {"name": "Envelope attack", "cc": 73},
+      {"name": "Envelope decay", "cc": 36},
+      {"name": "Envelope sustain", "cc": 37},
+      {"name": "Envelope release", "cc": 72}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 44},
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 42},
+      {"name": "Drive", "cc": 47},
+      {"name": "Envelope amount", "min": -64, "max": 63, "cc": 43, "add": 64},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 45, "send": [0, 127]},
+      {"name": "Keyboard tracking", "cc": 46},
+      {"name": "Envelope attack", "cc": 38},
+      {"name": "Envelope decay", "cc": 39},
+      {"name": "Envelope sustain", "cc": 40},
+      {"name": "Envelope release", "cc": 41}
+    ] },
+    { "name": "Modulation envelope", "params": [
+      {"name": "Attack", "cc": 26},
+      {"name": "Decay", "cc": 27},
+      {"name": "Destination", "cc": 28},
+      {"name": "Amount", "cc": 29},
+      {"name": "Release mode", "cc": 109},
+      {"name": "Impulse sync", "options": ["Off", "On"], "cc": 6, "send": [0, 127]}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 19},
+      {"name": "Waveform", "cc": 20},
+      {"name": "Destination", "cc": 21},
+      {"name": "Amount", "cc": 22},
+      {"name": "Master clock", "options": ["Off", "On"], "cc": 2, "send": [0, 127]},
+      {"name": "Clock divisions", "cc": 3},
+      {"name": "Keyboard sync", "options": ["Off", "On"], "cc": 83, "send": [0, 127]},
+      {"name": "Impulse sync", "options": ["Off", "On"], "cc": 59, "send": [0, 127]},
+      {"name": "Arpeggiator on/off", "options": ["Off", "On"], "cc": 91, "send": [0, 127]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 23},
+      {"name": "Waveform", "cc": 85},
+      {"name": "Destination", "cc": 24},
+      {"name": "Amount", "cc": 25},
+      {"name": "Master clock", "options": ["Off", "On"], "cc": 18, "send": [0, 127]},
+      {"name": "Clock divisions", "cc": 14},
+      {"name": "Keyboard sync", "options": ["Off", "On"], "cc": 12, "send": [0, 127]},
+      {"name": "Impulse sync", "options": ["Off", "On"], "cc": 13, "send": [0, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Tempo", "cc": 9},
+      {"name": "Master clock", "options": ["Off", "On"], "cc": 86, "send": [0, 127]},
+      {"name": "Clock division", "cc": 87},
+      {"name": "Direction", "cc": 89},
+      {"name": "Range", "cc": 88},
+      {"name": "Run", "options": ["Off", "On"], "cc": 90, "send": [0, 127]},
+      {"name": "Keyboard sync", "options": ["Off", "On"], "cc": 92, "send": [0, 127]},
+      {"name": "Impulse sync", "options": ["Off", "On"], "cc": 93, "send": [0, 127]}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Selection", "cc": 53},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 52, "send": [0, 127]},
+      {"name": "Amount", "cc": 55}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Tempo", "cc": 77},
+      {"name": "Master clock", "options": ["Off", "On"], "cc": 51, "send": [0, 127]},
+      {"name": "Clock division", "cc": 57},
+      {"name": "Feedback", "cc": 79}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Model", "cc": 96},
+      {"name": "Bright", "cc": 94}
+    ] },
+    { "name": "Delay/Reverb", "params": [
+      {"name": "Selection", "cc": 50},
+      {"name": "Amount", "cc": 76},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 97, "send": [0, 127]}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Pattern selection", "cc": 117},
+      {"name": "Slot focus", "cc": 119},
+      {"name": "Slot enable", "options": ["Off", "On"], "cc": 115, "send": [0, 127]},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "External controllers", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Volume pedal", "cc": 7},
+      {"name": "Control pedal", "cc": 11}
+    ] }
+  ]
+}

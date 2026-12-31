@@ -1,0 +1,139 @@
+{
+  "name": "Moog Muse",
+  "from": "midi.guide, Moog Muse (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Osc", "params": [
+      {"name": "Mod Osc Freq", "cc": 25},
+      {"name": "Mod Osc Audio", "options": ["Off", "On"], "cc": 26, "send": [0, 127]},
+      {"name": "Mod Osc KB Track", "options": ["Off", "On"], "cc": 27, "send": [0, 127]},
+      {"name": "Mod Osc Waveform", "options": ["Sine", "Sawtooth", "Ramp", "Square", "Noise"], "cc": 28, "send": [0, 37, 62, 87, 127]},
+      {"name": "Mod Osc KB Reset", "options": ["Off", "On"], "cc": 29, "send": [0, 127]},
+      {"name": "Mod Osc Unipolar", "options": ["Off", "On"], "cc": 30, "send": [0, 127]},
+      {"name": "Mod Osc Pitch Amt", "cc": 31},
+      {"name": "Mod Osc Pitch OSC 1", "cc": 33},
+      {"name": "Mod Osc Pitch OSC 2", "cc": 34},
+      {"name": "Mod Osc PWM Amount", "cc": 35},
+      {"name": "Mod Osc PWM OSC 1", "cc": 36},
+      {"name": "Mod Osc PWM OSC 2", "cc": 37},
+      {"name": "Mod Osc Filter Amt", "cc": 39},
+      {"name": "Mod Osc Filter 1", "cc": 40},
+      {"name": "Mod Osc Filter 2", "cc": 41},
+      {"name": "Mod Osc VCA Amount", "cc": 42},
+      {"name": "Mod Osc VCA PAN", "cc": 43},
+      {"name": "Mod Osc Level", "cc": 61}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 44, "send": [0, 47, 79, 127]},
+      {"name": "Frequency", "cc": 45},
+      {"name": "Tri/Saw Mix", "cc": 46},
+      {"name": "PW", "cc": 47},
+      {"name": "Wave Mix", "cc": 48},
+      {"name": ">2 FM", "options": ["Off", "On"], "cc": 56, "send": [0, 127]},
+      {"name": "Level", "cc": 58}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Octave", "options": ["16'", "8'", "4'", "2'"], "cc": 49, "send": [0, 47, 79, 127]},
+      {"name": "Frequency", "cc": 50},
+      {"name": "Tri/Saw Mix", "cc": 51},
+      {"name": "PW", "cc": 52},
+      {"name": "Wave Mix", "cc": 53},
+      {"name": ">1 SYNC", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": ">1 FM", "options": ["Off", "On"], "cc": 55, "send": [0, 127]},
+      {"name": "Level", "cc": 59}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Link Filters", "options": ["Off", "On"], "cc": 77, "send": [0, 127]},
+      {"name": "Order", "options": ["Serial", "Stereo", "Parallel"], "cc": 78, "send": [0, 63, 127]},
+      {"name": "Env Attack", "cc": 79},
+      {"name": "Env Sustain", "cc": 80},
+      {"name": "Env Delay", "cc": 81},
+      {"name": "Env Release", "cc": 82},
+      {"name": "Env Loop", "options": ["Off", "On"], "cc": 83, "send": [0, 127]},
+      {"name": "Env Velocity", "options": ["Off", "On"], "cc": 85, "send": [0, 127]}
+    ] },
+    { "name": "Filter 1", "params": [
+      {"name": "High Pass", "cc": 66},
+      {"name": "Cutoff", "cc": 67},
+      {"name": "Resonance", "cc": 68},
+      {"name": "Envelope Amount", "cc": 69},
+      {"name": "KB Tracking", "options": ["Off", "Half", "Full"], "cc": 70, "send": [0, 63, 127]}
+    ] },
+    { "name": "Filter 2", "params": [
+      {"name": "Frequency", "cc": 72},
+      {"name": "Resonance", "cc": 73},
+      {"name": "Envelope Amount", "cc": 75},
+      {"name": "KB Tracking", "options": ["Off", "Half", "Full"], "cc": 76, "send": [0, 63, 127]}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 12},
+      {"name": "Amount", "cc": 13},
+      {"name": "Waveform", "options": ["Triangle", "Saw", "Square", "Random", "User Wave"], "cc": 14, "send": [0, 37, 62, 87, 127]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 15},
+      {"name": "Amount", "cc": 16},
+      {"name": "Waveform", "options": ["Triangle", "Saw", "Square", "Random", "User Wave"], "cc": 17, "send": [0, 37, 62, 87, 127]}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide Time", "cc": 5},
+      {"name": "Detune", "cc": 92},
+      {"name": "Unison", "options": ["Off", "On"], "cc": 108, "send": [0, 127]},
+      {"name": "Mono", "options": ["Off", "On"], "cc": 109, "send": [0, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Clock Div", "cc": 111},
+      {"name": "On/Off", "options": ["Off", "On"], "cc": 112, "send": [0, 127]},
+      {"name": "FW/BK", "options": ["Off", "On"], "cc": 113, "send": [0, 127]},
+      {"name": "Direction", "options": ["Order", "Pattern", "Random"], "cc": 114, "send": [0, 63, 127]},
+      {"name": "Octave Range", "options": ["1", "2", "3", "4"], "cc": 115, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "LFO Rate", "cc": 18},
+      {"name": "LFO Shape", "cc": 19},
+      {"name": "LFO Amount", "cc": 20},
+      {"name": "LFO OSC 1", "options": ["Off", "On"], "cc": 21, "send": [0, 127]},
+      {"name": "LFO OSC 2", "options": ["Off", "On"], "cc": 22, "send": [0, 127]},
+      {"name": "LFO Mod OSC", "options": ["Off", "On"], "cc": 23, "send": [0, 127]},
+      {"name": "LFO Detune", "options": ["Off", "On"], "cc": 24, "send": [0, 127]}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "Env Attack", "cc": 86},
+      {"name": "Env Sustain", "cc": 87},
+      {"name": "Env Delay", "cc": 88},
+      {"name": "Env Release", "cc": 89},
+      {"name": "Env Loop", "options": ["Off", "On"], "cc": 90, "send": [0, 127]},
+      {"name": "Env Velocity", "options": ["Off", "On"], "cc": 91, "send": [0, 127]}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time Left", "cc": 93},
+      {"name": "Time Right", "cc": 94},
+      {"name": "Clock Sync", "options": ["Off", "On"], "cc": 102, "send": [0, 127]},
+      {"name": "Feedback", "cc": 103},
+      {"name": "Character", "cc": 104},
+      {"name": "Mix", "cc": 105},
+      {"name": "Timbre A", "options": ["Off", "On"], "cc": 106, "send": [0, 127]},
+      {"name": "Timbre B", "options": ["Off", "On"], "cc": 107, "send": [0, 127]}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "Mod Wheel", "cc": 1},
+      {"name": "Pan", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain Pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 71, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Level", "cc": 62},
+      {"name": "Clipping Level", "cc": 65},
+      {"name": "Ring Mod Level", "cc": 60},
+      {"name": "Link Delays", "options": ["Off", "On"], "cc": 95, "send": [0, 127]},
+      {"name": "Seq Clock Div", "cc": 110},
+      {"name": "Clock Tempo", "cc": 116},
+      {"name": "Mute", "options": ["Off", "On"], "cc": 3, "send": [0, 127]},
+      {"name": "Timbre Volume", "cc": 7},
+      {"name": "Low Cut", "cc": 8},
+      {"name": "Pan Spread", "cc": 9},
+      {"name": "FM Amount", "cc": 57}
+    ] }
+  ]
+}

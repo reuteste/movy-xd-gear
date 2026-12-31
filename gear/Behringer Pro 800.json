@@ -1,0 +1,94 @@
+{
+  "name": "Behringer Pro 800",
+  "from": "midi.guide, Behringer Pro 800 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Noise", "cc": 113},
+      {"name": "Vcaenv EXP", "cc": 63},
+      {"name": "Vcaenv Speed", "cc": 72}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Vcfen Vamount", "cc": 89},
+      {"name": "Vcfenv EXP", "cc": 61},
+      {"name": "Vcfenv Speed", "cc": 62}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Freq", "cc": 104},
+      {"name": "Amount", "cc": 105},
+      {"name": "Shape", "cc": 57},
+      {"name": "Speed", "cc": 58},
+      {"name": "Targets", "cc": 59},
+      {"name": "Dest Freq", "cc": 74},
+      {"name": "Dest Filter", "cc": 75},
+      {"name": "Dest PWM", "cc": 76}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Glide", "cc": 106},
+      {"name": "Unison Detune", "cc": 112},
+      {"name": "Unison", "cc": 65},
+      {"name": "Bendertarget", "cc": 66}
+    ] },
+    { "name": "Osca", "params": [
+      {"name": "Freq", "cc": 80},
+      {"name": "VOL", "cc": 81},
+      {"name": "SAW", "cc": 49},
+      {"name": "Square", "cc": 50}
+    ] },
+    { "name": "Oscb", "params": [
+      {"name": "Freq", "cc": 83},
+      {"name": "VOL", "cc": 84},
+      {"name": "Fine", "cc": 86},
+      {"name": "SAW", "cc": 51},
+      {"name": "Sync", "cc": 54}
+    ] },
+    { "name": "VCF", "params": [
+      {"name": "Freq", "cc": 87},
+      {"name": "Reso", "cc": 88},
+      {"name": "REL", "cc": 90},
+      {"name": "SUS", "cc": 91},
+      {"name": "DEC", "cc": 92},
+      {"name": "Atck", "cc": 93},
+      {"name": "VEL", "cc": 108},
+      {"name": "Keyboard", "cc": 60}
+    ] },
+    { "name": "VCA", "params": [
+      {"name": "REL", "cc": 94},
+      {"name": "SUS", "cc": 95},
+      {"name": "DEC", "cc": 100},
+      {"name": "Atck", "cc": 101},
+      {"name": "VEL", "cc": 107}
+    ] },
+    { "name": "Pmod", "params": [
+      {"name": "Filter Envamount", "cc": 102},
+      {"name": "OSC Bamount", "cc": 103},
+      {"name": "Freq A", "cc": 55},
+      {"name": "VCF", "cc": 56}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "VCA Aftertouch", "cc": 114},
+      {"name": "VCF Aftertouch", "cc": 115},
+      {"name": "Sustainpedal", "cc": 64},
+      {"name": "Modwheel Amount", "cc": 67},
+      {"name": "Modwheel Target", "cc": 70},
+      {"name": "LFO Aftertouch", "cc": 116}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Oscapw", "cc": 82},
+      {"name": "Oscbpw", "cc": 85},
+      {"name": "Moddelay", "cc": 109},
+      {"name": "ARP Mode", "cc": 73},
+      {"name": "Master Tune", "cc": 3},
+      {"name": "Mainvolume", "cc": 7},
+      {"name": "VIB Freq", "cc": 110},
+      {"name": "VIB AMT", "cc": 111},
+      {"name": "Osbb TRI", "cc": 52},
+      {"name": "Osbb Square", "cc": 53},
+      {"name": "Chromatic Pitch A", "cc": 68},
+      {"name": "Chromatic Pitch B", "cc": 69},
+      {"name": "Vibrato Target", "cc": 71}
+    ] }
+  ]
+}

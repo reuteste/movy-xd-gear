@@ -1,0 +1,85 @@
+{
+  "name": "Novation Circuit Rhythm",
+  "from": "midi.guide, Novation Circuit Rhythm (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Macro knobs", "params": [
+      {"name": "1. Tune", "min": -64, "max": 63, "cc": 21, "add": 64},
+      {"name": "2. Start", "cc": 22},
+      {"name": "3. Length", "default": 127, "cc": 23},
+      {"name": "4. Slope", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "5. Distortion", "cc": 25},
+      {"name": "6. HP FIlter", "cc": 26},
+      {"name": "7. LP Filter", "default": 127, "cc": 27},
+      {"name": "8. Resonance", "cc": 28}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Sample choice", "cc": 8},
+      {"name": "Playback mode", "max": 2, "cc": 12},
+      {"name": "Reverse", "max": 1, "cc": 14},
+      {"name": "Choke", "max": 1, "cc": 15},
+      {"name": "Slice", "max": 1, "cc": 16},
+      {"name": "Number of slices", "min": 1, "max": 16, "default": 16, "cc": 17}
+    ] },
+    { "name": "Sampler", "params": [
+      {"name": "Pitch", "min": -60, "max": 60, "cc": 21, "add": 64},
+      {"name": "Start, coarse", "cc": 22},
+      {"name": "Length, coarse", "default": 127, "cc": 23},
+      {"name": "Slope", "min": -64, "max": 63, "default": -64, "cc": 24, "add": 64},
+      {"name": "Distortion", "cc": 25},
+      {"name": "HPF", "cc": 26},
+      {"name": "LPF", "default": 127, "cc": 27},
+      {"name": "Resonance", "cc": 28},
+      {"name": "Start, fine", "cc": 86},
+      {"name": "Length, fine", "default": 127, "cc": 87}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Level", "default": 100, "cc": 29},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Reverb send", "cc": 31},
+      {"name": "Delay send", "cc": 32}
+    ] },
+    { "name": "Beat repeat", "params": [
+      {"name": "On/off", "max": 1, "cc": 39},
+      {"name": "Rate", "max": 10, "default": 5, "cc": 40},
+      {"name": "Dry/wet", "cc": 41}
+    ] },
+    { "name": "Autofilter", "params": [
+      {"name": "On/off", "max": 1, "cc": 46},
+      {"name": "Filter type", "max": 3, "cc": 47},
+      {"name": "Frequency", "default": 80, "cc": 48},
+      {"name": "LFO amount", "default": 40, "cc": 49},
+      {"name": "LFO shape", "max": 2, "cc": 50},
+      {"name": "LFO rate", "max": 13, "default": 8, "cc": 51},
+      {"name": "Resonance", "default": 63, "cc": 52}
+    ] },
+    { "name": "Digital lofi", "params": [
+      {"name": "On/off", "max": 1, "cc": 53},
+      {"name": "Bits", "default": 30, "cc": 54},
+      {"name": "Sample rate", "default": 30, "cc": 55}
+    ] },
+    { "name": "Phaser", "params": [
+      {"name": "On/off", "max": 1, "cc": 56},
+      {"name": "Rate", "max": 13, "default": 7, "cc": 57},
+      {"name": "Depth", "default": 64, "cc": 58},
+      {"name": "Feedback", "cc": 59},
+      {"name": "Centre", "cc": 64}
+    ] },
+    { "name": "Vinyl", "params": [
+      {"name": "On/off", "max": 1, "cc": 60},
+      {"name": "Filter", "default": 64, "cc": 61},
+      {"name": "Wobble", "default": 64, "cc": 62},
+      {"name": "Crackle", "default": 64, "cc": 63},
+      {"name": "Hiss", "default": 64, "cc": 65}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Reverser Reverse on/off", "max": 1, "cc": 42},
+      {"name": "Reverser Rate", "max": 3, "default": 2, "cc": 43},
+      {"name": "Gator on/off", "max": 1, "cc": 44},
+      {"name": "Gator Rate", "max": 11, "default": 5, "cc": 45},
+      {"name": "LP HP filter Freq", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "LP HP filter Reso", "default": 30, "cc": 71},
+      {"name": "Audio input Level", "default": 100, "cc": 90}
+    ] }
+  ]
+}

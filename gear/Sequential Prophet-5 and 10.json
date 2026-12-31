@@ -1,0 +1,88 @@
+{
+  "name": "Sequential Prophet-5 and 10",
+  "from": "midi.guide, Sequential Prophet-5 10 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator A", "params": [
+      {"name": "Frequency", "max": 120, "cc": 3},
+      {"name": "Saw on/off", "options": ["Off", "On"], "cc": 15},
+      {"name": "Square on/off", "options": ["Off", "On"], "cc": 20},
+      {"name": "Pulse width", "max": 120, "cc": 21},
+      {"name": "Level", "max": 120, "cc": 27},
+      {"name": "Noise level", "max": 120, "cc": 29}
+    ] },
+    { "name": "Oscillator B", "params": [
+      {"name": "Frequency", "max": 120, "cc": 9},
+      {"name": "Fine tune", "cc": 14},
+      {"name": "Pulse width", "max": 120, "cc": 22},
+      {"name": "OSC sync on/off", "options": ["Off", "On"], "cc": 23},
+      {"name": "Low freq on/off", "options": ["Off", "On"], "cc": 24},
+      {"name": "Level", "max": 120, "cc": 28},
+      {"name": "Saw on/off", "options": ["Off", "On"], "cc": 30},
+      {"name": "Tri on/off", "options": ["Off", "On"], "cc": 52},
+      {"name": "Square on/off", "options": ["Off", "On"], "cc": 116}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "B keyboard on/off", "max": 1, "cc": 25}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Resonance", "max": 120, "cc": 31},
+      {"name": "Kbd track off/half/full", "max": 2, "cc": 35},
+      {"name": "Rev select", "max": 1, "cc": 41},
+      {"name": "Cutoff", "max": 120, "cc": 73},
+      {"name": "Brightness", "cc": 74},
+      {"name": "Vintage", "cc": 85}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Envelope amount", "max": 120, "cc": 89},
+      {"name": "Env Vel on/off", "options": ["Off", "On"], "cc": 90},
+      {"name": "Attack", "max": 120, "cc": 103},
+      {"name": "Decay", "max": 120, "cc": 105},
+      {"name": "Sustain", "max": 120, "cc": 107},
+      {"name": "Release", "max": 120, "cc": 109}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Frequency", "max": 120, "cc": 46},
+      {"name": "Initial amount", "max": 120, "cc": 47},
+      {"name": "Source mix", "max": 120, "cc": 53},
+      {"name": "Freq A on/off", "options": ["Off", "On"], "cc": 54},
+      {"name": "Freq B on/off", "options": ["Off", "On"], "cc": 55},
+      {"name": "Freq pw A on/off", "options": ["Off", "On"], "cc": 56},
+      {"name": "Freq pw B on/off", "options": ["Off", "On"], "cc": 57},
+      {"name": "Filter on/off", "options": ["Off", "On"], "cc": 58},
+      {"name": "Saw on/off", "options": ["Off", "On"], "cc": 117},
+      {"name": "Tri on/off", "options": ["Off", "On"], "cc": 118},
+      {"name": "Square on/off", "options": ["Off", "On"], "cc": 119}
+    ] },
+    { "name": "Poly", "params": [
+      {"name": "Mod filt env Amt", "cc": 59},
+      {"name": "Mod OSC B amount", "max": 120, "cc": 60},
+      {"name": "Mod freq A on/off", "options": ["Off", "On"], "cc": 61},
+      {"name": "Mod pw on/off", "options": ["Off", "On"], "cc": 62},
+      {"name": "Mod filter on/off", "options": ["Off", "On"], "cc": 63}
+    ] },
+    { "name": "Pressure", "params": [
+      {"name": "Filter", "max": 1, "cc": 86},
+      {"name": "LFO", "max": 1, "cc": 87}
+    ] },
+    { "name": "VCA envelope", "params": [
+      {"name": "Env Vel on/off", "options": ["Off", "On"], "cc": 102},
+      {"name": "Attack", "max": 120, "cc": 104},
+      {"name": "Decay", "max": 120, "cc": 106},
+      {"name": "Sustain", "max": 120, "cc": 108},
+      {"name": "Release", "max": 120, "cc": 110}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Master volume", "max": 120, "cc": 7},
+      {"name": "Glide rate", "max": 120, "cc": 26},
+      {"name": "Pitch wheel range", "max": 11, "cc": 70}
+    ] },
+    { "name": "Voicing", "params": [
+      {"name": "Retrigger and unison assign", "max": 3, "cc": 71},
+      {"name": "Release on/off", "options": ["Off", "On"], "cc": 111},
+      {"name": "Unison on/off", "options": ["Off", "On"], "cc": 112},
+      {"name": "Unison voice count", "max": 10, "cc": 113},
+      {"name": "Unison detune", "max": 7, "cc": 114}
+    ] }
+  ]
+}

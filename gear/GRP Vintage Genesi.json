@@ -1,0 +1,17 @@
+{
+  "name": "GRP Vintage Genesi",
+  "from": "midi.guide, Grp Synthesizer Vintage Genesi (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Expression", "cc": 11},
+      {"name": "Damper", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento on/off", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Octave", "options": ["Lower", "Normal", "Upper"], "cc": 71, "send": [0, 64, 127]},
+      {"name": "Brilliance", "cc": 74}
+    ] }
+  ]
+}

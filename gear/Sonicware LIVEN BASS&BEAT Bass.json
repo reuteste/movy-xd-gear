@@ -1,0 +1,33 @@
+{
+  "name": "Sonicware LIVEN BASS&BEAT Bass",
+  "from": "midi.guide, Sonicware LIVEN BASS&BEAT (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Bass", "params": [
+      {"name": "Memory", "cc": 30},
+      {"name": "Assign 1", "cc": 31},
+      {"name": "Assign 2", "cc": 32},
+      {"name": "Dimension", "cc": 33},
+      {"name": "Pitch rate", "cc": 34},
+      {"name": "Pitch depth", "cc": 35},
+      {"name": "Release and gate", "cc": 36},
+      {"name": "M. gun", "cc": 37},
+      {"name": "Sweep speed", "cc": 39},
+      {"name": "Sweep range", "cc": 40},
+      {"name": "Dice", "cc": 41},
+      {"name": "Octave", "cc": 46},
+      {"name": "Voice mode", "cc": 47},
+      {"name": "Glide", "cc": 48},
+      {"name": "Sweep", "cc": 49},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 50, "add": 64}
+    ] },
+    { "name": "Track", "params": [
+      {"name": "Swing", "cc": 52},
+      {"name": "Random step", "cc": 53},
+      {"name": "Parameter lock", "cc": 54},
+      {"name": "Level", "cc": 55},
+      {"name": "Effect send", "cc": 56}
+    ] }
+  ]
+}

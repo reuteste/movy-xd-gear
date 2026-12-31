@@ -1,0 +1,123 @@
+{
+  "name": "GS Music e7",
+  "from": "midi.guide, GS Music e7 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 3, "add": 64},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 9, "add": 64},
+      {"name": "Shape", "options": ["Triangle", "Saw-tri", "Sawtooth", "Off", "Triangle + pulse", "Saw-tri + pulse", "Sawtooth + pulse", "Pulse"], "cc": 14, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Pulse width", "cc": 15},
+      {"name": "LFO 1 mod", "cc": 22},
+      {"name": "LFO 2 mod", "cc": 23},
+      {"name": "LFO 3 mod", "cc": 24},
+      {"name": "Envelope 1 mod", "cc": 25},
+      {"name": "LFO 1 PW mod", "cc": 26},
+      {"name": "LFO 2 PW mod", "cc": 27},
+      {"name": "LFO 3 PW mod", "cc": 28},
+      {"name": "Env 1 PW mod", "cc": 29}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Shape", "options": ["Triangle", "Saw-tri", "Sawtooth", "Off", "Triangle + pulse", "Saw-tri + pulse", "Sawtooth + pulse", "Pulse"], "cc": 34, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Pulse width", "cc": 35},
+      {"name": "LFO 1 mod", "cc": 39},
+      {"name": "LFO 2 mod", "cc": 40},
+      {"name": "LFO 3 mod", "cc": 41},
+      {"name": "Envelope 1 mod", "cc": 42},
+      {"name": "LFO 1 PW mod", "cc": 43},
+      {"name": "LFO 2 PW mod", "cc": 44},
+      {"name": "LFO 3 PW mod", "cc": 45},
+      {"name": "Env 1 PW mod", "cc": 46},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 51, "send": [0, 127]}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1 level", "cc": 20},
+      {"name": "Oscillator 2 level", "cc": 36},
+      {"name": "Sub 1 level", "cc": 21},
+      {"name": "Sub 2 level", "cc": 37},
+      {"name": "Noise/external level", "cc": 52}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Shape", "options": ["Triangle", "Ramp up", "Ramp down", "Square", "Noise / sample & hold", "Noise / sample & hold (LED off)"], "cc": 53, "send": [0, 23, 39, 55, 71, 127]},
+      {"name": "Rate", "cc": 76},
+      {"name": "Mode", "options": ["Monophonic", "Polyphonic", "Keyboard tracking", "Keyboard sync", "Clock sync", "Keyboard + clock sync"], "cc": 60, "send": [0, 23, 39, 55, 71, 127]}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Shape", "options": ["Triangle", "Ramp up", "Ramp down", "Square", "Noise / sample & hold", "Noise / sample & hold (LED off)"], "cc": 61, "send": [0, 23, 39, 55, 71, 127]},
+      {"name": "Rate", "cc": 62},
+      {"name": "Mode", "options": ["Monophonic", "Polyphonic", "Keyboard tracking", "Keyboard sync", "Clock sync", "Keyboard + clock sync"], "cc": 70, "send": [0, 23, 39, 55, 71, 127]},
+      {"name": "Envelope 1 mod", "cc": 67}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Shape", "options": ["Triangle", "Ramp up", "Ramp down", "Square"], "cc": 72, "send": [0, 47, 79, 127]},
+      {"name": "Rate", "cc": 73},
+      {"name": "Mod wheel", "cc": 79},
+      {"name": "Aftertouch", "cc": 78}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Envelope 1 mod", "cc": 89},
+      {"name": "Velocity Env 1 mod", "cc": 86},
+      {"name": "LFO 1 mod", "cc": 90},
+      {"name": "LFO 2 mod", "cc": 91},
+      {"name": "LFO 3 mod", "cc": 92},
+      {"name": "Keyboard tracking", "cc": 85},
+      {"name": "Mod wheel", "cc": 88},
+      {"name": "Aftertouch", "cc": 87}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Level", "cc": 11},
+      {"name": "LFO 1 mod", "cc": 103},
+      {"name": "LFO 2 mod", "cc": 104},
+      {"name": "LFO 3 mod", "cc": 105},
+      {"name": "Keyboard tracking", "cc": 93},
+      {"name": "Velocity Env 2 mod", "cc": 94},
+      {"name": "Stereo spread", "cc": 10},
+      {"name": "Stereo motion", "cc": 119}
+    ] },
+    { "name": "Envelope 1", "params": [
+      {"name": "Attack", "cc": 16},
+      {"name": "Decay", "cc": 17},
+      {"name": "Sustain", "cc": 18},
+      {"name": "Release", "cc": 19},
+      {"name": "Attack Vel mod", "cc": 106},
+      {"name": "Release Vel mod", "cc": 107},
+      {"name": "Keyboard tracking", "cc": 117}
+    ] },
+    { "name": "Envelope 2", "params": [
+      {"name": "Attack", "cc": 80},
+      {"name": "Decay", "cc": 81},
+      {"name": "Sustain", "cc": 82},
+      {"name": "Release", "cc": 83},
+      {"name": "Attack Vel mod", "cc": 108},
+      {"name": "Release Vel mod", "cc": 109},
+      {"name": "Keyboard tracking", "cc": 118}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Type", "options": ["Basic", "Ensemble"], "cc": 113, "send": [0, 127]},
+      {"name": "Rate", "cc": 114},
+      {"name": "Depth", "cc": 115},
+      {"name": "Mix", "cc": 13}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Type", "options": ["Stereo", "Ping-pong", "Stereo sync", "Ping-pong + sync"], "cc": 110, "send": [0, 47, 79, 127]},
+      {"name": "Time", "cc": 111},
+      {"name": "Feedback", "cc": 112},
+      {"name": "Mix", "cc": 12}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Mode", "options": ["Polyphonic", "Monophonic single trigger", "Monophonic multi trigger", "Unison single trigger", "Unison multi trigger", "Reserved"], "cc": 116, "send": [0, 23, 39, 55, 71, 127]},
+      {"name": "Voices", "options": ["All / Free", "All / Voice 1", "All / Voice 2", "All / Voice 3", "All / Voice 4", "All / Voice 5", "All / Voice 6", "All / Voice 7", "Even / Free", "Even / Voice 1", "Even / Voice 2", "Even / Voice 3", "Even / Voice 4", "Even / Voice 5", "Even / Voice 6", "Even / Voice 7", "Odd / Free", "Odd / Voice 1", "Odd / Voice 2", "Odd / Voice 3", "Odd / Voice 4", "Odd / Voice 5", "Odd / Voice 6", "Odd / Voice 7", "1->7 / Free", "1->7 / Voice 1", "1->7 / Voice 2", "1->7 / Voice 3", "1->7 / Voice 4", "1->7 / Voice 5", "1->7 / Voice 6", "1->7 / Voice 7", "7->1 / Free", "7->1 / Voice 1", "7->1 / Voice 2", "7->1 / Voice 3", "7->1 / Voice 4", "7->1 / Voice 5", "7->1 / Voice 6", "7->1 / Voice 7"], "cc": 97, "send": [0, 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 19, 20, 21, 22, 23, 32, 33, 34, 35, 36, 37, 38, 39, 48, 49, 50, 51, 52, 53, 54, 55, 64, 65, 66, 67, 68, 69, 70, 71]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Volume", "cc": 7},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Portamento switch", "cc": 65},
+      {"name": "Hold", "cc": 64},
+      {"name": "Pitch bend range", "cc": 50}
+    ] }
+  ]
+}

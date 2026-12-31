@@ -1,0 +1,72 @@
+{
+  "name": "Korg microKORG",
+  "from": "midi.guide, KORG microKORG (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Wave", "options": ["Saw", "Square", "Tri", "Sin", "Vox wave", "DWGS", "Noise", "Audio in"], "cc": 77, "send": [0, 23, 39, 55, 71, 87, 103, 127]},
+      {"name": "Control 1", "cc": 14},
+      {"name": "Control 2", "cc": 15}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Wave", "options": ["Saw", "Square", "Tri"], "cc": 78, "send": [0, 64, 127]},
+      {"name": "OSC mod", "options": ["Off", "Ring", "Sync", "Ring sync"], "cc": 82, "send": [0, 47, 79, 127]},
+      {"name": "Semitone", "cc": 18},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 19, "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "OSC 1 level", "cc": 20},
+      {"name": "OSC 2 level", "cc": 21},
+      {"name": "Vocoder inst level", "cc": 21},
+      {"name": "Noise level", "cc": 22}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "options": ["-24LPF", "-12LPF", "-12BPF", "-12HPF"], "cc": 83, "send": [0, 47, 79, 127]},
+      {"name": "Vocoder formant shift", "options": ["0", "+1", "+2", "-1", "-2"], "cc": 83, "send": [0, 38, 64, 89, 127]},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Vocoder filter cutoff", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Resonance", "cc": 71},
+      {"name": "EG intensity", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Vocoder mod intensity", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "EG decay", "cc": 24},
+      {"name": "EG sustain", "cc": 25},
+      {"name": "EG release", "cc": 26}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Vocoder direct level", "cc": 10},
+      {"name": "Distortion", "options": ["Off", "On"], "cc": 92, "send": [0, 127]}
+    ] },
+    { "name": "Amp EG", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 wave", "options": ["Saw", "Square", "Tri", "S/H"], "cc": 87, "send": [0, 47, 79, 127]},
+      {"name": "1 frequency", "cc": 27},
+      {"name": "2 wave", "options": ["Saw", "Square", "Tri", "S/H"], "cc": 88, "send": [0, 47, 79, 127]},
+      {"name": "2 frequency", "cc": 76}
+    ] },
+    { "name": "Patch intensity", "params": [
+      {"name": "Patch 1 intensity", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Patch 2 intensity", "min": -64, "max": 63, "cc": 29, "add": 64},
+      {"name": "Patch 3 intensity", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "Patch 4 intensity", "min": -64, "max": 63, "cc": 31, "add": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Pitch Portamento", "cc": 5},
+      {"name": "Audio in Vocoder HPF level", "cc": 18},
+      {"name": "Audio in Vocoder Thresh", "cc": 19},
+      {"name": "Filter EG attack", "cc": 23},
+      {"name": "Mod FX LFO speed", "cc": 12},
+      {"name": "Mod FX depth", "cc": 93},
+      {"name": "Delay time", "cc": 13},
+      {"name": "Delay depth", "cc": 94},
+      {"name": "MIDI Timbre select", "cc": 95},
+      {"name": "MIDI Sync control", "options": ["Off", "On"], "cc": 90, "send": [0, 127]}
+    ] }
+  ]
+}

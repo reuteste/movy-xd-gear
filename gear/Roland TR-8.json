@@ -1,0 +1,72 @@
+{
+  "name": "Roland TR-8",
+  "from": "midi.guide, Roland TR-8 (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "External IN Level", "cc": 12},
+      {"name": "LT Level", "cc": 48},
+      {"name": "MT Level", "cc": 51},
+      {"name": "HT Level", "cc": 54},
+      {"name": "RS Level", "cc": 57},
+      {"name": "HC Level", "cc": 60},
+      {"name": "CH Level", "cc": 63},
+      {"name": "OH Level", "cc": 82},
+      {"name": "CC Level", "cc": 85},
+      {"name": "RC Level", "cc": 88}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "LT Decay", "cc": 47},
+      {"name": "MT Decay", "cc": 50},
+      {"name": "HT Decay", "cc": 53},
+      {"name": "RS Decay", "cc": 56},
+      {"name": "HC Decay", "cc": 59},
+      {"name": "CH Decay", "cc": 62},
+      {"name": "OH Decay", "cc": 81},
+      {"name": "CC Decay", "cc": 84},
+      {"name": "RC Decay", "cc": 87}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Delay Level", "cc": 16},
+      {"name": "Delay Time", "cc": 17},
+      {"name": "Delay Feedback", "cc": 18},
+      {"name": "Reverb Time", "cc": 89},
+      {"name": "Reverb Gate", "cc": 90},
+      {"name": "Reverb Level", "cc": 91}
+    ] },
+    { "name": "Arp Seq", "params": [
+      {"name": "Shuffle", "cc": 9}
+    ] },
+    { "name": "BD", "params": [
+      {"name": "Tune", "cc": 20},
+      {"name": "Attack", "cc": 21},
+      {"name": "Comp", "cc": 22},
+      {"name": "Decay", "cc": 23},
+      {"name": "Level", "cc": 24}
+    ] },
+    { "name": "SD", "params": [
+      {"name": "Tune", "cc": 25},
+      {"name": "Snappy", "cc": 26},
+      {"name": "Comp", "cc": 27},
+      {"name": "Decay", "cc": 28},
+      {"name": "Level", "cc": 29}
+    ] },
+    { "name": "More", "params": [
+      {"name": "External IN Side Chain", "cc": 13},
+      {"name": "LT Tune", "cc": 46},
+      {"name": "MT Tune", "cc": 49},
+      {"name": "HT Tune", "cc": 52},
+      {"name": "RS Tune", "cc": 55},
+      {"name": "HC Tune", "cc": 58},
+      {"name": "CH Tune", "cc": 61},
+      {"name": "Scatter Type", "cc": 68},
+      {"name": "Scatter Depth", "cc": 69},
+      {"name": "Scatter SW", "cc": 70},
+      {"name": "Accent", "cc": 71},
+      {"name": "OH Tune", "cc": 80},
+      {"name": "CC Tune", "cc": 83},
+      {"name": "RC Tune", "cc": 86}
+    ] }
+  ]
+}

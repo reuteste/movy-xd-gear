@@ -1,0 +1,18 @@
+{
+  "name": "Roland SPD-20 PRO",
+  "from": "midi.guide, Roland SPD-20 PRO (CC BY-SA 4.0)",
+  "channel": 10,
+  "plays": "drum",
+  "pages": [
+    { "name": "Hi-hat control", "params": [
+      {"name": "Hi-hat pedal Pos (1:MOD)", "cc": 1},
+      {"name": "Hi-hat pedal Pos (2:BREATH)", "cc": 2},
+      {"name": "Hi-hat pedal Pos (4:FOOT)", "cc": 4},
+      {"name": "Hi-hat pedal Pos (11:EXP)", "cc": 11},
+      {"name": "Hi-hat pedal Pos (16:GEN1)", "cc": 16},
+      {"name": "Hi-hat pedal Pos (17:GEN2)", "cc": 17},
+      {"name": "Hi-hat pedal Pos (18:GEN3)", "cc": 18},
+      {"name": "Hi-hat pedal Pos (19:GEN4)", "cc": 19}
+    ] }
+  ]
+}

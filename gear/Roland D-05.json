@@ -1,0 +1,13 @@
+{
+  "name": "Roland D-05",
+  "from": "midi.guide, Roland D-05 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "All CCs", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Volume", "cc": 7},
+      {"name": "Hold 1", "cc": 64}
+    ] }
+  ]
+}

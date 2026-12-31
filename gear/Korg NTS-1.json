@@ -1,0 +1,54 @@
+{
+  "name": "Korg NTS-1",
+  "from": "midi.guide, KORG NTS-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Envelope Generator", "params": [
+      {"name": "Type", "options": ["ADSR", "AHR", "AR", "AR loop", "Open"], "cc": 14, "send": [0, 25, 50, 75, 127]},
+      {"name": "Attack", "cc": 16},
+      {"name": "Release", "cc": 19}
+    ] },
+    { "name": "Tremolo", "params": [
+      {"name": "Depth", "cc": 20},
+      {"name": "Rate", "cc": 21}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "LFO Rate", "cc": 24},
+      {"name": "LFO Depth", "cc": 26},
+      {"name": "Type", "options": ["Sawtooth", "Tri", "Square", "VPM", "Waves (User)"], "cc": 53, "send": [0, 25, 50, 75, 127]},
+      {"name": "Shape", "cc": 54},
+      {"name": "Alt", "cc": 55}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Time", "cc": 28},
+      {"name": "Depth", "cc": 29}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 30},
+      {"name": "Depth", "cc": 31},
+      {"name": "Mix", "cc": 33}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Time", "cc": 34},
+      {"name": "Depth", "cc": 35},
+      {"name": "Mix", "min": -64, "max": 63, "cc": 36, "add": 64}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "options": ["Lowpass-2pole", "Lowpass-4 pole", "Bandpass-2pole", "Bandpass-4pole", "Highpass-2 pole", "Highpass-4pole", "Off"], "cc": 42, "send": [0, 18, 36, 54, 72, 90, 127]},
+      {"name": "Cutoff", "cc": 43},
+      {"name": "Resonance", "cc": 44},
+      {"name": "Sweep Depth", "min": -64, "max": 63, "cc": 45, "add": 64},
+      {"name": "Sweep Rate", "cc": 46}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Modulation type", "options": ["Off", "Chorus", "Ensemble", "Phase", "Flanger"], "cc": 88, "send": [0, 25, 50, 75, 127]},
+      {"name": "Delay type", "options": ["Off", "Stereo", "MNono", "Ping pong", "Highpass", "Tape"], "cc": 89, "send": [0, 21, 42, 63, 84, 127]},
+      {"name": "Reverb type", "options": ["Off", "Hall", "Plate", "Space", "Riser", "Submarine"], "cc": 90, "send": [0, 21, 42, 63, 84, 127]}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Pattern", "options": ["Up", "Down", "Up-down", "Down-up", "Conv", "Div", "Conv-div", "Div-conv", "Rand", "Stoch"], "cc": 117, "send": [0, 12, 24, 36, 48, 60, 72, 84, 96, 127]},
+      {"name": "Intervals", "options": ["Oct", "Maj", "Sus", "Aug", "Min", "Dim"], "cc": 118, "send": [0, 21, 42, 63, 84, 127]},
+      {"name": "Length", "cc": 119}
+    ] }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "Nord Stage 3",
+  "from": "midi.guide, Nord Stage 3 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Global", "params": [
+      {"name": "Live mode", "cc": 2},
+      {"name": "Song mode", "cc": 3},
+      {"name": "Song part", "cc": 5},
+      {"name": "Panel enable", "cc": 6},
+      {"name": "Panel focus", "cc": 8}
+    ] },
+    { "name": "Organ", "params": [
+      {"name": "Enable", "cc": 9},
+      {"name": "Level", "cc": 13},
+      {"name": "Octave shift", "cc": 12},
+      {"name": "Model", "cc": 14},
+      {"name": "Preset", "cc": 15},
+      {"name": "Vibrato enable", "cc": 27},
+      {"name": "Vibrato type", "cc": 26},
+      {"name": "Percussion enable", "cc": 25},
+      {"name": "Percussion harmonic", "cc": 28},
+      {"name": "Percussion speed", "cc": 29},
+      {"name": "Percussion level", "cc": 30}
+    ] },
+    { "name": "Organ: Drawbars", "params": [
+      {"name": "Drawbar 1", "cc": 16},
+      {"name": "Drawbar 2", "cc": 17},
+      {"name": "Drawbar 3", "cc": 18},
+      {"name": "Drawbar 4", "cc": 19},
+      {"name": "Drawbar 5", "cc": 20},
+      {"name": "Drawbar 6", "cc": 21},
+      {"name": "Drawbar 7", "cc": 22},
+      {"name": "Drawbar 8", "cc": 23},
+      {"name": "Drawbar 9", "cc": 24}
+    ] },
+    { "name": "Piano", "params": [
+      {"name": "Enable", "cc": 33},
+      {"name": "Level", "cc": 34},
+      {"name": "Octave shift", "cc": 35},
+      {"name": "Type", "cc": 36},
+      {"name": "Model", "cc": 37},
+      {"name": "Variation", "cc": 38},
+      {"name": "Layer detune", "cc": 39},
+      {"name": "EQ", "cc": 40}
+    ] },
+    { "name": "Synth", "params": [
+      {"name": "Enable", "cc": 42},
+      {"name": "Level", "cc": 43},
+      {"name": "Octave shift", "cc": 44},
+      {"name": "Voice mode", "cc": 49},
+      {"name": "Unison", "cc": 50},
+      {"name": "Vibrato mode", "cc": 51},
+      {"name": "Glide rate", "cc": 48},
+      {"name": "Keyboard hold", "cc": 78}
+    ] },
+    { "name": "Synth: Oscillator", "params": [
+      {"name": "Configuration", "cc": 45},
+      {"name": "Wave", "cc": 47},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 55, "add": 64},
+      {"name": "Control", "cc": 56},
+      {"name": "Modulation", "cc": 58}
+    ] },
+    { "name": "Synth: Mod Env", "params": [
+      {"name": "Attack", "cc": 52},
+      {"name": "Decay", "cc": 53},
+      {"name": "Velocity", "cc": 54},
+      {"name": "Release", "cc": 57}
+    ] },
+    { "name": "Synth: Filter", "params": [
+      {"name": "Type", "cc": 65},
+      {"name": "Frequency", "cc": 59},
+      {"name": "Resonance", "cc": 60},
+      {"name": "Drive", "cc": 61},
+      {"name": "Keyboard track", "cc": 63},
+      {"name": "LFO amount", "cc": 62},
+      {"name": "Modulation", "min": -64, "max": 63, "cc": 73, "add": 64}
+    ] },
+    { "name": "Synth: Amplifier Env", "params": [
+      {"name": "Attack", "cc": 68},
+      {"name": "Decay", "cc": 69},
+      {"name": "Release", "cc": 71},
+      {"name": "Velocity", "cc": 72}
+    ] },
+    { "name": "Synth: LFO", "params": [
+      {"name": "Rate", "cc": 79},
+      {"name": "Wave", "cc": 80}
+    ] },
+    { "name": "Synth: Arpeggiator", "params": [
+      {"name": "Rate", "cc": 74},
+      {"name": "Pattern", "cc": 75},
+      {"name": "Range", "cc": 76},
+      {"name": "Run", "cc": 77}
+    ] },
+    { "name": "Effect 1", "params": [
+      {"name": "Enable", "cc": 82},
+      {"name": "Type", "cc": 83},
+      {"name": "Source", "cc": 84},
+      {"name": "Amount", "cc": 85},
+      {"name": "Rate", "cc": 86}
+    ] },
+    { "name": "Effect 2", "params": [
+      {"name": "Enable", "cc": 91},
+      {"name": "Type", "cc": 87},
+      {"name": "Source", "cc": 88},
+      {"name": "Amount", "cc": 89},
+      {"name": "Rate", "cc": 90}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Enable", "cc": 97},
+      {"name": "Source", "cc": 92},
+      {"name": "Amount", "cc": 93},
+      {"name": "Rate", "cc": 94},
+      {"name": "Feedback", "cc": 95},
+      {"name": "Mode", "cc": 96},
+      {"name": "Ping-pong", "cc": 98},
+      {"name": "Filter type", "cc": 99}
+    ] },
+    { "name": "Amp/EQ", "params": [
+      {"name": "Enable", "cc": 105},
+      {"name": "Type", "cc": 100},
+      {"name": "Source", "cc": 106},
+      {"name": "Drive", "cc": 101},
+      {"name": "Bass", "min": -64, "max": 63, "cc": 102, "add": 64},
+      {"name": "Mid", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Mid frequency", "cc": 107},
+      {"name": "Treble", "min": -64, "max": 63, "cc": 104, "add": 64}
+    ] },
+    { "name": "Rotary", "params": [
+      {"name": "Enable", "cc": 111},
+      {"name": "Source", "cc": 109},
+      {"name": "Speed", "cc": 108},
+      {"name": "Drive", "cc": 110}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Enable", "cc": 116},
+      {"name": "Type", "cc": 115},
+      {"name": "Bright", "cc": 112},
+      {"name": "Amount", "cc": 113}
+    ] },
+    { "name": "Compressor", "params": [
+      {"name": "Enable", "cc": 118},
+      {"name": "Amount", "cc": 117},
+      {"name": "Mode", "cc": 119}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Sostenuto", "cc": 66},
+      {"name": "Soft pedal", "cc": 67}
+    ] }
+  ]
+}

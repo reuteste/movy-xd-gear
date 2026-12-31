@@ -1,0 +1,83 @@
+{
+  "name": "Beetlecrab Vector",
+  "from": "midi.guide, Beetlecrab.audio Vector (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Orbiter", "params": [
+      {"name": "Center position X", "min": -64, "max": 63, "cc": 3, "add": 64},
+      {"name": "Center position Y", "min": -64, "max": 63, "cc": 4, "add": 64},
+      {"name": "Width", "cc": 5},
+      {"name": "Height", "cc": 48},
+      {"name": "Lissajous warp X", "cc": 7},
+      {"name": "Lissajous warp Y", "cc": 8},
+      {"name": "Suborbit size", "cc": 2},
+      {"name": "Suborbit speed", "cc": 47},
+      {"name": "Orbit attack", "cc": 43},
+      {"name": "Orbit decay", "cc": 44},
+      {"name": "Orbit release", "cc": 45}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 13},
+      {"name": "Decay", "cc": 14},
+      {"name": "Sustain", "cc": 15},
+      {"name": "Release", "cc": 50}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Amount", "cc": 10},
+      {"name": "Size", "cc": 23},
+      {"name": "Colour", "cc": 24}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Mix", "cc": 11},
+      {"name": "Speed", "cc": 28},
+      {"name": "Depth", "cc": 29},
+      {"name": "Colour", "cc": 30}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Mix", "cc": 12},
+      {"name": "Time", "cc": 26},
+      {"name": "Feedback", "cc": 27}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Vibrato depth", "cc": 18},
+      {"name": "Vibrato speed", "cc": 51},
+      {"name": "Tremolo speed", "cc": 19},
+      {"name": "Tremolo depth", "cc": 20}
+    ] },
+    { "name": "Mono", "params": [
+      {"name": "Stack volume", "cc": 33},
+      {"name": "Detune stack", "cc": 34},
+      {"name": "Glide", "cc": 35},
+      {"name": "Voices", "cc": 36}
+    ] },
+    { "name": "Dual", "params": [
+      {"name": "Follower volume", "cc": 37},
+      {"name": "Suborbit offset", "cc": 39},
+      {"name": "Stereo bias", "min": -64, "max": 63, "cc": 40, "add": 64},
+      {"name": "Detune follower", "min": -64, "max": 63, "cc": 52, "add": 64}
+    ] },
+    { "name": "Routing", "params": [
+      {"name": "Routable parameter", "cc": 1},
+      {"name": "Routable parameter", "cc": 9},
+      {"name": "Routable parameter", "cc": 16},
+      {"name": "Routable parameter", "cc": 17},
+      {"name": "Routable parameter", "cc": 89},
+      {"name": "Routable parameter", "cc": 114},
+      {"name": "Routable parameter", "cc": 115}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Volume", "cc": 49},
+      {"name": "Damper/Sus pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Sostenuto pedal", "options": ["Off", "On"], "cc": 66, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Filter Global Reso", "cc": 25},
+      {"name": "Drive amount", "cc": 21},
+      {"name": "Drive colour", "cc": 22},
+      {"name": "Arp note length", "cc": 31},
+      {"name": "Arp humanize", "cc": 46},
+      {"name": "Poly Detune drift", "cc": 41},
+      {"name": "Poly Stereo scatter", "cc": 42}
+    ] }
+  ]
+}

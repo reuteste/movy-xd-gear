@@ -1,0 +1,37 @@
+{
+  "name": "Korg Electribe ER-1",
+  "from": "midi.guide, KORG Electribe ER-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Oscillator", "params": [
+      {"name": "Pitch", "nrpn": 258, "bytes": 1},
+      {"name": "Mod Depth", "min": -64, "max": 63, "nrpn": 262, "bytes": 1, "add": 64},
+      {"name": "Mod Speed", "nrpn": 261, "bytes": 1},
+      {"name": "Mod Type", "options": ["Saw wave", "Square wave", "Triangle wave", "Random pitch", "Noise decay", "Decline ramp"], "nrpn": 260, "bytes": 1},
+      {"name": "Wave", "nrpn": 259, "bytes": 1}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Decay", "nrpn": 264, "bytes": 1},
+      {"name": "Level", "nrpn": 263, "bytes": 1},
+      {"name": "Pan", "min": -64, "max": 63, "nrpn": 257, "bytes": 1, "add": 64},
+      {"name": "Low Boost", "nrpn": 256, "bytes": 1}
+    ] },
+    { "name": "Motion Seq", "params": [
+      {"name": "Motion Seq", "options": ["Off", "Smooth", "Trig Hold"], "nrpn": 265, "bytes": 1}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Type", "max": 2, "nrpn": 363, "bytes": 1},
+      {"name": "Depth", "nrpn": 356, "bytes": 1},
+      {"name": "Time", "nrpn": 357, "bytes": 1}
+    ] },
+    { "name": "Ring Mod", "params": [
+      {"name": "Ring Mod 1", "options": ["Off", "On"], "nrpn": 358, "bytes": 1, "send": [0, 127]},
+      {"name": "Ring Mod 2", "options": ["Off", "On"], "nrpn": 359, "bytes": 1, "send": [0, 127]}
+    ] },
+    { "name": "Mute", "params": [
+      {"name": "Synths", "max": 15, "nrpn": 365, "bytes": 1},
+      {"name": "PCM/Audio", "max": 63, "nrpn": 366, "bytes": 1}
+    ] }
+  ]
+}

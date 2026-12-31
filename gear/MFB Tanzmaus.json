@@ -1,0 +1,53 @@
+{
+  "name": "MFB Tanzmaus",
+  "from": "midi.guide, MFB Tanzmaus (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "BD", "params": [
+      {"name": "ATT", "cc": 2},
+      {"name": "DEC", "cc": 64},
+      {"name": "Pitch", "cc": 65},
+      {"name": "Tune", "cc": 3},
+      {"name": "Noise", "cc": 4},
+      {"name": "Noise DEC", "cc": 5},
+      {"name": "Dist", "cc": 6},
+      {"name": "Trigger", "cc": 66}
+    ] },
+    { "name": "SD", "params": [
+      {"name": "Tune", "cc": 11},
+      {"name": "Noise", "cc": 13},
+      {"name": "Noise DEC", "cc": 67},
+      {"name": "Trigger", "cc": 70},
+      {"name": "Decay Tone", "cc": 71}
+    ] },
+    { "name": "CP", "params": [
+      {"name": "Decay", "cc": 75},
+      {"name": "Filter", "cc": 18},
+      {"name": "Attack", "cc": 76},
+      {"name": "Trigger", "cc": 77}
+    ] },
+    { "name": "TT", "params": [
+      {"name": "Tune", "cc": 19},
+      {"name": "Decay", "cc": 20},
+      {"name": "Trigger", "cc": 78},
+      {"name": "Attack", "cc": 79},
+      {"name": "Pitch", "cc": 82},
+      {"name": "PAN", "cc": 73}
+    ] },
+    { "name": "SP 1", "params": [
+      {"name": "Tune", "cc": 84},
+      {"name": "Decay", "cc": 85},
+      {"name": "Sample1", "cc": 86},
+      {"name": "Sample2", "cc": 87},
+      {"name": "Attack", "cc": 88}
+    ] },
+    { "name": "SP 2", "params": [
+      {"name": "Tune", "cc": 89},
+      {"name": "Decay", "cc": 90},
+      {"name": "Sample1", "cc": 91},
+      {"name": "Sample2", "cc": 92},
+      {"name": "Attack", "cc": 93}
+    ] }
+  ]
+}

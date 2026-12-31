@@ -1,0 +1,225 @@
+{
+  "name": "Korg RADIAS",
+  "from": "midi.guide, KORG RADIAS (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Wave", "options": ["Saw", "Square", "Triangle", "Sine", "Formant", "Noise", "Synth PCM", "Drum PCM", "Audio in"], "cc": 8, "send": [0, 20, 34, 48, 62, 76, 90, 104, 127]},
+      {"name": "Modulation type", "options": ["Waveform", "Cross", "Unison", "VPM"], "cc": 9, "send": [0, 47, 79, 127]},
+      {"name": "Control 1", "cc": 15},
+      {"name": "Control 2", "cc": 17}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Wave", "options": ["Saw", "Square", "Triangle", "Sine"], "cc": 18, "send": [0, 47, 79, 127]},
+      {"name": "Modulation type", "options": ["Off", "Ring", "Sync", "Ring plus sync"], "cc": 19, "send": [0, 47, 79, 127]},
+      {"name": "Semitone", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 21, "add": 64}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1 level", "cc": 23},
+      {"name": "Oscillator 2 level", "cc": 24},
+      {"name": "Noise level", "cc": 25}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Routing", "options": ["Single", "Serial", "Parallel", "Individual"], "cc": 26, "send": [0, 47, 79, 127]}
+    ] },
+    { "name": "Filter 1", "params": [
+      {"name": "Type balance", "cc": 27},
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "EG1 intensity", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Keyboard track", "min": -64, "max": 63, "cc": 28, "add": 64}
+    ] },
+    { "name": "Filter 2", "params": [
+      {"name": "Type", "options": ["LPF", "HPF", "BPF", "Comb"], "cc": 29, "send": [0, 47, 79, 127]},
+      {"name": "Cutoff", "cc": 30},
+      {"name": "Resonance", "cc": 68},
+      {"name": "EG1 intensity", "min": -64, "max": 63, "cc": 69, "add": 64},
+      {"name": "Keyboard track", "min": -64, "max": 63, "cc": 82, "add": 64}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Level", "default": 127, "cc": 7},
+      {"name": "Panpot", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Drive depth", "cc": 83},
+      {"name": "Drive switch", "options": ["Off", "Drive", "Waveshape"], "cc": 84, "send": [0, 63, 127]}
+    ] },
+    { "name": "EG 1", "params": [
+      {"name": "Attack", "cc": 85},
+      {"name": "Decay", "cc": 86},
+      {"name": "Sustain", "cc": 87},
+      {"name": "Release", "cc": 88}
+    ] },
+    { "name": "EG 2", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 70},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Wave", "options": ["Saw", "Square", "Triangle", "Sample and hold"], "cc": 89, "send": [0, 47, 79, 127]},
+      {"name": "1 Frequency", "cc": 90},
+      {"name": "2 Wave", "options": ["Saw", "Square", "Triangle", "Sample and hold"], "cc": 102, "send": [0, 47, 79, 127]},
+      {"name": "2 Frequency", "cc": 76}
+    ] },
+    { "name": "Virtual Patch", "params": [
+      {"name": "Patch 1 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 512, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 2 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 513, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 3 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 514, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 4 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 515, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 5 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 516, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 6 source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 517, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]},
+      {"name": "Patch 1 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 520, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 2 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 521, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 3 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 522, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 4 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 523, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 5 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 524, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 6 Dest", "options": ["Pitch", "OSC2 pitch", "OSC1 control", "OSC1 level", "OSC2 level", "Noise level", "Filter 1 type", "Filter 1 cutoff", "Filter 1 resonance", "Filter 2 cutoff", "Drive or WS depth", "Amp level", "Panpot", "LFO 1 frequency", "LFO 2 frequency"], "nrpn": 525, "bytes": 1, "send": [0, 11, 19, 27, 35, 43, 51, 59, 67, 75, 83, 91, 99, 107, 127]},
+      {"name": "Patch 1 intensity", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Patch 2 intensity", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Patch 3 intensity", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Patch 4 intensity", "min": -64, "max": 63, "cc": 106, "add": 64},
+      {"name": "Patch 5 intensity", "min": -64, "max": 63, "cc": 107, "add": 64},
+      {"name": "Patch 6 intensity", "min": -64, "max": 63, "cc": 108, "add": 64}
+    ] },
+    { "name": "Modulation Sequencer", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 111, "send": [0, 127]}
+    ] },
+    { "name": "Mod Sequencer 1", "params": [
+      {"name": "Step 1 value", "min": -64, "max": 63, "nrpn": 528, "bytes": 1, "add": 64},
+      {"name": "Step 2 value", "min": -64, "max": 63, "nrpn": 529, "bytes": 1, "add": 64},
+      {"name": "Step 3 value", "min": -64, "max": 63, "nrpn": 530, "bytes": 1, "add": 64},
+      {"name": "Step 4 value", "min": -64, "max": 63, "nrpn": 531, "bytes": 1, "add": 64},
+      {"name": "Step 5 value", "min": -64, "max": 63, "nrpn": 532, "bytes": 1, "add": 64},
+      {"name": "Step 6 value", "min": -64, "max": 63, "nrpn": 533, "bytes": 1, "add": 64},
+      {"name": "Step 7 value", "min": -64, "max": 63, "nrpn": 534, "bytes": 1, "add": 64},
+      {"name": "Step 8 value", "min": -64, "max": 63, "nrpn": 535, "bytes": 1, "add": 64},
+      {"name": "Step 9 value", "min": -64, "max": 63, "nrpn": 536, "bytes": 1, "add": 64},
+      {"name": "Step 10 value", "min": -64, "max": 63, "nrpn": 537, "bytes": 1, "add": 64},
+      {"name": "Step 11 value", "min": -64, "max": 63, "nrpn": 538, "bytes": 1, "add": 64},
+      {"name": "Step 12 value", "min": -64, "max": 63, "nrpn": 539, "bytes": 1, "add": 64},
+      {"name": "Step 13 value", "min": -64, "max": 63, "nrpn": 540, "bytes": 1, "add": 64},
+      {"name": "Step 14 value", "min": -64, "max": 63, "nrpn": 541, "bytes": 1, "add": 64},
+      {"name": "Step 15 value", "min": -64, "max": 63, "nrpn": 542, "bytes": 1, "add": 64},
+      {"name": "Step 16 value", "min": -64, "max": 63, "nrpn": 543, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Mod Sequencer 2", "params": [
+      {"name": "Step 1 value", "min": -64, "max": 63, "nrpn": 544, "bytes": 1, "add": 64},
+      {"name": "Step 2 value", "min": -64, "max": 63, "nrpn": 545, "bytes": 1, "add": 64},
+      {"name": "Step 3 value", "min": -64, "max": 63, "nrpn": 546, "bytes": 1, "add": 64},
+      {"name": "Step 4 value", "min": -64, "max": 63, "nrpn": 547, "bytes": 1, "add": 64},
+      {"name": "Step 5 value", "min": -64, "max": 63, "nrpn": 548, "bytes": 1, "add": 64},
+      {"name": "Step 6 value", "min": -64, "max": 63, "nrpn": 549, "bytes": 1, "add": 64},
+      {"name": "Step 7 value", "min": -64, "max": 63, "nrpn": 550, "bytes": 1, "add": 64},
+      {"name": "Step 8 value", "min": -64, "max": 63, "nrpn": 551, "bytes": 1, "add": 64},
+      {"name": "Step 9 value", "min": -64, "max": 63, "nrpn": 552, "bytes": 1, "add": 64},
+      {"name": "Step 10 value", "min": -64, "max": 63, "nrpn": 553, "bytes": 1, "add": 64},
+      {"name": "Step 11 value", "min": -64, "max": 63, "nrpn": 554, "bytes": 1, "add": 64},
+      {"name": "Step 12 value", "min": -64, "max": 63, "nrpn": 555, "bytes": 1, "add": 64},
+      {"name": "Step 13 value", "min": -64, "max": 63, "nrpn": 556, "bytes": 1, "add": 64},
+      {"name": "Step 14 value", "min": -64, "max": 63, "nrpn": 557, "bytes": 1, "add": 64},
+      {"name": "Step 15 value", "min": -64, "max": 63, "nrpn": 558, "bytes": 1, "add": 64},
+      {"name": "Step 16 value", "min": -64, "max": 63, "nrpn": 559, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Mod Sequencer 3", "params": [
+      {"name": "Step 1 value", "min": -64, "max": 63, "nrpn": 560, "bytes": 1, "add": 64},
+      {"name": "Step 2 value", "min": -64, "max": 63, "nrpn": 561, "bytes": 1, "add": 64},
+      {"name": "Step 3 value", "min": -64, "max": 63, "nrpn": 562, "bytes": 1, "add": 64},
+      {"name": "Step 4 value", "min": -64, "max": 63, "nrpn": 563, "bytes": 1, "add": 64},
+      {"name": "Step 5 value", "min": -64, "max": 63, "nrpn": 564, "bytes": 1, "add": 64},
+      {"name": "Step 6 value", "min": -64, "max": 63, "nrpn": 565, "bytes": 1, "add": 64},
+      {"name": "Step 7 value", "min": -64, "max": 63, "nrpn": 566, "bytes": 1, "add": 64},
+      {"name": "Step 8 value", "min": -64, "max": 63, "nrpn": 567, "bytes": 1, "add": 64},
+      {"name": "Step 9 value", "min": -64, "max": 63, "nrpn": 568, "bytes": 1, "add": 64},
+      {"name": "Step 10 value", "min": -64, "max": 63, "nrpn": 569, "bytes": 1, "add": 64},
+      {"name": "Step 11 value", "min": -64, "max": 63, "nrpn": 570, "bytes": 1, "add": 64},
+      {"name": "Step 12 value", "min": -64, "max": 63, "nrpn": 571, "bytes": 1, "add": 64},
+      {"name": "Step 13 value", "min": -64, "max": 63, "nrpn": 572, "bytes": 1, "add": 64},
+      {"name": "Step 14 value", "min": -64, "max": 63, "nrpn": 573, "bytes": 1, "add": 64},
+      {"name": "Step 15 value", "min": -64, "max": 63, "nrpn": 574, "bytes": 1, "add": 64},
+      {"name": "Step 16 value", "min": -64, "max": 63, "nrpn": 575, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Insert FX 1", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 115, "send": [0, 127]},
+      {"name": "Edit 1", "cc": 12},
+      {"name": "Edit 2", "cc": 112}
+    ] },
+    { "name": "Insert FX 2", "params": [
+      {"name": "Switch", "options": ["Off", "On"], "cc": 116, "send": [0, 127]},
+      {"name": "Edit 1", "cc": 13},
+      {"name": "Edit 2", "cc": 113}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "On/off", "options": ["Off", "On"], "nrpn": 2, "bytes": 1, "send": [0, 127]},
+      {"name": "Octave range", "options": ["1 octave", "2 octaves", "3 octaves", "4 octaves"], "nrpn": 3, "bytes": 1},
+      {"name": "Latch on/off", "options": ["Off", "On"], "nrpn": 4, "bytes": 1, "send": [0, 127]},
+      {"name": "Type", "options": ["Up", "Down", "Alt1", "Alt2", "Random", "Trigger"], "nrpn": 7, "bytes": 1, "send": [0, 31, 52, 73, 94, 127]},
+      {"name": "Gate time", "min": -64, "max": 63, "nrpn": 10, "bytes": 1, "add": 64},
+      {"name": "Select switch", "options": ["Off", "Arpeggiator", "Step Seq 1", "Step Seq 2"], "nrpn": 11, "bytes": 1, "send": [0, 1, 2, 127]}
+    ] },
+    { "name": "Step Sequencer", "params": [
+      {"name": "1 Latch", "options": ["Off", "On"], "nrpn": 20, "bytes": 1, "send": [0, 127]},
+      {"name": "1 Gate time", "min": -64, "max": 63, "nrpn": 26, "bytes": 1, "add": 64},
+      {"name": "2 Latch", "options": ["Off", "On"], "nrpn": 36, "bytes": 1, "send": [0, 127]},
+      {"name": "2 Gate time", "min": -64, "max": 63, "nrpn": 42, "bytes": 1, "add": 64}
+    ] },
+    { "name": "Vocoder", "params": [
+      {"name": "Band 1 level", "nrpn": 576, "bytes": 1},
+      {"name": "Band 2 level", "nrpn": 577, "bytes": 1},
+      {"name": "Band 3 level", "nrpn": 578, "bytes": 1},
+      {"name": "Band 4 level", "nrpn": 579, "bytes": 1},
+      {"name": "Band 5 level", "nrpn": 580, "bytes": 1},
+      {"name": "Band 6 level", "nrpn": 581, "bytes": 1},
+      {"name": "Band 7 level", "nrpn": 582, "bytes": 1},
+      {"name": "Band 8 level", "nrpn": 583, "bytes": 1},
+      {"name": "Band 9 level", "nrpn": 584, "bytes": 1},
+      {"name": "Band 10 level", "nrpn": 585, "bytes": 1},
+      {"name": "Band 11 level", "nrpn": 586, "bytes": 1},
+      {"name": "Band 12 level", "nrpn": 587, "bytes": 1},
+      {"name": "Band 13 level", "nrpn": 588, "bytes": 1},
+      {"name": "Band 14 level", "nrpn": 589, "bytes": 1},
+      {"name": "Band 15 level", "nrpn": 590, "bytes": 1},
+      {"name": "Band 16 level", "nrpn": 591, "bytes": 1},
+      {"name": "Band 1 pan", "min": -64, "max": 63, "nrpn": 592, "bytes": 1, "add": 64},
+      {"name": "Band 2 pan", "min": -64, "max": 63, "nrpn": 593, "bytes": 1, "add": 64},
+      {"name": "Band 3 pan", "min": -64, "max": 63, "nrpn": 594, "bytes": 1, "add": 64},
+      {"name": "Band 4 pan", "min": -64, "max": 63, "nrpn": 595, "bytes": 1, "add": 64},
+      {"name": "Band 5 pan", "min": -64, "max": 63, "nrpn": 596, "bytes": 1, "add": 64},
+      {"name": "Band 6 pan", "min": -64, "max": 63, "nrpn": 597, "bytes": 1, "add": 64},
+      {"name": "Band 7 pan", "min": -64, "max": 63, "nrpn": 598, "bytes": 1, "add": 64},
+      {"name": "Band 8 pan", "min": -64, "max": 63, "nrpn": 599, "bytes": 1, "add": 64},
+      {"name": "Band 9 pan", "min": -64, "max": 63, "nrpn": 600, "bytes": 1, "add": 64},
+      {"name": "Band 10 pan", "min": -64, "max": 63, "nrpn": 601, "bytes": 1, "add": 64},
+      {"name": "Band 11 pan", "min": -64, "max": 63, "nrpn": 602, "bytes": 1, "add": 64},
+      {"name": "Band 12 pan", "min": -64, "max": 63, "nrpn": 603, "bytes": 1, "add": 64},
+      {"name": "Band 13 pan", "min": -64, "max": 63, "nrpn": 604, "bytes": 1, "add": 64},
+      {"name": "Band 14 pan", "min": -64, "max": 63, "nrpn": 605, "bytes": 1, "add": 64},
+      {"name": "Band 15 pan", "min": -64, "max": 63, "nrpn": 606, "bytes": 1, "add": 64},
+      {"name": "Band 16 pan", "min": -64, "max": 63, "nrpn": 607, "bytes": 1, "add": 64},
+      {"name": "Fc mod source", "options": ["EG1", "EG2", "EG3", "LFO 1", "LFO 2", "Velocity", "Pitch bend", "Mod wheel", "Keyboard track", "Envelope follower", "MIDI 1", "MIDI 2", "MIDI 3", "MIDI 4", "MIDI 5"], "nrpn": 608, "bytes": 1, "send": [0, 12, 20, 29, 37, 46, 54, 63, 71, 80, 88, 97, 105, 114, 127]}
+    ] },
+    { "name": "Timbres", "params": [
+      {"name": "Timbre 1 switch", "options": ["Off", "On"], "nrpn": 640, "bytes": 1, "send": [0, 127]},
+      {"name": "Timbre 2 switch", "options": ["Off", "On"], "nrpn": 641, "bytes": 1, "send": [0, 127]},
+      {"name": "Timbre 3 switch", "options": ["Off", "On"], "nrpn": 642, "bytes": 1, "send": [0, 127]},
+      {"name": "Timbre 4 switch", "options": ["Off", "On"], "nrpn": 643, "bytes": 1, "send": [0, 127]},
+      {"name": "Vocoder switch", "options": ["Off", "On"], "nrpn": 644, "bytes": 1, "send": [0, 127]}
+    ] },
+    { "name": "Controllers", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Breath control", "cc": 2},
+      {"name": "Foot control", "cc": 4},
+      {"name": "Expression", "default": 127, "cc": 11},
+      {"name": "Sustain", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Portamento switch", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Foot switch", "options": ["Off", "On"], "cc": 82, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Unison switch", "options": ["Off", "On"], "cc": 3, "send": [0, 127]},
+      {"name": "Pitch Porta time", "cc": 5},
+      {"name": "EQ High gain", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "EQ Low gain", "min": -64, "max": 63, "cc": 110, "add": 64},
+      {"name": "Master FX Switch", "options": ["Off", "On"], "cc": 94, "send": [0, 127]},
+      {"name": "Master FX Edit", "cc": 114}
+    ] }
+  ]
+}

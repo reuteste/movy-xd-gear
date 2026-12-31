@@ -1,0 +1,151 @@
+{
+  "name": "Modor NF-1",
+  "from": "midi.guide, Modor NF-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "MOD LFO1", "cc": 13},
+      {"name": "MOD ENV2", "cc": 16},
+      {"name": "MOD ENV3", "cc": 17},
+      {"name": "MOD ENV4", "cc": 18},
+      {"name": "Coarse", "cc": 55},
+      {"name": "Fine", "cc": 58},
+      {"name": "VOL", "cc": 61},
+      {"name": "MOD", "cc": 65}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "MOD LFO1", "cc": 14},
+      {"name": "Coarse", "cc": 56},
+      {"name": "Fine", "cc": 59},
+      {"name": "VOL", "cc": 62},
+      {"name": "MOD", "cc": 66}
+    ] },
+    { "name": "OSC 3", "params": [
+      {"name": "MOD LFO1", "cc": 15},
+      {"name": "Coarse", "cc": 57},
+      {"name": "Fine", "cc": 60},
+      {"name": "VOL", "cc": 63},
+      {"name": "MOD", "cc": 67}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "ENV2", "cc": 31},
+      {"name": "LFO2", "cc": 37},
+      {"name": "Keyb", "cc": 38},
+      {"name": "Type", "cc": 68},
+      {"name": "Freq", "cc": 71},
+      {"name": "Reso", "cc": 74}
+    ] },
+    { "name": "Env", "params": [
+      {"name": "Pitch ENV1", "cc": 19},
+      {"name": "Formant ENV3", "cc": 39}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "ENV1 T1", "cc": 78},
+      {"name": "ENV1 T2", "cc": 82},
+      {"name": "ENV1 T3", "cc": 86},
+      {"name": "ENV1 T4", "cc": 90},
+      {"name": "ENV1 L1", "cc": 94},
+      {"name": "ENV1 L2", "cc": 98},
+      {"name": "ENV1 L3", "cc": 102}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "ENV2 T1", "cc": 79},
+      {"name": "ENV2 T2", "cc": 83},
+      {"name": "ENV2 T3", "cc": 87},
+      {"name": "ENV2 T4", "cc": 91},
+      {"name": "ENV2 L1", "cc": 95},
+      {"name": "ENV2 L2", "cc": 99},
+      {"name": "ENV2 L3", "cc": 103}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "ENV3 T1", "cc": 80},
+      {"name": "ENV3 T2", "cc": 84},
+      {"name": "ENV3 T3", "cc": 88},
+      {"name": "ENV3 T4", "cc": 92},
+      {"name": "ENV3 L1", "cc": 96},
+      {"name": "ENV3 L2", "cc": 100},
+      {"name": "ENV3 L3", "cc": 104}
+    ] },
+    { "name": "ENV 4", "params": [
+      {"name": "ENV4 T1", "cc": 81},
+      {"name": "ENV4 T2", "cc": 85},
+      {"name": "ENV4 T3", "cc": 89},
+      {"name": "ENV4 T4", "cc": 93},
+      {"name": "ENV4 L1", "cc": 97},
+      {"name": "ENV4 L2", "cc": 101},
+      {"name": "ENV4 L3", "cc": 105}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Pitch LFO SH", "cc": 20}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Speed", "cc": 75}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Speed", "cc": 23},
+      {"name": "Formant LFO2", "cc": 40}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Speed", "cc": 52}
+    ] },
+    { "name": "Comb", "params": [
+      {"name": "FLT Dpth", "cc": 21},
+      {"name": "FLT Dlay", "cc": 22},
+      {"name": "FLT Fdbk", "cc": 24},
+      {"name": "FLT SPD", "cc": 26},
+      {"name": "FLT MIX", "cc": 27}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Time", "cc": 28},
+      {"name": "Filtr", "cc": 29},
+      {"name": "MIX", "cc": 30},
+      {"name": "Feedb", "cc": 51}
+    ] },
+    { "name": "Vowel 1", "params": [
+      {"name": "VOL", "cc": 41},
+      {"name": "FRM1", "cc": 106},
+      {"name": "FRM2", "cc": 107},
+      {"name": "FRM3", "cc": 108},
+      {"name": "FRM4", "cc": 109}
+    ] },
+    { "name": "Vowel 2", "params": [
+      {"name": "VOL", "cc": 42},
+      {"name": "FRM1", "cc": 110},
+      {"name": "FRM2", "cc": 111},
+      {"name": "FRM3", "cc": 112},
+      {"name": "FRM4", "cc": 113}
+    ] },
+    { "name": "Vowel 3", "params": [
+      {"name": "VOL", "cc": 43},
+      {"name": "FRM1", "cc": 114},
+      {"name": "FRM2", "cc": 115},
+      {"name": "FRM3", "cc": 116},
+      {"name": "FRM4", "cc": 117}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "Breath Contrl", "cc": 2},
+      {"name": "Expr PED", "cc": 4},
+      {"name": "Volume", "cc": 7},
+      {"name": "PAN", "cc": 10},
+      {"name": "SUS Pedal", "cc": 64}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Noise Level", "cc": 70},
+      {"name": "Formant MIX", "cc": 73},
+      {"name": "MOD CC3", "cc": 3},
+      {"name": "Portamento", "cc": 5},
+      {"name": "Filtr Drive", "cc": 76},
+      {"name": "Wire1 Amount", "cc": 44},
+      {"name": "Wire2 Amount", "cc": 45},
+      {"name": "Wire3 Amount", "cc": 46},
+      {"name": "Wire4 Amount", "cc": 47},
+      {"name": "Wire5 Amount", "cc": 48},
+      {"name": "Wire6 Amount", "cc": 49},
+      {"name": "Wire7 Amount", "cc": 50},
+      {"name": "Sand H Speed", "cc": 53},
+      {"name": "Formnt Mrph", "cc": 72},
+      {"name": "Ring Volume", "cc": 77}
+    ] }
+  ]
+}

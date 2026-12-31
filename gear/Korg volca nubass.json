@@ -1,0 +1,27 @@
+{
+  "name": "Korg volca nubass",
+  "from": "midi.guide, KORG volca nubass (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Vacuum tube Osc", "params": [
+      {"name": "VTO pitch", "cc": 40},
+      {"name": "VTO saturation", "cc": 41},
+      {"name": "VTO level", "cc": 42}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF cutoff", "cc": 43},
+      {"name": "VCF peak", "cc": 44},
+      {"name": "VCF attack", "cc": 45},
+      {"name": "VCF decay", "cc": 46},
+      {"name": "VCF EG intensity", "cc": 47}
+    ] },
+    { "name": "Other", "params": [
+      {"name": "Accent", "cc": 48}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 49},
+      {"name": "Intensity", "cc": 50}
+    ] }
+  ]
+}

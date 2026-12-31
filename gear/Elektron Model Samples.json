@@ -1,0 +1,52 @@
+{
+  "name": "Elektron Model Samples",
+  "from": "midi.guide, Elektron Model Samples (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Track", "params": [
+      {"name": "Note", "cc": 3},
+      {"name": "Mute", "cc": 94},
+      {"name": "Level", "cc": 95},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "Sample", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Decay time", "cc": 80},
+      {"name": "Start", "cc": 19},
+      {"name": "Length", "cc": 20}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "min": -64, "max": 63, "cc": 74, "add": 64},
+      {"name": "Resonance", "cc": 71}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Vol + distortion", "cc": 7},
+      {"name": "Delay send", "cc": 12},
+      {"name": "Reverb send", "cc": 13}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Swing", "cc": 15},
+      {"name": "Chance", "cc": 14}
+    ] },
+    { "name": "Playback", "params": [
+      {"name": "Loop", "cc": 17},
+      {"name": "Reverse", "cc": 18}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "cc": 102, "add": 64},
+      {"name": "Multiplier", "cc": 103},
+      {"name": "Fade in/out", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Destination", "cc": 105},
+      {"name": "Waveform", "cc": 106},
+      {"name": "Start phase", "cc": 107},
+      {"name": "Reset", "cc": 108},
+      {"name": "Depth", "min": -64, "max": 63, "cc": 109, "add": 64}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Delay time", "cc": 85},
+      {"name": "Delay feedback", "cc": 86},
+      {"name": "Reverb size", "cc": 87},
+      {"name": "Reverb tone", "min": -64, "max": 63, "cc": 88, "add": 64}
+    ] }
+  ]
+}

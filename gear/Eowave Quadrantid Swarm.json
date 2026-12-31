@@ -1,0 +1,17 @@
+{
+  "name": "Eowave Quadrantid Swarm",
+  "from": "midi.guide, Eowave Quadrantid Swarm (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "LFO speed", "cc": 1},
+      {"name": "Spread", "cc": 2},
+      {"name": "Fold", "cc": 3},
+      {"name": "Perc", "cc": 4},
+      {"name": "Attack", "cc": 5},
+      {"name": "Decay", "cc": 6},
+      {"name": "Volume", "cc": 7}
+    ] }
+  ]
+}

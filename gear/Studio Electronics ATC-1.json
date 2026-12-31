@@ -1,0 +1,60 @@
+{
+  "name": "Studio Electronics ATC-1",
+  "from": "midi.guide, Studio Electronics ATC-1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "OSC 1", "params": [
+      {"name": "Freq", "cc": 54},
+      {"name": "TRI ON", "cc": 55},
+      {"name": "SAW ON", "cc": 56},
+      {"name": "PUL ON", "cc": 57},
+      {"name": "PUL Width", "cc": 58}
+    ] },
+    { "name": "OSC 2", "params": [
+      {"name": "Freq", "cc": 59},
+      {"name": "TRI ON", "cc": 60},
+      {"name": "SAW ON", "cc": 61},
+      {"name": "PUL ON", "cc": 62},
+      {"name": "PUL Width", "cc": 63}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "MIX1", "cc": 102},
+      {"name": "MIX2", "cc": 103},
+      {"name": "MIX Noise", "cc": 104}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF Freq", "cc": 105},
+      {"name": "VCF RES", "cc": 106}
+    ] },
+    { "name": "ENV 1", "params": [
+      {"name": "Amnt", "cc": 107},
+      {"name": "Attack", "cc": 108},
+      {"name": "Decay", "cc": 109},
+      {"name": "Sustain", "cc": 110},
+      {"name": "Release", "cc": 111}
+    ] },
+    { "name": "ENV 2", "params": [
+      {"name": "Attack", "cc": 114},
+      {"name": "Decay", "cc": 115},
+      {"name": "Sustain", "cc": 116},
+      {"name": "Release", "cc": 117}
+    ] },
+    { "name": "ENV 3", "params": [
+      {"name": "Amnt", "cc": 84},
+      {"name": "Attack", "cc": 85},
+      {"name": "Decay", "cc": 86},
+      {"name": "Sustain", "cc": 87},
+      {"name": "Release", "cc": 88}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Rate", "cc": 70},
+      {"name": "1 Depth", "cc": 71},
+      {"name": "2 Rate", "cc": 72},
+      {"name": "2 Depth", "cc": 73}
+    ] },
+    { "name": "More", "params": [
+      {"name": "303 Accent Macro", "cc": 119}
+    ] }
+  ]
+}

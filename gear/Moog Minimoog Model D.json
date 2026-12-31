@@ -1,0 +1,11 @@
+{
+  "name": "Moog Minimoog Model D",
+  "from": "midi.guide, Moog Minimoog Model D (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "max": 16383, "cc": [1, 33]}
+    ] }
+  ]
+}

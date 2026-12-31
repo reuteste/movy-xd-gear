@@ -1,0 +1,47 @@
+{
+  "name": "MFB Tanzbaer Lite",
+  "from": "midi.guide, MFB Tanzbar Lite (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Bass drum", "params": [
+      {"name": "Tune", "cc": 3},
+      {"name": "Tone", "cc": 2},
+      {"name": "Decay", "cc": 64}
+    ] },
+    { "name": "Snare drum", "params": [
+      {"name": "Tone", "cc": 11},
+      {"name": "Decay", "cc": 67},
+      {"name": "Noise", "cc": 13}
+    ] },
+    { "name": "Claps", "params": [
+      {"name": "Decay", "cc": 75},
+      {"name": "Filter", "cc": 18},
+      {"name": "Attack", "cc": 76},
+      {"name": "Trigger", "cc": 77}
+    ] },
+    { "name": "Toms", "params": [
+      {"name": "Tune", "cc": 19},
+      {"name": "Decay", "cc": 20},
+      {"name": "Pan", "cc": 73}
+    ] },
+    { "name": "Conga", "params": [
+      {"name": "Tune", "cc": 79},
+      {"name": "Decay", "cc": 78},
+      {"name": "Pan", "cc": 82}
+    ] },
+    { "name": "Cymbal", "params": [
+      {"name": "Tune", "cc": 89},
+      {"name": "Tone", "cc": 92},
+      {"name": "Decay", "cc": 88}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Cowbell tune", "cc": 84},
+      {"name": "Cowbell decay", "cc": 85},
+      {"name": "Claves tune", "cc": 86},
+      {"name": "Claves decay", "cc": 87},
+      {"name": "Open hi hat decay", "cc": 90},
+      {"name": "Closed hi hat decay", "cc": 91}
+    ] }
+  ]
+}

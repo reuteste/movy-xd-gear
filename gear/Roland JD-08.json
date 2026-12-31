@@ -1,0 +1,110 @@
+{
+  "name": "Roland JD-08",
+  "from": "midi.guide, Roland JD-08 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Waveform generator", "params": [
+      {"name": "Waveform", "max": 108, "cc": 72},
+      {"name": "Pitch coarse", "cc": 79},
+      {"name": "Pitch fine", "cc": 80},
+      {"name": "Pitch random", "cc": 81},
+      {"name": "Pitch key follow", "cc": 82},
+      {"name": "WG LFO 1 depth", "cc": 83},
+      {"name": "WG LFO 2 depth", "cc": 85}
+    ] },
+    { "name": "Pitch envelope", "params": [
+      {"name": "Time key follow", "cc": 26},
+      {"name": "Pitch envelope L0", "cc": 27},
+      {"name": "Pitch envelope L1", "cc": 29},
+      {"name": "Pitch envelope L2", "cc": 35},
+      {"name": "Pitch envelope T1", "cc": 28},
+      {"name": "Pitch envelope T2", "cc": 30},
+      {"name": "Pitch envelope T3", "cc": 31}
+    ] },
+    { "name": "TVA settings", "params": [
+      {"name": "TVA level", "cc": 103},
+      {"name": "TVA bias point", "cc": 104},
+      {"name": "TVA bias level", "cc": 105},
+      {"name": "TVA bias direction", "cc": 106},
+      {"name": "TVA LFO select", "cc": 107},
+      {"name": "TVA LFO depth", "cc": 108}
+    ] },
+    { "name": "TVA envelope", "params": [
+      {"name": "Amp Env time key follow", "cc": 55},
+      {"name": "Amp envelope L1", "cc": 58},
+      {"name": "Amp envelope L2", "cc": 60},
+      {"name": "Amp envelope T1", "cc": 57},
+      {"name": "Amp envelope T2", "cc": 59},
+      {"name": "Amp envelope T3", "cc": 61},
+      {"name": "Amp envelope T4", "cc": 63},
+      {"name": "Amp Env Sus level", "cc": 62}
+    ] },
+    { "name": "TVF settings", "params": [
+      {"name": "TVF cutoff", "cc": 3},
+      {"name": "TVF resonance", "cc": 9},
+      {"name": "TVF filter mode", "cc": 86},
+      {"name": "TVF envelope depth", "cc": 87},
+      {"name": "TVF key follow", "cc": 89},
+      {"name": "TVF LFO select", "cc": 90},
+      {"name": "TVF LFO depth", "cc": 102}
+    ] },
+    { "name": "TVF envelope", "params": [
+      {"name": "Filter Env time key follow", "cc": 46},
+      {"name": "Filter envelope L1", "cc": 48},
+      {"name": "Filter envelope L2", "cc": 51},
+      {"name": "Filter envelope L4", "cc": 56},
+      {"name": "Filter envelope T1", "cc": 47},
+      {"name": "Filter envelope T2", "cc": 50},
+      {"name": "Filter envelope T3", "cc": 52},
+      {"name": "Filter envelope T4", "cc": 54},
+      {"name": "Filter Env Sus level", "cc": 53}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 14},
+      {"name": "Delay", "cc": 15},
+      {"name": "Fade", "cc": 16},
+      {"name": "Offset", "cc": 17},
+      {"name": "Key trigger", "cc": 18},
+      {"name": "Waveform", "cc": 19},
+      {"name": "Rate (rate sync)", "cc": 96}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 20},
+      {"name": "Delay", "cc": 21},
+      {"name": "Fade", "cc": 22},
+      {"name": "Waveform", "cc": 23},
+      {"name": "Offset", "cc": 24},
+      {"name": "Key trigger", "cc": 25},
+      {"name": "Rate (rate sync)", "cc": 97}
+    ] },
+    { "name": "FX B", "params": [
+      {"name": "Level", "cc": 12},
+      {"name": "Reverb time", "cc": 13},
+      {"name": "Reverb level", "cc": 91},
+      {"name": "Delay (left) level", "cc": 92},
+      {"name": "Chorus level", "cc": 93},
+      {"name": "Delay (center) level", "cc": 94},
+      {"name": "Delay (right) level", "cc": 95}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Part level", "cc": 7},
+      {"name": "Expression", "cc": 11},
+      {"name": "Bender range up", "cc": 41},
+      {"name": "Bender range down", "cc": 49},
+      {"name": "Hold pedal", "cc": 64},
+      {"name": "Sostenuto pedal", "cc": 66},
+      {"name": "Legato", "cc": 116},
+      {"name": "Portamento", "cc": 117},
+      {"name": "Portamento mode", "cc": 118}
+    ] },
+    { "name": "Voicing", "params": [
+      {"name": "Level", "cc": 110},
+      {"name": "Layer", "cc": 111},
+      {"name": "Active", "cc": 112},
+      {"name": "Solo", "cc": 115},
+      {"name": "Unison", "cc": 119}
+    ] }
+  ]
+}

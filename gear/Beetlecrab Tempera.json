@@ -1,0 +1,137 @@
+{
+  "name": "Beetlecrab Tempera",
+  "from": "midi.guide, Beetlecrab.audio Tempera (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Emitters", "params": [
+      {"name": "Active emitter", "cc": 10},
+      {"name": "Place emitter", "cc": 11},
+      {"name": "Remove emitter", "cc": 12}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 13},
+      {"name": "Decay", "cc": 14},
+      {"name": "Sustain", "cc": 15},
+      {"name": "Release", "cc": 16}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Size", "cc": 17},
+      {"name": "Color", "cc": 18},
+      {"name": "Mix", "cc": 19}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Feedback", "cc": 20},
+      {"name": "Time", "cc": 21},
+      {"name": "Color", "cc": 22},
+      {"name": "Mix", "cc": 23}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 24},
+      {"name": "Resonance", "cc": 25}
+    ] },
+    { "name": "Chorus", "params": [
+      {"name": "Depth", "cc": 26},
+      {"name": "Speed", "cc": 27},
+      {"name": "Flange", "cc": 28},
+      {"name": "Mix", "cc": 29}
+    ] },
+    { "name": "Tracks", "params": [
+      {"name": "Track 1 volume", "cc": 30},
+      {"name": "Track 2 volume", "cc": 31},
+      {"name": "Track 3 volume", "cc": 33},
+      {"name": "Track 4 volume", "cc": 34},
+      {"name": "Track 5 volume", "cc": 35},
+      {"name": "Track 6 volume", "cc": 36},
+      {"name": "Track 7 volume", "cc": 37},
+      {"name": "Track 8 volume", "cc": 39}
+    ] },
+    { "name": "Emitter 1", "params": [
+      {"name": "Volume", "cc": 40},
+      {"name": "Grain length, cell", "cc": 41},
+      {"name": "Grain length, note", "cc": 42},
+      {"name": "Grain density", "cc": 43},
+      {"name": "Grain shape", "cc": 44},
+      {"name": "Grain shape attack", "cc": 45},
+      {"name": "Grain pan", "min": -64, "max": 63, "cc": 46, "add": 64},
+      {"name": "Grain tune spread", "cc": 47},
+      {"name": "Octave", "cc": 48},
+      {"name": "Relative X", "cc": 49},
+      {"name": "Relative Y", "cc": 50},
+      {"name": "Spray X", "cc": 51},
+      {"name": "Spray Y", "cc": 52},
+      {"name": "Tone filter width", "cc": 53},
+      {"name": "Tone filter center", "cc": 54},
+      {"name": "Effects send", "cc": 55}
+    ] },
+    { "name": "Emitter 2", "params": [
+      {"name": "Volume", "cc": 56},
+      {"name": "Grain length, cell", "cc": 57},
+      {"name": "Grain length, note", "cc": 59},
+      {"name": "Grain density", "cc": 50},
+      {"name": "Grain shape", "cc": 60},
+      {"name": "Grain shape attack", "cc": 61},
+      {"name": "Grain pan", "min": -64, "max": 63, "cc": 62, "add": 64},
+      {"name": "Grain tune spread", "cc": 63},
+      {"name": "Octave", "cc": 65},
+      {"name": "Relative X", "cc": 67},
+      {"name": "Relative Y", "cc": 68},
+      {"name": "Spray X", "cc": 69},
+      {"name": "Spray Y", "cc": 70},
+      {"name": "Tone filter width", "cc": 72},
+      {"name": "Tone filter center", "cc": 73},
+      {"name": "Effects send", "cc": 75}
+    ] },
+    { "name": "Emitter 3", "params": [
+      {"name": "Volume", "cc": 76},
+      {"name": "Grain length, cell", "cc": 77},
+      {"name": "Grain length, note", "cc": 78},
+      {"name": "Grain density", "cc": 79},
+      {"name": "Grain shape", "cc": 80},
+      {"name": "Grain shape attack", "cc": 81},
+      {"name": "Grain pan", "min": -64, "max": 63, "cc": 82, "add": 64},
+      {"name": "Grain tune spread", "cc": 83},
+      {"name": "Octave", "cc": 84},
+      {"name": "Relative X", "cc": 85},
+      {"name": "Relative Y", "cc": 86},
+      {"name": "Spray X", "cc": 87},
+      {"name": "Spray Y", "cc": 88},
+      {"name": "Tone filter width", "cc": 89},
+      {"name": "Tone filter center", "cc": 90},
+      {"name": "Effects send", "cc": 91}
+    ] },
+    { "name": "Emitter 4", "params": [
+      {"name": "Volume", "cc": 92},
+      {"name": "Grain length, cell", "cc": 93},
+      {"name": "Grain length, note", "cc": 94},
+      {"name": "Grain density", "cc": 95},
+      {"name": "Grain shape", "cc": 96},
+      {"name": "Grain shape attack", "cc": 97},
+      {"name": "Grain pan", "min": -64, "max": 63, "cc": 98, "add": 64},
+      {"name": "Grain tune spread", "cc": 99},
+      {"name": "Octave", "cc": 102},
+      {"name": "Relative X", "cc": 103},
+      {"name": "Relative Y", "cc": 104},
+      {"name": "Spray X", "cc": 105},
+      {"name": "Spray Y", "cc": 106},
+      {"name": "Tone filter width", "cc": 107},
+      {"name": "Tone filter center", "cc": 109},
+      {"name": "Effects send", "cc": 109}
+    ] },
+    { "name": "Modulators", "params": [
+      {"name": "Modwheel", "cc": 1},
+      {"name": "Modulator 1 size", "cc": 110},
+      {"name": "Modulator 2 size", "cc": 111},
+      {"name": "Modulator 3 size", "cc": 112},
+      {"name": "Modulator 4 size", "cc": 113},
+      {"name": "Modulator 5 size", "cc": 114},
+      {"name": "Modulator 6 size", "cc": 115},
+      {"name": "Modulator 7 size", "cc": 116},
+      {"name": "Modulator 8 size", "cc": 117},
+      {"name": "Modulator 9 size", "cc": 118},
+      {"name": "Modulator 10 size", "cc": 119}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Damper pedal", "cc": 64}
+    ] }
+  ]
+}

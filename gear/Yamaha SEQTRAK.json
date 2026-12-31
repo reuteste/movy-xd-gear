@@ -1,0 +1,55 @@
+{
+  "name": "Yamaha SEQTRAK",
+  "from": "midi.guide, Yamaha SEQTRAK (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Sound design", "params": [
+      {"name": "Track volume", "cc": 7},
+      {"name": "Track pan", "min": 1, "default": 1, "cc": 10},
+      {"name": "Drum pitch", "min": -24, "max": 24, "cc": 25, "add": 64},
+      {"name": "Mono/poly/chord", "options": ["Mono", "Poly", "Chord"], "cc": 26},
+      {"name": "Attack time", "cc": 73},
+      {"name": "Decay/release time", "cc": 75},
+      {"name": "Filter cutoff", "cc": 74},
+      {"name": "Filter resonance", "cc": 71},
+      {"name": "Reverb send", "cc": 91},
+      {"name": "Delay send", "cc": 94},
+      {"name": "EQ - High gain", "min": -24, "max": 24, "cc": 20, "add": 64},
+      {"name": "EQ - Low gain", "min": -24, "max": 24, "cc": 21, "add": 64},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Portamento switch", "options": ["Off", "On"], "cc": 65},
+      {"name": "Arp type", "max": 16, "cc": 27},
+      {"name": "Arp gate", "cc": 28},
+      {"name": "Arp speed", "max": 9, "cc": 29},
+      {"name": "FM algorithm", "midi": "B9 74 xx"},
+      {"name": "FM Mod amount", "midi": "B9 75 xx"},
+      {"name": "FM modulator Freq", "midi": "B9 76 xx"},
+      {"name": "FM Mod feedback", "midi": "B9 77 xx"}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Master FX 1, assigned Param 1", "midi": "B0 66 xx"},
+      {"name": "Master FX 1, assigned Param 2", "midi": "B0 67 xx"},
+      {"name": "Master FX 1, assigned Param 3", "midi": "B0 68 xx"},
+      {"name": "Master FX 2, assigned Param", "midi": "B0 69 xx"},
+      {"name": "Master FX 3, assigned Param", "midi": "B0 6A xx"},
+      {"name": "Single FX, assigned Param 1", "cc": 107},
+      {"name": "Single FX, assigned Param 2", "cc": 108},
+      {"name": "Single FX, assigned Param 3", "cc": 109},
+      {"name": "Send reverb, assigned Param 1", "midi": "B0 6E xx"},
+      {"name": "Send reverb, assigned Param 2", "midi": "B0 6F xx"},
+      {"name": "Send reverb, assigned Param 3", "midi": "B0 70 xx"},
+      {"name": "Send delay, assigned Param 1", "midi": "B0 71 xx"},
+      {"name": "Send delay, assigned Param 2", "midi": "B0 72 xx"},
+      {"name": "Send delay, assigned Param 3", "midi": "B0 73 xx"}
+    ] },
+    { "name": "Mute / solo", "params": [
+      {"name": "Mute", "options": ["Off", "On"], "cc": 23, "send": [0, 127]},
+      {"name": "Solo", "max": 11, "cc": 24}
+    ] },
+    { "name": "Other", "params": [
+      {"name": "Damper pedal", "cc": 64},
+      {"name": "Sostenuto", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Expression control", "cc": 11}
+    ] }
+  ]
+}

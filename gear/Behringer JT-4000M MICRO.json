@@ -1,0 +1,50 @@
+{
+  "name": "Behringer JT-4000M MICRO",
+  "from": "midi.guide, Behringer JT-4000M MICRO (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillators", "params": [
+      {"name": "1 Wave", "cc": 24},
+      {"name": "1 PWM/SS/FB", "cc": 113},
+      {"name": "1 Coarse T", "min": -64, "max": 63, "cc": 115, "add": 64},
+      {"name": "1 FTune", "min": -64, "max": 63, "cc": 111, "add": 64},
+      {"name": "2 Wave", "cc": 25},
+      {"name": "2 PWM", "cc": 114},
+      {"name": "2 Coarse T", "min": -64, "max": 63, "cc": 116, "add": 64},
+      {"name": "2 FTune", "min": -64, "max": 63, "cc": 112, "add": 64},
+      {"name": "Balance", "cc": 29}
+    ] },
+    { "name": "VCA envelope", "params": [
+      {"name": "Att", "cc": 81},
+      {"name": "Dec", "cc": 82},
+      {"name": "Sus", "cc": 83},
+      {"name": "Rel", "cc": 84}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF Res", "cc": 71},
+      {"name": "VCF Cut", "cc": 74},
+      {"name": "FEnv Amount", "cc": 47},
+      {"name": "VCF EG Att", "cc": 85},
+      {"name": "VCF EG Dec", "cc": 86},
+      {"name": "VCF EG Sus", "cc": 87},
+      {"name": "VCF EG Rel", "cc": 88}
+    ] },
+    { "name": "LFOs", "params": [
+      {"name": "1 Dest", "cc": 56},
+      {"name": "1 Wave", "cc": 54},
+      {"name": "1 Amount", "cc": 70},
+      {"name": "1 Rate", "cc": 72},
+      {"name": "2 Wave", "cc": 55},
+      {"name": "2 Rate", "cc": 73},
+      {"name": "2 Amount", "cc": 28}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "Mod", "cc": 1},
+      {"name": "Ring Mod Amount", "cc": 95},
+      {"name": "Ring Mod Toggle", "options": ["Off", "On"], "cc": 96, "send": [0, 127]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Porta Time", "cc": 5}
+    ] }
+  ]
+}

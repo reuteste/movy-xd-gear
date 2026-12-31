@@ -1,0 +1,140 @@
+{
+  "name": "Oberheim TEO-5",
+  "from": "midi.guide, Oberheim TEO-5 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Clock/Tempo", "params": [
+      {"name": "BPM", "min": 15, "default": 15, "cc": 3},
+      {"name": "Clock Divide", "max": 7, "cc": 63},
+      {"name": "LFO 1 Freq Sync", "max": 15, "cc": 111},
+      {"name": "LFO 2 Freq Sync", "max": 15, "cc": 112}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "1 Freq", "max": 63, "cc": 8},
+      {"name": "1 On", "options": ["Off", "On"], "cc": 9, "send": [0, 127]},
+      {"name": "2 On", "options": ["Off", "On"], "cc": 10, "send": [0, 127]},
+      {"name": "2 Freq", "max": 63, "cc": 13},
+      {"name": "Sub On", "options": ["Off", "On"], "cc": 14, "send": [0, 127]},
+      {"name": "Noise On", "options": ["Off", "On"], "cc": 15, "send": [0, 127]},
+      {"name": "1 Sync", "options": ["Off", "On"], "cc": 39, "send": [0, 127]},
+      {"name": "1 Level", "cc": 40},
+      {"name": "2 Level", "cc": 41},
+      {"name": "Sub Level", "cc": 42},
+      {"name": "Noise Level", "cc": 43},
+      {"name": "X-Mod Amount", "cc": 44},
+      {"name": "1 PW", "cc": 94},
+      {"name": "2 PW", "cc": 95},
+      {"name": "1 Tri", "options": ["Off", "On"], "cc": 102, "send": [0, 127]},
+      {"name": "2 Tri", "options": ["Off", "On"], "cc": 103, "send": [0, 127]},
+      {"name": "1 Saw", "options": ["Off", "On"], "cc": 104, "send": [0, 127]},
+      {"name": "2 Saw", "options": ["Off", "On"], "cc": 105, "send": [0, 127]},
+      {"name": "1 Pulse", "options": ["Off", "On"], "cc": 106, "send": [0, 127]},
+      {"name": "2 Pulse", "options": ["Off", "On"], "cc": 107, "send": [0, 127]},
+      {"name": "Noise Type", "options": ["Off", "On"], "cc": 108, "send": [0, 127]},
+      {"name": "2 Detune", "max": 63, "cc": 109},
+      {"name": "2 Filter Bypass", "options": ["Off", "On"], "cc": 117, "send": [0, 127]},
+      {"name": "1 Key On", "options": ["Off", "On"], "cc": 87, "send": [0, 127]},
+      {"name": "2 Key On", "options": ["Off", "On"], "cc": 88, "send": [0, 127]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 33},
+      {"name": "Resonance", "cc": 34},
+      {"name": "State", "cc": 35},
+      {"name": "Key Amount", "cc": 36},
+      {"name": "Vintage Amount", "cc": 37},
+      {"name": "Bandpass", "options": ["Off", "On"], "cc": 110, "send": [0, 127]}
+    ] },
+    { "name": "Envelopes", "params": [
+      {"name": "1 Delay", "cc": 45},
+      {"name": "1 Attack", "cc": 46},
+      {"name": "1 Decay", "cc": 47},
+      {"name": "1 Sustain", "cc": 48},
+      {"name": "1 Release", "cc": 49},
+      {"name": "1 Amount", "cc": 50},
+      {"name": "1 Velocity On", "options": ["Off", "On"], "cc": 51, "send": [0, 127]},
+      {"name": "2 Delay", "cc": 52},
+      {"name": "2 Attack", "cc": 53},
+      {"name": "2 Decay", "cc": 54},
+      {"name": "2 Sustain", "cc": 55},
+      {"name": "2 Release", "cc": 56},
+      {"name": "2 Amount", "cc": 57},
+      {"name": "2 Velocity On", "options": ["Off", "On"], "cc": 58, "send": [0, 127]},
+      {"name": "Routing", "max": 2, "cc": 69},
+      {"name": "Repeat", "max": 3, "cc": 116},
+      {"name": "Retrig", "options": ["Off", "On"], "cc": 73, "send": [0, 127]}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Freq", "cc": 75},
+      {"name": "Amount", "cc": 76},
+      {"name": "Shape", "max": 4, "cc": 77},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 78, "send": [0, 127]},
+      {"name": "Note Reset", "options": ["Off", "On"], "cc": 79, "send": [0, 127]},
+      {"name": "Slew", "cc": 92}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Freq", "cc": 80},
+      {"name": "Amount", "cc": 81},
+      {"name": "Shape", "max": 4, "cc": 82},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 83, "send": [0, 127]},
+      {"name": "Note Reset", "options": ["Off", "On"], "cc": 84, "send": [0, 127]},
+      {"name": "Slew", "cc": 93}
+    ] },
+    { "name": "Glide / Portamento", "params": [
+      {"name": "Glide Mode", "max": 3, "cc": 5},
+      {"name": "Glide On", "options": ["Off", "On"], "cc": 68, "send": [0, 127]},
+      {"name": "Osc 1 Glide", "cc": 65},
+      {"name": "Osc 2 Glide", "cc": 66}
+    ] },
+    { "name": "Unison / Key", "params": [
+      {"name": "Unison On", "options": ["Off", "On"], "cc": 31, "send": [0, 127]},
+      {"name": "Unison Voices", "max": 5, "cc": 70},
+      {"name": "Unison Detune", "max": 7, "cc": 71},
+      {"name": "Key Mode", "max": 2, "cc": 72},
+      {"name": "Key Split", "options": ["Off", "On"], "cc": 29, "send": [0, 127]},
+      {"name": "Key Split 2", "options": ["Off", "On"], "cc": 30, "send": [0, 127]},
+      {"name": "KeySplit Note", "max": 43, "cc": 89}
+    ] },
+    { "name": "Arp / Seq", "params": [
+      {"name": "Arp On", "options": ["Off", "On"], "cc": 59, "send": [0, 127]},
+      {"name": "Arp Mode", "max": 4, "cc": 60},
+      {"name": "Arp Range", "max": 2, "cc": 61},
+      {"name": "Arp Repeat", "max": 3, "cc": 62},
+      {"name": "Seq On/Off", "options": ["Off", "On"], "cc": 90, "send": [0, 127]},
+      {"name": "Seq Record Arm", "options": ["Off", "On"], "cc": 91, "send": [0, 127]}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "On/Off", "options": ["Off", "On"], "cc": 16, "send": [0, 127]},
+      {"name": "Select", "max": 12, "cc": 17},
+      {"name": "Time", "cc": 18},
+      {"name": "Mix", "cc": 19},
+      {"name": "Misc", "cc": 20},
+      {"name": "Sync On/Off", "options": ["Off", "On"], "cc": 21, "send": [0, 127]},
+      {"name": "Sync Rate", "max": 10, "cc": 22},
+      {"name": "Reverb On", "options": ["Off", "On"], "cc": 23, "send": [0, 127]},
+      {"name": "Reverb Mix", "cc": 24},
+      {"name": "Reverb Size", "cc": 25},
+      {"name": "Reverb PreDelay", "cc": 26},
+      {"name": "Reverb Decay", "cc": 27},
+      {"name": "Reverb Tone", "cc": 28},
+      {"name": "Voice Volume", "cc": 12},
+      {"name": "Distortion", "cc": 67},
+      {"name": "Vintage Amount", "cc": 37}
+    ] },
+    { "name": "Pitch / Scale", "params": [
+      {"name": "PBend Range Up", "max": 12, "cc": 85},
+      {"name": "PBend Range Down", "max": 24, "cc": 86},
+      {"name": "Scale Select", "max": 65, "cc": 114},
+      {"name": "Transpose", "max": 4, "cc": 115}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Mod Wheel", "cc": 1},
+      {"name": "Breath Controller", "cc": 2},
+      {"name": "Foot Controller", "cc": 4},
+      {"name": "Channel Volume", "cc": 7},
+      {"name": "Expression", "cc": 11},
+      {"name": "Brightness", "cc": 74},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 113, "add": 64},
+      {"name": "Damper Pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]}
+    ] }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Kurzweil K2661",
+  "from": "midi.guide, Kurzweil K2661 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Voice", "params": [
+      {"name": "Port Time", "cc": 5},
+      {"name": "AUX Bend2", "cc": 15},
+      {"name": "AUX Bend1", "cc": 21},
+      {"name": "Port SW", "cc": 65},
+      {"name": "Legato SW", "cc": 75}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "DEP", "cc": 91}
+    ] },
+    { "name": "CTL", "params": [
+      {"name": "CTL A", "cc": 16},
+      {"name": "CTL B", "cc": 17},
+      {"name": "CTL C", "cc": 18},
+      {"name": "CTL D", "cc": 19},
+      {"name": "CTL E", "cc": 80},
+      {"name": "CTL F", "cc": 81},
+      {"name": "CTL G", "cc": 82},
+      {"name": "CTL H", "cc": 83}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Sost PD", "cc": 66},
+      {"name": "Frez PD", "cc": 69}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "MOD", "cc": 1},
+      {"name": "Breath", "cc": 2},
+      {"name": "Foot", "cc": 4},
+      {"name": "Volume", "cc": 7},
+      {"name": "Balance", "cc": 8},
+      {"name": "PAN", "cc": 10},
+      {"name": "Expression", "cc": 11},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Soft PD", "cc": 67}
+    ] }
+  ]
+}

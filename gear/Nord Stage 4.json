@@ -1,0 +1,187 @@
+{
+  "name": "Nord Stage 4",
+  "from": "midi.guide, Nord Stage 4 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Organ", "params": [
+      {"name": "A level", "cc": 13},
+      {"name": "B level", "cc": 14},
+      {"name": "Section enable scene I", "cc": 9},
+      {"name": "Section enable scene II", "cc": 2},
+      {"name": "Layers enable scene I", "cc": 80},
+      {"name": "Layers enable scene II", "cc": 81},
+      {"name": "Layers focus scene I", "cc": 82},
+      {"name": "Layers focus scene II", "cc": 83},
+      {"name": "Octave shift", "cc": 12},
+      {"name": "Model", "nrpn": 272, "bytes": 1},
+      {"name": "Drawbar 1", "cc": 16},
+      {"name": "Drawbar 2", "cc": 17},
+      {"name": "Drawbar 3", "cc": 18},
+      {"name": "Drawbar 4", "cc": 19},
+      {"name": "Drawbar 5", "cc": 20},
+      {"name": "Drawbar 6", "cc": 21},
+      {"name": "Drawbar 7", "cc": 22},
+      {"name": "Drawbar 8", "cc": 23},
+      {"name": "Drawbar 9", "cc": 24},
+      {"name": "Percussion enable", "nrpn": 274, "bytes": 1},
+      {"name": "Percussion harmonic", "nrpn": 277, "bytes": 1},
+      {"name": "Percussion speed", "nrpn": 278, "bytes": 1},
+      {"name": "Percussion level", "nrpn": 279, "bytes": 1},
+      {"name": "Vibrato type", "nrpn": 275, "bytes": 1},
+      {"name": "Vibrato enable", "nrpn": 276, "bytes": 1}
+    ] },
+    { "name": "Piano", "params": [
+      {"name": "A level", "cc": 34},
+      {"name": "B level", "cc": 63},
+      {"name": "Section enable scene I", "cc": 33},
+      {"name": "Section enable scene II", "cc": 3},
+      {"name": "Layers enable scene I", "cc": 72},
+      {"name": "Layers enable scene II", "cc": 88},
+      {"name": "Layers focus scene I", "cc": 109},
+      {"name": "Layers focus scene II", "cc": 112},
+      {"name": "Octave shift", "cc": 35},
+      {"name": "Type", "nrpn": 288, "bytes": 1},
+      {"name": "Model", "nrpn": 289, "bytes": 1},
+      {"name": "Variation", "nrpn": 290, "bytes": 1},
+      {"name": "Unison", "nrpn": 296, "bytes": 1},
+      {"name": "Timbre", "nrpn": 297, "bytes": 1},
+      {"name": "Dynamic compression", "nrpn": 298, "bytes": 1},
+      {"name": "Keyboard touch", "nrpn": 299, "bytes": 1},
+      {"name": "Acoustics", "nrpn": 300, "bytes": 1}
+    ] },
+    { "name": "Synth", "params": [
+      {"name": "A level", "cc": 43},
+      {"name": "B level", "cc": 37},
+      {"name": "C level", "cc": 39},
+      {"name": "A pan", "min": -64, "max": 63, "cc": 40, "add": 64},
+      {"name": "B pan", "min": -64, "max": 63, "cc": 41, "add": 64},
+      {"name": "C pan", "min": -64, "max": 63, "cc": 36, "add": 64},
+      {"name": "Section enable scene I", "cc": 42},
+      {"name": "Section enable scene II", "cc": 5},
+      {"name": "Layers enable scene I", "cc": 61},
+      {"name": "Layers enable scene II", "cc": 75},
+      {"name": "Layers focus scene I", "cc": 115},
+      {"name": "Layers focus scene II", "cc": 119},
+      {"name": "Octave shift", "cc": 44},
+      {"name": "Glide rate", "cc": 48},
+      {"name": "Voice mode", "nrpn": 400, "bytes": 1},
+      {"name": "Voice priority", "nrpn": 401, "bytes": 1},
+      {"name": "Unison", "nrpn": 402, "bytes": 1},
+      {"name": "Waveform", "nrpn": 386, "bytes": 1},
+      {"name": "Sample bright", "nrpn": 392, "bytes": 1},
+      {"name": "Sample category and sample", "max": 16383, "nrpn": 388}
+    ] },
+    { "name": "Synth Vibrato", "params": [
+      {"name": "Mode", "nrpn": 403, "bytes": 1},
+      {"name": "Delay time", "nrpn": 404, "bytes": 1},
+      {"name": "Amount", "cc": 45},
+      {"name": "Rate", "cc": 46},
+      {"name": "Pedal", "cc": 15}
+    ] },
+    { "name": "Synth Oscillator", "params": [
+      {"name": "Control", "cc": 56},
+      {"name": "Pitch coarse", "min": -64, "max": 63, "cc": 55, "add": 64},
+      {"name": "Pitch fine", "min": -64, "max": 63, "cc": 47, "add": 64},
+      {"name": "Envelope attack", "cc": 52},
+      {"name": "Envelope decay", "cc": 53},
+      {"name": "Envelope release", "cc": 57},
+      {"name": "Envelope to pitch", "nrpn": 417, "bytes": 1},
+      {"name": "Envelope velocity", "nrpn": 416, "bytes": 1}
+    ] },
+    { "name": "Synth Filter", "params": [
+      {"name": "Frequency", "cc": 59},
+      {"name": "Resonance", "cc": 60},
+      {"name": "Drive", "nrpn": 433, "bytes": 1},
+      {"name": "Keyboard track", "nrpn": 434, "bytes": 1},
+      {"name": "Type", "nrpn": 435, "bytes": 1},
+      {"name": "Group", "cc": 25}
+    ] },
+    { "name": "Synth Filter Env", "params": [
+      {"name": "Attack", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "Release", "cc": 51},
+      {"name": "Amount", "cc": 73},
+      {"name": "Velocity", "nrpn": 448, "bytes": 1}
+    ] },
+    { "name": "Synth Amplifier Env", "params": [
+      {"name": "Attack", "cc": 68},
+      {"name": "Decay", "cc": 69},
+      {"name": "Release", "cc": 71},
+      {"name": "Velocity", "nrpn": 440, "bytes": 1}
+    ] },
+    { "name": "Synth Arpeggiator", "params": [
+      {"name": "Mode", "nrpn": 456, "bytes": 1},
+      {"name": "Rate", "cc": 74},
+      {"name": "Range", "cc": 76},
+      {"name": "Direction", "nrpn": 458, "bytes": 1},
+      {"name": "Zigzag", "nrpn": 459, "bytes": 1},
+      {"name": "Run", "cc": 77},
+      {"name": "Pattern on", "nrpn": 457, "bytes": 1}
+    ] },
+    { "name": "Synth LFO", "params": [
+      {"name": "Rate", "cc": 79},
+      {"name": "Amount", "cc": 54},
+      {"name": "Waveform", "nrpn": 464, "bytes": 1},
+      {"name": "Destination", "nrpn": 465, "bytes": 1}
+    ] },
+    { "name": "Mod 1", "params": [
+      {"name": "Enable", "nrpn": 320, "bytes": 1},
+      {"name": "Type", "nrpn": 321, "bytes": 1},
+      {"name": "Amount", "cc": 85},
+      {"name": "Rate", "cc": 86},
+      {"name": "Pump pedal", "cc": 87}
+    ] },
+    { "name": "Mod 2", "params": [
+      {"name": "Enable", "nrpn": 328, "bytes": 1},
+      {"name": "Type", "nrpn": 329, "bytes": 1},
+      {"name": "Amount", "cc": 89},
+      {"name": "Rate", "cc": 90}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Enable", "nrpn": 344, "bytes": 1},
+      {"name": "Dry/wet", "cc": 93},
+      {"name": "Tempo", "cc": 94},
+      {"name": "Feedback", "cc": 95},
+      {"name": "Analog", "nrpn": 345, "bytes": 1},
+      {"name": "Ping-pong", "nrpn": 347, "bytes": 1},
+      {"name": "Filter type", "nrpn": 348, "bytes": 1},
+      {"name": "Global", "cc": 29}
+    ] },
+    { "name": "Amp/EQ", "params": [
+      {"name": "Enable", "nrpn": 336, "bytes": 1},
+      {"name": "Type", "nrpn": 337, "bytes": 1},
+      {"name": "Drive", "cc": 101},
+      {"name": "Bass", "cc": 102},
+      {"name": "Mid", "cc": 103},
+      {"name": "Treble", "cc": 104},
+      {"name": "Mid frequency", "cc": 107}
+    ] },
+    { "name": "Rotary", "params": [
+      {"name": "Speed", "cc": 108},
+      {"name": "Drive", "cc": 110}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Enable", "nrpn": 360, "bytes": 1},
+      {"name": "Type", "nrpn": 361, "bytes": 1},
+      {"name": "Bright", "nrpn": 362, "bytes": 1},
+      {"name": "Amount", "cc": 113},
+      {"name": "Global", "cc": 30}
+    ] },
+    { "name": "Compressor", "params": [
+      {"name": "Enable", "nrpn": 352, "bytes": 1},
+      {"name": "Amount", "cc": 117},
+      {"name": "Fast", "nrpn": 353, "bytes": 1},
+      {"name": "Global", "cc": 28}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Volume", "cc": 7},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Sostenuto pedal", "cc": 66},
+      {"name": "Soft pedal", "cc": 67},
+      {"name": "Control pedal", "cc": 11},
+      {"name": "Layer scene", "cc": 8},
+      {"name": "Section FX focus", "cc": 31},
+      {"name": "Section edit", "cc": 118}
+    ] }
+  ]
+}

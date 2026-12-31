@@ -1,0 +1,97 @@
+{
+  "name": "1010music nanobox tangerine",
+  "from": "midi.guide, 1010music nanobox tangerine (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter cutoff", "params": [
+      {"name": "Pad 1 Filter cutoff", "cc": 14},
+      {"name": "Pad 2 Filter cutoff", "cc": 24},
+      {"name": "Pad 3 Filter cutoff", "cc": 34},
+      {"name": "Pad 4 Filter cutoff", "cc": 44},
+      {"name": "Pad 5 Filter cutoff", "cc": 54},
+      {"name": "Pad 6 Filter cutoff", "cc": 74},
+      {"name": "Pad 7 Filter cutoff", "cc": 84},
+      {"name": "Pad 8 Filter cutoff", "cc": 94}
+    ] },
+    { "name": "Resonance", "params": [
+      {"name": "Pad 1 Resonance", "cc": 15},
+      {"name": "Pad 2 Resonance", "cc": 25},
+      {"name": "Pad 3 Resonance", "cc": 35},
+      {"name": "Pad 4 Resonance", "cc": 45},
+      {"name": "Pad 5 Resonance", "cc": 55},
+      {"name": "Pad 6 Resonance", "cc": 75},
+      {"name": "Pad 7 Resonance", "cc": 85},
+      {"name": "Pad 8 Resonance", "cc": 95}
+    ] },
+    { "name": "FX1 Send", "params": [
+      {"name": "Pad 1 FX1 Send", "cc": 16},
+      {"name": "Pad 2 FX1 Send", "cc": 26},
+      {"name": "Pad 3 FX1 Send", "cc": 36},
+      {"name": "Pad 4 FX1 Send", "cc": 46},
+      {"name": "Pad 5 FX1 Send", "cc": 56},
+      {"name": "Pad 6 FX1 Send", "cc": 76},
+      {"name": "Pad 7 FX1 Send", "cc": 86},
+      {"name": "Pad 8 FX1 Send", "cc": 96}
+    ] },
+    { "name": "FX2 Send", "params": [
+      {"name": "Pad 1 FX2 Send", "cc": 17},
+      {"name": "Pad 2 FX2 Send", "cc": 27},
+      {"name": "Pad 3 FX2 Send", "cc": 37},
+      {"name": "Pad 4 FX2 Send", "cc": 47},
+      {"name": "Pad 5 FX2 Send", "cc": 57},
+      {"name": "Pad 6 FX2 Send", "cc": 77},
+      {"name": "Pad 7 FX2 Send", "cc": 87},
+      {"name": "Pad 8 FX2 Send", "cc": 97}
+    ] },
+    { "name": "Slice", "params": [
+      {"name": "Pad 1 Slice", "cc": 18},
+      {"name": "Pad 2 Slice", "cc": 28},
+      {"name": "Pad 3 Slice", "cc": 38},
+      {"name": "Pad 4 Slice", "cc": 48},
+      {"name": "Pad 5 Slice", "cc": 58},
+      {"name": "Pad 6 Slice", "cc": 78},
+      {"name": "Pad 7 Slice", "cc": 88},
+      {"name": "Pad 8 Slice", "cc": 98}
+    ] },
+    { "name": "Slice sequence", "params": [
+      {"name": "Pad 1 Slice sequence", "cc": 19},
+      {"name": "Pad 2 Slice sequence", "cc": 29},
+      {"name": "Pad 3 Slice sequence", "cc": 39},
+      {"name": "Pad 4 Slice sequence", "cc": 49},
+      {"name": "Pad 5 Slice sequence", "cc": 59},
+      {"name": "Pad 6 Slice sequence", "cc": 79},
+      {"name": "Pad 7 Slice sequence", "cc": 89},
+      {"name": "Pad 8 Slice sequence", "cc": 99}
+    ] },
+    { "name": "Level", "params": [
+      {"name": "Pad 1 Level", "cc": 11},
+      {"name": "Pad 2 Level", "cc": 21},
+      {"name": "Pad 3 Level", "cc": 31},
+      {"name": "Pad 4 Level", "cc": 41},
+      {"name": "Pad 5 Level", "cc": 51},
+      {"name": "Pad 6 Level", "cc": 71},
+      {"name": "Pad 7 Level", "cc": 81},
+      {"name": "Pad 8 Level", "cc": 91}
+    ] },
+    { "name": "Pan", "params": [
+      {"name": "Pad 1 Pan", "min": -64, "max": 63, "cc": 12, "add": 64},
+      {"name": "Pad 2 Pan", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "Pad 3 Pan", "min": -64, "max": 63, "cc": 32, "add": 64},
+      {"name": "Pad 4 Pan", "min": -64, "max": 63, "cc": 42, "add": 64},
+      {"name": "Pad 5 Pan", "min": -64, "max": 63, "cc": 52, "add": 64},
+      {"name": "Pad 6 Pan", "min": -64, "max": 63, "cc": 72, "add": 64},
+      {"name": "Pad 7 Pan", "min": -64, "max": 63, "cc": 82, "add": 64},
+      {"name": "Pad 8 Pan", "min": -64, "max": 63, "cc": 92, "add": 64}
+    ] },
+    { "name": "Pitch", "params": [
+      {"name": "Pad 1 Pitch", "min": -64, "max": 63, "cc": 13, "add": 64},
+      {"name": "Pad 2 Pitch", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "Pad 3 Pitch", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "Pad 4 Pitch", "min": -64, "max": 63, "cc": 43, "add": 64},
+      {"name": "Pad 5 Pitch", "min": -64, "max": 63, "cc": 53, "add": 64},
+      {"name": "Pad 6 Pitch", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "Pad 7 Pitch", "min": -64, "max": 63, "cc": 83, "add": 64},
+      {"name": "Pad 8 Pitch", "min": -64, "max": 63, "cc": 93, "add": 64}
+    ] }
+  ]
+}

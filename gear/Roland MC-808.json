@@ -1,0 +1,66 @@
+{
+  "name": "Roland MC-808",
+  "from": "midi.guide, Roland MC-808 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Type", "options": ["Off", "LPF", "BPF", "HPF", "PKG", "LPF2", "LPF3"], "cc": 34},
+      {"name": "Cutoff frequency", "cc": 74},
+      {"name": "Resonance", "cc": 71}
+    ] },
+    { "name": "Pitch envelope", "params": [
+      {"name": "Depth", "min": -12, "max": 12, "cc": 25, "add": 64},
+      {"name": "Attack", "cc": 26},
+      {"name": "Decay", "cc": 27}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Depth", "min": -63, "max": 63, "cc": 81, "add": 64},
+      {"name": "Attack", "cc": 82},
+      {"name": "Decay", "cc": 83},
+      {"name": "Sustain", "cc": 28},
+      {"name": "Release", "cc": 29}
+    ] },
+    { "name": "Amp envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 75},
+      {"name": "Sustain", "cc": 31},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "cc": 15},
+      {"name": "Rate", "cc": 16},
+      {"name": "Pitch depth", "min": -63, "max": 63, "cc": 18, "add": 64},
+      {"name": "Filter depth", "min": -63, "max": 63, "cc": 19, "add": 64},
+      {"name": "Amp depth", "min": -63, "max": 63, "cc": 80, "add": 64}
+    ] },
+    { "name": "Part", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Key shift", "min": -48, "max": 48, "cc": 85, "add": 64},
+      {"name": "Reverb level", "cc": 91},
+      {"name": "Output select", "options": ["DRY", "MFX1", "MFX2", "COMP", "DIR", "Not used", "PATCH"], "cc": 86},
+      {"name": "Auto sync switch", "options": ["Off", "On"], "cc": 87, "send": [0, 127]}
+    ] },
+    { "name": "Controllers", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Breath type", "cc": 2},
+      {"name": "Foot type", "cc": 4},
+      {"name": "Balance", "min": -64, "max": 63, "cc": 8, "add": 64},
+      {"name": "Expression", "cc": 11},
+      {"name": "Hold 1", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Sostenuto", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Soft", "options": ["Off", "On"], "cc": 67, "send": [0, 127]},
+      {"name": "Legato foot switch", "options": ["Off", "On"], "cc": 68, "send": [0, 127]},
+      {"name": "Hold 2", "cc": 69},
+      {"name": "Portamento control", "cc": 84},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Portamento", "options": ["Off", "On"], "cc": 65, "send": [0, 127]}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Pitch Patch fine tune", "min": -50, "max": 50, "cc": 77, "add": 64},
+      {"name": "Pitch Rhythm tone fine tune", "min": -50, "max": 50, "cc": 77, "add": 64},
+      {"name": "Amp Patch level", "cc": 36},
+      {"name": "Seq Part mute", "options": ["Mute", "Play"], "cc": 88, "send": [0, 127]}
+    ] }
+  ]
+}

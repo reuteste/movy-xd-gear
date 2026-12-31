@@ -1,0 +1,54 @@
+{
+  "name": "Nord Drum 3P",
+  "from": "midi.guide, Nord Drum 3P (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Click Level", "cc": 56}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "Reverb Type", "cc": 12},
+      {"name": "Reverb Color", "cc": 13},
+      {"name": "Dist Amount", "cc": 23},
+      {"name": "Dist Type", "cc": 24},
+      {"name": "EQ Frequency", "cc": 25},
+      {"name": "EQ Gain", "cc": 26},
+      {"name": "Delay Rate", "cc": 44},
+      {"name": "Delay Feedback", "cc": 45},
+      {"name": "Delay Amount", "cc": 47},
+      {"name": "Reverb Amount", "cc": 48}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Filter Frequency", "cc": 14},
+      {"name": "Filter Type", "cc": 15},
+      {"name": "DYN Filter", "cc": 16},
+      {"name": "Filter Resonance", "cc": 17},
+      {"name": "Level", "cc": 18},
+      {"name": "Decay Mode", "cc": 20},
+      {"name": "Decay", "cc": 21}
+    ] },
+    { "name": "Tone", "params": [
+      {"name": "Level", "cc": 19},
+      {"name": "Spectra", "cc": 30},
+      {"name": "Pitch MSB", "cc": 31},
+      {"name": "Wave", "cc": 46},
+      {"name": "Decay Mode", "cc": 49},
+      {"name": "Decay", "cc": 50},
+      {"name": "Freq", "cc": 52},
+      {"name": "DYN Filter", "cc": 53},
+      {"name": "Bend Amount", "cc": 54},
+      {"name": "Bend Time", "cc": 55},
+      {"name": "Pitch LSB", "cc": 63}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Click Type", "cc": 57},
+      {"name": "Mono Group", "cc": 59},
+      {"name": "Channel Select", "cc": 70}
+    ] },
+    { "name": "Play", "params": [
+      {"name": "PAN", "cc": 10}
+    ] }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "name": "Elektron Tonverk 1",
+  "from": "midi.guide, Elektron Tonverk (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Audio Trig", "params": [
+      {"name": "Trig: Note", "default": 60, "cc": 3},
+      {"name": "Trig: Velocity", "default": 100, "cc": 4},
+      {"name": "Trig: Note Length", "cc": 5},
+      {"name": "Trig: Retrig Enabled", "options": ["Off", "On"], "nrpn": 42, "send": [0, 16383]},
+      {"name": "Trig: Retrig Time", "max": 16383, "nrpn": 43},
+      {"name": "Trig: Retrig Vel", "min": -8192, "max": 8191, "default": -1, "nrpn": 44, "add": 8192},
+      {"name": "Trig: Porta Time", "min": -64, "max": 63, "default": -1, "cc": 9, "add": 64},
+      {"name": "Trig: Porta Enabled", "options": ["Off", "On"], "cc": 65, "send": [0, 127]}
+    ] },
+    { "name": "Audio Amp", "params": [
+      {"name": "Amp: Attack", "cc": 83},
+      {"name": "Amp: Hold", "default": 127, "cc": 84},
+      {"name": "Amp: Decay", "default": 64, "cc": 85},
+      {"name": "Amp: Sustain", "default": 127, "cc": 86},
+      {"name": "Amp: Release", "default": 32, "cc": 87},
+      {"name": "Amp: Overdrive", "cc": 88},
+      {"name": "Amp: Pan", "min": -64, "max": 63, "default": -1, "cc": 10, "add": 64},
+      {"name": "Amp: Volume", "default": 110, "cc": 89},
+      {"name": "Amp: Mode", "options": ["AHD", "ADSR"], "default": 1, "nrpn": 48, "send": [0, 16383]},
+      {"name": "Amp: Reset", "options": ["Off", "On"], "default": 1, "nrpn": 49, "send": [0, 16383]}
+    ] },
+    { "name": "Voice LFO 1", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 32, "cc": 102, "add": 64},
+      {"name": "Multiplier", "default": 8, "cc": 103},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 3, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 5, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 6},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 7, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -64, "max": 63, "default": -1, "cc": 104, "add": 64}
+    ] },
+    { "name": "Voice LFO 2", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 32, "cc": 105, "add": 64},
+      {"name": "Multiplier", "default": 18, "cc": 106},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 11, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 13, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 14},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 15, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -64, "max": 63, "default": -1, "cc": 107, "add": 64}
+    ] },
+    { "name": "Audio Mod: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 17},
+      {"name": "Decay", "max": 16383, "nrpn": 18},
+      {"name": "Sustain", "max": 16383, "nrpn": 19},
+      {"name": "Release", "max": 16383, "nrpn": 20},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 21, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 22},
+      {"name": "Depth", "min": -64, "max": 63, "default": 33, "cc": 110, "add": 64}
+    ] },
+    { "name": "FX LFO 1", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 31, "cc": 111, "add": 64},
+      {"name": "Multiplier", "default": 18, "cc": 112},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 28, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 30, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 31},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 32, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -64, "max": 63, "default": -1, "cc": 113, "add": 64}
+    ] },
+    { "name": "FX LFO 2", "params": [
+      {"name": "Speed", "min": -64, "max": 63, "default": 31, "cc": 114, "add": 64},
+      {"name": "Multiplier", "default": 8, "cc": 115},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 36, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 38, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 39},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 40, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -64, "max": 63, "default": -1, "cc": 116, "add": 64}
+    ] },
+    { "name": "Sub 1: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 144, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 145, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 148},
+      {"name": "Length", "max": 16383, "nrpn": 149},
+      {"name": "Loop Start", "max": 16383, "nrpn": 150}
+    ] },
+    { "name": "Sub 1: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 198},
+      {"name": "Decay", "max": 16383, "nrpn": 199},
+      {"name": "Sustain", "max": 16383, "nrpn": 200},
+      {"name": "Release", "max": 16383, "nrpn": 201},
+      {"name": "Frequency", "max": 16383, "nrpn": 202},
+      {"name": "Resonance", "max": 16383, "nrpn": 203},
+      {"name": "Type", "max": 16383, "nrpn": 204},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 205, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 174},
+      {"name": "Base", "max": 16383, "nrpn": 206},
+      {"name": "Width", "max": 16383, "nrpn": 207},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 208},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 173, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 1: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 211},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 212},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 213},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 214},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 215},
+      {"name": "Overdrive", "max": 16383, "nrpn": 216},
+      {"name": "Pan", "min": -8192, "max": 8191, "default": -128, "nrpn": 138, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 217},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 176, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 177, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 1: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 230, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 231, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 232, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 234, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 235},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 236, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 237, "add": 8192}
+    ] },
+    { "name": "Sub 1: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 238, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 239, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 240, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 242, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 243},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 244, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 245, "add": 8192}
+    ] },
+    { "name": "Sub 1: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 246},
+      {"name": "Decay", "max": 16383, "nrpn": 247},
+      {"name": "Sustain", "max": 16383, "nrpn": 248},
+      {"name": "Release", "max": 16383, "nrpn": 249},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 250, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 251},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 253, "add": 8192}
+    ] },
+    { "name": "Sub 2: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 272, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 273, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 276},
+      {"name": "Length", "max": 16383, "nrpn": 277},
+      {"name": "Loop Start", "max": 16383, "nrpn": 278}
+    ] },
+    { "name": "Sub 2: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 326},
+      {"name": "Decay", "max": 16383, "nrpn": 327},
+      {"name": "Sustain", "max": 16383, "nrpn": 328},
+      {"name": "Release", "max": 16383, "nrpn": 329},
+      {"name": "Frequency", "max": 16383, "nrpn": 330},
+      {"name": "Resonance", "max": 16383, "nrpn": 331},
+      {"name": "Type", "max": 16383, "nrpn": 332},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 333, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 302},
+      {"name": "Base", "max": 16383, "nrpn": 334},
+      {"name": "Width", "max": 16383, "nrpn": 335},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 336},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 301, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 2: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 339},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 340},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 341},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 342},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 343},
+      {"name": "Overdrive", "max": 16383, "nrpn": 344},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 266, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 345},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 304, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 305, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 2: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 358, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 359, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 360, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 362, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 363},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 364, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 365, "add": 8192}
+    ] },
+    { "name": "Sub 2: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 366, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 367, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 368, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 370, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 371},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 372, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 373, "add": 8192}
+    ] },
+    { "name": "Sub 2: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 374},
+      {"name": "Decay", "max": 16383, "nrpn": 375},
+      {"name": "Sustain", "max": 16383, "nrpn": 376},
+      {"name": "Release", "max": 16383, "nrpn": 377},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 378, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 379},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 381, "add": 8192}
+    ] },
+    { "name": "Sub 3: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 400, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 401, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 404},
+      {"name": "Length", "max": 16383, "nrpn": 405},
+      {"name": "Loop Start", "max": 16383, "nrpn": 406}
+    ] },
+    { "name": "Sub 3: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 454},
+      {"name": "Decay", "max": 16383, "nrpn": 455},
+      {"name": "Sustain", "max": 16383, "nrpn": 456},
+      {"name": "Release", "max": 16383, "nrpn": 457},
+      {"name": "Frequency", "max": 16383, "nrpn": 458},
+      {"name": "Resonance", "max": 16383, "nrpn": 459},
+      {"name": "Type", "max": 16383, "nrpn": 460},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 461, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 430},
+      {"name": "Base", "max": 16383, "nrpn": 462},
+      {"name": "Width", "max": 16383, "nrpn": 463},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 464},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 429, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 3: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 467},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 468},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 469},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 470},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 471},
+      {"name": "Overdrive", "max": 16383, "nrpn": 472},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 394, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 473},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 432, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 433, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 3: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 486, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 487, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 488, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 490, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 491},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 492, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 493, "add": 8192}
+    ] },
+    { "name": "Sub 3: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 494, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 495, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 496, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 498, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 499},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 500, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 501, "add": 8192}
+    ] },
+    { "name": "Sub 3: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 502},
+      {"name": "Decay", "max": 16383, "nrpn": 503},
+      {"name": "Sustain", "max": 16383, "nrpn": 504},
+      {"name": "Release", "max": 16383, "nrpn": 505},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 506, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 507},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 509, "add": 8192}
+    ] },
+    { "name": "Sub 4: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 528, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 529, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 532},
+      {"name": "Length", "max": 16383, "nrpn": 533},
+      {"name": "Loop Start", "max": 16383, "nrpn": 534}
+    ] },
+    { "name": "Sub 4: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 582},
+      {"name": "Decay", "max": 16383, "nrpn": 583},
+      {"name": "Sustain", "max": 16383, "nrpn": 584},
+      {"name": "Release", "max": 16383, "nrpn": 585},
+      {"name": "Frequency", "max": 16383, "nrpn": 586},
+      {"name": "Resonance", "max": 16383, "nrpn": 587},
+      {"name": "Type", "max": 16383, "nrpn": 588},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 589, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 558},
+      {"name": "Base", "max": 16383, "nrpn": 590},
+      {"name": "Width", "max": 16383, "nrpn": 591},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 592},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 557, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 4: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 595},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 596},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 597},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 598},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 599},
+      {"name": "Overdrive", "max": 16383, "nrpn": 600},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 522, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 601},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 560, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 561, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 4: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 614, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 615, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 616, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 618, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 619},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 620, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 621, "add": 8192}
+    ] },
+    { "name": "Sub 4: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 622, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 623, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 624, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 626, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 627},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 628, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 629, "add": 8192}
+    ] },
+    { "name": "Sub 4: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 630},
+      {"name": "Decay", "max": 16383, "nrpn": 631},
+      {"name": "Sustain", "max": 16383, "nrpn": 632},
+      {"name": "Release", "max": 16383, "nrpn": 633},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 634, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 635},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 637, "add": 8192}
+    ] },
+    { "name": "Sub 5: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 656, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 657, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 660},
+      {"name": "Length", "max": 16383, "nrpn": 661},
+      {"name": "Loop Start", "max": 16383, "nrpn": 662}
+    ] },
+    { "name": "Sub 5: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 710},
+      {"name": "Decay", "max": 16383, "nrpn": 711},
+      {"name": "Sustain", "max": 16383, "nrpn": 712},
+      {"name": "Release", "max": 16383, "nrpn": 713},
+      {"name": "Frequency", "max": 16383, "nrpn": 714},
+      {"name": "Resonance", "max": 16383, "nrpn": 715},
+      {"name": "Type", "max": 16383, "nrpn": 716},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 717, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 686},
+      {"name": "Base", "max": 16383, "nrpn": 718},
+      {"name": "Width", "max": 16383, "nrpn": 719},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 720},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 685, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 5: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 723},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 724},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 725},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 726},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 727},
+      {"name": "Overdrive", "max": 16383, "nrpn": 728},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 650, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 729},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 688, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 689, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 5: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 742, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 743, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 744, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 746, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 747},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 748, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 749, "add": 8192}
+    ] },
+    { "name": "Sub 5: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 750, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 751, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 752, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 754, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 755},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 756, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 757, "add": 8192}
+    ] },
+    { "name": "Sub 5: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 758},
+      {"name": "Decay", "max": 16383, "nrpn": 759},
+      {"name": "Sustain", "max": 16383, "nrpn": 760},
+      {"name": "Release", "max": 16383, "nrpn": 761},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 762, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 763},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 765, "add": 8192}
+    ] },
+    { "name": "Sub 6: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 784, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 785, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 788},
+      {"name": "Length", "max": 16383, "nrpn": 789},
+      {"name": "Loop Start", "max": 16383, "nrpn": 790}
+    ] },
+    { "name": "Sub 6: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 838},
+      {"name": "Decay", "max": 16383, "nrpn": 839},
+      {"name": "Sustain", "max": 16383, "nrpn": 840},
+      {"name": "Release", "max": 16383, "nrpn": 841},
+      {"name": "Frequency", "max": 16383, "nrpn": 842},
+      {"name": "Resonance", "max": 16383, "nrpn": 843},
+      {"name": "Type", "max": 16383, "nrpn": 844},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 845, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 814},
+      {"name": "Base", "max": 16383, "nrpn": 846},
+      {"name": "Width", "max": 16383, "nrpn": 847},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 848},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 813, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 6: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 851},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 852},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 853},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 854},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 855},
+      {"name": "Overdrive", "max": 16383, "nrpn": 856},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 778, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 857},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 816, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 817, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 6: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 870, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 871, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 872, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 874, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 875},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 876, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 877, "add": 8192}
+    ] },
+    { "name": "Sub 6: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 878, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 879, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 880, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 882, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 883},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 884, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 885, "add": 8192}
+    ] },
+    { "name": "Sub 6: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 886},
+      {"name": "Decay", "max": 16383, "nrpn": 887},
+      {"name": "Sustain", "max": 16383, "nrpn": 888},
+      {"name": "Release", "max": 16383, "nrpn": 889},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 890, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 891},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 893, "add": 8192}
+    ] },
+    { "name": "Sub 7: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 912, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 913, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 916},
+      {"name": "Length", "max": 16383, "nrpn": 917},
+      {"name": "Loop Start", "max": 16383, "nrpn": 918}
+    ] },
+    { "name": "Sub 7: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 966},
+      {"name": "Decay", "max": 16383, "nrpn": 967},
+      {"name": "Sustain", "max": 16383, "nrpn": 968},
+      {"name": "Release", "max": 16383, "nrpn": 969},
+      {"name": "Frequency", "max": 16383, "nrpn": 970},
+      {"name": "Resonance", "max": 16383, "nrpn": 971},
+      {"name": "Type", "max": 16383, "nrpn": 972},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 973, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 942},
+      {"name": "Base", "max": 16383, "nrpn": 974},
+      {"name": "Width", "max": 16383, "nrpn": 975},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 976},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 941, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 7: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 979},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 980},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 981},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 982},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 983},
+      {"name": "Overdrive", "max": 16383, "nrpn": 984},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 906, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 985},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 944, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 945, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 7: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 998, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 999, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 1000, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 1002, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 1003},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 1004, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1005, "add": 8192}
+    ] },
+    { "name": "Sub 7: LFO 2", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 1006, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 3, "nrpn": 1007, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 1008, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 1010, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 1011},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 1012, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1013, "add": 8192}
+    ] },
+    { "name": "Sub 7: Mod Env", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 1014},
+      {"name": "Decay", "max": 16383, "nrpn": 1015},
+      {"name": "Sustain", "max": 16383, "nrpn": 1016},
+      {"name": "Release", "max": 16383, "nrpn": 1017},
+      {"name": "Reset", "options": ["Off", "On"], "nrpn": 1018, "send": [0, 16383]},
+      {"name": "Delay", "max": 16383, "nrpn": 1019},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1021, "add": 8192}
+    ] },
+    { "name": "Sub 8: Source", "params": [
+      {"name": "Tune", "min": -8192, "max": 8191, "default": -1, "nrpn": 1040, "add": 8192},
+      {"name": "Play Mode", "options": ["Reverse", "Reverse Loop", "Forward Loop", "Forward"], "nrpn": 1041, "send": [0, 6143, 10239, 16383]},
+      {"name": "Start", "max": 16383, "nrpn": 1044},
+      {"name": "Length", "max": 16383, "nrpn": 1045},
+      {"name": "Loop Start", "max": 16383, "nrpn": 1046}
+    ] },
+    { "name": "Sub 8: Filter", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 1094},
+      {"name": "Decay", "max": 16383, "nrpn": 1095},
+      {"name": "Sustain", "max": 16383, "nrpn": 1096},
+      {"name": "Release", "max": 16383, "nrpn": 1097},
+      {"name": "Frequency", "max": 16383, "nrpn": 1098},
+      {"name": "Resonance", "max": 16383, "nrpn": 1099},
+      {"name": "Type", "max": 16383, "nrpn": 1100},
+      {"name": "Env Depth", "min": -8192, "max": 8191, "nrpn": 1101, "add": 8192},
+      {"name": "Env Delay", "max": 16383, "nrpn": 1070},
+      {"name": "Base", "max": 16383, "nrpn": 1102},
+      {"name": "Width", "max": 16383, "nrpn": 1103},
+      {"name": "Frequency Spread", "max": 16383, "nrpn": 1104},
+      {"name": "Env Reset", "options": ["Off", "On"], "nrpn": 1069, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 8: Amp", "params": [
+      {"name": "Attack", "max": 16383, "nrpn": 1107},
+      {"name": "Hold", "max": 16383, "default": 16256, "nrpn": 1108},
+      {"name": "Decay", "max": 16383, "default": 8192, "nrpn": 1109},
+      {"name": "Sustain", "max": 16383, "default": 16256, "nrpn": 1110},
+      {"name": "Release", "max": 16383, "default": 4096, "nrpn": 1111},
+      {"name": "Overdrive", "max": 16383, "nrpn": 1112},
+      {"name": "Pan", "min": -8192, "max": 8191, "nrpn": 1034, "add": 8192},
+      {"name": "Volume", "max": 16383, "default": 14080, "nrpn": 1113},
+      {"name": "Mode", "options": ["AHD", "ADSR"], "nrpn": 1072, "send": [0, 16383]},
+      {"name": "Env Reset", "options": ["Off", "On"], "default": 1, "nrpn": 1073, "send": [0, 16383]}
+    ] },
+    { "name": "Sub 8: LFO 1", "params": [
+      {"name": "Speed", "min": -8192, "max": 8191, "nrpn": 1126, "add": 8192},
+      {"name": "Multiplier", "options": ["BPM 1", "BPM 2", "BPM 4", "BPM 8", "BPM 16", "BPM 32", "BPM 64", "BPM 128", "BPM 256", "BPM 512", "BPM 1K", "BPM 2K", "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1K", "2K"], "default": 1, "nrpn": 1127, "send": [0, 1024, 1706, 2389, 3072, 3754, 4437, 5120, 5802, 6485, 7168, 7850, 8533, 9216, 9898, 10581, 11264, 11946, 12629, 13312, 13994, 14677, 15360, 16383]},
+      {"name": "Fade", "min": -8192, "max": 8191, "nrpn": 1128, "add": 8192},
+      {"name": "Waveform", "options": ["Triangle", "Sine", "Square", "Saw", "Exponential", "Ramp", "Random"], "nrpn": 1130, "send": [0, 3511, 5851, 8192, 10532, 12873, 16383]},
+      {"name": "Start Phase/Smoothing", "max": 16383, "nrpn": 1131},
+      {"name": "Mode", "options": ["Free", "Trig", "Hold", "One", "Half"], "nrpn": 1132, "send": [0, 4915, 8192, 11469, 16383]},
+      {"name": "Depth", "min": -8192, "max": 8191, "default": -1, "nrpn": 1133, "add": 8192}
+    ] }
+  ]
+}

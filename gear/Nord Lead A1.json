@@ -1,0 +1,90 @@
+{
+  "name": "Nord Lead A1",
+  "from": "midi.guide, Nord Lead A1 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Arpeggiator", "params": [
+      {"name": "Run", "options": ["Off", "On"], "cc": 90, "send": [0, 127]},
+      {"name": "Tempo/clock divisions", "cc": 9},
+      {"name": "Master clock enable", "options": ["Off", "On"], "cc": 86, "send": [0, 127]},
+      {"name": "Range", "cc": 88},
+      {"name": "Direction", "cc": 89}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Mono selector", "cc": 15},
+      {"name": "Mode unison", "cc": 16},
+      {"name": "Glide rate", "cc": 5},
+      {"name": "Pitch bend range", "cc": 118},
+      {"name": "Vibrato select", "cc": 56}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Waveform selector", "cc": 30},
+      {"name": "Configuration", "cc": 33},
+      {"name": "Control", "cc": 31},
+      {"name": "LFO Mod amount", "cc": 68},
+      {"name": "Mod Env amount", "cc": 69}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "cc": 74},
+      {"name": "Resonance", "cc": 42},
+      {"name": "Type", "cc": 44},
+      {"name": "Keyboard tracking", "cc": 46},
+      {"name": "Drive", "cc": 47},
+      {"name": "LFO Mod amount", "cc": 48},
+      {"name": "Mod Env amount", "cc": 43}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 36},
+      {"name": "Release", "cc": 72},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 35, "send": [0, 127]}
+    ] },
+    { "name": "Modulation envelope", "params": [
+      {"name": "Attack", "cc": 26},
+      {"name": "Decay/sustain", "cc": 27},
+      {"name": "Release", "cc": 28},
+      {"name": "Invert", "options": ["Off", "On"], "cc": 38, "send": [0, 127]},
+      {"name": "Velocity", "options": ["Off", "On"], "cc": 29, "send": [0, 127]}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate/clock divisions", "cc": 19},
+      {"name": "Waveform selector", "cc": 20},
+      {"name": "Master clock enable", "options": ["Off", "On"], "cc": 2, "send": [0, 127]},
+      {"name": "Envelope selector", "cc": 34}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Selection", "cc": 53},
+      {"name": "Amount", "cc": 55},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 52, "send": [0, 127]}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Tempo/clock divisions", "cc": 78},
+      {"name": "Master clock enable", "options": ["Off", "On"], "cc": 51, "send": [0, 127]},
+      {"name": "Feedback", "cc": 79},
+      {"name": "Ping pong", "options": ["Off", "On"], "cc": 100, "send": [0, 127]},
+      {"name": "Amount", "cc": 76},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 99, "send": [0, 127]}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "Selector", "cc": 96},
+      {"name": "Amount", "cc": 98},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 97, "send": [0, 127]}
+    ] },
+    { "name": "Output", "params": [
+      {"name": "Level", "cc": 71},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Octave shift", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 58, "send": [0, 127]},
+      {"name": "Hold enable", "options": ["Off", "On"], "cc": 54, "send": [0, 127]},
+      {"name": "Slot focus", "cc": 119},
+      {"name": "Slot enable", "options": ["Off", "On"], "cc": 115, "send": [0, 127]}
+    ] },
+    { "name": "Controllers", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Wheel/pedal morph", "cc": 11},
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

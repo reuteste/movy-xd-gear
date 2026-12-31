@@ -1,0 +1,63 @@
+{
+  "name": "Roland SH-01A",
+  "from": "midi.guide, Roland SH-01A (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "General", "params": [
+      {"name": "Modulation", "cc": 1},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Expression pedal", "cc": 11},
+      {"name": "Portament mode", "cc": 31},
+      {"name": "Hold", "cc": 64},
+      {"name": "Portamento", "cc": 65},
+      {"name": "Tune", "cc": 76},
+      {"name": "Transpose SW", "cc": 77},
+      {"name": "Noise mode", "cc": 78},
+      {"name": "Assign mode", "cc": 80}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Rate", "cc": 3},
+      {"name": "Mode", "cc": 79},
+      {"name": "Wave form", "cc": 12}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "VCO Mod depth", "cc": 13},
+      {"name": "VCO range", "cc": 14},
+      {"name": "VCO pulse width", "cc": 15},
+      {"name": "VCO PWM source", "cc": 16},
+      {"name": "VCO mod sens", "cc": 17},
+      {"name": "VCO bend depth", "cc": 18},
+      {"name": "VCO PWM level", "cc": 19},
+      {"name": "VCO saw level", "cc": 20},
+      {"name": "VCO sub level", "cc": 21},
+      {"name": "VCO sub type", "cc": 22},
+      {"name": "VCO noise level", "cc": 23}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "VCF envelope depth", "cc": 24},
+      {"name": "VCF Mod depth", "cc": 25},
+      {"name": "VCF key follow", "cc": 26},
+      {"name": "VCF cutoff", "cc": 74},
+      {"name": "VCF resonance", "cc": 71},
+      {"name": "VCF bend depth", "cc": 27}
+    ] },
+    { "name": "Ampifier", "params": [
+      {"name": "VCA envelope SW", "cc": 28},
+      {"name": "VCA envelope mode", "cc": 29}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Sustain", "cc": 30},
+      {"name": "Decay", "cc": 75},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Chord voices", "params": [
+      {"name": "Chord voice 2 SW", "cc": 81},
+      {"name": "Chord voice 3 SW", "cc": 82},
+      {"name": "Chord voice 4 SW", "cc": 83},
+      {"name": "Chord voice 2 key shift", "cc": 85},
+      {"name": "Chord voice 3 key shift", "cc": 86},
+      {"name": "Chord voice 4 key shift", "cc": 87}
+    ] }
+  ]
+}

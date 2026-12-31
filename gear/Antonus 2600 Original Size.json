@@ -1,0 +1,31 @@
+{
+  "name": "Antonus 2600 Original Size",
+  "from": "midi.guide, Antonus 2600 Original Size (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Auxiliary", "params": [
+      {"name": "Auxiliary 2", "cc": 74}
+    ] },
+    { "name": "Performance", "params": [
+      {"name": "Portamento on/off", "options": ["Off", "On"], "cc": 65, "send": [0, 127]},
+      {"name": "Portamento time", "cc": 5},
+      {"name": "Note hold", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Interval latch", "options": ["Off", "On"], "cc": 66, "send": [0, 127]},
+      {"name": "Pitch bend range", "cc": 33}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Waveform", "cc": 28},
+      {"name": "Speed", "cc": 29},
+      {"name": "Pitch Init level", "cc": 19},
+      {"name": "Pitch AT level", "cc": 20},
+      {"name": "Pitch Mod wheel level", "cc": 21},
+      {"name": "Aux 1 Init level", "cc": 22},
+      {"name": "Aux 1 AT level", "cc": 23},
+      {"name": "Aux 1 Mod wheel level", "cc": 24},
+      {"name": "Aux 2 Init level", "cc": 25},
+      {"name": "Aux 2 AT level", "cc": 26},
+      {"name": "Aux 2 Mod wheel level", "cc": 27}
+    ] }
+  ]
+}

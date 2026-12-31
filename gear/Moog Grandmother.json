@@ -1,0 +1,40 @@
+{
+  "name": "Moog Grandmother",
+  "from": "midi.guide, Moog Grandmother (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Modulation", "params": [
+      {"name": "Wheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Rate", "max": 16383, "cc": [3, 35]}
+    ] },
+    { "name": "Glide", "params": [
+      {"name": "Time", "max": 16383, "cc": [5, 37]},
+      {"name": "On/off", "options": ["Off", "On"], "cc": 65, "send": [0, 64]},
+      {"name": "Type", "cc": 85},
+      {"name": "Legato glide", "options": ["Off", "On"], "cc": 94, "send": [0, 64]},
+      {"name": "Gated glide", "options": ["Off", "On"], "cc": 103, "send": [0, 64]}
+    ] },
+    { "name": "Arp/seq", "params": [
+      {"name": "Rate", "max": 16383, "cc": [8, 40]},
+      {"name": "Hold", "options": ["Off", "On"], "cc": 69, "send": [0, 64]},
+      {"name": "Play", "options": ["Off", "On"], "cc": 73, "send": [0, 64]},
+      {"name": "Clock division", "options": ["4 whole", "3 whole", "2 whole", "dotted whole", "whole", "dotted half", "whole triplet", "half", "dotted quarter", "half triplet", "quarter", "dotted eighth", "quarter triplet", "eighth", "dotted sixteenth", "eighth triplet", "sixteenth", "dotted 32nd", "sixteenth tripet", "32nd", "dotted 64th", "32nd triplet", "64th", "64th triplet"], "cc": 90, "send": [0, 5, 11, 16, 21, 27, 32, 37, 43, 48, 53, 59, 64, 69, 75, 80, 85, 91, 96, 101, 107, 112, 117, 123]},
+      {"name": "Mode", "cc": 91},
+      {"name": "Pattern", "cc": 92},
+      {"name": "Number", "options": ["1", "2", "3"], "cc": 93, "send": [0, 43, 85]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "2 frequency", "max": 16383, "cc": [12, 44]},
+      {"name": "1 octave", "options": ["32'", "16'", "8'", "4'"], "cc": 74, "send": [0, 32, 64, 96]},
+      {"name": "2 octave", "options": ["32'", "16'", "8'", "4'"], "cc": 75, "send": [0, 32, 64, 96]},
+      {"name": "2 sync", "options": ["Off", "On"], "cc": 77, "send": [0, 64]}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Keyboard octave", "options": ["-2", "-1", "0", "+1", "+2"], "cc": 89, "send": [0, 26, 51, 77, 102]},
+      {"name": "Pitch bend up Amt", "cc": 107},
+      {"name": "Pitch bend down Amt", "cc": 108},
+      {"name": "Kbd Transp (Semi)", "min": -64, "max": 63, "cc": 119, "add": 64}
+    ] }
+  ]
+}

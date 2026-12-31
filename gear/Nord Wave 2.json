@@ -1,0 +1,112 @@
+{
+  "name": "Nord Wave 2",
+  "from": "midi.guide, Nord Wave 2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC", "params": [
+      {"name": "MOD ENV Arrack", "cc": 42},
+      {"name": "MOD ENV DEC REL", "cc": 43},
+      {"name": "MOD ENV Amount", "cc": 45},
+      {"name": "MOD ENV Destionation", "cc": 44},
+      {"name": "MOD ENV VEL", "cc": 46},
+      {"name": "MOD ENV AR Mode", "cc": 47},
+      {"name": "Unison", "cc": 39},
+      {"name": "Semitones", "cc": 37},
+      {"name": "Fine Tune", "cc": 36}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "ENV Attack", "cc": 52},
+      {"name": "ENV Decay", "cc": 53},
+      {"name": "ENV Sustain", "cc": 54},
+      {"name": "ENV Release", "cc": 55},
+      {"name": "KB Track", "cc": 63},
+      {"name": "Drive", "cc": 61},
+      {"name": "Freq", "cc": 59},
+      {"name": "Resonance", "cc": 60},
+      {"name": "Type", "cc": 65},
+      {"name": "ENV Amount", "cc": 62},
+      {"name": "ENV Velocity", "cc": 56},
+      {"name": "ENV Invert", "cc": 57},
+      {"name": "ON OFF", "cc": 58}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Amount", "cc": 78},
+      {"name": "Rate", "cc": 79},
+      {"name": "MST CLK", "cc": 110},
+      {"name": "Waveform", "cc": 80},
+      {"name": "Destination", "cc": 109}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "ON OFF", "cc": 91},
+      {"name": "Type", "cc": 87},
+      {"name": "Ammount", "cc": 89},
+      {"name": "Rate", "cc": 90},
+      {"name": "Rate MST CLK", "cc": 88},
+      {"name": "Drive Amount", "cc": 101}
+    ] },
+    { "name": "ARP", "params": [
+      {"name": "Gate Rate", "cc": 74},
+      {"name": "Gate Range ENV", "cc": 76},
+      {"name": "Gate Mode", "cc": 72},
+      {"name": "Gate Direction", "cc": 75},
+      {"name": "Gate ZIG ZAG", "cc": 69},
+      {"name": "Gate KB Sync", "cc": 71},
+      {"name": "Gate RUN", "cc": 77},
+      {"name": "Gate MST CLK", "cc": 68}
+    ] },
+    { "name": "Layer", "params": [
+      {"name": "A Level", "cc": 12},
+      {"name": "B Level", "cc": 13},
+      {"name": "C Level", "cc": 14},
+      {"name": "D Level", "cc": 15},
+      {"name": "A PAN", "cc": 16},
+      {"name": "B PAN", "cc": 17},
+      {"name": "C PAN", "cc": 18},
+      {"name": "D PAN", "cc": 19}
+    ] },
+    { "name": "AMP", "params": [
+      {"name": "ENV Attack", "cc": 82},
+      {"name": "ENV Attack Transient", "cc": 81},
+      {"name": "ENV Decay", "cc": 83},
+      {"name": "ENV Sustain", "cc": 84},
+      {"name": "ENV Release", "cc": 85},
+      {"name": "ENV Velocity", "cc": 86}
+    ] },
+    { "name": "EQ", "params": [
+      {"name": "Drive ON OFF", "cc": 105},
+      {"name": "Bass Gain", "cc": 102},
+      {"name": "Treble Freq", "cc": 104},
+      {"name": "Parametric ON OFF", "cc": 106}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "ON OFF", "cc": 97},
+      {"name": "DRY WET", "cc": 93},
+      {"name": "Analog ON OFF", "cc": 96},
+      {"name": "Rate", "cc": 94},
+      {"name": "Fdbk Effect Type", "cc": 108},
+      {"name": "Fdbk Effect Deep", "cc": 100},
+      {"name": "Feedback", "cc": 95},
+      {"name": "Fdbk Filter Type", "cc": 99},
+      {"name": "Ping Pong", "cc": 98}
+    ] },
+    { "name": "Reverb", "params": [
+      {"name": "ON", "cc": 116},
+      {"name": "Type", "cc": 115},
+      {"name": "Chorale", "cc": 118},
+      {"name": "Bright Dark", "cc": 117},
+      {"name": "DRY WET", "cc": 113}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Program Level", "cc": 3},
+      {"name": "Voice Mode", "cc": 49},
+      {"name": "Glide", "cc": 48},
+      {"name": "KB Hold", "cc": 23},
+      {"name": "KB Hold Enable", "cc": 27},
+      {"name": "P Stick Enable", "cc": 26},
+      {"name": "Octave Shift", "cc": 24},
+      {"name": "Vibrato", "cc": 51},
+      {"name": "Sustain", "cc": 64},
+      {"name": "Ctrl Pedal Expr", "cc": 11}
+    ] }
+  ]
+}

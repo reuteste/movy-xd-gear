@@ -1,0 +1,154 @@
+{
+  "name": "Suonobuono Polyvera",
+  "from": "midi.guide, Suonobuono Polyvera (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Play mode", "cc": 3},
+      {"name": "Unison detune", "nrpn": 1, "bytes": 1},
+      {"name": "Transpose octave", "min": -64, "max": 63, "nrpn": 2, "bytes": 1, "add": 64},
+      {"name": "Transp semitones", "min": -64, "max": 63, "nrpn": 3, "bytes": 1, "add": 64},
+      {"name": "Portamento time", "cc": 5}
+    ] },
+    { "name": "MIDI", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Modulator 1", "cc": 9},
+      {"name": "Modulator 2", "cc": 114},
+      {"name": "Modulator 3", "cc": 115},
+      {"name": "Modulator 4", "cc": 89}
+    ] },
+    { "name": "Oscillator 1", "params": [
+      {"name": "Type", "cc": 15},
+      {"name": "Wavetable index", "cc": 12},
+      {"name": "Style", "nrpn": 5, "bytes": 1},
+      {"name": "Bank", "nrpn": 6, "bytes": 1},
+      {"name": "Coarse frequency", "min": -64, "max": 63, "cc": 97, "add": 64},
+      {"name": "Fine frequency", "min": -64, "max": 63, "cc": 8, "add": 64},
+      {"name": "Shape", "cc": 13}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Type", "cc": 20},
+      {"name": "Wavetable/sample index", "cc": 21},
+      {"name": "Wavetable style", "nrpn": 7, "bytes": 1},
+      {"name": "Sampler style", "nrpn": 114, "bytes": 1},
+      {"name": "Bank", "nrpn": 8, "bytes": 1},
+      {"name": "Coarse frequency", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Fine frequency", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Shape", "cc": 22}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Oscillator 1/2 mix", "min": -64, "max": 63, "cc": 65, "add": 64},
+      {"name": "Sub-Osc level", "cc": 66},
+      {"name": "Ring modulator", "cc": 67},
+      {"name": "Oscillator 1 sync", "options": ["Off", "On"], "nrpn": 9, "bytes": 1, "send": [0, 127]},
+      {"name": "Osc 1 Freq Mod level", "cc": 68},
+      {"name": "Noise mix", "cc": 69},
+      {"name": "Noise color", "min": -64, "max": 63, "cc": 70, "add": 64}
+    ] },
+    { "name": "Sampler", "params": [
+      {"name": "Sample loop type", "nrpn": 10, "bytes": 1},
+      {"name": "Sample root key", "nrpn": 11, "bytes": 1},
+      {"name": "Sample play direction", "nrpn": 12, "bytes": 1},
+      {"name": "Sample shape Ctrl", "nrpn": 113, "bytes": 1}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Frequency", "max": 16383, "cc": [29, 61]},
+      {"name": "Resonance", "cc": 96},
+      {"name": "Drive", "cc": 87},
+      {"name": "Freq modulation", "cc": 88},
+      {"name": "Type", "nrpn": 18, "bytes": 1},
+      {"name": "Tracking", "min": -64, "max": 63, "cc": 90, "add": 64}
+    ] },
+    { "name": "Filter envelope", "params": [
+      {"name": "Amount", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "Attack", "cc": 75},
+      {"name": "Decay", "cc": 76},
+      {"name": "Sustain", "cc": 77},
+      {"name": "Release", "cc": 78}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Level", "cc": 86},
+      {"name": "Envelope attack", "cc": 79},
+      {"name": "Envelope decay", "cc": 80},
+      {"name": "Envelope sustain", "cc": 81},
+      {"name": "Envelope release", "cc": 82}
+    ] },
+    { "name": "Mod envelope", "params": [
+      {"name": "Attack", "cc": 83},
+      {"name": "Decay/release", "cc": 84},
+      {"name": "Sustain", "cc": 85},
+      {"name": "Mode", "nrpn": 16, "bytes": 1}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Waveform", "cc": 91},
+      {"name": "Frequency", "cc": 92},
+      {"name": "Frequency (synced)", "cc": 93},
+      {"name": "Level", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "Key retrigger", "options": ["Off", "On"], "nrpn": 19, "bytes": 1, "send": [0, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 20, "bytes": 1, "send": [0, 127]},
+      {"name": "Fade in time", "cc": 95}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Waveform", "cc": 59},
+      {"name": "Frequency", "cc": 60},
+      {"name": "Frequency (synced)", "cc": 25},
+      {"name": "Level", "min": -64, "max": 63, "cc": 62, "add": 64},
+      {"name": "Key retrigger", "options": ["Off", "On"], "nrpn": 21, "bytes": 1, "send": [0, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 22, "bytes": 1, "send": [0, 127]},
+      {"name": "Fade in time", "cc": 63}
+    ] },
+    { "name": "LFO 3", "params": [
+      {"name": "Waveform", "cc": 26},
+      {"name": "Frequency", "cc": 102},
+      {"name": "Frequency (synced)", "cc": 103},
+      {"name": "Level", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "Key retrigger", "options": ["Off", "On"], "nrpn": 23, "bytes": 1, "send": [0, 127]},
+      {"name": "Sync", "options": ["Off", "On"], "nrpn": 24, "bytes": 1, "send": [0, 127]},
+      {"name": "Fade in time", "cc": 105}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "1 source", "nrpn": 36, "bytes": 1},
+      {"name": "1 destination", "nrpn": 44, "bytes": 1},
+      {"name": "1 level", "min": -64, "max": 63, "cc": 112, "add": 64},
+      {"name": "2 source", "nrpn": 37, "bytes": 1},
+      {"name": "2 destination", "nrpn": 45, "bytes": 1},
+      {"name": "2 level", "min": -64, "max": 63, "cc": 113, "add": 64},
+      {"name": "3 source", "nrpn": 38, "bytes": 1},
+      {"name": "3 destination", "nrpn": 46, "bytes": 1},
+      {"name": "3 level", "min": -64, "max": 63, "cc": 36, "add": 64},
+      {"name": "4 source", "nrpn": 39, "bytes": 1},
+      {"name": "4 destination", "nrpn": 47, "bytes": 1},
+      {"name": "4 level", "min": -64, "max": 63, "cc": 37, "add": 64},
+      {"name": "5 source", "nrpn": 40, "bytes": 1},
+      {"name": "5 destination", "nrpn": 48, "bytes": 1},
+      {"name": "5 level", "min": -64, "max": 63, "cc": 116, "add": 64},
+      {"name": "6 source", "nrpn": 41, "bytes": 1},
+      {"name": "6 destination", "nrpn": 49, "bytes": 1},
+      {"name": "6 level", "min": -64, "max": 63, "cc": 117, "add": 64},
+      {"name": "7 source", "nrpn": 42, "bytes": 1},
+      {"name": "7 destination", "nrpn": 50, "bytes": 1},
+      {"name": "7 level", "min": -64, "max": 63, "cc": 118, "add": 64},
+      {"name": "8 source", "nrpn": 43, "bytes": 1},
+      {"name": "8 destination", "nrpn": 51, "bytes": 1},
+      {"name": "8 level", "min": -64, "max": 63, "cc": 119, "add": 64}
+    ] },
+    { "name": "Effect 1", "params": [
+      {"name": "Mix", "cc": 106},
+      {"name": "Type", "nrpn": 26, "bytes": 1},
+      {"name": "Parameter 1", "cc": 107},
+      {"name": "Parameter 2", "cc": 108},
+      {"name": "Parameter 3", "nrpn": 27, "bytes": 1},
+      {"name": "Parameter 4", "nrpn": 28, "bytes": 1},
+      {"name": "Parameter 5", "nrpn": 29, "bytes": 1}
+    ] },
+    { "name": "Effect 2", "params": [
+      {"name": "Mix", "cc": 109},
+      {"name": "Type", "nrpn": 31, "bytes": 1},
+      {"name": "Parameter 1", "cc": 110},
+      {"name": "Parameter 2", "cc": 111},
+      {"name": "Parameter 3", "nrpn": 32, "bytes": 1},
+      {"name": "Parameter 4", "nrpn": 33, "bytes": 1},
+      {"name": "Parameter 5", "nrpn": 34, "bytes": 1}
+    ] }
+  ]
+}

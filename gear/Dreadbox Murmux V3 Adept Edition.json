@@ -1,0 +1,78 @@
+{
+  "name": "Dreadbox Murmux V3 Adept Edition",
+  "from": "midi.guide, Dreadbox Murmux V3 Adept Edition (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Performance", "params": [
+      {"name": "Mod wheel", "cc": 1},
+      {"name": "Master spread", "cc": 8},
+      {"name": "Modulation source", "cc": 25},
+      {"name": "Play mode", "cc": 26},
+      {"name": "Amplifier velocity", "cc": 31},
+      {"name": "Sustain pedal", "options": ["Off", "On"], "cc": 64, "send": [0, 127]},
+      {"name": "Legato", "options": ["Off", "On"], "cc": 68, "send": [0, 127]}
+    ] },
+    { "name": "Oscillators", "params": [
+      {"name": "Glide", "cc": 5},
+      {"name": "1 wave", "cc": 75},
+      {"name": "2 wave", "cc": 76},
+      {"name": "1 tune", "min": -64, "max": 63, "cc": 77, "add": 64},
+      {"name": "2 tune", "min": -64, "max": 63, "cc": 78, "add": 64},
+      {"name": "Detune", "cc": 79},
+      {"name": "1 modulation", "min": -64, "max": 63, "cc": 15, "add": 64},
+      {"name": "2 modulation", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "Mix", "cc": 70},
+      {"name": "Sync", "options": ["Off", "On"], "cc": 89, "send": [0, 127]},
+      {"name": "Noise mix", "options": ["Off", "On"], "cc": 96, "send": [0, 127]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Envelope amount", "min": -64, "max": 63, "cc": 3, "add": 64},
+      {"name": "LFO amount", "cc": 4},
+      {"name": "Freq modulation", "min": -64, "max": 63, "cc": 2, "add": 64},
+      {"name": "Tracking", "cc": 81},
+      {"name": "Bass", "cc": 17}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Attack", "cc": 11},
+      {"name": "Decay", "cc": 12},
+      {"name": "Sustain", "cc": 13},
+      {"name": "Release", "cc": 14}
+    ] },
+    { "name": "Amplifier envelope", "params": [
+      {"name": "Attack", "cc": 73},
+      {"name": "Decay", "cc": 6},
+      {"name": "Sustain", "cc": 9},
+      {"name": "Release", "cc": 72}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Level", "cc": 7},
+      {"name": "Drive", "cc": 28}
+    ] },
+    { "name": "Polyphonic LFO", "params": [
+      {"name": "Rate", "cc": 19},
+      {"name": "Wave", "cc": 21},
+      {"name": "Sync", "cc": 29},
+      {"name": "Fade", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Spread", "min": -64, "max": 63, "cc": 20, "add": 64}
+    ] },
+    { "name": "LFO B", "params": [
+      {"name": "Rate", "cc": 22},
+      {"name": "Wave", "cc": 24},
+      {"name": "Sync", "cc": 30},
+      {"name": "Amount", "min": -64, "max": 63, "cc": 23, "add": 64}
+    ] },
+    { "name": "BBD", "params": [
+      {"name": "Amount", "cc": 91},
+      {"name": "Morph", "min": -64, "max": 63, "cc": 92, "add": 64},
+      {"name": "LFO speed", "cc": 87},
+      {"name": "LFO depth", "cc": 88}
+    ] },
+    { "name": "Delay", "params": [
+      {"name": "Mix", "cc": 93},
+      {"name": "Time", "cc": 94},
+      {"name": "Feedback", "cc": 95}
+    ] }
+  ]
+}

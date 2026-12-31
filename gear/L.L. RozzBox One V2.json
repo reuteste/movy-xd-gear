@@ -1,0 +1,115 @@
+{
+  "name": "L.L. RozzBox One V2",
+  "from": "midi.guide, L.L. Electronics RozzBox One V2 (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "OSC1", "params": [
+      {"name": "Wave", "options": ["Wave", "Pulse", "Saw", "Triangle"], "cc": 14},
+      {"name": "Octave", "options": ["32'", "16'", "8'", "4'"], "cc": 15},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 16, "add": 64},
+      {"name": "PW", "cc": 17},
+      {"name": "Level", "cc": 18},
+      {"name": "FM Amount", "cc": 19},
+      {"name": "FM Source", "options": ["ENV1", "ENV2", "LFO1", "LFO 2", "VELO"], "cc": 20}
+    ] },
+    { "name": "OSC2", "params": [
+      {"name": "Wave", "options": ["Wave", "Pulse", "Saw", "Triangle"], "cc": 21},
+      {"name": "Octave", "options": ["32'", "16'", "8'", "4'"], "cc": 22},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "PW", "cc": 24},
+      {"name": "Level", "cc": 25},
+      {"name": "FM Amount", "cc": 26},
+      {"name": "FM Source", "options": ["ENV1", "ENV2", "LFO1", "LFO 2", "VELO"], "cc": 27}
+    ] },
+    { "name": "OSC3", "params": [
+      {"name": "Wave", "options": ["Wave", "Pulse", "Saw", "Triangle"], "cc": 28},
+      {"name": "Octave", "options": ["32'", "16'", "8'", "4'"], "cc": 29},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 30, "add": 64},
+      {"name": "PW", "cc": 31},
+      {"name": "Level", "cc": 35},
+      {"name": "FM Amount", "cc": 46},
+      {"name": "FM Source", "options": ["ENV1", "ENV2", "LFO1", "LFO 2", "VELO"], "cc": 47}
+    ] },
+    { "name": "OSC4", "params": [
+      {"name": "Wave", "options": ["Wave", "Pulse", "Saw", "Triangle"], "cc": 48},
+      {"name": "Octave", "options": ["32'", "16'", "8'", "4'"], "cc": 49},
+      {"name": "Tune", "min": -64, "max": 63, "cc": 50, "add": 64},
+      {"name": "PW", "cc": 51},
+      {"name": "Level", "cc": 52}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Ring Mod Level", "cc": 53},
+      {"name": "Noise Level", "cc": 54},
+      {"name": "External Level", "cc": 55}
+    ] },
+    { "name": "Drive", "params": [
+      {"name": "Clip Amount", "cc": 56},
+      {"name": "Distortion Type", "options": ["Brick Wall", "Digital Clip", "Overdrive 1", "Overdrive 2"], "cc": 57}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "1 Cutoff", "cc": 58},
+      {"name": "1 Resonance", "cc": 59},
+      {"name": "1 Env Mod", "cc": 60},
+      {"name": "1 Keytrack", "cc": 61},
+      {"name": "2 Cutoff", "cc": 62},
+      {"name": "2 Resonance", "cc": 63},
+      {"name": "2 Env Mod", "cc": 65},
+      {"name": "2 Keytrack", "cc": 66},
+      {"name": "Mode", "options": ["Digital > Transistor (Serial)", "Digital > Tube (Serial)", "Transitor > Tube (Serial)", "Trans > Tube (Parallel)"], "cc": 104, "send": [0, 1, 2, 4]}
+    ] },
+    { "name": "ENV1", "params": [
+      {"name": "Attack", "cc": 67},
+      {"name": "Decay", "cc": 68},
+      {"name": "Sustain", "cc": 69},
+      {"name": "Release", "cc": 70}
+    ] },
+    { "name": "ENV2", "params": [
+      {"name": "Attack", "cc": 71},
+      {"name": "Decay", "cc": 72},
+      {"name": "Sustain", "cc": 73},
+      {"name": "Release", "cc": 74}
+    ] },
+    { "name": "ENV", "params": [
+      {"name": "Velo Response ENV1", "cc": 75},
+      {"name": "Velo Response ENV2", "cc": 76}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 Waveform", "options": ["S&H", "Pulse", "Saw", "Triangle"], "cc": 77},
+      {"name": "1 Speed", "cc": 78},
+      {"name": "2 Mode", "options": ["Tracking", "Wave", "Saw", "Triangle"], "cc": 79},
+      {"name": "2 Speed", "cc": 81}
+    ] },
+    { "name": "System", "params": [
+      {"name": "Midi Gate", "cc": 80},
+      {"name": "Bit Resolution", "cc": 106},
+      {"name": "Wave Input 1", "cc": 118},
+      {"name": "Wave Input 2", "cc": 119}
+    ] },
+    { "name": "ModMatrix", "params": [
+      {"name": "Mod1 Source", "options": ["Env 1", "Env 2", "LFO 1", "LFO 2", "Velocity", "Mod Wheel", "Mod Wheel & LFO", "Osc 1", "Osc 2", "Osc Mix", "Midi Pitch", "Env Follower", "Seq 1", "Seq 2: 14: Seq 3: 15: Seq 4"], "cc": 82},
+      {"name": "Mod1 Destination", "options": ["Pitch OSC 1", "Pitch OSC 2", "Pitch OSC 3", "Pitch OSC 4", "Pitch (Mix)", "PW OSC 1", "PW OSC 2", "Cut Filter 1", "Cut Filter 2", "Cut Filter (Mix)", "Reso Filter 1", "Reso Filter 2", "LFO 1 Speed", "LFO Speed 2", "Mod 1 Amount", "VCA"], "cc": 83},
+      {"name": "Mod1 Amount", "cc": 84},
+      {"name": "Mod1 Amt Coarse", "max": 3, "cc": 85},
+      {"name": "Mod2 Source", "options": ["Env 1", "Env 2", "LFO 1", "LFO 2", "Velocity", "Mod Wheel", "Mod Wheel & LFO", "Osc 1", "Osc 2", "Osc Mix", "Midi Pitch", "Env Follower", "Seq 1", "Seq 2: 14: Seq 3: 15: Seq 4"], "cc": 86},
+      {"name": "Mod2 Destination", "options": ["Pitch OSC 1", "Pitch OSC 2", "Pitch OSC 3", "Pitch OSC 4", "Pitch (Mix)", "PW OSC 1", "PW OSC 2", "Cut Filter 1", "Cut Filter 2", "Cut Filter (Mix)", "Reso Filter 1", "Reso Filter 2", "LFO 1 Speed", "LFO Speed 2", "Mod 1 Amount", "VCA"], "cc": 87},
+      {"name": "Mod2 Amount", "cc": 88},
+      {"name": "Mod2 Amt Coarse", "max": 3, "cc": 89},
+      {"name": "Mod3 Source", "options": ["Env 1", "Env 2", "LFO 1", "LFO 2", "Velocity", "Mod Wheel", "Mod Wheel & LFO", "Osc 1", "Osc 2", "Osc Mix", "Midi Pitch", "Env Follower", "Seq 1", "Seq 2: 14: Seq 3: 15: Seq 4"], "cc": 90},
+      {"name": "Mod3 Destination", "options": ["Pitch OSC 1", "Pitch OSC 2", "Pitch OSC 3", "Pitch OSC 4", "Pitch (Mix)", "PW OSC 1", "PW OSC 2", "Cut Filter 1", "Cut Filter 2", "Cut Filter (Mix)", "Reso Filter 1", "Reso Filter 2", "LFO 1 Speed", "LFO Speed 2", "Mod 1 Amount", "VCA"], "cc": 91},
+      {"name": "Mod3 Amount", "cc": 92},
+      {"name": "Mod3 Amt Coarse", "max": 3, "cc": 93},
+      {"name": "Mod4 Source", "options": ["Env 1", "Env 2", "LFO 1", "LFO 2", "Velocity", "Mod Wheel", "Mod Wheel & LFO", "Osc 1", "Osc 2", "Osc Mix", "Midi Pitch", "Env Follower", "Seq 1", "Seq 2: 14: Seq 3: 15: Seq 4"], "cc": 94},
+      {"name": "Mod4 Destination", "options": ["Pitch OSC 1", "Pitch OSC 2", "Pitch OSC 3", "Pitch OSC 4", "Pitch (Mix)", "PW OSC 1", "PW OSC 2", "Cut Filter 1", "Cut Filter 2", "Cut Filter (Mix)", "Reso Filter 1", "Reso Filter 2", "LFO 1 Speed", "LFO Speed 2", "Mod 1 Amount", "VCA"], "cc": 95},
+      {"name": "Mod4 Amount", "cc": 102},
+      {"name": "Mod4 Amt Coarse", "max": 3, "cc": 103}
+    ] },
+    { "name": "FM", "params": [
+      {"name": "Mode", "options": ["Algo 0", "Algo 1", "Algo 2", "Algo 3", "Algo 4", "Algo 5", "Algo 6", "Algo 7"], "cc": 105}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Mod Wheel Input", "cc": 1},
+      {"name": "Glide", "cc": 5},
+      {"name": "Hold Send", "cc": 64}
+    ] }
+  ]
+}

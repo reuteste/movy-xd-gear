@@ -1,0 +1,39 @@
+{
+  "name": "E-mu MP-7 Command Station",
+  "from": "midi.guide, E-MU MP-7 Command Station (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Filter", "params": [
+      {"name": "Attack", "cc": 25},
+      {"name": "Decay", "cc": 26}
+    ] },
+    { "name": "Sound", "params": [
+      {"name": "Timbre/Har Inten", "cc": 71},
+      {"name": "Release time", "cc": 72},
+      {"name": "Attack time", "cc": 73},
+      {"name": "Brightness", "cc": 74},
+      {"name": "Decay", "cc": 75}
+    ] },
+    { "name": "Velocity", "params": [
+      {"name": "Vel->Filt", "cc": 77},
+      {"name": "Vel->Amp", "cc": 78}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Status", "options": ["Off", "On", "Preset", "Master"], "cc": 80},
+      {"name": "Vel", "cc": 82},
+      {"name": "Gate", "cc": 83}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Mod wheel", "max": 16383, "cc": [1, 33]},
+      {"name": "Channel volume", "max": 16383, "cc": [7, 39]},
+      {"name": "Pan", "min": -8192, "max": 8191, "cc": [10, 42], "add": 8192},
+      {"name": "Expression", "max": 16383, "cc": [11, 43]},
+      {"name": "GenPur Ctrl 1", "max": 16383, "cc": [16, 48]},
+      {"name": "GenPur Ctrl 2", "max": 16383, "cc": [17, 49]},
+      {"name": "GenPur Ctrl 3", "max": 16383, "cc": [18, 50]},
+      {"name": "GenPur Ctrl 4", "max": 16383, "cc": [19, 51]},
+      {"name": "Sustain pedal", "cc": 64},
+      {"name": "Mix output", "options": ["Use preset", "Send 1", "Send 2", "Send 3", "Send 4"], "cc": 79}
+    ] }
+  ]
+}

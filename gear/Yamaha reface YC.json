@@ -1,0 +1,33 @@
+{
+  "name": "Yamaha reface YC",
+  "from": "midi.guide, Yamaha reface YC (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Sound", "params": [
+      {"name": "Rotary speed", "options": ["Off", "Stop", "Slow", "Fast"], "cc": 19, "send": [0, 48, 80, 127]},
+      {"name": "Wave", "options": ["H", "V", "F", "A", "Y"], "cc": 80, "send": [0, 38, 64, 89, 127]},
+      {"name": "Footage 16'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 102, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 5 1/3'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 103, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 8'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 104, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 4'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 105, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 2 2/3'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 106, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 2'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 107, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 1 3/5'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 108, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 1 1/3'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 109, "send": [0, 27, 45, 64, 82, 100, 127]},
+      {"name": "Footage 1'", "options": ["Footage slider 0", "Footage slider 1", "Footage slider 2", "Footage slider 3", "Footage slider 4", "Footage slider 5", "Footage slider 6"], "cc": 110, "send": [0, 27, 45, 64, 82, 100, 127]}
+    ] },
+    { "name": "Vibrato/chorus", "params": [
+      {"name": "Switch", "options": ["Vibrato", "Chorus"], "cc": 79, "send": [0, 127]},
+      {"name": "Depth", "options": ["0", "1", "2", "3", "4"], "cc": 77, "send": [0, 38, 64, 89, 127]}
+    ] },
+    { "name": "Percussion", "params": [
+      {"name": "On/off switch", "options": ["Off", "On"], "cc": 111, "send": [0, 127]},
+      {"name": "Type switch", "options": ["A", "B"], "cc": 112, "send": [0, 127]},
+      {"name": "Length", "options": ["0", "1", "2", "3", "4"], "cc": 113, "send": [0, 38, 64, 89, 127]}
+    ] },
+    { "name": "Effects", "params": [
+      {"name": "Dist", "cc": 18},
+      {"name": "Reverb", "cc": 91}
+    ] }
+  ]
+}

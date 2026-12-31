@@ -1,0 +1,32 @@
+{
+  "name": "Bradshaw Drumkid",
+  "from": "midi.guide, Bradshaw Instruments Drumkid (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "drum",
+  "pages": [
+    { "name": "Group A", "params": [
+      {"name": "Chance", "default": 64, "cc": 16},
+      {"name": "Zoom", "default": 64, "cc": 17},
+      {"name": "Range", "default": 64, "cc": 18},
+      {"name": "Midpoint", "min": -64, "max": 63, "cc": 19, "add": 64}
+    ] },
+    { "name": "Group B", "params": [
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Crush", "default": 64, "cc": 21},
+      {"name": "Crop", "default": 64, "cc": 22},
+      {"name": "Drop", "min": -64, "max": 63, "cc": 23, "add": 64}
+    ] },
+    { "name": "Group C", "params": [
+      {"name": "Drone", "min": -64, "max": 63, "cc": 24, "add": 64},
+      {"name": "Modulate", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "Tuning", "default": 64, "cc": 26},
+      {"name": "Note", "default": 64, "cc": 27}
+    ] },
+    { "name": "Group D", "params": [
+      {"name": "Beat", "default": 64, "cc": 28},
+      {"name": "Beats/Bar", "default": 64, "cc": 29},
+      {"name": "Swing", "default": 64, "cc": 30},
+      {"name": "Tempo", "default": 64, "cc": 31}
+    ] }
+  ]
+}

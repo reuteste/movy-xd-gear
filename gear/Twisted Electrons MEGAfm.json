@@ -1,0 +1,64 @@
+{
+  "name": "Twisted Electrons MEGAfm",
+  "from": "midi.guide, Twisted Electrons MEGAfm (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Global", "params": [
+      {"name": "FM algorithm", "options": ["Algorithm 0 (distortion guitar)", "Algorithm 1 (harp, PSG)", "Algorithm 2 (bass, electric gui", "Algorithm 3 (folk guitar, strin", "Algorithm 4 (flute, bells, perc", "Algorithm 5 (brass, organ)", "Algorithm 6 (mallets, vibraphon", "Algorithm 7 (pipe organ)"], "cc": 4, "send": [1, 2, 3, 4, 5, 6, 7, 8]},
+      {"name": "Feedback", "cc": 3},
+      {"name": "Fat", "cc": 28}
+    ] },
+    { "name": "Operator 1", "params": [
+      {"name": "Op1 detune", "min": -64, "max": 63, "cc": 18, "add": 64},
+      {"name": "Op1 multiplier", "cc": 27},
+      {"name": "Op1 attack rate", "cc": 29},
+      {"name": "Op1 decay rate", "cc": 21},
+      {"name": "Op1 sustain level", "cc": 25},
+      {"name": "Op1 sustain rate", "cc": 17},
+      {"name": "Op1 release rate", "cc": 30}
+    ] },
+    { "name": "Operator 2", "params": [
+      {"name": "Op2 detune", "min": -64, "max": 63, "cc": 31, "add": 64},
+      {"name": "Op2 multiplier", "cc": 32},
+      {"name": "Op2 attack rate", "cc": 36},
+      {"name": "Op2 decay rate", "cc": 44},
+      {"name": "Op2 sustain level", "cc": 42},
+      {"name": "Op2 sustain rate", "cc": 34},
+      {"name": "Op2 release rate", "cc": 11}
+    ] },
+    { "name": "Operator 3", "params": [
+      {"name": "Op3 detune", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "Op3 multiplier", "cc": 24},
+      {"name": "Op3 attack rate", "cc": 49},
+      {"name": "Op3 decay rate", "cc": 50},
+      {"name": "Op3 sustain level", "cc": 51},
+      {"name": "Op3 sustain rate", "cc": 45},
+      {"name": "Op3 release rate", "cc": 37}
+    ] },
+    { "name": "Operator 4", "params": [
+      {"name": "Op4 detune", "min": -64, "max": 63, "cc": 47, "add": 64},
+      {"name": "Op4 multiplier", "cc": 39},
+      {"name": "Op4 attack rate", "cc": 46},
+      {"name": "Op4 decay rate", "cc": 33},
+      {"name": "Op4 sustain level", "cc": 41},
+      {"name": "Op4 sustain rate", "cc": 43},
+      {"name": "Op4 release rate", "cc": 35}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1 rate", "cc": 15},
+      {"name": "1 depth", "cc": 12},
+      {"name": "2 rate", "cc": 10},
+      {"name": "2 depth", "cc": 9},
+      {"name": "3 rate", "cc": 14},
+      {"name": "3 depth", "cc": 2}
+    ] },
+    { "name": "Arp", "params": [
+      {"name": "Rate", "cc": 6},
+      {"name": "Range", "cc": 5}
+    ] },
+    { "name": "Vibrato", "params": [
+      {"name": "Rate", "cc": 48},
+      {"name": "Depth", "cc": 13}
+    ] }
+  ]
+}

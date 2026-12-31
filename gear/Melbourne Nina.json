@@ -1,0 +1,58 @@
+{
+  "name": "Melbourne Nina",
+  "from": "midi.guide, Melbourne Instruments Nina (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Control", "params": [
+      {"name": "MOD Wheel", "cc": 1},
+      {"name": "MOD Matrix Midi Source", "cc": 2},
+      {"name": "Expression Source", "cc": 11}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Glide Rate", "cc": 5},
+      {"name": "Drive", "cc": 30},
+      {"name": "Spin", "cc": 42},
+      {"name": "Morph", "cc": 44}
+    ] },
+    { "name": "Amp", "params": [
+      {"name": "Patch Volume", "cc": 7},
+      {"name": "Pan", "cc": 10},
+      {"name": "EG2: Attack", "cc": 37},
+      {"name": "EG2: Decay", "cc": 39},
+      {"name": "EG2: Sustain", "cc": 40},
+      {"name": "EG2: Release", "cc": 41}
+    ] },
+    { "name": "Effect", "params": [
+      {"name": "Level", "cc": 12}
+    ] },
+    { "name": "Osc", "params": [
+      {"name": "1: Tune", "cc": 14},
+      {"name": "1: Width", "cc": 17},
+      {"name": "1: Blend", "cc": 20},
+      {"name": "2: Tune", "cc": 15},
+      {"name": "2: Width", "cc": 18},
+      {"name": "2: Blend", "cc": 21},
+      {"name": "3: Tune", "cc": 16},
+      {"name": "3: Width", "cc": 19}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "1: Rate", "cc": 23},
+      {"name": "1: Level", "cc": 27}
+    ] },
+    { "name": "Mix", "params": [
+      {"name": "Osc1: Level", "cc": 24},
+      {"name": "Osc2: Level", "cc": 25},
+      {"name": "Osc3: Level", "cc": 22},
+      {"name": "Noise Level", "cc": 26}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 29},
+      {"name": "Resonance", "cc": 28},
+      {"name": "Env Amount", "cc": 31},
+      {"name": "EG1: Attack", "cc": 33},
+      {"name": "EG1: Decay", "cc": 34},
+      {"name": "EG1: Sustain", "cc": 35},
+      {"name": "EG1: Release", "cc": 36}
+    ] }
+  ]
+}

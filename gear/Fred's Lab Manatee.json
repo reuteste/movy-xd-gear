@@ -1,0 +1,134 @@
+{
+  "name": "Fred's Lab Manatee",
+  "from": "midi.guide, Fred's Lab Manatee (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Delay", "params": [
+      {"name": "Model", "cc": 63},
+      {"name": "Time", "cc": 92},
+      {"name": "Feedback", "cc": 93},
+      {"name": "Level", "cc": 94},
+      {"name": "Color", "cc": 95}
+    ] },
+    { "name": "Drive", "params": [
+      {"name": "Model", "cc": 89},
+      {"name": "Gain", "cc": 90},
+      {"name": "Mix", "cc": 91}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Sustain attack", "cc": 73},
+      {"name": "Sustain release", "cc": 72},
+      {"name": "Sustain", "cc": 104},
+      {"name": "Filter decay", "cc": 105},
+      {"name": "Filter amount", "cc": 106},
+      {"name": "Filter cycle", "cc": 107},
+      {"name": "Amp decay", "cc": 108},
+      {"name": "Amp amount", "cc": 109},
+      {"name": "Amp cycle", "cc": 110}
+    ] },
+    { "name": "EQ 1", "params": [
+      {"name": "Model", "cc": 111},
+      {"name": "Center", "cc": 112},
+      {"name": "Gain", "cc": 113}
+    ] },
+    { "name": "EQ 2", "params": [
+      {"name": "Model", "cc": 114},
+      {"name": "Center", "cc": 115},
+      {"name": "Gain", "cc": 116}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Cutoff", "cc": 74},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Env F", "cc": 75},
+      {"name": "Model", "cc": 85},
+      {"name": "LFO F", "cc": 86}
+    ] },
+    { "name": "Generator", "params": [
+      {"name": "Spectrum", "cc": 16},
+      {"name": "Rotation", "cc": 17},
+      {"name": "Inversion", "cc": 18},
+      {"name": "Formant", "cc": 19},
+      {"name": "Wavelet", "cc": 70}
+    ] },
+    { "name": "Level", "params": [
+      {"name": "Generator level", "cc": 80},
+      {"name": "Sub level", "cc": 81},
+      {"name": "Ring level", "cc": 82},
+      {"name": "Noise level", "cc": 83}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 44},
+      {"name": "Amount", "cc": 45},
+      {"name": "Shape A", "cc": 46},
+      {"name": "Shape B", "cc": 47},
+      {"name": "Shape C", "cc": 48}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 49},
+      {"name": "Amount", "cc": 50},
+      {"name": "Shape A", "cc": 51},
+      {"name": "Shape B", "cc": 52},
+      {"name": "Shape C", "cc": 53}
+    ] },
+    { "name": "LFO F", "params": [
+      {"name": "Rate", "cc": 54},
+      {"name": "Amount", "cc": 55},
+      {"name": "Shape A", "cc": 56},
+      {"name": "Shape B", "cc": 57},
+      {"name": "Shape C", "cc": 58}
+    ] },
+    { "name": "Modulation", "params": [
+      {"name": "M1 amount", "cc": 117},
+      {"name": "M2 amount", "cc": 118},
+      {"name": "M3 amount", "cc": 119}
+    ] },
+    { "name": "Multi", "params": [
+      {"name": "Part level", "cc": 7},
+      {"name": "Part pan", "cc": 10},
+      {"name": "Part reverb", "cc": 12},
+      {"name": "Part aux", "cc": 13},
+      {"name": "Part main", "cc": 14}
+    ] },
+    { "name": "Oscillator", "params": [
+      {"name": "Ring enable", "cc": 59},
+      {"name": "Noise enable", "cc": 60},
+      {"name": "Noise rate", "cc": 61},
+      {"name": "Noise color", "cc": 62}
+    ] },
+    { "name": "Preset", "params": [
+      {"name": "Glide time", "cc": 5}
+    ] },
+    { "name": "RC", "params": [
+      {"name": "Model", "cc": 87},
+      {"name": "Cutoff", "cc": 88}
+    ] },
+    { "name": "Source", "params": [
+      {"name": "Coarse", "cc": 27},
+      {"name": "Fine", "cc": 28},
+      {"name": "Balance", "cc": 29}
+    ] },
+    { "name": "Sub", "params": [
+      {"name": "Carrier", "cc": 20},
+      {"name": "Content", "cc": 21},
+      {"name": "Content LFO2", "cc": 22},
+      {"name": "FM Rate", "cc": 23},
+      {"name": "FM Env F", "cc": 24},
+      {"name": "Coarse", "cc": 25}
+    ] },
+    { "name": "Voice", "params": [
+      {"name": "Tremolo rate", "cc": 78},
+      {"name": "Tremolo depth", "cc": 79},
+      {"name": "Unison detune", "cc": 30},
+      {"name": "Unison wide", "cc": 31},
+      {"name": "Vibrato rate", "cc": 76},
+      {"name": "Vibrato depth", "cc": 77}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Breath controller", "cc": 2},
+      {"name": "Foot controller", "cc": 4},
+      {"name": "Expression Ctrl", "cc": 11},
+      {"name": "Damper pedal", "cc": 64}
+    ] }
+  ]
+}

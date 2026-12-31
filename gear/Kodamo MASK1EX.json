@@ -1,0 +1,104 @@
+{
+  "name": "Kodamo MASK1EX",
+  "from": "midi.guide, Kodamo MASK1EX (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Delta env loop", "cc": 56},
+      {"name": "Delta env speed", "cc": 54},
+      {"name": "Delta env start", "cc": 52},
+      {"name": "Envelope attack", "cc": 103},
+      {"name": "Envelope decay", "cc": 107},
+      {"name": "Envelope sustain", "cc": 111},
+      {"name": "Envelope release", "cc": 115},
+      {"name": "Envelope level", "cc": 25},
+      {"name": "Mask 1/4", "cc": 23},
+      {"name": "Mask 2/4", "cc": 94},
+      {"name": "Mask 3/4", "cc": 46},
+      {"name": "Mask 4/4", "cc": 48},
+      {"name": "Semitone transpose", "cc": 29},
+      {"name": "Tuning", "cc": 14}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Delta env loop", "cc": 57},
+      {"name": "Delta env speed", "cc": 55},
+      {"name": "Delta env start", "cc": 53},
+      {"name": "Envelope attack", "cc": 104},
+      {"name": "Envelope decay", "cc": 108},
+      {"name": "Envelope sustain", "cc": 112},
+      {"name": "Envelope release", "cc": 116},
+      {"name": "Envelope level", "cc": 26},
+      {"name": "Mask 1/4", "cc": 24},
+      {"name": "Mask 2/4", "cc": 95},
+      {"name": "Mask 3/4", "cc": 47},
+      {"name": "Mask 4/4", "cc": 49},
+      {"name": "Semitone transpose", "cc": 30},
+      {"name": "Tuning", "cc": 15}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Tracking", "cc": 19},
+      {"name": "Cutoff", "cc": 20},
+      {"name": "Resonance", "cc": 21},
+      {"name": "Mode", "cc": 22},
+      {"name": "Envelope level", "cc": 27},
+      {"name": "Second filter parameters", "cc": 51},
+      {"name": "Envelope attack", "cc": 105},
+      {"name": "Envelope decay", "cc": 109},
+      {"name": "Envelope sustain", "cc": 113},
+      {"name": "Envelope release", "cc": 117}
+    ] },
+    { "name": "FX", "params": [
+      {"name": "1 balance", "cc": 90},
+      {"name": "2 balance", "cc": 91},
+      {"name": "1 type", "cc": 92},
+      {"name": "2 type", "cc": 93}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Destination", "cc": 33},
+      {"name": "Waveform", "cc": 35},
+      {"name": "Delay", "cc": 37},
+      {"name": "Decay", "cc": 39},
+      {"name": "Amount", "cc": 85},
+      {"name": "Speed", "cc": 87}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Destination", "cc": 34},
+      {"name": "Waveform", "cc": 36},
+      {"name": "Delay", "cc": 38},
+      {"name": "Decay", "cc": 40},
+      {"name": "Amount", "cc": 86},
+      {"name": "Speed", "cc": 88}
+    ] },
+    { "name": "Noise", "params": [
+      {"name": "Envelope level", "cc": 28},
+      {"name": "Frequency", "cc": 31},
+      {"name": "Freq Kbd tracking", "cc": 50},
+      {"name": "Envelope attack", "cc": 106},
+      {"name": "Envelope decay", "cc": 110},
+      {"name": "Envelope sustain", "cc": 114},
+      {"name": "Envelope release", "cc": 118}
+    ] },
+    { "name": "Pitch envelope", "params": [
+      {"name": "Start", "cc": 41},
+      {"name": "Speed", "cc": 42},
+      {"name": "End", "cc": 43}
+    ] },
+    { "name": "Arpeggiator", "params": [
+      {"name": "Speed", "cc": 89},
+      {"name": "Type", "cc": 119}
+    ] },
+    { "name": "General", "params": [
+      {"name": "Pan spread", "cc": 3},
+      {"name": "Volume", "cc": 7},
+      {"name": "Transpose", "cc": 9},
+      {"name": "Portamento", "cc": 84},
+      {"name": "Play mode", "cc": 44},
+      {"name": "Kbd Env rate scaling", "cc": 45}
+    ] },
+    { "name": "Global", "params": [
+      {"name": "Modulation wheel", "cc": 1},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 10, "add": 64},
+      {"name": "Sustain pedal", "cc": 64}
+    ] }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Bastl Kastle 2 Alchemist",
+  "from": "midi.guide, Bastl Instruments Kastle 2 Alchemist (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "PITCH", "params": [
+      {"name": "PITCH", "min": -64, "max": 63, "cc": 14, "add": 64},
+      {"name": "MOD", "min": -64, "max": 63, "cc": 15, "add": 64},
+      {"name": "ROOT", "min": -64, "max": 63, "cc": 28, "add": 64},
+      {"name": "Envelope", "cc": 31}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Input gain", "cc": 9},
+      {"name": "ENV", "cc": 18},
+      {"name": "ENV MOD", "cc": 19},
+      {"name": "LFO", "min": -64, "max": 63, "cc": 22, "add": 64},
+      {"name": "LFO MOD", "min": -64, "max": 63, "cc": 23, "add": 64},
+      {"name": "TIMBRE MOD", "min": -64, "max": 63, "cc": 17, "add": 64},
+      {"name": "Portamento", "cc": 30},
+      {"name": "FX", "cc": 21},
+      {"name": "TEMPO", "cc": 24},
+      {"name": "Output volume", "cc": 7},
+      {"name": "TIMBRE", "cc": 16},
+      {"name": "RATIO", "min": -64, "max": 63, "cc": 20, "add": 64},
+      {"name": "RHYTHM", "min": -64, "max": 63, "cc": 25, "add": 64},
+      {"name": "SCALE", "cc": 27},
+      {"name": "FINE TUNE", "min": -64, "max": 63, "cc": 29, "add": 64},
+      {"name": "MODE", "cc": 1}
+    ] }
+  ]
+}

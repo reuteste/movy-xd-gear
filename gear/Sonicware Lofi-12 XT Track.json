@@ -1,0 +1,96 @@
+{
+  "name": "Sonicware Lofi-12 XT Track",
+  "from": "midi.guide, Sonicware Lofi-12 XT (CC BY-SA 4.0)",
+  "channel": 1,
+  "pages": [
+    { "name": "Mixer", "params": [
+      {"name": "Master level", "cc": 2},
+      {"name": "Pattern level", "cc": 3},
+      {"name": "External level", "cc": 4},
+      {"name": "Level", "cc": 112}
+    ] },
+    { "name": "Sequencer", "params": [
+      {"name": "Sequence length", "cc": 32},
+      {"name": "Note", "cc": 33},
+      {"name": "Transpose", "min": -64, "max": 63, "cc": 34, "add": 64},
+      {"name": "Track choke", "cc": 35},
+      {"name": "Sequence mode", "cc": 36},
+      {"name": "Random step", "cc": 37},
+      {"name": "Dice", "cc": 38},
+      {"name": "Quantize", "cc": 39},
+      {"name": "Track swing", "cc": 40}
+    ] },
+    { "name": "Sound", "params": [
+      {"name": "Sample slot", "cc": 42},
+      {"name": "Pitch", "min": -64, "max": 63, "cc": 43, "add": 64},
+      {"name": "Repitch to tempo", "cc": 44},
+      {"name": "Pitch mode", "cc": 45},
+      {"name": "Sample start", "cc": 46},
+      {"name": "Sample length", "cc": 47},
+      {"name": "One-shot/loop", "cc": 48},
+      {"name": "Voice mode", "cc": 49},
+      {"name": "Arpeggiator type", "cc": 50},
+      {"name": "12-bit mode", "cc": 51},
+      {"name": "Vel sensitivity", "cc": 52},
+      {"name": "Glide", "cc": 53},
+      {"name": "Legato on/off", "cc": 54},
+      {"name": "Mute", "cc": 55},
+      {"name": "Sweep range", "cc": 56},
+      {"name": "Sweep speed", "cc": 57},
+      {"name": "Sweep curve", "cc": 58},
+      {"name": "Scale", "cc": 59},
+      {"name": "Key", "cc": 60},
+      {"name": "Sample bank", "cc": 61}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Type", "cc": 62},
+      {"name": "Frequency", "cc": 63},
+      {"name": "Resonance", "cc": 64},
+      {"name": "Envelope depth", "cc": 65},
+      {"name": "Envelope attack", "cc": 66},
+      {"name": "Envelope release", "cc": 67},
+      {"name": "Envelope delay", "cc": 68},
+      {"name": "Envelope invert", "cc": 69},
+      {"name": "Gain", "cc": 70}
+    ] },
+    { "name": "LFO 1", "params": [
+      {"name": "Rate", "cc": 72},
+      {"name": "Depth", "cc": 73},
+      {"name": "Shape", "cc": 74},
+      {"name": "Assign", "cc": 75},
+      {"name": "Sync", "cc": 76},
+      {"name": "Trigger", "cc": 77},
+      {"name": "Phase", "cc": 78},
+      {"name": "Count", "cc": 79},
+      {"name": "Sync speed", "cc": 80}
+    ] },
+    { "name": "LFO 2", "params": [
+      {"name": "Rate", "cc": 82},
+      {"name": "Depth", "cc": 83},
+      {"name": "Shape", "cc": 84},
+      {"name": "Assign", "cc": 85},
+      {"name": "Sync", "cc": 86},
+      {"name": "Trigger", "cc": 87},
+      {"name": "Phase", "cc": 88},
+      {"name": "Count", "cc": 89},
+      {"name": "Sync speed", "cc": 90}
+    ] },
+    { "name": "Amplifier", "params": [
+      {"name": "Attack", "cc": 92},
+      {"name": "Release", "cc": 93},
+      {"name": "Pan", "min": -64, "max": 63, "cc": 94, "add": 64},
+      {"name": "Volume", "cc": 95},
+      {"name": "Envelope on/off", "cc": 96},
+      {"name": "Delay send", "cc": 97},
+      {"name": "Reverb send", "cc": 98}
+    ] },
+    { "name": "Track effects", "params": [
+      {"name": "Effect type", "cc": 102},
+      {"name": "Effect on/off", "cc": 103},
+      {"name": "Effect parameter 1", "cc": 104},
+      {"name": "Effect parameter 2", "cc": 105},
+      {"name": "Effect parameter 3", "cc": 106},
+      {"name": "Effect parameter 4", "cc": 107}
+    ] }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Novation Circuit Mono Station",
+  "from": "midi.guide, Novation Circuit Mono Station (CC BY-SA 4.0)",
+  "channel": 1,
+  "plays": "mono",
+  "pages": [
+    { "name": "Oscillator 1", "params": [
+      {"name": "Keyboard octave", "min": -6, "max": 5, "cc": 117, "add": 64},
+      {"name": "Waveform type", "options": ["Sine", "Triangle", "Saw", "Pulse"], "default": 2, "cc": 80},
+      {"name": "Pulse width", "min": -64, "max": 63, "cc": 39, "add": 64},
+      {"name": "Tune coarse", "min": -128, "cc": [27, 59], "add": 128},
+      {"name": "Tune fine", "min": -100, "max": 100, "cc": [26, 58], "add": 100},
+      {"name": "Range", "options": ["16'", "8'", "4'", "2'"], "default": 1, "cc": 70},
+      {"name": "Glide", "options": ["0%", "25%", "37.5%", "50%", "62.5%", "75%", "87.5%", "100%", "200%", "300%", "400%", "500%", "600%", "700%", "800%", "900%"], "cc": 5}
+    ] },
+    { "name": "Oscillator 2", "params": [
+      {"name": "Keyboard octave", "min": -6, "max": 5, "cc": 76, "add": 64},
+      {"name": "Waveform type", "options": ["Sine", "Triangle", "Saw", "Pulse"], "default": 2, "cc": 81},
+      {"name": "Pulse width", "min": -64, "max": 63, "cc": 79, "add": 64},
+      {"name": "Tune coarse", "min": -128, "cc": [30, 62], "add": 128},
+      {"name": "Tune fine", "min": -100, "max": 100, "cc": [29, 61], "add": 100},
+      {"name": "Range", "options": ["16'", "8'", "4'", "2'"], "default": 1, "cc": 75},
+      {"name": "Glide", "options": ["0%", "25%", "37.5%", "50%", "62.5%", "75%", "87.5%", "100%", "200%", "300%", "400%", "500%", "600%", "700%", "800%", "900%"], "cc": 37}
+    ] },
+    { "name": "Mixer", "params": [
+      {"name": "Master", "default": 100, "cc": 7},
+      {"name": "Oscillator 1 level", "max": 255, "default": 255, "cc": [20, 52]},
+      {"name": "Oscillator 2 level", "max": 255, "cc": [21, 53]},
+      {"name": "Sub Osc level", "max": 255, "cc": [22, 54]},
+      {"name": "Noise level", "max": 255, "cc": [23, 55]},
+      {"name": "Audio in level", "max": 255, "cc": [25, 57]},
+      {"name": "Ring mod level", "max": 255, "cc": [24, 56]}
+    ] },
+    { "name": "Filter", "params": [
+      {"name": "Overdrive", "cc": 114},
+      {"name": "Resonance", "cc": 71},
+      {"name": "Frequency", "max": 255, "default": 255, "cc": [16, 48]},
+      {"name": "Shape", "options": ["Low pass", "Band pass", "High pass"], "cc": 84},
+      {"name": "Slope", "options": ["Low pass", "Band pass", "High pass"], "default": 1, "cc": 40},
+      {"name": "Bypass", "options": ["Off", "Noise", "Oscillator 2", "Noise and oscillator 2"], "cc": 83},
+      {"name": "Key tracking", "options": ["0%", "15%", "30%", "45%", "60%", "75%", "90%", "100%"], "default": 7, "cc": 69}
+    ] },
+    { "name": "Envelope", "params": [
+      {"name": "Trigger", "max": 1, "cc": 73},
+      {"name": "Attack", "default": 2, "cc": 90},
+      {"name": "Decay", "default": 90, "cc": 91},
+      {"name": "Sustain", "default": 127, "cc": 92},
+      {"name": "Release", "default": 40, "cc": 93}
+    ] },
+    { "name": "LFO", "params": [
+      {"name": "Waveform type", "options": ["Triangle", "Descending saw", "Square", "Sample and hold"], "cc": 88},
+      {"name": "Rate", "max": 255, "default": 68, "cc": [18, 50]},
+      {"name": "Sync rate", "options": ["64 beats", "48 beats", "42 beats", "36 beats", "32 beats", "30 beats", "28 beats", "24 beats", "21+2/3 beats", "20 beats", "18+2/3 beats", "18 beats", "16 beats", "13+1/3 beats", "12 beats", "10+2/3 beats", "8 beats", "6 beats", "5+1/3 beats", "4 beats", "3 beats", "2+2/3 beats", "2nd", "4th dotted", "1+1/3 beats", "4th", "8th dotted", "4th triplet", "8th", "16th dotted", "8th triplet", "16th", "16th triplet", "32nd", "32nd triplet"], "cc": 87},
+      {"name": "Clock sync", "max": 1, "cc": 86},
+      {"name": "Key sync", "max": 1, "cc": 43}
+    ] },
+    { "name": "Modulation matrix", "params": [
+      {"name": "Env to Osc 1 pitch", "min": -128, "cc": [12, 44], "add": 128},
+      {"name": "Env to Osc 1 PWM", "min": -64, "max": 63, "cc": 41, "add": 64},
+      {"name": "Env to Osc 2 pitch", "min": -128, "cc": [13, 45], "add": 128},
+      {"name": "Env to Osc 2 PWM", "min": -64, "max": 63, "cc": 33, "add": 64},
+      {"name": "Envelope to amp", "max": 1, "default": 1, "cc": 42},
+      {"name": "Env to filter Freq", "min": -128, "cc": [14, 46], "add": 128},
+      {"name": "Env to distortion", "min": -64, "max": 63, "cc": 103, "add": 64},
+      {"name": "Env to auxillary CV", "min": -64, "max": 63, "cc": 104, "add": 64},
+      {"name": "LFO to Osc 1 pitch", "min": -128, "cc": [28, 60], "add": 128},
+      {"name": "LFO to osillator 1 PWM", "min": -64, "max": 63, "cc": 73, "add": 64},
+      {"name": "LFO to Osc 2 pitch", "min": -128, "cc": [3, 35], "add": 128},
+      {"name": "LFO to Osc 2 PWM", "min": -64, "max": 63, "cc": 34, "add": 64},
+      {"name": "LFO to amp", "min": -64, "max": 63, "cc": 78, "add": 64},
+      {"name": "LFO to filter Freq", "min": -128, "cc": [17, 49], "add": 128},
+      {"name": "LFO to distortion", "min": -64, "max": 63, "cc": 108, "add": 64},
+      {"name": "LFO to auxillary CV", "min": -64, "max": 63, "cc": 109, "add": 64},
+      {"name": "Mod seq to Osc 1 pitch", "min": -128, "cc": [15, 47], "add": 128},
+      {"name": "Mod seq to Osc 1 PWM", "min": -64, "max": 63, "cc": 118, "add": 64},
+      {"name": "Mod seq to Osc 2 pitch", "min": -128, "cc": [19, 51], "add": 128},
+      {"name": "Mod seq to Osc 2 PWM", "min": -64, "max": 63, "cc": 38, "add": 64},
+      {"name": "Mod seq to amp", "min": -64, "max": 63, "cc": 119, "add": 64},
+      {"name": "Mod seq to filter Freq", "min": -128, "cc": [31, 63], "add": 128},
+      {"name": "Mod seq to Dist", "min": -64, "max": 63, "cc": 111, "add": 64},
+      {"name": "Mod seq to auxillary CV", "min": -64, "max": 63, "cc": 116, "add": 64},
+      {"name": "Vel to Osc 1 pitch", "min": -64, "max": 63, "cc": 115, "add": 64},
+      {"name": "Vel to Osc 1 PWM", "min": -64, "max": 63, "cc": 107, "add": 64},
+      {"name": "Vel to Osc 2 pitch", "min": -64, "max": 63, "cc": 9, "add": 64},
+      {"name": "Vel to Osc 2 PWM", "min": -64, "max": 63, "cc": 36, "add": 64},
+      {"name": "Velocity to amp", "min": -64, "max": 63, "cc": 112, "add": 64},
+      {"name": "Vel to filter Freq", "min": -64, "max": 63, "cc": 113, "add": 64},
+      {"name": "Vel to distortion", "min": -64, "max": 63, "cc": 105, "add": 64},
+      {"name": "Vel to auxillary CV", "min": -64, "max": 63, "cc": 89, "add": 64},
+      {"name": "Selected routing", "options": ["Envelope to oscillator 1 pitch ", "Envelope to oscillator 1 shape ", "Envelope to oscillator 2 pitch ", "Envelope to oscillator 2 shape ", "Envelope to amp depth", "Envelope to filter frequency de", "Envelope to distortion amount d", "Envelope to auxillary CV depth", "LFO to oscillator 1 pitch depth", "LFO to oscillator 1 shape", "LFO to oscillator 2 pitch depth", "LFO to oscillator 2 shape depth", "LFO to amp depth", "LFO to filter frequency", "LFO to distortion amount", "LFO to auxillary CV", "Mod seq to oscillator 1 pitch", "Mod seq to oscillator 1 shape", "Mod seq to oscillator 2 pitch", "Mod seq to oscillator 2 shape", "Mod seq to amp", "Mod seq to filter frequency", "Mod seq to distortion amount", "Mod seq to auxillary CV", "Velocity to oscillator 1 pitch", "Velocity to oscillator 1 shape", "Velocity to oscillator 2 pitch", "Velocity to oscillator 2 shape", "Velocity to amp", "Velocity to filter frequency", "Velocity to distortion amount", "Velocity to auxillary CV"], "default": 13, "cc": 102}
+    ] },
+    { "name": "More", "params": [
+      {"name": "Patch Category", "max": 14, "cc": 64},
+      {"name": "Osc common Osc sync", "max": 1, "cc": 110},
+      {"name": "Distortion Level", "cc": 94},
+      {"name": "Distortion Type", "options": ["Type I", "Type II", "Type III"], "cc": 95}
+    ] }
+  ]
+}
