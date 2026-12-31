@@ -9,7 +9,7 @@ Ableton Move, as MIDI CC, NRPN or SysEx.
 
 ## Use one
 
-**On the Move**, with the next version of Movy XD after 0.45.2: set a track's `TYPE` to `EXT` and click `MORE DEVICES`, the
+**On the Move**, with Movy XD 0.46.0 or later: set a track's `TYPE` to `EXT` and click `MORE DEVICES`, the
 maker and the device. Movy XD loads the file from here. The Move has to be on Wi-Fi for that.
 
 **By hand**, for older versions: copy the file from [gear](gear) to `UserLibrary/Movy-XD/Gear` on the Move (over the
