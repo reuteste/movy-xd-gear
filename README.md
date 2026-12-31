@@ -1,10 +1,10 @@
 # Gear files for Movy XD
 
-Mappings for the EXT tracks of [Movy XD](https://github.com/reuteste/schwung-movy-xd) 0.45.0 or newer: 97 files
-for 87 synths, effects and mixers. Each file puts the controls of one device on the knobs of the Ableton Move, as
-MIDI CC, NRPN or SysEx. Movy XD itself comes with the Korg minilogue xd only.
+Mappings for the EXT tracks of [Movy XD](https://github.com/reuteste/schwung-movy-xd) 0.45.0 or newer: 98 files
+for 88 synths, effects and mixers. Each file puts the controls of one device on the knobs of the Ableton Move, as
+MIDI CC, NRPN or SysEx.
 
-**None of these files was tried on the real device yet.** If you have one of them, please
+**Only the Korg minilogue xd was tested on the real device so far.** If you have one of the others, please
 [say how it went](https://github.com/reuteste/movy-xd-gear/issues).
 
 ## Use one
@@ -34,6 +34,9 @@ Three of the converted ones were compared with another source: the DSI Mopho wit
 the table on [its maker's page](http://www.quinapalus.com/goom.html), the Yamaha reface CS with midi.guide.
 `REPORT.txt` says for each panel what was left out and why, and lists the devices that have no file.
 
+The **Korg minilogue xd** is the file that comes with Movy XD, written by hand from Korg's MIDI implementation. You do
+not have to copy it. If you do, your copy is used in place of the one in Movy XD, also after an update.
+
 Known limit: some controls of the Akai SG01v (all), Kiwi-3P, MFB Tanzbaer 2 and Korg minilogue always send on MIDI
 channel 1. Set the synth and the track to channel 1.
 
@@ -42,14 +45,12 @@ A file is plain text. How to change one or write your own is in
 
 ## Tested on hardware
 
-The column in the table below says whether somebody has tried the file on the real device. So far that is none of
-them: only the Korg minilogue xd was tested on hardware, and its file comes with Movy XD, not from here (the Korg
-minilogue in the table is another synth). After a test, replace "no" with the date and what was checked, for example
-"2027-01-15, all pages".
+The column in the table below says when somebody tried the file on the real device, and what was checked. "no" means
+that nobody has. The Korg minilogue in the table is not the minilogue xd, it is another synth with a file of its own.
 
 ## Whose work this is
 
-All but the three written by hand come from panels made by the people named in the table, for
+All but the four written by hand come from panels made by the people named in the table, for
 [Ctrlr](https://ctrlr.org), as collected in [CtrlrPanels](https://github.com/unityconstruct/CtrlrPanels). Thank you!
 The files here hold numbers and names only: which message a knob sends. There is no panel, picture or script in them.
 
@@ -57,6 +58,7 @@ The files here hold numbers and names only: which message a knob sends. There is
   VR-700 and VR-09, and the Yamaha AN200 and REV500 are under the GNU General Public License, version 3 (some: or
   later), as the panel or its author's archive says. The files made from them are under the same license: [LICENSES/GPL-3.0.txt](LICENSES/GPL-3.0.txt). They were converted
   into another format in December 2026; `REPORT.txt` says what was left out or changed.
+- **MIT.** The Korg minilogue xd file is part of Movy XD: [LICENSES/Movy-XD-MIT.txt](LICENSES/Movy-XD-MIT.txt).
 - **CC BY-SA 4.0.** The Novation Bass Station II file is made from the table by zykure on
   [midi.guide](https://midi.guide), and is under
   [the same license](https://creativecommons.org/licenses/by-sa/4.0/). Names were shortened and put on pages.
@@ -96,6 +98,7 @@ The names of devices and makers are used to say what a file is for. None of the 
 | Korg 05R-W | 199 | no | Ctrlr panel "05RW" by Mauro De Carolis |
 | Korg DW-8000 | 50 | no | Ctrlr panel "Korg DW-8000" by Llamatron |
 | Korg minilogue | 28 | no | Ctrlr panel "Korg minilogue" by covux |
+| Korg minilogue xd | 64 | 2026-12-31, all controls read back from the synth | Korg's MIDI implementation 1.01, by hand, from Movy XD |
 | Korg MS2000 | 151 | no | Ctrlr panel "ReMS2000" by inteyes |
 | Korg N1 | 157 | no | Ctrlr panel "KORG N1" by João Marco |
 | Korg Prophecy | 504 | no | Ctrlr panel "Ctrlr - Korg Prophecy v0.1" by Superfort |

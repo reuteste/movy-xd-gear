@@ -750,6 +750,9 @@ Roland FA-06: 178 controls, 17 pages, written by hand
   note: for a SuperNATURAL synth tone in part 1 of the studio set
   note: the Ctrlr panel "roland-fa06-dnaldoog" has 12 of these controls, and wrong addresses for the partials after the first; this is Roland's own table
 
+Korg minilogue xd: 64 controls, 11 pages, by hand from Korg's MIDI implementation 1.01
+  note: the file of Movy XD 0.45.0; every control was read back from the synth on 2026-12-31
+
 Devices without a file
   DSI Prophet 08: the author of the panel reserves all rights
   Crumar Bit One, Bit 99 and Bit 01: the panels send the whole patch at once, more than the 48 bytes a control may have
